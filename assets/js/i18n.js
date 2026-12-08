@@ -412,8 +412,8 @@
       return;
     }
 
-    // 4.5 Never auto-redirect paid ad clicks (fbclid/gclid/ttclid/utm_source) landing on /lp/ pages so ad attribution & mobile speed stay instant
-    if (PAGE_REL.startsWith("lp/") && (params.has("fbclid") || params.has("gclid") || params.has("ttclid") || params.has("utm_source"))) {
+    // 4.5 Never auto-redirect paid ad clicks (fbclid/gclid/gbraid/wbraid/ttclid/utm_source) on ANY page so ad attribution & mobile speed stay instant
+    if (params.has("fbclid") || params.has("gclid") || params.has("gbraid") || params.has("wbraid") || params.has("ttclid") || params.has("utm_source")) {
       renderSwitcherUI();
       return;
     }

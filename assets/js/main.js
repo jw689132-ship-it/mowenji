@@ -71,6 +71,45 @@
       window.fbq("init", tr.metaPixelId);
       window.fbq("track", "PageView");
     }
+    if (tr.tiktokPixelId && !window.ttq) {
+      /* eslint-disable */
+      !(function (w, d, t) {
+        w.TiktokAnalyticsObject = t;
+        var ttq = (w[t] = w[t] || []);
+        ttq.methods = ["page", "track", "identify", "instances", "debug", "on", "off", "once", "ready", "alias", "group", "enableCookie", "disableCookie"];
+        ttq.setAndDefer = function (t, e) { t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))); }; };
+        for (var i = 0; i < ttq.methods.length; i++) ttq.setAndDefer(ttq, ttq.methods[i]);
+        ttq.instance = function (t) { for (var e = ttq._i[t] || [], n = 0; n < ttq.methods.length; n++) ttq.setAndDefer(e, ttq.methods[n]); return e; };
+        ttq.load = function (e, n) {
+          var i = "https://analytics.tiktok.com/i18n/pixel/events.js";
+          ttq._i = ttq._i || {}; ttq._i[e] = []; ttq._i[e]._u = i;
+          ttq._t = ttq._t || {}; ttq._t[e] = +new Date();
+          ttq._o = ttq._o || {}; ttq._o[e] = n || {};
+          var o = d.createElement("script"); o.type = "text/javascript"; o.async = !0; o.src = i + "?sdkid=" + encodeURIComponent(e) + "&lib=" + t;
+          var a = d.getElementsByTagName("script")[0]; a.parentNode.insertBefore(o, a);
+        };
+      })(window, document, "ttq");
+      /* eslint-enable */
+      window.ttq.load(tr.tiktokPixelId);
+      window.ttq.page();
+    }
+
+    // Fire ViewContent on product detail pages & ad landing pages for Meta/TikTok retargeting
+    const ktPageMeta = document.querySelector('meta[name="kt-page"]');
+    const ktPage = ktPageMeta ? (ktPageMeta.getAttribute("content") || "") : "";
+    if (ktPage.startsWith("products/") || ktPage.startsWith("lp/")) {
+      const contentName = document.title || ktPage;
+      const contentType = ktPage.startsWith("lp/") ? "landing_page" : "product";
+      if (typeof window.fbq === "function") {
+        window.fbq("track", "ViewContent", { content_name: contentName, content_category: contentType, content_ids: [ktPage], content_type: "product" });
+      }
+      if (typeof window.ttq === "object" && typeof window.ttq.track === "function") {
+        window.ttq.track("ViewContent", { content_name: contentName, content_type: "product", content_id: ktPage });
+      }
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "view_item", { item_id: ktPage, item_name: contentName, item_category: contentType, lang: getLang() });
+      }
+    }
   }
 
   /* ---------- 1. Capture Ad UTM / Click IDs ---------- */
@@ -108,10 +147,10 @@
       }
     }
     if (typeof window.fbq === "function") {
-      window.fbq("track", eventType === "whatsapp_click" ? "Contact" : "Lead", { content_name: detail });
+      window.fbq("track", (eventType === "whatsapp_click" || eventType === "messenger_click") ? "Contact" : "Lead", { content_name: detail });
     }
     if (typeof window.ttq === "object" && typeof window.ttq.track === "function") {
-      window.ttq.track(eventType === "whatsapp_click" ? "Contact" : "SubmitForm", { content_name: detail });
+      window.ttq.track((eventType === "whatsapp_click" || eventType === "messenger_click") ? "Contact" : "SubmitForm", { content_name: detail });
     }
   }
 
@@ -172,6 +211,33 @@
       if (link.dataset.waBound !== "1") {
         link.dataset.waBound = "1";
         link.addEventListener("click", () => trackConversion("whatsapp_click", link.getAttribute("data-wa-msg")));
+      }
+    });
+
+    document.querySelectorAll("[data-messenger-link]").forEach((link) => {
+      const mUrl = (CFG.messengerUrl || "").trim();
+      if (mUrl) {
+        link.setAttribute("href", mUrl);
+        link.setAttribute("target", "_blank");
+        link.setAttribute("rel", "noopener noreferrer");
+        if (link.dataset.msgBound !== "1") {
+          link.dataset.msgBound = "1";
+          link.addEventListener("click", () => trackConversion("messenger_click", document.title || "messenger"));
+        }
+      } else {
+        link.setAttribute("href", "#lp-form");
+        if (link.dataset.msgBound !== "1") {
+          link.dataset.msgBound = "1";
+          link.addEventListener("click", (e) => {
+            const form = document.getElementById("lp-form");
+            if (form) {
+              e.preventDefault();
+              form.scrollIntoView({ behavior: "smooth", block: "start" });
+              const waIn = form.querySelector("input[name='whatsapp']") || form.querySelector("input[name='name']");
+              if (waIn) setTimeout(() => waIn.focus(), 400);
+            }
+          });
+        }
       }
     });
   }
