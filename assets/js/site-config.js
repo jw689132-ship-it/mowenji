@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * KRONTHERM 网站全局配置文件 (改这里即可同步更新全站中英文基础信息)
+ * KRONTHERM 网站全局配置文件 (改这里即可同步更新全站基础信息与统计代码)
  * ============================================================================
  * 上线前只需要把下面标有【请替换】的字段改成你工厂的真实信息即可。
  */
@@ -20,7 +20,7 @@ window.SITE_CONFIG = {
   email: "sales@krontherm.com",
   address: "No. 108 Industrial Park, Ningbo, Zhejiang, China",
   addressZh: "中国浙江省宁波市工业园区 108 号",
-  websiteUrl: "https://www.krontherm.com",
+  websiteUrl: "https://jw689132-ship-it.github.io/mowenji",
 
   // 3. 询盘表单接收接口【上线前请替换】
   // 推荐去 https://formspree.io 注册免费表单，把得到的 URL 填在这里，例如：
@@ -28,7 +28,7 @@ window.SITE_CONFIG = {
   // 留空时网站会自动工作在本地演示模式（提交后提示成功并打印到控制台）
   formEndpoint: "",
 
-  // 4. 广告与统计代码 ID【投放前填入即可自动激活】
+  // 4. 广告与统计代码 ID【填入后自动注入加载，无需手动改 HTML】
   tracking: {
     ga4Id: "",              // 例如: "G-XXXXXXXXXX"
     googleAdsId: "",        // 例如: "AW-XXXXXXXXXX"

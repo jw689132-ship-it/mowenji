@@ -1,10 +1,10 @@
 /**
- * KronTherm Core Frontend Logic (Multi-Language Ready: EN, ZH + Geo-IP Locales)
- * - Hydrates centralized brand & contact info from SITE_CONFIG + active locale
- * - Preserves UTM / gclid / ttclid ad parameters into sessionStorage
+ * KronTherm Core Frontend Logic (10-Language Static SEO Edition)
+ * - Auto-loads GA4 / Google Ads / Meta Pixel / TikTok Pixel when configured in SITE_CONFIG
+ * - Hydrates centralized brand & contact info from SITE_CONFIG + active static locale
+ * - Captures UTM / gclid / ttclid ad parameters into sessionStorage
  * - Builds pre-filled WhatsApp inquiry links with source tracking
- * - Powers Machine Finder, Chiller Sizer, Industry Packages, Gallery, Modals, Forms
- * - Dynamically re-renders interactive widgets whenever window 'kt:langchange' fires
+ * - Powers Machine Finder, Chiller Sizer, Industry Packages (WebP), Gallery (WebP), Modals, Forms
  */
 (function () {
   "use strict";
@@ -24,7 +24,7 @@
 
   function getLang() {
     if (window.KT_I18N && window.KT_I18N.lang) return window.KT_I18N.lang;
-    return (document.documentElement.lang || "en").toLowerCase().startsWith("zh") ? "zh" : "en";
+    return (document.documentElement.lang || "en").toLowerCase().split("-")[0] || "en";
   }
 
   function isZh() {
@@ -32,12 +32,45 @@
   }
 
   function getUI() {
+    const lang = getLang();
+    if (window.KT_LOCALES && window.KT_LOCALES[lang] && window.KT_LOCALES[lang].ui) {
+      return window.KT_LOCALES[lang].ui;
+    }
     if (window.KT_I18N && window.KT_I18N.ui) return window.KT_I18N.ui;
     return null;
   }
 
   function tpl(str, vars) {
     return String(str).replace(/\{(\w+)\}/g, (_, k) => (vars[k] !== undefined ? vars[k] : ""));
+  }
+
+  /* ---------- 0. Auto-Load Analytics / Ad Pixels When Configured in SITE_CONFIG ---------- */
+  function initTrackingScripts() {
+    const tr = CFG.tracking || {};
+    const primaryGtag = tr.ga4Id || tr.googleAdsId;
+    if (primaryGtag && !window.gtag) {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag("js", new Date());
+      if (tr.ga4Id) window.gtag("config", tr.ga4Id);
+      if (tr.googleAdsId) window.gtag("config", tr.googleAdsId);
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(primaryGtag)}`;
+      document.head.appendChild(s);
+    }
+    if (tr.metaPixelId && !window.fbq) {
+      /* eslint-disable */
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+        if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = [];
+        t = b.createElement(e); t.async = !0; t.src = v;
+        s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+      })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+      /* eslint-enable */
+      window.fbq("init", tr.metaPixelId);
+      window.fbq("track", "PageView");
+    }
   }
 
   /* ---------- 1. Capture Ad UTM / Click IDs ---------- */
@@ -146,8 +179,6 @@
   }
 
   /* ---------- 5. Tool Tabs + Machine Finder ---------- */
-  let renderMachineFinder = null;
-
   function initMachineFinder() {
     const procWrap = document.getElementById("fProcBtns");
     const needWrap = document.getElementById("fNeedBtns");
@@ -273,14 +304,10 @@
       const b = e.target.closest("[data-fn]");
       if (b) { fNeed = b.dataset.fn; render(); }
     });
-
-    renderMachineFinder = render;
     render();
   }
 
   /* ---------- 6. Chiller Capacity Sizer ---------- */
-  let renderChillerSizer = null;
-
   function initChillerSizer() {
     const tonEl = document.getElementById("szTon");
     const qtyEl = document.getElementById("szQty");
@@ -338,14 +365,10 @@
         calc();
       });
     });
-
-    renderChillerSizer = calc;
     calc();
   }
 
-  /* ---------- 7. Interactive Industry Applications ---------- */
-  let renderApplications = null;
-
+  /* ---------- 7. Interactive Industry Applications (WebP + Explicit Dimensions) ---------- */
   function initApplications() {
     const wrap = document.getElementById("appTiles");
     if (!wrap) return;
@@ -386,8 +409,9 @@
 
       wrap.innerHTML = APP_IDS.map((meta) => {
         const a = appMap[meta.id] || EN_APPS[meta.id];
+        const webp = meta.img.replace(/\.jpg$/i, ".webp");
         return `<button type="button" class="app-tile ${meta.id === curId ? "active" : ""}" data-app="${meta.id}">
-          <div class="app-tile-img"><img src="${base}${meta.img}" alt="${a.name}" loading="lazy"></div>
+          <div class="app-tile-img"><picture><source srcset="${base}${webp}" type="image/webp"><img src="${base}${meta.img}" alt="${a.name}" width="1200" height="805" loading="lazy" decoding="async"></picture></div>
           <div class="app-tile-name">${a.name}</div>
         </button>`;
       }).join("");
@@ -411,32 +435,35 @@
       const b = e.target.closest("[data-app]");
       if (b) { curId = b.dataset.app; render(); }
     });
-
-    renderApplications = render;
     render();
   }
 
-  /* ---------- 8. Product Detail Gallery ---------- */
+  /* ---------- 8. Product Detail Gallery (Supports <picture> WebP) ---------- */
   function initGallery() {
     const mainImg = document.getElementById("pdMainImg");
     const thumbs = document.querySelectorAll(".pd-thumb");
     if (!mainImg || thumbs.length === 0) return;
+    const mainSource = mainImg.parentElement && mainImg.parentElement.tagName === "PICTURE"
+      ? mainImg.parentElement.querySelector('source[type="image/webp"]')
+      : null;
+
     thumbs.forEach((btn) => {
       btn.addEventListener("click", () => {
         const src = btn.getAttribute("data-src");
-        if (src) mainImg.src = src;
+        if (src) {
+          mainImg.src = src;
+          if (mainSource) mainSource.srcset = src.replace(/\.jpg$/i, ".webp");
+        }
         thumbs.forEach((t) => t.classList.toggle("active", t === btn));
       });
     });
   }
 
   /* ---------- 9. Quote Modal & Video Modal ---------- */
-  let qOrigTemplate = "";
-
   function initModals() {
     const qModal = document.getElementById("quoteModal");
     const qBody = document.getElementById("quoteModalBody");
-    qOrigTemplate = qBody ? qBody.innerHTML : "";
+    const qOrigTemplate = qBody ? qBody.innerHTML : "";
 
     if (qModal && qBody) {
       document.addEventListener("click", (e) => {
@@ -448,9 +475,6 @@
         const fallback = (ui && ui.modalDefaultQuote) ? ui.modalDefaultQuote : (zh ? "厂家直供报价" : "Factory Quote");
         const item = trigger.getAttribute("data-quote") || fallback;
         qBody.innerHTML = qOrigTemplate;
-        if (!zh && window.KT_I18N && typeof window.KT_I18N.translateSubtree === "function" && window.KT_I18N.lang !== "en") {
-          window.KT_I18N.translateSubtree(qBody);
-        }
         const prodEl = qBody.querySelector("#modalProductName");
         const hiddenInput = qBody.querySelector("input[name='product']");
         const waLink = qBody.querySelector("#modalWaLink");
@@ -565,16 +589,9 @@
     });
   }
 
-  /* ---------- React to Dynamic Language Changes ---------- */
-  window.addEventListener("kt:langchange", () => {
-    hydrateBrandAndContacts();
-    if (renderMachineFinder) renderMachineFinder();
-    if (renderChillerSizer) renderChillerSizer();
-    if (renderApplications) renderApplications();
-  });
-
   /* ---------- Init ---------- */
-  document.addEventListener("DOMContentLoaded", () => {
+  function boot() {
+    initTrackingScripts();
     captureAttribution();
     hydrateBrandAndContacts();
     initMobileNav();
@@ -584,5 +601,11 @@
     initGallery();
     initModals();
     bindForms(document);
-  });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
 })();

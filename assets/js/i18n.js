@@ -1,66 +1,45 @@
 /**
- * KronTherm Geo-IP Auto-Language & Multi-Language Runtime Engine
- * Supported Languages (10):
- * - en: English (Global default / SG / PH)
- * - zh: Simplified Chinese (CN / HK / TW / MO — dedicated /zh/ pages)
- * - es: Spanish (Mexico & Latin America)
- * - vi: Vietnamese (Vietnam · Southeast Asia)
- * - th: Thai (Thailand · Southeast Asia)
- * - id: Indonesian (Indonesia · Southeast Asia)
- * - ms: Malay (Malaysia · Southeast Asia)
- * - hi: Hindi (India)
- * - ar: Arabic (Middle East & North Africa — full RTL support)
- * - tr: Turkish (Türkiye)
- *
- * Testing / Ad Campaign Query Params:
- * - ?geo=MX | SA | TR | IN | VN | TH | ID | MY | CN | US  (simulate visitor IP country)
- * - ?lang=es | ar | tr | hi | vi | th | id | ms | zh | en | auto
+ * KronTherm SEO-Friendly Geo-IP Language Router & Top-Left 10-Language Switcher
+ * - All 10 languages have dedicated static SEO URLs (/, /zh/, /es/, /vi/, /th/, /id/, /ms/, /hi/, /ar/, /tr/)
+ * - Crawlers (Googlebot, Bingbot, Lighthouse, OG scrapers) are NEVER redirected
+ * - Real visitors landing on / are automatically routed to their regional static language via IP (with TZ/browser fallback)
+ * - Supports ?geo=MX|SA|TR|IN|VN|TH|ID|MY|CN|US and ?lang=es|ar|tr|hi|vi|th|id|ms|zh|en|auto
  */
 (function () {
   "use strict";
 
   window.KT_LOCALES = window.KT_LOCALES || {};
 
-  const SCRIPT_EL = document.currentScript || document.querySelector('script[src*="i18n.js"]');
-  const SCRIPT_BASE = SCRIPT_EL ? SCRIPT_EL.getAttribute("src").replace(/i18n\.js(?:\?.*)?$/, "") : "assets/js/";
-  const IS_ZH_PAGE = (document.documentElement.lang || "").toLowerCase().startsWith("zh");
-
   const LANGUAGES = [
-    { code: "en", short: "EN", nativeName: "English", region: "Global / SG / PH", dir: "ltr" },
-    { code: "zh", short: "中文", nativeName: "简体中文", region: "中国 / 华语区", dir: "ltr" },
-    { code: "es", short: "ES", nativeName: "Español", region: "México / LatAm", dir: "ltr" },
-    { code: "vi", short: "VI", nativeName: "Tiếng Việt", region: "Việt Nam · SEA", dir: "ltr" },
-    { code: "th", short: "TH", nativeName: "ไทย", region: "ประเทศไทย · SEA", dir: "ltr" },
-    { code: "id", short: "ID", nativeName: "Bahasa Indonesia", region: "Indonesia · SEA", dir: "ltr" },
-    { code: "ms", short: "MS", nativeName: "Bahasa Melayu", region: "Malaysia · SEA", dir: "ltr" },
-    { code: "hi", short: "HI", nativeName: "हिन्दी", region: "भारत · India", dir: "ltr" },
-    { code: "ar", short: "AR", nativeName: "العربية", region: "الشرق الأوسط · MENA", dir: "rtl" },
-    { code: "tr", short: "TR", nativeName: "Türkçe", region: "Türkiye", dir: "ltr" }
+    { code: "en", htmlLang: "en", short: "EN", nativeName: "English", region: "Global / SG / PH", dir: "ltr" },
+    { code: "zh", htmlLang: "zh-CN", short: "中文", nativeName: "简体中文", region: "中国 / 华语区", dir: "ltr" },
+    { code: "es", htmlLang: "es", short: "ES", nativeName: "Español", region: "México / LatAm", dir: "ltr" },
+    { code: "vi", htmlLang: "vi", short: "VI", nativeName: "Tiếng Việt", region: "Việt Nam · SEA", dir: "ltr" },
+    { code: "th", htmlLang: "th", short: "TH", nativeName: "ไทย", region: "ประเทศไทย · SEA", dir: "ltr" },
+    { code: "id", htmlLang: "id", short: "ID", nativeName: "Bahasa Indonesia", region: "Indonesia · SEA", dir: "ltr" },
+    { code: "ms", htmlLang: "ms", short: "MS", nativeName: "Bahasa Melayu", region: "Malaysia · SEA", dir: "ltr" },
+    { code: "hi", htmlLang: "hi", short: "HI", nativeName: "हिन्दी", region: "भारत · India", dir: "ltr" },
+    { code: "ar", htmlLang: "ar", short: "AR", nativeName: "العربية", region: "الشرق الأوسط · MENA", dir: "rtl" },
+    { code: "tr", htmlLang: "tr", short: "TR", nativeName: "Türkçe", region: "Türkiye", dir: "ltr" }
   ];
 
   const VALID_LANGS = new Set(LANGUAGES.map((l) => l.code));
 
   const COUNTRY_TO_LANG = {
-    // China / Greater China
     CN: "zh", HK: "zh", MO: "zh", TW: "zh",
-    // Southeast Asia
     VN: "vi",
     TH: "th",
     ID: "id", BN: "id",
     MY: "ms",
     SG: "en", PH: "en",
-    // Mexico & Latin America / Spain
     MX: "es", AR: "es", CL: "es", CO: "es", PE: "es", EC: "es",
     GT: "es", CR: "es", PA: "es", DO: "es", UY: "es", PY: "es",
     BO: "es", SV: "es", HN: "es", NI: "es", VE: "es", ES: "es",
     CU: "es", PR: "es",
-    // India
     IN: "hi",
-    // Middle East & North Africa
     SA: "ar", AE: "ar", QA: "ar", KW: "ar", OM: "ar", BH: "ar",
     EG: "ar", JO: "ar", IQ: "ar", LB: "ar", MA: "ar", DZ: "ar",
     TN: "ar", LY: "ar", YE: "ar", SD: "ar", PS: "ar", SY: "ar",
-    // Türkiye
     TR: "tr", CY: "tr"
   };
 
@@ -94,25 +73,30 @@
     "Europe/Istanbul": "TR", "Asia/Istanbul": "TR"
   };
 
-  const SCRIPT_FONTS = {
-    ar: "https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap",
-    th: "https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap",
-    hi: "https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"
-  };
+  // Detect crawlers / social link previewers so Googlebot & OG scrapers are never redirected
+  const IS_BOT = /bot|crawl|spider|slurp|mediapartners|adsbot|lighthouse|pagespeed|chrome-lighthouse|bingpreview|facebookexternalhit|twitterbot|whatsapp|linkedinbot|telegrambot|applebot|yandex|baiduspider|duckduckbot/i.test(
+    navigator.userAgent || ""
+  );
+
+  function detectPageLang() {
+    const raw = (document.documentElement.lang || "en").toLowerCase().split("-")[0];
+    return VALID_LANGS.has(raw) ? raw : "en";
+  }
+
+  function getMeta(name) {
+    const el = document.querySelector(`meta[name="${name}"]`);
+    return el ? (el.getAttribute("content") || "") : "";
+  }
+
+  const PAGE_LANG = detectPageLang();
+  const SITE_ROOT = getMeta("kt-root");
+  const PAGE_REL = getMeta("kt-page") || "index.html";
 
   const state = {
-    lang: IS_ZH_PAGE ? "zh" : "en",
+    lang: PAGE_LANG,
     country: null,
-    source: IS_ZH_PAGE ? "page" : "default",
-    locale: null
+    source: "static"
   };
-
-  const origTextMap = new WeakMap();
-  const origHtmlMap = new WeakMap();
-  const origAttrMap = new WeakMap();
-  const loadedFonts = new Set();
-  let origTitle = null;
-  let origDesc = null;
 
   function safeGet(storage, key) {
     try { return storage.getItem(key); } catch (_) { return null; }
@@ -127,6 +111,22 @@
   function mapCountryToLang(code) {
     if (!code) return "en";
     return COUNTRY_TO_LANG[String(code).toUpperCase()] || "en";
+  }
+
+  function buildLangUrl(targetLang) {
+    const prefix = targetLang === "en" ? SITE_ROOT : `${SITE_ROOT}${targetLang}/`;
+    let rel = PAGE_REL;
+    if (window.location.protocol !== "file:") {
+      if (rel === "index.html") rel = "";
+      else if (rel.endsWith("/index.html")) rel = rel.slice(0, -"index.html".length);
+    }
+    const base = (prefix + rel) || "./";
+    const params = new URLSearchParams(window.location.search);
+    params.delete("geo");
+    params.delete("lang");
+    const qs = params.toString();
+    const hash = window.location.hash || "";
+    return base + (qs ? "?" + qs : "") + hash;
   }
 
   function detectFallbackGeo() {
@@ -181,176 +181,24 @@
           safeSet(sessionStorage, "kt_geo_country", upper);
           return { country: upper, lang: mapCountryToLang(upper), source: "ip" };
         }
-      } catch (_) {
-        // Try next provider
-      }
+      } catch (_) {}
     }
 
     return detectFallbackGeo();
   }
 
-  function loadScript(src) {
-    return new Promise((resolve, reject) => {
-      const s = document.createElement("script");
-      s.src = src;
-      s.async = true;
-      s.onload = () => resolve();
-      s.onerror = () => reject(new Error("Failed to load " + src));
-      document.head.appendChild(s);
-    });
-  }
-
-  function ensureScriptFont(lang) {
-    const url = SCRIPT_FONTS[lang];
-    if (!url || loadedFonts.has(lang)) return;
-    loadedFonts.add(lang);
-    const link = document.createElement("link");
-    link.rel = "stylesheet";
-    link.href = url;
-    document.head.appendChild(link);
-  }
-
-  async function ensureLocale(lang) {
-    if (lang === "en" || lang === "zh") return null;
-    if (window.KT_LOCALES[lang]) return window.KT_LOCALES[lang];
-    await loadScript(`${SCRIPT_BASE}locales/${lang}.js`);
-    return window.KT_LOCALES[lang] || null;
-  }
-
-  function getCounterpartHref(target) {
-    const el = document.querySelector(`[data-lang-link="${target}"]`);
-    return el ? el.getAttribute("href") : null;
-  }
-
-  function buildTargetUrl(href, extraParams) {
-    if (!href) return null;
-    const params = new URLSearchParams(window.location.search);
-    params.delete("geo");
-    params.delete("lang");
-    if (extraParams) {
-      Object.keys(extraParams).forEach((k) => {
-        if (extraParams[k] == null) params.delete(k);
-        else params.set(k, extraParams[k]);
-      });
+  function selectLanguage(targetLang, isManual) {
+    if (!VALID_LANGS.has(targetLang)) targetLang = "en";
+    if (isManual) {
+      safeSet(localStorage, "kt_lang_manual", targetLang);
     }
-    const qs = params.toString();
-    const hash = window.location.hash || "";
-    const cleanHref = href.split("?")[0].split("#")[0];
-    return cleanHref + (qs ? "?" + qs : "") + hash;
-  }
-
-  function norm(str) {
-    return String(str || "").replace(/\s+/g, " ").trim();
-  }
-
-  function preserveEdgeSpaces(original, translated) {
-    const lead = (original.match(/^\s*/) || [""])[0];
-    const trail = (original.match(/\s*$/) || [""])[0];
-    return lead + translated + trail;
-  }
-
-  const SKIP_IDS = new Set(["fProcBtns", "fNeedBtns", "fResultSeries", "fResultDesc", "fResultSpecs", "szTonVal", "szQtyVal", "szModel", "szKw", "appTiles", "pkgTitle", "pkgDesc", "pkgTags", "modalProductName"]);
-  const ATTR_NAMES = ["placeholder", "data-quote", "data-wa-msg"];
-
-  function translateSubtree(rootEl, lang, locale) {
-    if (!rootEl || IS_ZH_PAGE) return;
-    const activeLang = lang || state.lang;
-    const activeLocale = locale !== undefined ? locale : state.locale;
-    const dictText = (activeLocale && activeLocale.text) || {};
-    const dictHtml = (activeLocale && activeLocale.html) || {};
-
-    // 1. Mixed inline-HTML elements marked with data-i18n-html
-    rootEl.querySelectorAll("[data-i18n-html]").forEach((el) => {
-      if (!origHtmlMap.has(el)) origHtmlMap.set(el, el.innerHTML);
-      const key = el.getAttribute("data-i18n-html");
-      if (activeLang === "en") {
-        el.innerHTML = origHtmlMap.get(el);
-      } else if (dictHtml[key]) {
-        el.innerHTML = dictHtml[key];
-      }
-    });
-
-    // 2. Attributes (placeholder, data-quote, data-wa-msg)
-    rootEl.querySelectorAll("[placeholder], [data-quote], [data-wa-msg]").forEach((el) => {
-      if (el.closest(".lang-switch")) return;
-      let saved = origAttrMap.get(el);
-      if (!saved) {
-        saved = {};
-        ATTR_NAMES.forEach((a) => {
-          if (el.hasAttribute(a)) saved[a] = el.getAttribute(a);
-        });
-        origAttrMap.set(el, saved);
-      }
-      ATTR_NAMES.forEach((a) => {
-        if (saved[a] === undefined) return;
-        if (activeLang === "en") {
-          el.setAttribute(a, saved[a]);
-        } else {
-          const t = dictText[norm(saved[a])];
-          if (t) el.setAttribute(a, t);
-        }
-      });
-    });
-
-    // 3. Text nodes
-    const walker = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT, {
-      acceptNode(node) {
-        const parent = node.parentElement;
-        if (!parent) return NodeFilter.FILTER_REJECT;
-        const tag = parent.tagName;
-        if (tag === "SCRIPT" || tag === "STYLE" || tag === "NOSCRIPT") return NodeFilter.FILTER_REJECT;
-        if (parent.closest("svg, .lang-switch, [data-i18n-html], [data-brand-name], [data-wa-display], [data-email-display]")) {
-          return NodeFilter.FILTER_REJECT;
-        }
-        if (SKIP_IDS.has(parent.id)) return NodeFilter.FILTER_REJECT;
-        return node.nodeValue && node.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
-      }
-    });
-
-    const nodes = [];
-    let cur;
-    while ((cur = walker.nextNode())) nodes.push(cur);
-
-    nodes.forEach((node) => {
-      if (!origTextMap.has(node)) origTextMap.set(node, node.nodeValue);
-      const orig = origTextMap.get(node);
-      if (activeLang === "en") {
-        node.nodeValue = orig;
-      } else {
-        const key = norm(orig);
-        const translated = dictText[key];
-        if (translated) {
-          node.nodeValue = preserveEdgeSpaces(orig, translated);
-        }
-      }
-    });
-  }
-
-  function applyDomTranslations(lang, locale) {
-    if (IS_ZH_PAGE) return;
-
-    const htmlEl = document.documentElement;
-    const langInfo = LANGUAGES.find((l) => l.code === lang) || LANGUAGES[0];
-    htmlEl.lang = lang;
-    htmlEl.dir = langInfo.dir || "ltr";
-    ensureScriptFont(lang);
-
-    const dictText = (locale && locale.text) || {};
-
-    // Title & meta description
-    if (origTitle === null) origTitle = document.title;
-    document.title = lang === "en" ? origTitle : (dictText[norm(origTitle)] || origTitle);
-
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) {
-      if (origDesc === null) origDesc = metaDesc.getAttribute("content") || "";
-      metaDesc.setAttribute("content", lang === "en" ? origDesc : (dictText[norm(origDesc)] || origDesc));
+    if (targetLang === PAGE_LANG) {
+      renderSwitcherUI();
+      return;
     }
-
-    translateSubtree(document.body, lang, locale);
+    window.location.href = buildLangUrl(targetLang);
   }
 
-  /* ---------- Top-Left Multi-Language Switcher Enhancement ---------- */
   function renderSwitcherUI() {
     const sw = document.querySelector(".lang-switch");
     if (!sw) return;
@@ -358,21 +206,21 @@
     const enLink = sw.querySelector('[data-lang-link="en"]');
     const zhLink = sw.querySelector('[data-lang-link="zh"]');
 
-    // Update active state of quick EN / 中文 buttons
     if (enLink) {
+      enLink.setAttribute("href", buildLangUrl("en"));
       const isEn = state.lang === "en";
       enLink.classList.toggle("active", isEn);
       if (isEn) enLink.setAttribute("aria-current", "page");
       else enLink.removeAttribute("aria-current");
     }
     if (zhLink) {
+      zhLink.setAttribute("href", buildLangUrl("zh"));
       const isZh = state.lang === "zh";
       zhLink.classList.toggle("active", isZh);
       if (isZh) zhLink.setAttribute("aria-current", "page");
       else zhLink.removeAttribute("aria-current");
     }
 
-    // Create dropdown trigger & panel once
     let trigger = sw.querySelector(".lang-more-btn");
     let menu = sw.querySelector(".lang-menu");
 
@@ -412,7 +260,6 @@
         }
       });
 
-      // Intercept quick EN / 中文 links so manual choice is saved cleanly
       if (enLink) {
         enLink.addEventListener("click", (e) => {
           e.preventDefault();
@@ -436,7 +283,8 @@
       <svg class="lang-caret" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     `;
 
-    const ui = state.locale && state.locale.ui;
+    const locale = window.KT_LOCALES[state.lang];
+    const ui = locale && locale.ui;
     const menuTitle = state.lang === "zh"
       ? "选择语言与地区"
       : ((ui && ui.geoMenuTitle) || "Language & Region");
@@ -453,6 +301,7 @@
       geoBadge = `<span class="lang-menu-geo">${badgeText}</span>`;
     }
 
+    // Use real <a href> links inside menu so crawlers and users can both discover all 10 static language URLs cleanly
     menu.innerHTML = `
       <div class="lang-menu-head">
         <span>${menuTitle}</span>
@@ -460,13 +309,13 @@
       </div>
       <div class="lang-menu-grid">
         ${LANGUAGES.map((l) => `
-          <button type="button" class="lang-opt ${l.code === state.lang ? "active" : ""}" data-select-lang="${l.code}" role="menuitem">
+          <a href="${buildLangUrl(l.code)}" class="lang-opt ${l.code === state.lang ? "active" : ""}" data-select-lang="${l.code}" role="menuitem" hreflang="${l.htmlLang}">
             <span class="lang-opt-top">
               <strong class="lang-opt-native">${l.nativeName}</strong>
               <span class="lang-opt-code">${l.short}</span>
             </span>
             <span class="lang-opt-region">${l.region}</span>
-          </button>
+          </a>
         `).join("")}
       </div>
       <div class="lang-menu-foot">
@@ -474,11 +323,12 @@
       </div>
     `;
 
-    menu.querySelectorAll("[data-select-lang]").forEach((btn) => {
-      btn.addEventListener("click", () => {
+    menu.querySelectorAll("[data-select-lang]").forEach((link) => {
+      link.addEventListener("click", (e) => {
+        e.preventDefault();
         sw.classList.remove("open");
         trigger.setAttribute("aria-expanded", "false");
-        selectLanguage(btn.getAttribute("data-select-lang"), true);
+        selectLanguage(link.getAttribute("data-select-lang"), true);
       });
     });
 
@@ -492,74 +342,28 @@
         const detected = await detectCountryByIP();
         state.country = detected.country;
         state.source = detected.source;
-        await selectLanguage(detected.lang, false);
+        selectLanguage(detected.lang, false);
       });
-    }
-  }
-
-  let switchSeq = 0;
-
-  async function selectLanguage(targetLang, isManual) {
-    if (!VALID_LANGS.has(targetLang)) targetLang = "en";
-    const mySeq = ++switchSeq;
-
-    if (isManual) {
-      safeSet(localStorage, "kt_lang_manual", targetLang);
-    }
-
-    // Navigating into /zh/
-    if (targetLang === "zh") {
-      if (!IS_ZH_PAGE) {
-        const zhHref = getCounterpartHref("zh");
-        if (zhHref) {
-          window.location.href = buildTargetUrl(zhHref);
-          return;
-        }
-      }
-      state.lang = "zh";
-      state.locale = null;
-      renderSwitcherUI();
-      return;
-    }
-
-    // Navigating out of /zh/ to EN or another dynamic locale
-    if (IS_ZH_PAGE) {
-      const enHref = getCounterpartHref("en");
-      if (enHref) {
-        if (!isManual) safeSet(sessionStorage, "kt_geo_target_lang", targetLang);
-        window.location.href = buildTargetUrl(enHref);
-        return;
-      }
-    }
-
-    // Apply on EN base page dynamically
-    try {
-      const locale = targetLang === "en" ? null : await ensureLocale(targetLang);
-      if (mySeq !== switchSeq) return;
-      state.lang = locale ? targetLang : "en";
-      state.locale = locale;
-      applyDomTranslations(state.lang, state.locale);
-      renderSwitcherUI();
-      window.dispatchEvent(new CustomEvent("kt:langchange", {
-        detail: { lang: state.lang, locale: state.locale, country: state.country }
-      }));
-    } catch (err) {
-      if (mySeq !== switchSeq) return;
-      console.warn("[KronTherm i18n] Failed to load locale:", targetLang, err);
-      state.lang = "en";
-      state.locale = null;
-      renderSwitcherUI();
     }
   }
 
   async function initI18n() {
     renderSwitcherUI();
+    document.querySelectorAll("[data-footer-lang]").forEach((a) => {
+      a.addEventListener("click", (e) => {
+        e.preventDefault();
+        selectLanguage(a.getAttribute("data-footer-lang"), true);
+      });
+    });
+
+    // Never redirect search engine crawlers or social preview scrapers
+    if (IS_BOT) return;
 
     const params = new URLSearchParams(window.location.search);
     const paramGeo = params.get("geo");
     const paramLang = params.get("lang");
 
-    // 1. Explicit ?geo=XX simulation / campaign param
+    // 1. Explicit ?geo=XX simulation / campaign testing param
     if (paramGeo && /^[A-Za-z]{2}$/.test(paramGeo)) {
       const cc = paramGeo.toUpperCase();
       safeRemove(localStorage, "kt_lang_manual");
@@ -567,8 +371,8 @@
       state.country = cc;
       state.source = "geo-param";
       const mapped = mapCountryToLang(cc);
-      if (mapped !== state.lang) {
-        await selectLanguage(mapped, false);
+      if (mapped !== PAGE_LANG) {
+        selectLanguage(mapped, false);
         return;
       }
       renderSwitcherUI();
@@ -582,61 +386,38 @@
         safeRemove(localStorage, "kt_lang_manual");
         safeRemove(sessionStorage, "kt_geo_country");
       } else if (VALID_LANGS.has(lc)) {
-        state.source = "lang-param";
-        if (lc !== state.lang) {
-          await selectLanguage(lc, true);
+        safeSet(localStorage, "kt_lang_manual", lc);
+        if (lc !== PAGE_LANG) {
+          selectLanguage(lc, true);
           return;
         }
-        safeSet(localStorage, "kt_lang_manual", lc);
         renderSwitcherUI();
         return;
       }
     }
 
-    // 3. Pending geo redirect from /zh/
-    const pendingGeoLang = safeGet(sessionStorage, "kt_geo_target_lang");
-    if (pendingGeoLang && VALID_LANGS.has(pendingGeoLang)) {
-      safeRemove(sessionStorage, "kt_geo_target_lang");
-      state.country = safeGet(sessionStorage, "kt_geo_country");
-      if (pendingGeoLang !== state.lang) {
-        await selectLanguage(pendingGeoLang, false);
-        return;
-      }
-    }
-
-    // 4. Manual user preference stored in localStorage
+    // 3. Respect manual language choice
     const manual = safeGet(localStorage, "kt_lang_manual");
     if (manual && VALID_LANGS.has(manual)) {
       state.country = safeGet(sessionStorage, "kt_geo_country");
       state.source = "manual";
-      // Respect direct visits to /zh/ unless user manually chose another language via switcher
-      if (IS_ZH_PAGE && manual === "zh") {
-        renderSwitcherUI();
-        return;
-      }
-      if (!IS_ZH_PAGE && manual !== "en") {
-        await selectLanguage(manual, false);
-        return;
-      }
       renderSwitcherUI();
       return;
     }
 
-    // 5. Direct /zh/ URL with no override stays in Chinese, while recording IP region for the dropdown badge
-    if (IS_ZH_PAGE) {
-      const geo = await detectCountryByIP();
-      state.country = geo.country;
-      state.source = geo.source;
+    // 4. Direct visit to any localized static folder (/zh/, /es/, /ar/, etc.) stays on that SEO page
+    if (PAGE_LANG !== "en") {
+      state.country = safeGet(sessionStorage, "kt_geo_country");
       renderSwitcherUI();
       return;
     }
 
-    // 6. Auto-detect visitor location by IP (with timezone & browser fallback)
+    // 5. First-time visitor landing on default English root -> auto-detect by IP & route to static regional folder
     const detected = await detectCountryByIP();
     state.country = detected.country;
     state.source = detected.source;
     if (detected.lang && detected.lang !== "en") {
-      await selectLanguage(detected.lang, false);
+      selectLanguage(detected.lang, false);
     } else {
       renderSwitcherUI();
     }
@@ -644,16 +425,20 @@
 
   window.KT_I18N = {
     get lang() { return state.lang; },
-    get locale() { return state.locale; },
-    get ui() { return (state.locale && state.locale.ui) || null; },
+    get locale() { return window.KT_LOCALES[state.lang] || null; },
+    get ui() {
+      const loc = window.KT_LOCALES[state.lang];
+      return (loc && loc.ui) || null;
+    },
     get country() { return state.country; },
     languages: LANGUAGES,
     selectLanguage,
-    translateSubtree,
     mapCountryToLang
   };
 
-  document.addEventListener("DOMContentLoaded", () => {
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initI18n);
+  } else {
     initI18n();
-  });
+  }
 })();

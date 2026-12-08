@@ -71,7 +71,8 @@ html[lang^="zh"] .footer-title {
   letter-spacing: 0.06em;
 }
 
-img { max-width: 100%; display: block; }
+picture { display: contents; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; text-decoration: none; }
 button, input, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
@@ -1177,6 +1178,8 @@ input[type="range"] { width: 100%; accent-color: var(--cta); cursor: pointer; }
   padding: 24px;
 }
 .pd-main-stage img {
+  width: auto;
+  height: auto;
   max-height: 100%;
   max-width: 100%;
   object-fit: contain;
@@ -1401,6 +1404,23 @@ input[type="range"] { width: 100%; accent-color: var(--cta); cursor: pointer; }
   font-size: 0.78rem;
   color: #64748B;
 }
+.footer-langs {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  font-size: 0.75rem;
+  color: #64748B;
+}
+.footer-langs a {
+  color: #94A3B8;
+  transition: color 0.15s ease;
+}
+.footer-langs a:hover { color: #FFFFFF; }
+.footer-langs a.active { color: #FFFFFF; font-weight: 600; }
 
 /* ---------- Floating WhatsApp & Mobile Sticky Bar ---------- */
 .float-wa {
@@ -1526,6 +1546,8 @@ input[type="range"] { width: 100%; accent-color: var(--cta); cursor: pointer; }
   text-align: center;
 }
 .lp-hero-img img {
+  width: auto;
+  height: auto;
   max-height: 280px;
   margin: 0 auto;
   object-fit: contain;
