@@ -10,14 +10,15 @@
   "use strict";
 
   const CFG = window.SITE_CONFIG || {
-    brandName: "KRONTHERM",
-    brandTagline: "THERMAL & AUXILIARY SYSTEMS",
-    brandTaglineZh: "工业温控与塑机辅机系统",
+    brandName: "BOYUAN",
+    brandNameZh: "博远制冷设备",
+    brandTagline: "REFRIGERATION & MOLD TEMPERATURE SYSTEMS",
+    brandTaglineZh: "专业制冷 · 全球智造 · 定制护航",
     whatsappNumber: "8600000000000",
     whatsappDisplay: "+86 000 0000 0000",
-    email: "sales@krontherm.com",
-    address: "No. 108 Industrial Park, Ningbo, Zhejiang, China",
-    addressZh: "中国浙江省宁波市工业园区 108 号",
+    email: "sales@boyuan-cooling.com",
+    address: "5F, Building 2, No. 9 Kechuang Avenue, Lilin Town, Zhongkai High-tech Zone, Huizhou, Guangdong, China",
+    addressZh: "广东省惠州市仲恺高新区沥林镇科创大道9号（2号厂房）5楼",
     formEndpoint: "",
     tracking: {}
   };
@@ -756,6 +757,28 @@
     });
   }
 
+  function initWeChatDock() {
+    document.querySelectorAll("[data-wechat-toggle]").forEach((btn) => {
+      const wrap = btn.closest(".pc-float-wechat");
+      if (!wrap) return;
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isOpen = wrap.classList.toggle("open");
+        btn.setAttribute("aria-expanded", String(isOpen));
+        if (isOpen) trackConversion("wechat_click", "pc_float_qr");
+      });
+    });
+    document.addEventListener("click", (e) => {
+      document.querySelectorAll(".pc-float-wechat.open").forEach((wrap) => {
+        if (!wrap.contains(e.target)) {
+          wrap.classList.remove("open");
+          const b = wrap.querySelector("[data-wechat-toggle]");
+          if (b) b.setAttribute("aria-expanded", "false");
+        }
+      });
+    });
+  }
+
   /* ---------- Init ---------- */
   function boot() {
     initTrackingScripts();
@@ -769,6 +792,7 @@
     initFilterTabs();
     initWorkshopVideos();
     initLpQuickModels();
+    initWeChatDock();
     initModals();
     bindForms(document);
   }

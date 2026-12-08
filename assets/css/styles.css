@@ -2620,4 +2620,188 @@ html[dir="rtl"] .workshop-photo-tag { left: auto; right: 10px; }
     width: 100%;
     justify-content: center;
   }
+  .pc-float-dock {
+    display: none;
+  }
+}
+
+/* ---------- BoYuan Real Logo Badge ---------- */
+.brand-mark {
+  background: #FFFFFF;
+  border-radius: 6px;
+  padding: 2px;
+  object-fit: contain;
+  box-shadow: 0 1px 3px rgba(8, 30, 56, 0.14);
+}
+
+/* ---------- PC Right-Side Floating Contact Dock (WeChat QR + WhatsApp + Quote) ---------- */
+.pc-float-dock {
+  position: fixed;
+  right: 20px;
+  bottom: 28px;
+  z-index: 950;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+html[dir="rtl"] .pc-float-dock {
+  right: auto;
+  left: 20px;
+  align-items: flex-start;
+}
+.pc-float-item {
+  position: relative;
+}
+.pc-float-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 132px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 0 8px 22px rgba(8, 30, 56, 0.22);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.pc-float-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(8, 30, 56, 0.3);
+  color: #FFFFFF;
+}
+.pc-float-btn--wechat {
+  background: #07C160;
+}
+.pc-float-btn--wechat:hover {
+  background: #06AD56;
+}
+.pc-float-btn--wa {
+  background: #16A34A;
+}
+.pc-float-btn--wa:hover {
+  background: #15803D;
+}
+.pc-float-btn--quote {
+  background: var(--accent);
+}
+.pc-float-btn--quote:hover {
+  background: #C2410C;
+}
+
+.pc-float-qr-pop {
+  position: absolute;
+  right: calc(100% + 12px);
+  bottom: -6px;
+  width: 214px;
+  background: #FFFFFF;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 14px;
+  text-align: center;
+  box-shadow: 0 16px 38px rgba(8, 30, 56, 0.22);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(8px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+  pointer-events: none;
+}
+html[dir="rtl"] .pc-float-qr-pop {
+  right: auto;
+  left: calc(100% + 12px);
+  transform: translateX(-8px);
+}
+.pc-float-wechat:hover .pc-float-qr-pop,
+.pc-float-wechat:focus-within .pc-float-qr-pop,
+.pc-float-wechat.open .pc-float-qr-pop {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+.pc-float-qr-pop img {
+  width: 176px;
+  height: auto;
+  display: block;
+  margin: 0 auto 8px;
+  border-radius: 4px;
+  border: 1px solid #E2E8F0;
+}
+.pc-float-qr-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.35;
+}
+.pc-float-qr-sub {
+  margin-top: 3px;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  line-height: 1.4;
+}
+
+/* ---------- Inline WeChat Contact Card (Contact Page & LP) ---------- */
+.wechat-contact-card {
+  margin-top: 18px;
+  padding: 16px;
+  background: #FFFFFF;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.section--navy .wechat-contact-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+.wechat-contact-qr {
+  width: 112px;
+  flex-shrink: 0;
+  background: #FFFFFF;
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #E2E8F0;
+}
+.wechat-contact-qr img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.wechat-contact-info strong {
+  display: block;
+  font-size: 0.94rem;
+  color: var(--navy);
+}
+.section--navy .wechat-contact-info strong {
+  color: #FFFFFF;
+}
+.wechat-contact-info p {
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+.section--navy .wechat-contact-info p {
+  color: #CBD5E1;
+}
+.wechat-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  margin-bottom: 6px;
+  background: rgba(7, 193, 96, 0.14);
+  color: #07C160;
+  font-size: 0.7rem;
+  font-weight: 700;
+  border-radius: 2px;
+}
+.section--navy .wechat-badge {
+  background: rgba(7, 193, 96, 0.22);
+  color: #86EFAC;
 }

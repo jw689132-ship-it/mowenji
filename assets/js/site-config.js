@@ -5,22 +5,24 @@
  * 上线前只需要把下面标有【请替换】的字段改成你工厂的真实信息即可。
  */
 window.SITE_CONFIG = {
-  // 1. 品牌信息【可按需替换为你的真实厂名】
-  brandName: "KRONTHERM",
-  brandTagline: "THERMAL & AUXILIARY SYSTEMS",
-  brandTaglineZh: "工业温控与塑机辅机系统",
-  companyLegalName: "KronTherm Machinery Co., Ltd.",
-  companyLegalNameZh: "KronTherm 科隆热工机械有限公司",
-  foundedYear: 2005,
+  // 1. 品牌信息（已按博远制冷设备画册资料填充）
+  brandName: "BOYUAN",
+  brandNameZh: "博远制冷设备",
+  brandTagline: "REFRIGERATION & MOLD TEMPERATURE SYSTEMS",
+  brandTaglineZh: "专业制冷 · 全球智造 · 定制护航",
+  companyLegalName: "BoYuan Refrigeration Equipment Co., Ltd.",
+  companyLegalNameZh: "博远制冷设备有限公司",
+  foundedYear: 2006,
 
-  // 2. 联系方式【请替换为你的真实联系方式】
+  // 2. 联系方式【WhatsApp/邮箱后续可按需替换为你的真实号码】
   // WhatsApp 纯数字（含国家码，不加 + 和空格，例如中国手机号写 8613800138000）
   whatsappNumber: "8600000000000",
   whatsappDisplay: "+86 000 0000 0000",
+  wechatName: "博远模温机源头工厂",
   messengerUrl: "",    // 可选：Facebook Messenger 直连链接，例如 "https://m.me/yourpage"
-  email: "sales@krontherm.com",
-  address: "No. 108 Industrial Park, Ningbo, Zhejiang, China",
-  addressZh: "中国浙江省宁波市工业园区 108 号",
+  email: "sales@boyuan-cooling.com",
+  address: "5F, Building 2, No. 9 Kechuang Avenue, Lilin Town, Zhongkai High-tech Zone, Huizhou, Guangdong, China",
+  addressZh: "广东省惠州市仲恺高新区沥林镇科创大道9号（2号厂房）5楼",
   websiteUrl: "https://jw689132-ship-it.github.io/mowenji",
 
   // 2.5 产品参考起价占位【后续拿到供应商报价后直接修改这里的数字即可】
