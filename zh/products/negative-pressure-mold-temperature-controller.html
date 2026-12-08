@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../../assets/images/mtc-water.webp?v=20261208b" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261212">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261213">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BoYuan">
   <meta property="og:locale" content="zh_CN">
@@ -214,8 +214,7 @@
             <a href="../contact.html">联系我们</a>
         </nav>
         <div class="header-actions">
-          <button type="button" data-quote="微信扫码联系博远工程师" class="btn btn-wechat btn-sm">微信扫码</button>
-          <button type="button" data-quote="工厂直供报价" class="btn btn-primary btn-sm">获取报价</button>
+          <button type="button" data-quote="微信扫码联系博远工程师" class="btn btn-wechat btn-sm">微信扫码咨询</button>
           <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
           </button>
@@ -282,9 +281,7 @@
           </ul>
 
           <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;">
-            <button type="button" data-quote="MT-NP 系列负压式防漏模温机" class="btn btn-primary btn-lg">获取工厂直供报价 →</button>
-            <button type="button" data-quote="微信扫码获取博远出厂报价" class="btn btn-wechat btn-lg">微信扫码 联系工程师</button>
-            <button type="button" data-quote="MT-NP 系列负压式防漏模温机 — PDF" class="btn btn-outline">⬇ PDF 技术规格书</button>
+            <button type="button" data-quote="MT-NP 系列负压式防漏模温机" class="btn btn-wechat btn-lg">微信扫码获取报价与参数表 →</button>
           </div>
 
           <div class="mono text-xs muted" style="display:flex;flex-wrap:wrap;gap:16px;margin-top:20px;padding-top:16px;border-top:1px solid var(--rule);">
@@ -514,20 +511,14 @@
     </div>
   </footer>
 
-    <aside class="pc-float-dock" aria-label="微信扫码快捷联系">
-    <div class="pc-float-item pc-float-wechat">
-      <button type="button" class="pc-float-btn pc-float-btn--wechat" data-wechat-toggle aria-expanded="false">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.7 4C4.9 4 2 6.6 2 9.8c0 1.8 1 3.5 2.6 4.6l-.7 2.2 2.4-1.2c.8.2 1.6.4 2.4.4.3 0 .6 0 .9-.1-.2-.6-.3-1.2-.3-1.9 0-3.2 2.9-5.8 6.6-5.8.3 0 .6 0 .9.1C16.1 5.7 12.7 4 8.7 4Zm-2.2 4.7a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm4.4 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm5 1.1c-3.1 0-5.7 2.1-5.7 4.8s2.6 4.8 5.7 4.8c.7 0 1.4-.1 2-.3l2 1-.6-1.9c1.3-.9 2.2-2.2 2.2-3.6 0-2.7-2.5-4.8-5.6-4.8Zm-1.9 3.9a.85.85 0 1 1 0-1.7.85.85 0 0 1 0 1.7Zm3.8 0a.85.85 0 1 1 0-1.7.85.85 0 0 1 0 1.7Z"/></svg>
-        <span>微信扫码</span>
+    <aside class="pc-float-qr-card" aria-label="微信扫码联系博远源头工厂">
+    <div class="pc-float-qr-head"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.7 4C4.9 4 2 6.6 2 9.8c0 1.8 1 3.5 2.6 4.6l-.7 2.2 2.4-1.2c.8.2 1.6.4 2.4.4.3 0 .6 0 .9-.1-.2-.6-.3-1.2-.3-1.9 0-3.2 2.9-5.8 6.6-5.8.3 0 .6 0 .9.1C16.1 5.7 12.7 4 8.7 4Zm-2.2 4.7a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm4.4 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm5 1.1c-3.1 0-5.7 2.1-5.7 4.8s2.6 4.8 5.7 4.8c.7 0 1.4-.1 2-.3l2 1-.6-1.9c1.3-.9 2.2-2.2 2.2-3.6 0-2.7-2.5-4.8-5.6-4.8Zm-1.9 3.9a.85.85 0 1 1 0-1.7.85.85 0 0 1 0 1.7Zm3.8 0a.85.85 0 1 1 0-1.7.85.85 0 0 1 0 1.7Z"/></svg><span>微信扫码咨询</span></div>
+    <div class="pc-float-qr-body">
+      <button type="button" class="pc-float-qr-imgbtn" data-quote="微信扫码获取博远出厂报价" aria-label="点击放大微信二维码">
+        <picture><source srcset="../../assets/images/wechat-qr.webp" type="image/webp"><img src="../../assets/images/wechat-qr.jpg" alt="微信扫码 · 博远模温机源头工厂" width="640" height="816" decoding="async"></picture>
       </button>
-      <div class="pc-float-qr-pop" role="region" aria-label="微信扫码 · 博远模温机源头工厂">
-        <picture><source srcset="../../assets/images/wechat-qr.webp" type="image/webp"><img src="../../assets/images/wechat-qr.jpg" alt="微信扫码 · 博远模温机源头工厂" width="640" height="816" loading="lazy" decoding="async"></picture>
-        <div class="pc-float-qr-title">博远模温机源头工厂</div>
-        <div class="pc-float-qr-sub">微信扫一扫直接联系工程师 · 158-1831-3531</div>
-      </div>
-    </div>
-    <div class="pc-float-item">
-      <button type="button" data-quote="微信扫码获取博远出厂报价" class="pc-float-btn pc-float-btn--quote">扫码报价</button>
+      <div class="pc-float-qr-label">博远源头工厂</div>
+      <a href="tel:+8615818313531" class="pc-float-qr-phone">158-1831-3531</a>
     </div>
   </aside>
 

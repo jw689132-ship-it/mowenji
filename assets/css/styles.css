@@ -2874,6 +2874,78 @@ html[dir="rtl"] .pc-float-qr-pop {
 @media (max-width: 640px) {
   .header-actions .btn-wechat,
   .lp-header .btn-wechat {
+    padding: 7px 11px;
+    font-size: 0.78rem;
+  }
+}
+
+/* ---------- Chinese PC Right-Side Always-Visible Floating WeChat QR Card ---------- */
+.pc-float-qr-card {
+  position: fixed;
+  right: 16px;
+  bottom: 24px;
+  z-index: 950;
+  width: 162px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(8, 30, 56, 0.22);
+  text-align: center;
+}
+.pc-float-qr-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 10px;
+  background: #07C160;
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.pc-float-qr-body {
+  padding: 6px 8px 10px;
+}
+.pc-float-qr-imgbtn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  background: #FFFFFF;
+  border: 0;
+  cursor: pointer;
+  transition: transform 0.16s ease;
+}
+.pc-float-qr-imgbtn:hover {
+  transform: scale(1.02);
+}
+.pc-float-qr-imgbtn img {
+  width: 146px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 4px;
+}
+.pc-float-qr-label {
+  margin-top: 4px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.3;
+}
+.pc-float-qr-phone {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #07C160;
+  text-decoration: none;
+}
+@media (max-width: 768px) {
+  .pc-float-qr-card {
     display: none;
   }
 }
