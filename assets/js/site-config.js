@@ -14,10 +14,10 @@ window.SITE_CONFIG = {
   companyLegalNameZh: "博远制冷设备有限公司",
   foundedYear: 2006,
 
-  // 2. 联系方式【WhatsApp/邮箱后续可按需替换为你的真实号码】
-  // WhatsApp 纯数字（含国家码，不加 + 和空格，例如中国手机号写 8613800138000）
-  whatsappNumber: "8600000000000",
-  whatsappDisplay: "+86 000 0000 0000",
+  // 2. 联系方式（已按《博远设备.pdf》画册封面 TEL: 158-1831-3531 填充）
+  // WhatsApp 纯数字（含国家码，不加 + 和空格）
+  whatsappNumber: "8615818313531",
+  whatsappDisplay: "+86 158 1831 3531",
   wechatName: "博远模温机源头工厂",
   messengerUrl: "",    // 可选：Facebook Messenger 直连链接，例如 "https://m.me/yourpage"
   email: "sales@boyuan-cooling.com",

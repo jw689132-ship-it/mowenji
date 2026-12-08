@@ -2469,6 +2469,10 @@ html[dir="rtl"] .workshop-photo-tag { left: auto; right: 10px; }
   margin: 8px 0 0 20px;
 }
 
+.submodel-grid--4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
 /* ---------- Responsive Breakpoints ---------- */
 @media (max-width: 1024px) {
   .main-nav { display: none; }
@@ -2492,6 +2496,7 @@ html[dir="rtl"] .workshop-photo-tag { left: auto; right: 10px; }
   .catalog-grid,
   .cases-grid,
   .submodel-grid,
+  .submodel-grid--4,
   .related-grid,
   .app-list-grid,
   .video-grid,
@@ -2530,6 +2535,7 @@ html[dir="rtl"] .workshop-photo-tag { left: auto; right: 10px; }
   .footer-grid,
   .pd-metrics,
   .submodel-grid,
+  .submodel-grid--4,
   .related-grid,
   .app-list-grid,
   .calc-field-row,

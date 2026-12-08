@@ -14,8 +14,8 @@
     brandNameZh: "博远制冷设备",
     brandTagline: "REFRIGERATION & MOLD TEMPERATURE SYSTEMS",
     brandTaglineZh: "专业制冷 · 全球智造 · 定制护航",
-    whatsappNumber: "8600000000000",
-    whatsappDisplay: "+86 000 0000 0000",
+    whatsappNumber: "8615818313531",
+    whatsappDisplay: "+86 158 1831 3531",
     email: "sales@boyuan-cooling.com",
     address: "5F, Building 2, No. 9 Kechuang Avenue, Lilin Town, Zhongkai High-tech Zone, Huizhou, Guangdong, China",
     addressZh: "广东省惠州市仲恺高新区沥林镇科创大道9号（2号厂房）5楼",
@@ -531,7 +531,7 @@
         const src = btn.getAttribute("data-src");
         if (src) {
           mainImg.src = src;
-          if (mainSource) mainSource.srcset = src.replace(/\.jpg$/i, ".webp");
+          if (mainSource) mainSource.srcset = src.replace(/\.jpg(\?.*)?$/i, ".webp$1");
         }
         thumbs.forEach((t) => t.classList.toggle("active", t === btn));
       });
