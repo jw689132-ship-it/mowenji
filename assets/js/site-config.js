@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * KRONTHERM 网站全局配置文件 (改这里即可同步更新全站基础信息)
+ * KRONTHERM 网站全局配置文件 (改这里即可同步更新全站中英文基础信息)
  * ============================================================================
  * 上线前只需要把下面标有【请替换】的字段改成你工厂的真实信息即可。
  */
@@ -8,7 +8,9 @@ window.SITE_CONFIG = {
   // 1. 品牌信息【可按需替换为你的真实厂名】
   brandName: "KRONTHERM",
   brandTagline: "THERMAL & AUXILIARY SYSTEMS",
+  brandTaglineZh: "工业温控与塑机辅机系统",
   companyLegalName: "KronTherm Machinery Co., Ltd.",
+  companyLegalNameZh: "KronTherm 科隆热工机械有限公司",
   foundedYear: 2005,
 
   // 2. 联系方式【请替换为你的真实联系方式】
@@ -17,6 +19,7 @@ window.SITE_CONFIG = {
   whatsappDisplay: "+86 000 0000 0000",
   email: "sales@krontherm.com",
   address: "No. 108 Industrial Park, Ningbo, Zhejiang, China",
+  addressZh: "中国浙江省宁波市工业园区 108 号",
   websiteUrl: "https://www.krontherm.com",
 
   // 3. 询盘表单接收接口【上线前请替换】
@@ -27,11 +30,11 @@ window.SITE_CONFIG = {
 
   // 4. 广告与统计代码 ID【投放前填入即可自动激活】
   tracking: {
-    ga4Id: "",            // 例如: "G-XXXXXXXXXX"
-    googleAdsId: "",      // 例如: "AW-XXXXXXXXXX"
+    ga4Id: "",              // 例如: "G-XXXXXXXXXX"
+    googleAdsId: "",        // 例如: "AW-XXXXXXXXXX"
     googleAdsLeadLabel: "", // 例如: "AW-XXXXXXXXXX/xxxxxxxx"
-    metaPixelId: "",      // 例如: "123456789012345"
-    tiktokPixelId: ""     // 例如: "CXXXXXXXXXXXXXXXXX"
+    metaPixelId: "",        // 例如: "123456789012345"
+    tiktokPixelId: ""       // 例如: "CXXXXXXXXXXXXXXXXX"
   },
 
   // 5. 电子样本 / 价格表 PDF 下载链接【准备好后填入真实链接】

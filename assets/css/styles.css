@@ -25,7 +25,7 @@
   --ink-light: #94A3B8;
   --radius: 3px;
   --container: 1240px;
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
@@ -36,6 +36,17 @@ html {
   font-size: 16px;
 }
 
+section[id],
+[id="finder"],
+[id="sizer"],
+[id="specs"],
+[id="cases"],
+[id="contact"],
+[id="lp-sizer"],
+[id="lp-form"] {
+  scroll-margin-top: 112px;
+}
+
 body {
   margin: 0;
   font-family: var(--font-sans);
@@ -43,6 +54,21 @@ body {
   background: var(--white);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+}
+
+html[lang^="zh"] body {
+  line-height: 1.72;
+}
+html[lang^="zh"] .kicker {
+  letter-spacing: 0.08em;
+  text-transform: none;
+}
+html[lang^="zh"] .brand-sub {
+  letter-spacing: 0.06em;
+  font-family: var(--font-sans);
+}
+html[lang^="zh"] .footer-title {
+  letter-spacing: 0.06em;
 }
 
 img { max-width: 100%; display: block; }
@@ -126,6 +152,11 @@ h1, h2, h3, h4 {
 .btn-block { width: 100%; }
 
 /* ---------- Top Utility Bar & Main Header ---------- */
+.site-top {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
 .topbar {
   background: var(--navy);
   color: #CBD5E1;
@@ -138,7 +169,16 @@ h1, h2, h3, h4 {
   align-items: center;
   justify-content: space-between;
   gap: 8px 20px;
-  padding: 8px 0;
+  padding: 7px 0;
+}
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+.topbar-slogan {
+  color: #CBD5E1;
 }
 .topbar-links {
   display: flex;
@@ -148,6 +188,42 @@ h1, h2, h3, h4 {
 }
 .topbar a:hover { color: var(--white); }
 .topbar-wa { color: #4ADE80; font-weight: 600; }
+
+/* Top-Left Language Switcher */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.08);
+  flex-shrink: 0;
+}
+.lang-switch-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 9px;
+  border-radius: 2px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+  color: #CBD5E1;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+.lang-switch-btn:hover {
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.14);
+}
+.lang-switch-btn.active {
+  background: var(--cta);
+  color: var(--white);
+}
+
 .lang-badge {
   font-family: var(--font-mono);
   border: 1px solid rgba(255,255,255,0.22);
@@ -162,6 +238,9 @@ h1, h2, h3, h4 {
   background: rgba(255, 255, 255, 0.97);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--rule);
+}
+.site-top .site-header {
+  position: static;
 }
 .header-inner {
   display: flex;
@@ -1179,16 +1258,25 @@ input[type="range"] { width: 100%; accent-color: var(--cta); cursor: pointer; }
 
 /* ---------- Dedicated Ad Landing Page (/lp/*) ---------- */
 .lp-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
   background: var(--navy);
   color: var(--white);
-  padding: 14px 0;
+  padding: 12px 0;
   border-bottom: 1px solid var(--rule-dark);
 }
 .lp-header-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
+}
+.lp-header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
 }
 .lp-hero {
   background: var(--navy);
@@ -1218,6 +1306,7 @@ input[type="range"] { width: 100%; accent-color: var(--cta); cursor: pointer; }
 @media (max-width: 1024px) {
   .main-nav { display: none; }
   .menu-toggle { display: inline-flex; }
+  .topbar-slogan { display: none; }
   .hero-grid,
   .tool-box,
   .split-12,
@@ -1239,7 +1328,12 @@ input[type="range"] { width: 100%; accent-color: var(--cta); cursor: pointer; }
 @media (max-width: 640px) {
   body { padding-bottom: 64px; }
   .container { padding: 0 16px; }
+  .topbar-inner { padding: 6px 0; flex-wrap: nowrap; gap: 10px; }
+  .topbar-links a:not(.topbar-wa) { display: none; }
+  .header-inner { min-height: 60px; gap: 12px; }
   .header-actions .btn-wa { display: none; }
+  .lp-header-left { gap: 10px; }
+  .lp-header .brand-name { font-size: 0.92rem; }
   .section { padding: 52px 0; }
   .choice-grid-4,
   .choice-grid-2,
