@@ -10,9 +10,11 @@
 
   window.KT_LOCALES = window.KT_LOCALES || {};
 
+  const ROOT_LANG = "zh";
+
   const LANGUAGES = [
-    { code: "en", htmlLang: "en", short: "EN", nativeName: "English", region: "Global / SG / PH", dir: "ltr" },
     { code: "zh", htmlLang: "zh-CN", short: "中文", nativeName: "简体中文", region: "中国 / 华语区", dir: "ltr" },
+    { code: "en", htmlLang: "en", short: "EN", nativeName: "English", region: "Global / SG / PH", dir: "ltr" },
     { code: "es", htmlLang: "es", short: "ES", nativeName: "Español", region: "México / LatAm", dir: "ltr" },
     { code: "vi", htmlLang: "vi", short: "VI", nativeName: "Tiếng Việt", region: "Việt Nam · SEA", dir: "ltr" },
     { code: "th", htmlLang: "th", short: "TH", nativeName: "ไทย", region: "ประเทศไทย · SEA", dir: "ltr" },
@@ -114,7 +116,7 @@
   }
 
   function buildLangUrl(targetLang) {
-    const prefix = targetLang === "en" ? SITE_ROOT : `${SITE_ROOT}${targetLang}/`;
+    const prefix = targetLang === ROOT_LANG ? SITE_ROOT : `${SITE_ROOT}${targetLang}/`;
     let rel = PAGE_REL;
     if (window.location.protocol !== "file:") {
       if (rel === "index.html") rel = "";
@@ -396,37 +398,13 @@
       }
     }
 
-    // 3. Respect manual language choice
+    // 3. Respect manual language choice or stay on the requested static language URL (root / defaults to Chinese)
     const manual = safeGet(localStorage, "kt_lang_manual");
+    state.country = safeGet(sessionStorage, "kt_geo_country");
     if (manual && VALID_LANGS.has(manual)) {
-      state.country = safeGet(sessionStorage, "kt_geo_country");
       state.source = "manual";
-      renderSwitcherUI();
-      return;
     }
-
-    // 4. Direct visit to any localized static folder (/zh/, /es/, /ar/, etc.) stays on that SEO page
-    if (PAGE_LANG !== "en") {
-      state.country = safeGet(sessionStorage, "kt_geo_country");
-      renderSwitcherUI();
-      return;
-    }
-
-    // 4.5 Never auto-redirect paid ad clicks (fbclid/gclid/gbraid/wbraid/ttclid/utm_source) on ANY page so ad attribution & mobile speed stay instant
-    if (params.has("fbclid") || params.has("gclid") || params.has("gbraid") || params.has("wbraid") || params.has("ttclid") || params.has("utm_source")) {
-      renderSwitcherUI();
-      return;
-    }
-
-    // 5. First-time visitor landing on default English root -> auto-detect by IP & route to static regional folder
-    const detected = await detectCountryByIP();
-    state.country = detected.country;
-    state.source = detected.source;
-    if (detected.lang && detected.lang !== "en") {
-      selectLanguage(detected.lang, false);
-    } else {
-      renderSwitcherUI();
-    }
+    renderSwitcherUI();
   }
 
   window.KT_I18N = {

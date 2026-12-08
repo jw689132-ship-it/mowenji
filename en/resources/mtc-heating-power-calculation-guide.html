@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-heating-power-calculation-guide.html">
+  <title>MTC Heating Power kW Formula &amp; Worked Examples | BoYuan</title>
+  <meta name="description" content="Calculate mold temperature controller heating kW and pump flow with steel weight formulas, loss factors, and worked water and thermal oil MTC examples.">
+  <link rel="canonical" href="https://moldtempsys.com/en/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://moldtempsys.com/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="en" href="https://moldtempsys.com/en/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="es" href="https://moldtempsys.com/es/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="vi" href="https://moldtempsys.com/vi/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="th" href="https://moldtempsys.com/th/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="id" href="https://moldtempsys.com/id/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="ms" href="https://moldtempsys.com/ms/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="hi" href="https://moldtempsys.com/hi/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="ar" href="https://moldtempsys.com/ar/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="tr" href="https://moldtempsys.com/tr/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../../assets/images/logo.png?v=2" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-studio.webp?v=20261208b" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261214">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="BoYuan">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="MTC Heating Power kW Formula &amp; Worked Examples | BoYuan">
+  <meta property="og:description" content="Calculate mold temperature controller heating kW and pump flow with steel weight formulas, loss factors, and worked water and thermal oil MTC examples.">
+  <meta property="og:url" content="https://moldtempsys.com/en/resources/mtc-heating-power-calculation-guide.html">
+  <meta property="og:image" content="https://moldtempsys.com/assets/images/mtc-studio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MTC Heating Power kW Formula &amp; Worked Examples | BoYuan">
+  <meta name="twitter:description" content="Calculate mold temperature controller heating kW and pump flow with steel weight formulas, loss factors, and worked water and thermal oil MTC examples.">
+  <meta name="twitter:image" content="https://moldtempsys.com/assets/images/mtc-studio.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://moldtempsys.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Technical Guides",
+          "item": "https://moldtempsys.com/en/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MTC Heating Power kW Calculation",
+          "item": "https://moldtempsys.com/en/resources/mtc-heating-power-calculation-guide.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "How to Calculate Mold Temperature Controller Heating Power (kW Formula & Examples)",
+      "description": "Calculate mold temperature controller heating kW and pump flow with steel weight formulas, loss factors, and worked water and thermal oil MTC examples.",
+      "image": [
+        "https://moldtempsys.com/assets/images/mtc-studio.jpg"
+      ],
+      "inLanguage": "en",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-08",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://moldtempsys.com/en/resources/mtc-heating-power-calculation-guide.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "BoYuan Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "BoYuan Refrigeration Equipment Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://moldtempsys.com/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I size an MTC based solely on injection molding machine tonnage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tonnage gives only a rough ballpark (typically 6 kW for 100T–200T, 9–12 kW for 250T–450T, 18–24 kW for 500T–800T at 80°C water). Always check actual mold weight and target temperature because a heavy 1,500 kg mold running 140°C PA66 on a 450T press needs 36–48 kW—triple the standard tonnage estimate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my 18 kW MTC take twice as long to heat up as calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The three most common causes are missing platen thermal insulation boards (conducting up to 40% of heater kW straight into the cold press platens), a slightly leaking cooling solenoid valve continuously bleeding cold water into the loop, or one open-circuit heater phase reducing actual output from 18 kW to 12 kW."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a 36 kW MTC draw 36 kW continuously all day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Full 36 kW draw occurs only during the 30–60 minute morning warm-up. Once the mold reaches operating temperature, PID solid-state relays (SSR) pulse heating power down to 15%–30% (or 0% while resin heat sustains mold temperature), keeping average shift energy draw low."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should I specify a dual-zone MTC instead of one larger single-zone unit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Specify a dual-zone MTC whenever core and cavity halves require different temperatures (to control part ejection or warpage), when mold weight exceeds 1,200 kg, or when total cooling circuits exceed 8–10 loops and would otherwise experience excessive pressure drop on a single pump."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-heating-power-calculation-guide.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+            <a href="../../en/resources/mtc-heating-power-calculation-guide.html" class="lang-switch-btn active" aria-current="page" data-lang-link="en" hreflang="en">EN</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 &amp; CE Certified Source Manufacturer · 48-Hour Global Spare Parts Dispatch</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Calculators</a>
+          <a href="../markets/mexico-latam.html">Export Markets</a>
+          <a href="../factory.html">Factory &amp; QA</a>
+          <a href="../resources/index.html">Technical Guides</a>
+          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from BoYuan." class="topbar-wa">WhatsApp: <span data-wa-display>+86 158 1831 3531</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/logo.png?v=2" alt="BoYuan Logo" class="brand-mark" width="38" height="38" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>BOYUAN</span>
+            <span class="brand-tag" data-brand-tagline>THERMAL &amp; AUXILIARY SYSTEMS</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Products</a>
+            <a href="../applications.html">Applications</a>
+            <a href="../factory.html">Factory &amp; QA</a>
+            <a href="../resources/index.html" class="active">Technical Guides</a>
+            <a href="../tools/mtc-power-calculator.html">Calculators</a>
+            <a href="../markets/mexico-latam.html">Export Markets</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from BoYuan." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary btn-sm">Request a Quote</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Products</a>
+          <a href="../applications.html">Applications</a>
+          <a href="../factory.html">Factory &amp; QA</a>
+          <a href="../resources/index.html">Technical Guides</a>
+          <a href="../tools/mtc-power-calculator.html">Calculators</a>
+          <a href="../markets/mexico-latam.html">Export Markets</a>
+          <a href="../contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Home</a> /
+      <a href="index.html">Technical Guides</a> /
+      <strong>MTC Heating Power kW Calculation</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">GUIDE 04 · MOLD TEMP CONTROL</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">How to Calculate Mold Temperature Controller Heating Power (kW Formula &amp; Examples)</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">By BoYuan Thermal Engineering Team · Updated 2026 · 7 min read</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-studio.webp?v=20261208b" type="image/webp"><img src="../../assets/images/mtc-studio.jpg?v=20261208b" alt="How to Calculate Mold Temperature Controller Heating Power (kW Formula &amp; Examples)" width="1200" height="900" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Quick Engineering Rule of Thumb</div>
+          <p>Mold temperature controller heater kW is governed by cold start-up heat-up time, calculated as P (kW) = [Mold Weight (kg) × 0.46 × (T_target − T_ambient) × Safety Factor] ÷ (3,600 × Heat-Up Hours). Use a 1.35 safety factor for insulated water molds under 100°C, 1.45 for pressurized water up to 180°C, and 1.60–1.75 for 200°C–300°C oil molds, then verify pump flow supports turbulent circulation (Re &gt; 4,000) with ΔT ≤ 3°C.</p>
+        </div>
+
+      <h2>1. The Mold Heating Power Formula Explained</h2>
+      <p>Undersizing a mold temperature controller (MTC) stretches morning mold warm-up from 30 minutes to over 2 hours, burning shift labor and press availability before the first good shot drops. Oversizing without multi-stage SSR control, on the other hand, spikes plant peak electrical demand and causes temperature overshoot on lightweight molds.</p>
+      <p>Core Heating Power Formula: P (kW) = [W × Cp × (T2 − T1) × S] ÷ (3,600 × t). In this equation, W is total mold steel mass (kg), Cp is the specific heat capacity of P20/H13 tool steel (0.46 kJ/kg·°C, equivalent to 0.11 kcal/kg·°C), T1 is cold ambient mold temperature (°C), T2 is target operating temperature (°C), t is desired heat-up duration in hours (e.g., 0.5 h = 30 min, 0.75 h = 45 min), and S is the combined thermal loss and fluid sensible-heat factor.</p>
+      <ul><li>Metric kcal equivalent check: P (kW) = [W (kg) × 0.11 × (T2 − T1) × S] ÷ (860 × t), yielding an identical result within 0.1%.</li><li>Select S = 1.30–1.35 for molds below 100°C fitted with 10–15 mm thermal insulating boards between mold clamping plates and machine platens.</li><li>Select S = 1.45–1.50 for 100°C–180°C pressurized water molds (higher radiant/convective loss plus piping heat-up).</li><li>Select S = 1.60–1.75 for 200°C–320°C thermal oil molds where uninsulated platen conduction and radiant surface losses rise sharply with temperature.</li></ul>
+      <h2>2. Worked Examples: Water MTC vs. High-Temp Thermal Oil MTC</h2>
+      <p>Example A — 120°C Water MTC for a PC Automotive Lens Mold: A 1,200 kg H13 steel mold starts at T1 = 25°C and must reach T2 = 95°C (ΔT = 70°C) in t = 0.5 hours (30 minutes) with insulating plates installed (S = 1.35). Calculation: P = (1,200 × 0.46 × 70 × 1.35) ÷ (3,600 × 0.5) = 52,164 ÷ 1,800 = 28.98 kW. Selection: Choose a 30 kW or 36 kW water MTC—or better yet, a dual-zone 18 kW + 18 kW unit to control fixed and moving mold halves independently. If the plant accepts a 45-minute warm-up (t = 0.75 h), required power drops to 19.3 kW, allowing a 24 kW unit.</p>
+      <p>Example B — 300°C Thermal Oil MTC for a PEEK / Die Casting Mold: An 800 kg H13 mold heats from T1 = 25°C to T2 = 220°C (ΔT = 195°C). To prevent thermal shock cracking in H13 tool steel, heat-up is capped at t = 1.0 hour (~3.25°C/min) with S = 1.60. Calculation: P = (800 × 0.46 × 195 × 1.60) ÷ (3,600 × 1.0) = 114,816 ÷ 3,600 = 31.89 kW. Selection: Specify a 36 kW 300°C thermal oil MTC with PID solid-state relay (SSR) modulation so holding power automatically throttles back to 6–9 kW at steady state.</p>
+      <ul><li>Never force a 200°C+ H13 steel mold from cold room temperature to setpoint in under 45–60 minutes; thermal gradients exceeding 5°C/min accelerate surface micro-cracking.</li><li>Always install thermal insulation boards (fiberglass-epoxy or phenolic laminate, 10–15 mm thick) on both mold platens—they cut steady-state heat loss to the press platens by 35%–50%.</li><li>For dual-zone molds where core and cavity temperatures differ by &gt;10°C (e.g., deep ribs or optical lenses), split total kW into two independent zones rather than throttling one oversized heater with ball valves.</li></ul>
+      <h2>3. Mold Weight vs. Recommended MTC Heating Power Chart</h2>
+      <p>The reference chart below translates the kW formula directly into standard BoYuan heating tiers (6, 9, 12, 18, 24, 36, 48, and 72 kW) starting from 25°C ambient. Water rows assume a 45-minute heat-up target; 240°C thermal oil rows assume a controlled 60-minute ramp (90 minutes for 2,500 kg dies) to protect H13 steel.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Total Mold Weight</th><th>80°C Water MTC (45 min)</th><th>140°C Pressurized Water (45 min)</th><th>240°C Thermal Oil MTC (60 min)</th><th>Recommended Configuration</th></tr></thead><tbody>
+            <tr><td>300 kg</td><td>6 kW (calc. 3.8 kW)</td><td>9–12 kW (calc. 8.5 kW)</td><td>18 kW (calc. 13.6 kW)</td><td>Single-zone compact MTC</td></tr>
+            <tr><td>600 kg</td><td>9 kW (calc. 7.6 kW)</td><td>18 kW (calc. 17.0 kW)</td><td>30–36 kW (calc. 27.2 kW)</td><td>Single-zone or 2×9 kW dual-zone</td></tr>
+            <tr><td>1,000 kg</td><td>12–18 kW (calc. 12.7 kW)</td><td>30–36 kW (calc. 28.4 kW)</td><td>48 kW (calc. 45.3 kW)</td><td>Single-zone or 2×18 kW dual-zone</td></tr>
+            <tr><td>1,500 kg</td><td>24 kW (calc. 19.0 kW)</td><td>48 kW (calc. 42.6 kW)</td><td>72 kW (calc. 68.0 kW)</td><td>Dual-zone 2×24 kW / 2×36 kW</td></tr>
+            <tr><td>2,500 kg</td><td>36 kW (calc. 31.6 kW)</td><td>72 kW (or 2×36 kW)</td><td>2×48 kW (90 min ramp)</td><td>Dual-zone high-flow MTC</td></tr>
+          </tbody></table></div>
+      <h2>4. Sizing the Circulation Pump: Why kW Alone Is Half the Spec</h2>
+      <p>A 36 kW heater paired with a weak circulation pump cannot transfer its rated energy into the steel—heat builds inside the heater barrel, tripping the high-limit safety thermostat while the far side of the mold stays 8°C cold. Pump flow must be sized to maintain turbulent flow (Reynolds number Re &gt; 4,000) inside mold cooling channels and keep supply-to-return ΔT within 1°C–3°C.</p>
+      <p>Required Flow Formula: Flow (L/min) = (Q_kW × 60) ÷ (Cp_fluid × ρ × ΔT). For water (Cp = 4.186 kJ/kg·K, ρ = 1.0 kg/L), this simplifies to 14.33 × Q_kW ÷ ΔT. For thermal oil at 200°C (Cp ≈ 2.2 kJ/kg·K, ρ ≈ 0.80 kg/L), volumetric heat capacity is less than half of water—meaning an oil MTC requires roughly 2.4× higher pump flow rate (L/min) than a water MTC to remove or deliver the same kW at the same ΔT.</p>
+      <ul><li>Water channel velocity target: 0.8–1.2 m/s inside 8–12 mm drilled mold passages guarantees Re &gt; 4,000 turbulent heat transfer.</li><li>Thermal oil velocity target: 1.5–2.5 m/s to overcome higher oil viscosity and prevent stagnant film overheating along channel walls.</li><li>Check pump curve at working head (typically 3.0–5.0 bar), not zero-head open discharge: a pump rated 60 L/min max may deliver only 25 L/min through a restrictive 10-circuit conformal mold.</li></ul>
+      <h2>5. Don't Overlook Steady-State Cooling Capacity</h2>
+      <p>In injection molding and die casting, the MTC heats the mold prior to start-up—but once cyclic production starts, molten resin or metal frequently injects more heat than the mold loses to ambient air. At steady state, the MTC's PID controller shifts predominantly into cooling mode, pulsing cold water directly (in direct-cooling 120°C water units) or across a stainless-steel brazed plate/shell heat exchanger (in indirect 180°C water and 350°C oil units).</p>
+      <p>Verify that your MTC's cooling heat exchanger capacity exceeds the net exothermic plastic heat entering the mold (typically 1.5× to 2.5× the rated heater kW on indirect models), and supply clean 20°C–30°C cooling water at 2–4 bar so the PID loop holds cavity temperature within ±0.1°C–±0.5°C shot after shot.</p>
+      <ul><li>Direct cooling (standard 120°C water MTC) delivers the fastest cooling response because chilled/tower water injects directly into the pressurized loop—use treated soft water (&lt;100 ppm CaCO₃) to prevent scaling.</li><li>Indirect cooling (plate or tube heat exchanger) keeps the internal mold loop completely closed and clean, preventing scale buildup inside complex conformal mold channels.</li><li>If your plant runs hot-runner PET or thick-wall PA66 at high throughput, inform your supplier of hourly kg/h resin load so the MTC cooling exchanger is upsized alongside heater kW.</li></ul>
+
+        <h2 style="margin-top:42px;">Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Can I size an MTC based solely on injection molding machine tonnage?</span><span class="faq-plus">+</span></summary><p>Tonnage gives only a rough ballpark (typically 6 kW for 100T–200T, 9–12 kW for 250T–450T, 18–24 kW for 500T–800T at 80°C water). Always check actual mold weight and target temperature because a heavy 1,500 kg mold running 140°C PA66 on a 450T press needs 36–48 kW—triple the standard tonnage estimate.</p></details>
+        <details class="faq-item"><summary><span>Why does my 18 kW MTC take twice as long to heat up as calculated?</span><span class="faq-plus">+</span></summary><p>The three most common causes are missing platen thermal insulation boards (conducting up to 40% of heater kW straight into the cold press platens), a slightly leaking cooling solenoid valve continuously bleeding cold water into the loop, or one open-circuit heater phase reducing actual output from 18 kW to 12 kW.</p></details>
+        <details class="faq-item"><summary><span>Does a 36 kW MTC draw 36 kW continuously all day?</span><span class="faq-plus">+</span></summary><p>No. Full 36 kW draw occurs only during the 30–60 minute morning warm-up. Once the mold reaches operating temperature, PID solid-state relays (SSR) pulse heating power down to 15%–30% (or 0% while resin heat sustains mold temperature), keeping average shift energy draw low.</p></details>
+        <details class="faq-item"><summary><span>When should I specify a dual-zone MTC instead of one larger single-zone unit?</span><span class="faq-plus">+</span></summary><p>Specify a dual-zone MTC whenever core and cavity halves require different temperatures (to control part ejection or warpage), when mold weight exceeds 1,200 kg, or when total cooling circuits exceed 8–10 loops and would otherwise experience excessive pressure drop on a single pump.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Need an Exact kW &amp; Pump Flow Calculation?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Send us your mold weight, resin type, target mold temperature, and desired heat-up time—BoYuan engineers will size your water or oil MTC free of charge.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="MTC Heating Power Sizing &amp; Quote" class="btn btn-primary btn-sm">Request Factory Quote →</button>
+            <a data-wa-msg="Hi BoYuan, I read your MTC heating power calculation guide and need help sizing the exact kW and pump flow for my mold." class="btn btn-wa btn-sm">WhatsApp Engineer</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Products</span>
+            <h2 class="h2">Recommended Equipment for This Process</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">All 20 Models →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp?v=20261208b" type="image/webp"><img src="../../assets/images/mtc-water.jpg?v=20261208b" alt="BoYuan MT-W120 standard 120°C water mold temperature controller front view" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 SERIES · STANDARD WATER TYPE (UP TO 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C Water Type MTC (MT-W120)</a></h3>
+              <p>Closed-loop 120°C water mold temperature controller with ±0.1°C PID accuracy and SUS 304 piping for high-efficiency injection and blow molding.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAX TEMP: 120°C</span><span class="submodel-chip">ACCURACY: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">From $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp?v=20261208b" type="image/webp"><img src="../../assets/images/mtc-studio.jpg?v=20261208b" alt="BoYuan MT-W180 180°C pressurized high-temperature water mold temperature controller" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W180 SERIES · PRESSURIZED WATER (UP TO 180°C)</div>
+              <h3><a href="../products/high-temp-water-mtc-180c.html">180°C High-Temp Water MTC (MT-W180)</a></h3>
+              <p>Pressurized 180°C closed-loop water MTC with magnetic-drive sealless pump and indirect brazed-plate cooling for clean high-temperature engineering plastics.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAX TEMP: 180°C</span><span class="submodel-chip">PRESSURE: Up to 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">From $200 USD</span>
+                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-dual.webp?v=20261208b" type="image/webp"><img src="../../assets/images/mtc-dual.jpg?v=20261208b" alt="BoYuan MT-2Z dual-zone independent mold temperature controller front panel" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-2Z SERIES · DUAL INDEPENDENT CIRCUITS</div>
+              <h3><a href="../products/dual-zone-mold-temperature-controller.html">Dual-Zone Independent MTC (MT-2Z)</a></h3>
+              <p>Space-saving dual-zone mold temperature controller providing two independent ±0.1°C PID circuits in one cabinet for separate cavity, core, or hot-runner control.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2 Independent</span><span class="submodel-chip">ACCURACY: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">From $200 USD</span>
+                <a href="../products/dual-zone-mold-temperature-controller.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Technical Guides</span>
+            <h2 class="h2">Related Engineering Guides</h2>
+          </div>
+          <a href="index.html" class="text-link">All 16 Guides →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>MOLD TEMP CONTROL</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">Water Type vs. Oil Type Mold Temperature Controller: How to Choose</a></h3>
+              <p>Compare heat transfer efficiency, operating temperature limits (120°C / 180°C / 350°C), maintenance cost, and ideal resin applications.</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">Read Full Guide →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>MOLD TEMP CONTROL</span><span>GUIDE 09</span></div>
+              <h3><a href="die-casting-mold-temperature-control-guide.html">Aluminum &amp; Zinc Die Casting Mold Pre-Heating &amp; 350°C Thermal Oil Control Guide</a></h3>
+              <p>Optimize aluminum, zinc, and magnesium die casting quality with 300°C–350°C dual-zone thermal oil pre-heating, steady-state heat extraction, and magnetic-drive pump safety protocols.</p>
+            </div>
+            <a href="die-casting-mold-temperature-control-guide.html" class="text-link">Read Full Guide →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>MOLD TEMP CONTROL</span><span>GUIDE 11</span></div>
+              <h3><a href="prevent-warping-sink-marks-mold-temperature.html">How Precision Mold Temperature Eliminates Warping, Flow Marks &amp; Gloss Defects</a></h3>
+              <p>Diagnose how unstable mold wall temperature, laminar coolant flow, and cavity-to-core ΔT trigger warpage, sink marks, and glass-fiber streaks in precision molding.</p>
+            </div>
+            <a href="prevent-warping-sink-marks-mold-temperature.html" class="text-link">Read Full Guide →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>BOYUAN</span> Refrigeration Equipment Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Home</a> ·
+          <a href="../products/index.html">Products</a> ·
+          <a href="../resources/index.html">Technical Guides</a> ·
+          <a href="../applications.html">Applications</a> ·
+          <a href="../factory.html">Factory &amp; QA</a> ·
+          <a href="../contact.html">Contact</a> ·
+          <a href="../privacy.html">Privacy Policy &amp; Terms</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Free Engineering Sizing Tools:</span>
+        <a href="../tools/mtc-power-calculator.html">MTC kW Power Calculator</a>
+        <a href="../tools/chiller-sizing-calculator.html">Chiller Sizing Calculator</a>
+        <span style="margin-left:8px;">Global Export Markets:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; LatAm</a>
+        <a href="../markets/middle-east.html">Middle East &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Southeast Asia</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Türkiye</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-heating-power-calculation-guide.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../en/resources/mtc-heating-power-calculation-guide.html" hreflang="en" data-footer-lang="en" class="active" aria-current="page">English</a>
+        <a href="../../es/resources/mtc-heating-power-calculation-guide.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-heating-power-calculation-guide.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-heating-power-calculation-guide.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/mtc-heating-power-calculation-guide.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-heating-power-calculation-guide.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-heating-power-calculation-guide.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-heating-power-calculation-guide.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-heating-power-calculation-guide.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Ask an Engineer</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary">Request Quote</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Factory Direct Quote</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Request Factory Direct Quote</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Our applications engineer will respond within 1 business hour with specs and factory pricing.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Your Name *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Phone (with country code) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Work Email *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Specify model, kW/HP capacity, local voltage (e.g. 380V 50Hz / 440V 60Hz), and quantity..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Submit Inquiry for Factory Quote →</button>
+        </form>
+        <div class="modal-divider">Or Chat Directly on WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/i18n.js?v=20261215" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

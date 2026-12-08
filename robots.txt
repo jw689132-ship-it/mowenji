@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /lp/
 Disallow: /zh/lp/
+Disallow: /en/lp/
 Disallow: /es/lp/
 Disallow: /vi/lp/
 Disallow: /th/lp/

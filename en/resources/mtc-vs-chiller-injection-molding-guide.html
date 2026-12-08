@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-vs-chiller-injection-molding-guide.html">
+  <title>MTC vs. Industrial Chiller: Do You Need Both? | BoYuan</title>
+  <meta name="description" content="Compare mold temperature controllers and industrial chillers for injection molding: temperature ranges, resin rules, piping setup, and dual-loop sizing.">
+  <link rel="canonical" href="https://moldtempsys.com/en/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://moldtempsys.com/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="en" href="https://moldtempsys.com/en/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="es" href="https://moldtempsys.com/es/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="vi" href="https://moldtempsys.com/vi/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="th" href="https://moldtempsys.com/th/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="id" href="https://moldtempsys.com/id/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="ms" href="https://moldtempsys.com/ms/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="hi" href="https://moldtempsys.com/hi/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="ar" href="https://moldtempsys.com/ar/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="tr" href="https://moldtempsys.com/tr/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../../assets/images/logo.png?v=2" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/app-injection.webp?v=20261208b" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261214">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="BoYuan">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="MTC vs. Industrial Chiller: Do You Need Both? | BoYuan">
+  <meta property="og:description" content="Compare mold temperature controllers and industrial chillers for injection molding: temperature ranges, resin rules, piping setup, and dual-loop sizing.">
+  <meta property="og:url" content="https://moldtempsys.com/en/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <meta property="og:image" content="https://moldtempsys.com/assets/images/app-injection.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="805">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MTC vs. Industrial Chiller: Do You Need Both? | BoYuan">
+  <meta name="twitter:description" content="Compare mold temperature controllers and industrial chillers for injection molding: temperature ranges, resin rules, piping setup, and dual-loop sizing.">
+  <meta name="twitter:image" content="https://moldtempsys.com/assets/images/app-injection.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://moldtempsys.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Technical Guides",
+          "item": "https://moldtempsys.com/en/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MTC vs. Industrial Chiller",
+          "item": "https://moldtempsys.com/en/resources/mtc-vs-chiller-injection-molding-guide.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Mold Temperature Controller vs. Industrial Chiller: Do You Need Both?",
+      "description": "Compare mold temperature controllers and industrial chillers for injection molding: temperature ranges, resin rules, piping setup, and dual-loop sizing.",
+      "image": [
+        "https://moldtempsys.com/assets/images/app-injection.jpg"
+      ],
+      "inLanguage": "en",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-08",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://moldtempsys.com/en/resources/mtc-vs-chiller-injection-molding-guide.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "BoYuan Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "BoYuan Refrigeration Equipment Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://moldtempsys.com/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I set an industrial chiller to 60°C instead of buying a mold temperature controller?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Standard industrial chillers are engineered for outlet temperatures between 5°C and 35°C; running water above 35°C–40°C through an evaporator triggers high suction pressure and trips the compressor overload protection. Furthermore, chillers have no electric heating elements to preheat the mold steel at startup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a 120°C water MTC still require a chiller connected to its cooling inlet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In most continuous molding operations, yes—either a closed-loop chiller (12°C–15°C) or a clean cooling tower loop (<30°C) must feed the MTC cooling port. Once the mold reaches setpoint, molten plastic continuously adds heat every shot; without cold supply water at 2–4 bar differential pressure, the MTC cannot remove injection heat and temperature will drift upward."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I prevent mold condensation when running chilled water on thin-wall PP or PET molds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Calculate the workshop dew point from ambient temperature and relative humidity—for instance, 30°C at 70% RH yields a 23.9°C dew point. Keep mold water at least 3°C above dew point, or if cycle speed demands 8°C–12°C chilled water, install a desiccant mold dehumidifier hood around the tie-bar area to drop local dew point below 4°C."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If I connect a 12 kW MTC to my central chiller, do I add 12 kW to the chiller sizing calculation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The MTC's 12 kW heater is used primarily to preheat cold mold steel before production begins; during steady-state molding, the heater is mostly off while the cooling valve sheds heat injected by the molten resin. Add the press's plastic heat load (typically 0.35–0.55 kW per kg/h of resin processed) rather than the MTC's heater rating."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-vs-chiller-injection-molding-guide.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+            <a href="../../en/resources/mtc-vs-chiller-injection-molding-guide.html" class="lang-switch-btn active" aria-current="page" data-lang-link="en" hreflang="en">EN</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 &amp; CE Certified Source Manufacturer · 48-Hour Global Spare Parts Dispatch</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Calculators</a>
+          <a href="../markets/mexico-latam.html">Export Markets</a>
+          <a href="../factory.html">Factory &amp; QA</a>
+          <a href="../resources/index.html">Technical Guides</a>
+          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from BoYuan." class="topbar-wa">WhatsApp: <span data-wa-display>+86 158 1831 3531</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/logo.png?v=2" alt="BoYuan Logo" class="brand-mark" width="38" height="38" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>BOYUAN</span>
+            <span class="brand-tag" data-brand-tagline>THERMAL &amp; AUXILIARY SYSTEMS</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Products</a>
+            <a href="../applications.html">Applications</a>
+            <a href="../factory.html">Factory &amp; QA</a>
+            <a href="../resources/index.html" class="active">Technical Guides</a>
+            <a href="../tools/mtc-power-calculator.html">Calculators</a>
+            <a href="../markets/mexico-latam.html">Export Markets</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from BoYuan." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary btn-sm">Request a Quote</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Products</a>
+          <a href="../applications.html">Applications</a>
+          <a href="../factory.html">Factory &amp; QA</a>
+          <a href="../resources/index.html">Technical Guides</a>
+          <a href="../tools/mtc-power-calculator.html">Calculators</a>
+          <a href="../markets/mexico-latam.html">Export Markets</a>
+          <a href="../contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Home</a> /
+      <a href="index.html">Technical Guides</a> /
+      <strong>MTC vs. Industrial Chiller</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">GUIDE 10 · MOLD TEMP CONTROL</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Mold Temperature Controller vs. Industrial Chiller: Do You Need Both?</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">By BoYuan Thermal Engineering Team · Updated 2026 · 7 min read</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/app-injection.webp?v=20261208b" type="image/webp"><img src="../../assets/images/app-injection.jpg?v=20261208b" alt="Mold Temperature Controller vs. Industrial Chiller: Do You Need Both?" width="1200" height="805" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Quick Engineering Rule of Thumb</div>
+          <p>Use an industrial chiller alone only for thin-wall commodity resins running 10°C–25°C mold setpoints where surface stress is secondary. For engineering polymers (ABS, PC, PA, POM, PBT) requiring 55°C–140°C mold walls, run a precision MTC supplied with 12°C–15°C chilled water at its cooling inlet.</p>
+        </div>
+
+      <h2>1. Core Functional Difference: Heat Extraction vs. Thermal Stabilization</h2>
+      <p>An industrial chiller and a mold temperature controller (MTC) solve two different halves of injection molding thermodynamics. A chiller is a refrigeration heat sink designed to extract large volumes of heat at low temperatures (typically 5°C–20°C outlet water) using a compressor, condenser, expansion valve, and evaporator. Its mission is raw cooling capacity to shorten solidification time.</p>
+      <p>A mold temperature controller is a closed-loop thermal stabilizer designed to hold mold steel at an exact elevated temperature—from 30°C to 180°C with water or up to 350°C with thermal oil—within ±0.1°C PID accuracy. It combines electric immersion heaters, a high-head circulating pump to force turbulent flow (Re &gt; 4,000), and a proportional cooling solenoid or indirect heat exchanger that dumps excess injection heat whenever melt energy pushes mold temperature above setpoint.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Engineering Factor</th><th>Industrial Chiller Only</th><th>Water / Oil MTC Only</th><th>Coupled Chiller + MTC Loop</th></tr></thead><tbody>
+            <tr><td>Operating Temp Range</td><td>5°C – 20°C (glycol down to -25°C)</td><td>30°C – 180°C (water) / 350°C (oil)</td><td>30°C – 350°C stabilized with active cold sink</td></tr>
+            <tr><td>Control Precision</td><td>±1.0°C – ±2.0°C (compressor staging)</td><td>±0.1°C – ±0.5°C PID (if cooling supply is cool)</td><td>±0.1°C PID steady across ambient seasons</td></tr>
+            <tr><td>Primary Function</td><td>Maximum heat removal &amp; fast cycles</td><td>Mold preheating &amp; stable elevated wall temp</td><td>Rapid startup heat-up + high-capacity heat rejection</td></tr>
+            <tr><td>Condensation Risk</td><td>High below ambient dew point</td><td>Zero above dew point</td><td>Zero at mold (chilled water stays in MTC heat exchanger)</td></tr>
+            <tr><td>Best Applications</td><td>Thin-wall PP/PE packaging, PET preforms, caps</td><td>Low-shot rubber, die casting with tower feed</td><td>ABS, PC, PA6/PA66-GF, POM, PBT, optical &amp; medical parts</td></tr>
+          </tbody></table></div>
+      <h2>2. When an Industrial Chiller Alone Is Sufficient (and Where It Fails)</h2>
+      <p>Running chilled water directly from a chiller manifold into a mold is ideal for high-output, thin-wall commodity products—such as PP food containers, HDPE bottle caps, PS cutlery, and PET preforms—where wall thickness is 0.4–1.5 mm and cycle time drives unit margin. In these applications, every 1°C reduction in coolant temperature cuts cooling time by roughly 1.5–2.5%, and the mold never needs preheating before production starts.</p>
+      <p>However, piping 10°C–15°C chilled water directly into molds running amorphous or engineering plastics creates severe process defects. First, when mold steel sits below the workshop dew point (for example, 32°C ambient at 75% RH produces a 27.0°C dew point), moisture condenses on the cavity face—causing water-spot splay, surface blistering, and rapid tool-steel rust. Second, cold steel freezes the advancing polymer skin too quickly, driving up injection pressure by 20–30%, trapping residual stress, and causing weld-line splitting or premature part cracking.</p>
+      <ul><li>Check dew point before going below 20°C: keep mold surface temperature at least 3°C above local dew point, or enclose the clamp area with a mold dehumidifier.</li><li>Never use a chiller alone on glass-fiber reinforced resins (PA66-GF, PBT-GF, PPS-GF): cold walls force glass fibers to the surface, creating dull white streaks.</li><li>Avoid throttling chiller ball valves to fake a warmer mold: choking flow drops channels from turbulent into laminar flow, creating 8°C–12°C hot spots and severe warpage.</li></ul>
+      <h2>3. Why Engineering Resins Need Both an MTC and Chilled Water Supply</h2>
+      <p>Many buyers assume that because a polycarbonate mold runs at 90°C or a PA66-GF30 mold runs at 100°C, they only need a heating unit and no chiller. In reality, once the MTC spends 25–40 minutes preheating the steel to setpoint, molten polymer entering at 270°C–300°C injects 380–550 kJ of heat per kilogram of shot weight every cycle. During steady-state production, the MTC operates in cooling mode 80–95% of the time.</p>
+      <p>To hold ±0.1°C without thermal drift, the MTC must continuously shed that injection heat into its external cooling water supply. If the cooling inlet is fed by a warm 34°C open cooling tower on a humid summer afternoon, the reduced temperature differential (ΔT) starves the MTC heat exchanger of cooling capacity—forcing mold temperature to creep upward by 5°C–10°C and slowing cycles. Supplying clean 12°C–15°C chilled water from an industrial chiller into the MTC cooling inlet gives the PID controller instant, repeatable cooling authority all year.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Polymer / Part Type</th><th>Target Mold Temp</th><th>Primary Mold Unit</th><th>Cooling Supply Needed</th><th>Risk If Misconfigured</th></tr></thead><tbody>
+            <tr><td>PP / HDPE Thin-Wall Packaging</td><td>10°C – 25°C</td><td>Industrial Chiller only</td><td>Direct closed chilled loop</td><td>Slow cycle time if run on warm tower water</td></tr>
+            <tr><td>PET Bottle Preforms</td><td>7°C – 12°C</td><td>Low-Temp / Process Chiller</td><td>Direct chiller + mold dehumidifier</td><td>Haze (crystallinity) or sweating without dry air</td></tr>
+            <tr><td>Cosmetic ABS / SAN / ASA</td><td>55°C – 75°C</td><td>120°C Water MTC</td><td>12°C–15°C chiller to MTC cooling port</td><td>Dull gloss, flow lines, high molded-in stress</td></tr>
+            <tr><td>PC / PC-ABS / PMMA Optical</td><td>80°C – 110°C</td><td>120°C or 180°C Water MTC</td><td>12°C–15°C chiller to indirect MTC HX</td><td>Birefringence, stress cracking, warpage</td></tr>
+            <tr><td>PA6 / PA66-GF30 / POM / PBT</td><td>85°C – 120°C</td><td>180°C Pressurized Water MTC</td><td>12°C–15°C chiller to indirect MTC HX</td><td>Glass-fiber pop-out, dimensional drift after molding</td></tr>
+            <tr><td>PEEK / PPS / LCP / PEI</td><td>150°C – 210°C</td><td>200°C – 300°C Oil MTC</td><td>Closed chiller or clean tower to oil cooler</td><td>Incomplete crystallinity, brittle failure</td></tr>
+          </tbody></table></div>
+      <h2>4. Proper Hydraulic Piping Architecture for Chiller + MTC Cells</h2>
+      <p>Connecting a chiller and an MTC incorrectly is a frequent commissioning mistake. Chilled water from the central chiller header (12°C–15°C, 3.0–4.0 bar supply) should feed three parallel destinations at the injection press: the hydraulic oil cooler (or servo drive cooler via tower loop), the barrel feed-throat block, and the cooling-water inlet port of the MTC. The MTC then maintains its own closed, high-flow pressurized loop directly through the mold manifolds.</p>
+      <p>Choose between direct-cooling and indirect-cooling MTCs based on water quality and setpoint. Direct-cooling water MTCs (up to 120°C) inject cold supply water straight into the circulating loop while venting an equal volume of hot water—offering the fastest cooling response and lowest equipment cost, provided supply water hardness is below 100 ppm. Indirect-cooling MTCs (mandatory for 180°C pressurized water and all thermal oil units) pass chilled supply water through a stainless steel brazed plate or shell-and-tube heat exchanger, keeping the mold loop hermetically isolated from scale and pressure surges.</p>
+      <ul><li>Maintain at least 1.5–2.5 bar pressure differential between the MTC cooling-water inlet and return header so the cooling solenoid discharges reliably.</li><li>Install a 40–60 mesh Y-strainer and isolation ball valve ahead of every MTC cooling inlet to stop pipe rust from jamming solenoid seats.</li><li>Never hard-pipe chilled water directly into a hot-runner manifold cooling plate without checking flow restrictors—overcooling the manifold freezes gate tips.</li></ul>
+      <h2>5. Dual-Zone &amp; Hybrid Configurations to Maximize Press ROI</h2>
+      <p>Precision multi-cavity and deep-draw molds frequently require different temperatures on the fixed (cavity) half versus the moving (core) half—for example, holding the cavity at 85°C to eliminate weld lines and maximize surface gloss while running the core at 60°C so the part shrinks cleanly onto ejector pins without distortion. Deploying a Dual-Zone MTC—or pairing a single-zone Water MTC on the cavity with chilled water on the core—typically trims 12–18% off cycle time compared to running both halves hot.</p>
+      <p>When sizing both machines together, separate startup heat load from steady-state cooling load. Size MTC heating power for warm-up time using kW = (M_mold × 0.46 × ΔT) / (3600 × t_hours) × 1.3, where M_mold is mold steel mass in kg. Size chiller cooling load from polymer throughput (roughly 0.35–0.55 kW of cooling per kg/h of resin processed, plus hydraulic oil heat if cooled by the chiller). Even when an MTC has a 12 kW heater, its steady-state demand on the chiller matches the plastic heat load—not the heater rating.</p>
+      <ul><li>Audit each press family: a 10-press shop often needs 1 central chiller (30–50 HP) feeding 6–8 press-side MTCs plus 2–4 direct-chilled commodity molds.</li><li>Match MTC pump head (4–6 bar) to mold pressure drop rather than oversizing heater kW—high flow controls part quality far more than excess heating capacity.</li><li>Verify cooling-water return temperature at the press manifold; if ΔT across the MTC heat exchanger exceeds 6°C, upsize the chilled feed line.</li></ul>
+
+        <h2 style="margin-top:42px;">Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Can I set an industrial chiller to 60°C instead of buying a mold temperature controller?</span><span class="faq-plus">+</span></summary><p>No. Standard industrial chillers are engineered for outlet temperatures between 5°C and 35°C; running water above 35°C–40°C through an evaporator triggers high suction pressure and trips the compressor overload protection. Furthermore, chillers have no electric heating elements to preheat the mold steel at startup.</p></details>
+        <details class="faq-item"><summary><span>Does a 120°C water MTC still require a chiller connected to its cooling inlet?</span><span class="faq-plus">+</span></summary><p>In most continuous molding operations, yes—either a closed-loop chiller (12°C–15°C) or a clean cooling tower loop (&lt;30°C) must feed the MTC cooling port. Once the mold reaches setpoint, molten plastic continuously adds heat every shot; without cold supply water at 2–4 bar differential pressure, the MTC cannot remove injection heat and temperature will drift upward.</p></details>
+        <details class="faq-item"><summary><span>How do I prevent mold condensation when running chilled water on thin-wall PP or PET molds?</span><span class="faq-plus">+</span></summary><p>Calculate the workshop dew point from ambient temperature and relative humidity—for instance, 30°C at 70% RH yields a 23.9°C dew point. Keep mold water at least 3°C above dew point, or if cycle speed demands 8°C–12°C chilled water, install a desiccant mold dehumidifier hood around the tie-bar area to drop local dew point below 4°C.</p></details>
+        <details class="faq-item"><summary><span>If I connect a 12 kW MTC to my central chiller, do I add 12 kW to the chiller sizing calculation?</span><span class="faq-plus">+</span></summary><p>No. The MTC's 12 kW heater is used primarily to preheat cold mold steel before production begins; during steady-state molding, the heater is mostly off while the cooling valve sheds heat injected by the molten resin. Add the press's plastic heat load (typically 0.35–0.55 kW per kg/h of resin processed) rather than the MTC's heater rating.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Need Press-by-Press MTC &amp; Chiller Sizing?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Share your press tonnage, resin grade, shot weight, and ambient temperature—our engineers will calculate exact chiller HP and MTC kW free within 1 hour.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Request MTC + Chiller Sizing" class="btn btn-primary btn-sm">Request Factory Quote →</button>
+            <a data-wa-msg="Hi BoYuan, I read Guide 10 (MTC vs. Chiller) and need help sizing an MTC and chiller package for my injection molding presses." class="btn btn-wa btn-sm">WhatsApp Engineer</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Products</span>
+            <h2 class="h2">Recommended Equipment for This Process</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">All 20 Models →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp?v=20261208b" type="image/webp"><img src="../../assets/images/mtc-water.jpg?v=20261208b" alt="BoYuan MT-W120 standard 120°C water mold temperature controller front view" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 SERIES · STANDARD WATER TYPE (UP TO 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C Water Type MTC (MT-W120)</a></h3>
+              <p>Closed-loop 120°C water mold temperature controller with ±0.1°C PID accuracy and SUS 304 piping for high-efficiency injection and blow molding.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAX TEMP: 120°C</span><span class="submodel-chip">ACCURACY: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">From $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-dual.webp?v=20261208b" type="image/webp"><img src="../../assets/images/mtc-dual.jpg?v=20261208b" alt="BoYuan MT-2Z dual-zone independent mold temperature controller front panel" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-2Z SERIES · DUAL INDEPENDENT CIRCUITS</div>
+              <h3><a href="../products/dual-zone-mold-temperature-controller.html">Dual-Zone Independent MTC (MT-2Z)</a></h3>
+              <p>Space-saving dual-zone mold temperature controller providing two independent ±0.1°C PID circuits in one cabinet for separate cavity, core, or hot-runner control.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2 Independent</span><span class="submodel-chip">ACCURACY: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">From $200 USD</span>
+                <a href="../products/dual-zone-mold-temperature-controller.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp?v=20261208b" type="image/webp"><img src="../../assets/images/chiller-air.jpg?v=20261208b" alt="BoYuan AC Series air-cooled box-type industrial chiller front view" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC Series · Plug-and-Play Process Cooling</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">Air-Cooled Box Chiller (AC Series)</a></h3>
+              <p>Plug-and-play air-cooled box chillers from 3 to 60 HP with Copeland scroll compressors and built-in stainless tanks requiring no cooling tower.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 3–60 HP</span><span class="submodel-chip">OUTLET TEMP: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">From $180 USD</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Technical Guides</span>
+            <h2 class="h2">Related Engineering Guides</h2>
+          </div>
+          <a href="index.html" class="text-link">All 16 Guides →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>MOLD TEMP CONTROL</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">Water Type vs. Oil Type Mold Temperature Controller: How to Choose</a></h3>
+              <p>Compare heat transfer efficiency, operating temperature limits (120°C / 180°C / 350°C), maintenance cost, and ideal resin applications.</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">Read Full Guide →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>INDUSTRIAL CHILLERS</span><span>GUIDE 02</span></div>
+              <h3><a href="injection-molding-chiller-sizing-formula.html">Injection Molding Chiller Tonnage &amp; HP Sizing Formula (With 100T–1000T Chart)</a></h3>
+              <p>Calculate exact injection molding chiller tonnage, kW, and HP using resin enthalpy formulas, ambient derating factors, and a verified 100T–1000T press sizing chart.</p>
+            </div>
+            <a href="injection-molding-chiller-sizing-formula.html" class="text-link">Read Full Guide →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>MOLD TEMP CONTROL</span><span>GUIDE 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">How to Calculate Mold Temperature Controller Heating Power (kW Formula &amp; Examples)</a></h3>
+              <p>Master the mold temperature controller heating power formula with mold weight charts, thermal loss factors, turbulent pump flow math, and worked water and oil examples.</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">Read Full Guide →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>BOYUAN</span> Refrigeration Equipment Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Home</a> ·
+          <a href="../products/index.html">Products</a> ·
+          <a href="../resources/index.html">Technical Guides</a> ·
+          <a href="../applications.html">Applications</a> ·
+          <a href="../factory.html">Factory &amp; QA</a> ·
+          <a href="../contact.html">Contact</a> ·
+          <a href="../privacy.html">Privacy Policy &amp; Terms</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Free Engineering Sizing Tools:</span>
+        <a href="../tools/mtc-power-calculator.html">MTC kW Power Calculator</a>
+        <a href="../tools/chiller-sizing-calculator.html">Chiller Sizing Calculator</a>
+        <span style="margin-left:8px;">Global Export Markets:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; LatAm</a>
+        <a href="../markets/middle-east.html">Middle East &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Southeast Asia</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Türkiye</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../en/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="en" data-footer-lang="en" class="active" aria-current="page">English</a>
+        <a href="../../es/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Ask an Engineer</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary">Request Quote</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Factory Direct Quote</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Request Factory Direct Quote</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Our applications engineer will respond within 1 business hour with specs and factory pricing.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Your Name *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Phone (with country code) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Work Email *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Specify model, kW/HP capacity, local voltage (e.g. 380V 50Hz / 440V 60Hz), and quantity..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Submit Inquiry for Factory Quote →</button>
+        </form>
+        <div class="modal-divider">Or Chat Directly on WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/i18n.js?v=20261215" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

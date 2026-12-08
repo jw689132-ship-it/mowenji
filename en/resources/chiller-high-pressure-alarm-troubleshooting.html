@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <title>Industrial Chiller HP, Flow &amp; Freeze Alarm Fix | BoYuan</title>
+  <meta name="description" content="Fix industrial chiller high-pressure, low-flow, and freeze alarms fast using R410A/R134a gauge baselines, condenser ΔT checks, and field repair steps.">
+  <link rel="canonical" href="https://moldtempsys.com/en/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://moldtempsys.com/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://moldtempsys.com/en/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://moldtempsys.com/es/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://moldtempsys.com/vi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://moldtempsys.com/th/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://moldtempsys.com/id/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://moldtempsys.com/ms/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://moldtempsys.com/hi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://moldtempsys.com/ar/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://moldtempsys.com/tr/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../../assets/images/logo.png?v=2" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/workshop-site2.webp?v=20261208b" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261214">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="BoYuan">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Industrial Chiller HP, Flow &amp; Freeze Alarm Fix | BoYuan">
+  <meta property="og:description" content="Fix industrial chiller high-pressure, low-flow, and freeze alarms fast using R410A/R134a gauge baselines, condenser ΔT checks, and field repair steps.">
+  <meta property="og:url" content="https://moldtempsys.com/en/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <meta property="og:image" content="https://moldtempsys.com/assets/images/workshop-site2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Industrial Chiller HP, Flow &amp; Freeze Alarm Fix | BoYuan">
+  <meta name="twitter:description" content="Fix industrial chiller high-pressure, low-flow, and freeze alarms fast using R410A/R134a gauge baselines, condenser ΔT checks, and field repair steps.">
+  <meta name="twitter:image" content="https://moldtempsys.com/assets/images/workshop-site2.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://moldtempsys.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Technical Guides",
+          "item": "https://moldtempsys.com/en/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Chiller HP, Flow & Freeze Alarm Fixes",
+          "item": "https://moldtempsys.com/en/resources/chiller-high-pressure-alarm-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Industrial Chiller High-Pressure, Flow & Freeze Alarms: Root Causes & Field Fixes",
+      "description": "Fix industrial chiller high-pressure, low-flow, and freeze alarms fast using R410A/R134a gauge baselines, condenser ΔT checks, and field repair steps.",
+      "image": [
+        "https://moldtempsys.com/assets/images/workshop-site2.jpg"
+      ],
+      "inLanguage": "en",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-08",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://moldtempsys.com/en/resources/chiller-high-pressure-alarm-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "BoYuan Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "BoYuan Refrigeration Equipment Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://moldtempsys.com/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does my air-cooled chiller trip on High Pressure only between 1:00 PM and 4:00 PM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Afternoon peak ambient temperature pushes condensing pressure right past the safety switch limit whenever condenser coils are partially dust-clogged, hot exhaust air recirculates under a low roof, or a standard 35°C-rated R410A chiller is running in 42°C+ ambient heat. Deep-clean the coils first and measure intake air temperature at the coil face."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I tell if my chiller is low on refrigerant versus having a dirty condenser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A dirty condenser produces HIGH discharge pressure (>20% above normal) with normal or slightly high suction pressure and a hot liquid line. Low refrigerant produces LOW suction pressure, low-to-normal discharge pressure, continuous flashing bubbles in the liquid-line sight glass, and high suction superheat (>10°C)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I run my industrial chiller at 3°C using plain water without glycol?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Even at a 3°C bulk outlet reading, local refrigerant evaporation inside the heat exchanger runs at −2°C to −4°C, rapidly forming ice inside plate channels. Keep pure water setpoints at ≥5°C–6°C, or add 25%–30% inhibited glycol for 0°C–4°C operation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I check immediately if a brazed plate evaporator freezes and leaks water into the refrigerant side?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shut off main power immediately—do not restart the compressor. Close chilled-water isolation valves, drain the water loop, and contact a refrigeration technician to evaluate whether water reached the compressor oil sump before replacing the evaporator, filter-drier, and vacuum-dehydrating the entire loop."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/chiller-high-pressure-alarm-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+            <a href="../../en/resources/chiller-high-pressure-alarm-troubleshooting.html" class="lang-switch-btn active" aria-current="page" data-lang-link="en" hreflang="en">EN</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 &amp; CE Certified Source Manufacturer · 48-Hour Global Spare Parts Dispatch</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Calculators</a>
+          <a href="../markets/mexico-latam.html">Export Markets</a>
+          <a href="../factory.html">Factory &amp; QA</a>
+          <a href="../resources/index.html">Technical Guides</a>
+          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from BoYuan." class="topbar-wa">WhatsApp: <span data-wa-display>+86 158 1831 3531</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/logo.png?v=2" alt="BoYuan Logo" class="brand-mark" width="38" height="38" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>BOYUAN</span>
+            <span class="brand-tag" data-brand-tagline>THERMAL &amp; AUXILIARY SYSTEMS</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Products</a>
+            <a href="../applications.html">Applications</a>
+            <a href="../factory.html">Factory &amp; QA</a>
+            <a href="../resources/index.html" class="active">Technical Guides</a>
+            <a href="../tools/mtc-power-calculator.html">Calculators</a>
+            <a href="../markets/mexico-latam.html">Export Markets</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from BoYuan." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary btn-sm">Request a Quote</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Products</a>
+          <a href="../applications.html">Applications</a>
+          <a href="../factory.html">Factory &amp; QA</a>
+          <a href="../resources/index.html">Technical Guides</a>
+          <a href="../tools/mtc-power-calculator.html">Calculators</a>
+          <a href="../markets/mexico-latam.html">Export Markets</a>
+          <a href="../contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Home</a> /
+      <a href="index.html">Technical Guides</a> /
+      <strong>Chiller HP, Flow &amp; Freeze Alarm Fixes</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">GUIDE 07 · INDUSTRIAL CHILLERS</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Industrial Chiller High-Pressure, Flow &amp; Freeze Alarms: Root Causes &amp; Field Fixes</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">By BoYuan Thermal Engineering Team · Updated 2026 · 7 min read</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/workshop-site2.webp?v=20261208b" type="image/webp"><img src="../../assets/images/workshop-site2.jpg?v=20261208b" alt="Industrial Chiller High-Pressure, Flow &amp; Freeze Alarms: Root Causes &amp; Field Fixes" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Quick Field Troubleshooting Rule</div>
+          <p>More than 60% of summer high-pressure (HP) chiller trips come from dust-fouled air-cooled fins or calcium-scaled water-cooled condenser tubes—never add or vent refrigerant before checking condenser heat rejection. Whenever a low-flow or anti-freeze alarm trips, verify chilled-water flow velocity and evaporator ΔT (target 3°C–5°C) immediately, because restarting a starved plate heat exchanger can freeze and rupture the evaporator in under 60 seconds.</p>
+        </div>
+
+      <h2>1. Normal Refrigerant Pressure Baselines (Check Gauges Before Acting)</h2>
+      <p>Every industrial chiller ships with high-pressure (discharge) and low-pressure (suction) gauges—yet untrained technicians often misread high discharge pressure as 'needs refrigerant' or vent gas blindly when a condenser fan capacitor has failed. Comparing live gauge pressures against standard refrigerant baselines at 7°C–10°C leaving chilled water immediately separates heat-rejection problems from charge or expansion-valve faults.</p>
+      <p>Normal operating envelopes (at 35°C ambient air or 32°C cooling-tower inlet water): R410A runs 7.5–9.0 bar suction / 24–29 bar discharge (HP trip ~39–41 bar); R407C runs 4.5–5.8 bar suction / 16–20 bar discharge (HP trip ~26–28 bar); R134a runs 2.5–3.4 bar suction / 10–13 bar discharge (HP trip ~18–20 bar). Discharge pressure climbing &gt;20% above baseline while suction pressure stays normal or slightly elevated confirms condenser heat-rejection failure.</p>
+      <ul><li>Condenser Approach Check (Water-Cooled): Subtract leaving condenser water temp from saturated condensing temp (read on gauge scale). Healthy approach is 3°C–5°C; an approach above 8°C proves severe lime scaling inside condenser tubes.</li><li>Evaporator ΔT Check: Measure chilled-water inlet minus outlet temperature. Normal ΔT is 3°C–5°C; ΔT &gt; 7°C signals low chilled-water flow and imminent freeze risk.</li><li>Filter-Drier ΔT Check: Touch or IR-scan both sides of the liquid-line filter-drier. Any temperature drop &gt;2°C or frost layer indicates a clogged drier starving the evaporator.</li></ul>
+      <h2>2. Master Chiller Alarm Diagnostic &amp; Field Repair Table</h2>
+      <p>Use this field troubleshooting matrix to diagnose the six core industrial chiller shutdown alarms without risking compressor seizure or evaporator freeze-burst.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Chiller Alarm</th><th>Typical Gauge / Temp Clue</th><th>Primary Root Causes</th><th>Verified Field Fix</th></tr></thead><tbody>
+            <tr><td>High-Pressure Trip (HP)</td><td>Discharge &gt;28 bar (R407C) or &gt;39 bar (R410A); hot liquid line</td><td>Dirty air fins; failed/reversed fan; scaled condenser tubes; hot-air recirculation; ambient &gt;42°C</td><td>Wash condenser coils; verify fan rotation &amp; capacitor; brush-descale water tubes; clear 2 m exhaust space</td></tr>
+            <tr><td>Chilled-Water Flow Alarm (FLW)</td><td>Pump pressure high or zero; evaporator ΔT &gt;7°C</td><td>All mold valves shut with no bypass; clogged Y-strainer; airlocked pump; jammed paddle switch</td><td>Open bypass valve (install DP bypass); clean 40-mesh strainer; bleed pump casing; test flow switch continuity</td></tr>
+            <tr><td>Anti-Freeze Protection (FRZ)</td><td>Evaporator outlet drops &lt;3°C–4°C; ice on suction header</td><td>Setpoint pushed &lt;5°C without glycol; low water flow; faulty outlet NTC sensor; low charge</td><td>Raise setpoint ≥6°C (or add 25%–35% glycol); restore full water flow; verify NTC sensor in ice water</td></tr>
+            <tr><td>Low-Pressure Trip (LP)</td><td>Suction &lt;3.5 bar (R407C) or &lt;6.0 bar (R410A); sight glass bubbles</td><td>Refrigerant leak; clogged filter-drier; stuck-closed TXV; heavy ice coating evaporator</td><td>Leak-test with nitrogen/soap &amp; repair; replace filter-drier; pull vacuum (&lt;500 microns) &amp; weigh in charge</td></tr>
+            <tr><td>Compressor Overload (COMP-OL)</td><td>Running amps &gt;115% nameplate FLA; hot compressor shell</td><td>High condensing pressure; low supply voltage (&lt;-10%); phase imbalance &gt;2%; worn scroll bearings</td><td>Resolve HP root cause first; measure L1/L2/L3 voltages under load; meg-ohm test windings (&gt;20 MΩ)</td></tr>
+            <tr><td>Phase / Voltage Fault (PH-ERR)</td><td>Unit refuses to start on commissioning or after grid brownout</td><td>Reversed 3-phase sequence; blown fuse; grid under-voltage (&lt;342V on 380V system)</td><td>Swap two incoming phases on initial install; verify utility voltage stability; add voltage stabilizer</td></tr>
+          </tbody></table></div>
+      <h2>3. Solving Chronic Summer High-Pressure (HP) Trips</h2>
+      <p>Air-cooled chillers running cleanly all winter suddenly trip every afternoon at 1:00 PM once ambient temperatures climb past 36°C. In over half of these cases, oil mist and plastic dust have compacted deep inside the 3-to-4-row aluminum condenser fins—looking clean from the outside while cutting airflow by 40%.</p>
+      <p>On water-cooled chillers, summer HP trips trace back to either a fouled cooling tower fill mat, a slipping tower fan belt delivering 36°C+ condenser water, or calcium carbonate scale lining the shell-and-tube copper tubes. Mechanical nylon-brush cleaning or circulating an inhibited sulfamic/phosphoric descaler restores original condensing pressure in 2–4 hours.</p>
+      <ul><li>Wash air-cooled fins from inside out (opposite normal airflow) using a 20–40 bar fan-spray nozzle and non-corrosive alkaline coil cleaner—never use &gt;100 bar pressure washers that bend fins flat.</li><li>Check condenser fan direction: top-discharge fans must pull air inward through the side coils and throw hot air vertically upward (hold a strip of paper against the grille to verify suction).</li><li>Confirm minimum clearances: ≥1.5–2.0 m on air-intake sides and completely unobstructed vertical exhaust so hot 50°C discharge air never loops back into the intake.</li></ul>
+      <h2>4. Protecting Evaporators from Flow &amp; Freeze Catastrophes</h2>
+      <p>Brazed plate heat exchangers (BPHE) and shell-and-tube evaporators deliver compact, high-efficiency cooling, but they are unforgiving when water freezes inside. Water expands 9% upon freezing, splitting internal stainless-steel plates and allowing high-pressure refrigerant water intrusion straight into the Copeland or Hanbell compressor crankcase—turning a $20 strainer cleaning into a $4,000+ rebuild.</p>
+      <p>Whenever a plant runs multiple presses on a single chiller, operators frequently shut off mold manifolds during shift changes or mold swaps. Without an automatic differential-pressure bypass valve (or a minimum-flow bypass line from supply header back to the chiller buffer tank), flow across the evaporator drops to near zero and triggers flow/freeze alarms.</p>
+      <ul><li>Never set a pure-water chiller below 5°C; for 0°C to 4°C chilled water (such as fast PET preform cooling or chemical reactors), dose 20%–35% inhibited propylene or ethylene glycol.</li><li>Install a 40-mesh (400-micron) Y-strainer directly ahead of every plate evaporator and inspect it monthly—a single piece of PTFE tape or mold rust can plug plate channels and freeze one half of the exchanger.</li><li>Calibrate the anti-freeze probe annually: an NTC sensor drifting +3°C high displays 6°C while actual water inside the plates is already freezing at 3°C.</li></ul>
+      <h2>5. Four Field Mistakes That Permanently Destroy Compressors</h2>
+      <p>Under production pressure, maintenance crews sometimes take shortcuts that get a chiller running for 20 minutes at the cost of a burned compressor motor days later. Enforce these four strict shop rules across every shift.</p>
+      <ul><li>Never reset an HP, LP, or Freeze alarm more than twice without diagnosing: repeated starts under liquid floodback or oil starvation score scroll vanes and screw rotors permanently.</li><li>Never top up R407C in vapor phase: R407C is a 3-component zeotropic blend (R32/R125/R134a) that fractionates during a leak—always charge liquid from an inverted cylinder, or recover completely and weigh in virgin gas.</li><li>Never bypass the flow switch with a wire jumper during production: one accidentally closed valve will freeze-burst the heat exchanger within 60 seconds.</li><li>Never skip vacuuming after opening the refrigeration circuit: residual air acts as non-condensable gas that permanently elevates discharge pressure by 3–5 bar, while moisture forms hydrofluoric acid that eats compressor motor windings.</li></ul>
+
+        <h2 style="margin-top:42px;">Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Why does my air-cooled chiller trip on High Pressure only between 1:00 PM and 4:00 PM?</span><span class="faq-plus">+</span></summary><p>Afternoon peak ambient temperature pushes condensing pressure right past the safety switch limit whenever condenser coils are partially dust-clogged, hot exhaust air recirculates under a low roof, or a standard 35°C-rated R410A chiller is running in 42°C+ ambient heat. Deep-clean the coils first and measure intake air temperature at the coil face.</p></details>
+        <details class="faq-item"><summary><span>How can I tell if my chiller is low on refrigerant versus having a dirty condenser?</span><span class="faq-plus">+</span></summary><p>A dirty condenser produces HIGH discharge pressure (&gt;20% above normal) with normal or slightly high suction pressure and a hot liquid line. Low refrigerant produces LOW suction pressure, low-to-normal discharge pressure, continuous flashing bubbles in the liquid-line sight glass, and high suction superheat (&gt;10°C).</p></details>
+        <details class="faq-item"><summary><span>Can I run my industrial chiller at 3°C using plain water without glycol?</span><span class="faq-plus">+</span></summary><p>No. Even at a 3°C bulk outlet reading, local refrigerant evaporation inside the heat exchanger runs at −2°C to −4°C, rapidly forming ice inside plate channels. Keep pure water setpoints at ≥5°C–6°C, or add 25%–30% inhibited glycol for 0°C–4°C operation.</p></details>
+        <details class="faq-item"><summary><span>What should I check immediately if a brazed plate evaporator freezes and leaks water into the refrigerant side?</span><span class="faq-plus">+</span></summary><p>Shut off main power immediately—do not restart the compressor. Close chilled-water isolation valves, drain the water loop, and contact a refrigeration technician to evaluate whether water reached the compressor oil sump before replacing the evaporator, filter-drier, and vacuum-dehydrating the entire loop.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Facing Recurring Chiller Trips on Your Line?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Send our engineers a photo of your chiller pressure gauges, alarm code, and ambient temperature on WhatsApp for fast root-cause guidance or tropicalized upgrade sizing.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Chiller Diagnostic &amp; Upgrade Consultation" class="btn btn-primary btn-sm">Request Factory Quote →</button>
+            <a data-wa-msg="Hi BoYuan, I read your chiller HP/Flow/Freeze alarm guide and need help diagnosing a recurring chiller alarm in our plant." class="btn btn-wa btn-sm">WhatsApp Engineer</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Products</span>
+            <h2 class="h2">Recommended Equipment for This Process</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">All 20 Models →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp?v=20261208b" type="image/webp"><img src="../../assets/images/chiller-air.jpg?v=20261208b" alt="BoYuan AC Series air-cooled box-type industrial chiller front view" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC Series · Plug-and-Play Process Cooling</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">Air-Cooled Box Chiller (AC Series)</a></h3>
+              <p>Plug-and-play air-cooled box chillers from 3 to 60 HP with Copeland scroll compressors and built-in stainless tanks requiring no cooling tower.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 3–60 HP</span><span class="submodel-chip">OUTLET TEMP: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">From $180 USD</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp?v=20261208b" type="image/webp"><img src="../../assets/images/chiller-blue.jpg?v=20261208b" alt="BoYuan WC Series water-cooled box-type industrial chiller" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WC Series · High-COP Cleanable Condenser</div>
+              <h3><a href="../products/water-cooled-box-chiller.html">Water-Cooled Box Chiller (WC Series)</a></h3>
+              <p>High-efficiency water-cooled box chillers from 5 to 80 HP with cleanable shell-and-tube condensers for quiet indoor molding and cleanroom cooling.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 5–80 HP</span><span class="submodel-chip">OUTLET TEMP: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">From $180 USD</span>
+                <a href="../products/water-cooled-box-chiller.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/low-temp-glycol-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp?v=20261208b" type="image/webp"><img src="../../assets/images/chiller-blue.jpg?v=20261208b" alt="BoYuan LT Series low-temperature glycol process chiller" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">LT Series · Sub-Zero Brine &amp; Glycol Cooling</div>
+              <h3><a href="../products/low-temp-glycol-chiller.html">Low-Temp Glycol Chiller (LT Series)</a></h3>
+              <p>Sub-zero glycol process chillers delivering -15°C to 5°C chilled brine with corrosion-resistant stainless evaporators for thin-wall molding, reactors, and rubber rolls.</p>
+              <div class="submodel-meta"><span class="submodel-chip">OUTLET TEMP: -15°C to +5°C</span><span class="submodel-chip">MEDIUM: Glycol / Brine</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">From $180 USD</span>
+                <a href="../products/low-temp-glycol-chiller.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Technical Guides</span>
+            <h2 class="h2">Related Engineering Guides</h2>
+          </div>
+          <a href="index.html" class="text-link">All 16 Guides →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>INDUSTRIAL CHILLERS</span><span>GUIDE 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">Sizing Industrial Chillers for 45°C–48°C Workshops: Middle East, India &amp; Mexico Guide</a></h3>
+              <p>Prevent afternoon high-pressure trips in Middle East, India, and Mexico plants with 45°C–48°C chiller derating factors, R134a T3 specifications, and outdoor installation guidelines.</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">Read Full Guide →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>INDUSTRIAL CHILLERS</span><span>GUIDE 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">Air-Cooled vs. Water-Cooled Industrial Chiller: 5-Year Power, Water &amp; TCO Comparison</a></h3>
+              <p>Compare air-cooled and water-cooled industrial chillers across 5-year electricity consumption, cooling tower water evaporation, chemical treatment costs, and the 40–60 HP TCO crossover point.</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Read Full Guide →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>INDUSTRIAL CHILLERS</span><span>GUIDE 14</span></div>
+              <h3><a href="closed-loop-vs-open-loop-cooling-systems.html">Closed-Loop Chilled Water vs. Open Cooling Tower Systems for Plastics Plants</a></h3>
+              <p>Compare closed-loop chilled water and open evaporative cooling towers on scaling risk, water usage, power cost, and optimal two-loop plastics plant architecture.</p>
+            </div>
+            <a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">Read Full Guide →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>BOYUAN</span> Refrigeration Equipment Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Home</a> ·
+          <a href="../products/index.html">Products</a> ·
+          <a href="../resources/index.html">Technical Guides</a> ·
+          <a href="../applications.html">Applications</a> ·
+          <a href="../factory.html">Factory &amp; QA</a> ·
+          <a href="../contact.html">Contact</a> ·
+          <a href="../privacy.html">Privacy Policy &amp; Terms</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Free Engineering Sizing Tools:</span>
+        <a href="../tools/mtc-power-calculator.html">MTC kW Power Calculator</a>
+        <a href="../tools/chiller-sizing-calculator.html">Chiller Sizing Calculator</a>
+        <span style="margin-left:8px;">Global Export Markets:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; LatAm</a>
+        <a href="../markets/middle-east.html">Middle East &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Southeast Asia</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Türkiye</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../en/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="en" data-footer-lang="en" class="active" aria-current="page">English</a>
+        <a href="../../es/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Ask an Engineer</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary">Request Quote</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Factory Direct Quote</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Request Factory Direct Quote</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Our applications engineer will respond within 1 business hour with specs and factory pricing.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Your Name *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Phone (with country code) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Work Email *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Specify model, kW/HP capacity, local voltage (e.g. 380V 50Hz / 440V 60Hz), and quantity..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Submit Inquiry for Factory Quote →</button>
+        </form>
+        <div class="modal-divider">Or Chat Directly on WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/i18n.js?v=20261215" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

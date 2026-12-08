@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081E38">
   <meta name="kt-root" content="../">
   <meta name="kt-page" content="tools/mtc-power-calculator.html">
-  <title>Mold Temperature Controller kW Calculator | BoYuan</title>
-  <meta name="description" content="Calculate mold temperature controller heating power (kW), turbulent pump flow (L/min), and water vs. oil MTC sizing for injection molding and die casting.">
+  <title>模温机加热功率 (kW) 计算器 | BoYuan</title>
+  <meta name="description" content="在线计算注塑成型与压铸模具所需的模温机加热功率（kW）、湍流循环泵流量（L/min）以及水式/导热油模温机精准选型。">
   <link rel="canonical" href="https://moldtempsys.com/tools/mtc-power-calculator.html">
   <link rel="alternate" hreflang="x-default" href="https://moldtempsys.com/tools/mtc-power-calculator.html">
-  <link rel="alternate" hreflang="en" href="https://moldtempsys.com/tools/mtc-power-calculator.html">
-  <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/zh/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://moldtempsys.com/en/tools/mtc-power-calculator.html">
   <link rel="alternate" hreflang="es" href="https://moldtempsys.com/es/tools/mtc-power-calculator.html">
   <link rel="alternate" hreflang="vi" href="https://moldtempsys.com/vi/tools/mtc-power-calculator.html">
   <link rel="alternate" hreflang="th" href="https://moldtempsys.com/th/tools/mtc-power-calculator.html">
@@ -29,8 +29,8 @@
   <link rel="stylesheet" href="../assets/css/styles.css?v=20261214">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BoYuan">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:locale:alternate" content="es_MX">
   <meta property="og:locale:alternate" content="vi_VN">
   <meta property="og:locale:alternate" content="th_TH">
@@ -39,15 +39,15 @@
   <meta property="og:locale:alternate" content="hi_IN">
   <meta property="og:locale:alternate" content="ar_SA">
   <meta property="og:locale:alternate" content="tr_TR">
-  <meta property="og:title" content="Mold Temperature Controller kW Calculator | BoYuan">
-  <meta property="og:description" content="Calculate mold temperature controller heating power (kW), turbulent pump flow (L/min), and water vs. oil MTC sizing for injection molding and die casting.">
+  <meta property="og:title" content="模温机加热功率 (kW) 计算器 | BoYuan">
+  <meta property="og:description" content="在线计算注塑成型与压铸模具所需的模温机加热功率（kW）、湍流循环泵流量（L/min）以及水式/导热油模温机精准选型。">
   <meta property="og:url" content="https://moldtempsys.com/tools/mtc-power-calculator.html">
   <meta property="og:image" content="https://moldtempsys.com/assets/images/mtc-water.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="900">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Mold Temperature Controller kW Calculator | BoYuan">
-  <meta name="twitter:description" content="Calculate mold temperature controller heating power (kW), turbulent pump flow (L/min), and water vs. oil MTC sizing for injection molding and die casting.">
+  <meta name="twitter:title" content="模温机加热功率 (kW) 计算器 | BoYuan">
+  <meta name="twitter:description" content="在线计算注塑成型与压铸模具所需的模温机加热功率（kW）、湍流循环泵流量（L/min）以及水式/导热油模温机精准选型。">
   <meta name="twitter:image" content="https://moldtempsys.com/assets/images/mtc-water.jpg">
   <script type="application/ld+json">
 {
@@ -59,25 +59,25 @@
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Home",
+          "name": "首页",
           "item": "https://moldtempsys.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Calculators",
+          "name": "选型计算器",
           "item": "https://moldtempsys.com/tools/mtc-power-calculator.html"
         }
       ]
     },
     {
       "@type": "WebApplication",
-      "name": "Mold Temperature Controller Heating Power (kW) Calculator",
-      "description": "Calculate mold temperature controller heating power (kW), turbulent pump flow (L/min), and water vs. oil MTC sizing for injection molding and die casting.",
+      "name": "模温机加热功率 (kW) 在线计算器",
+      "description": "在线计算注塑成型与压铸模具所需的模温机加热功率（kW）、湍流循环泵流量（L/min）以及水式/导热油模温机精准选型。",
       "url": "https://moldtempsys.com/tools/mtc-power-calculator.html",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
-      "inLanguage": "en",
+      "inLanguage": "zh-CN",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -89,34 +89,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Should I select a 180°C pressurized water MTC or a 200°C–350°C thermal oil MTC?",
+          "name": "应选择 180°C 高温水式模温机还是 200°C–350°C 导热油模温机？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Whenever your target mold temperature is 180°C or below, pressurized water (MT-W120 or MT-W180) is almost always preferred because water carries roughly twice the specific heat capacity and higher thermal conductivity than heat transfer oil, yielding faster cycles and zero oil-replacement cost. Choose thermal oil (MT-O200 or MT-O350) when operating above 180°C—such as aluminum/zinc die casting, PEEK/PPS/PEI engineering polymers, or high-temperature extrusion rollers—where pressurized water would require heavy high-pressure vessels."
+            "text": "只要目标模温不超过 180°C，几乎都应优先选用承压水式模温机（MT-W120 或 MT-W180），因为水的比热容约为导热油的两倍且导热系数更高，成型节拍更快且零换油耗材成本。仅当工艺温度高于 180°C（如铝/锌合金压铸、PEEK/PPS/PEI 特种工程塑料或高温挤出压光辊）时，由于水路需极高承压容器，才应改选导热油模温机（MT-O200 或 MT-O350）。"
           }
         },
         {
           "@type": "Question",
-          "name": "Why does the calculator include a 1.25× or 1.35× heat-loss safety factor?",
+          "name": "为什么计算器中要乘以 1.25× 或 1.35× 热损失安全系数？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Even with fiberglass thermal insulation plates fitted between the mold and press platens, 15%–25% of input heating energy escapes into the surrounding air, manifold hoses, and clamping steel during warm-up. Open-platen presses and die casting dies running above 200°C lose up to 35% through radiation. Including the safety factor ensures your mold reaches operating setpoint on schedule without running the heater at 100% duty cycle continuously."
+            "text": "即便在模具与机台模板之间加装了玻纤隔热板，预热阶段仍有 15%–25% 的输入热能会散失到周围空气、连接软管与锁模机构中；而运行在 200°C 以上的敞开模板热压机与压铸模辐射散热更高达 35%。计入安全系数可确保模具按时升温到位，避免电热管长期 100% 满载超负荷运行。"
           }
         },
         {
           "@type": "Question",
-          "name": "Why is pump flow rate (L/min) just as critical as heating power (kW)?",
+          "name": "为什么循环泵流量（L/min）与加热功率（kW）同等重要？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Heater kilowatts determine how fast the mold reaches temperature, whereas pump flow rate and head pressure govern temperature uniformity across the cavity during production. If fluid moves in laminar flow (Re < 2,300), a stagnant boundary layer insulates the channel wall and creates hot spots, warping, and sink marks. Maintaining turbulent flow (Re > 4,000) and a ≤2°C–3°C supply-to-return ΔT stabilizes part dimensions and shortens cycle times."
+            "text": "加热功率（kW）决定冷模预热有多快，而循环泵流量与扬程决定量产期间型腔各处温度有多均匀。若水路内流体退化为层流（Re < 2,300），管壁滞留的隔热边界层会催生局部热点、翘曲变形与缩痕；保持充分湍流（Re > 4,000）及 ≤2°C–3°C 进回水温差 ΔT 方能稳定制品尺寸并缩短成型周期。"
           }
         },
         {
           "@type": "Question",
-          "name": "When do I need a dual-zone MTC instead of one larger single-zone unit?",
+          "name": "什么情况下需要双机一体双回路模温机，而非一台大功率单回路机型？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use a dual-zone MTC (MT-2Z series) when your fixed (cavity) and moving (core) mold halves require different temperature setpoints to control part shrinkage, gloss, or ejection release—common in automotive trim, deep-draw containers, and optical lenses. Splitting a large multi-cavity mold across two independent zones also reduces manifold pressure drop and gives tighter ±0.1°C PID control per half."
+            "text": "当定模（型腔）与动模（型芯）需设定不同目标温度以调控收缩率、高光表面或顺畅脱模时（常见于汽车饰件、深腔容器及光学透镜），应选用双机一体模温机（MT-2Z 系列）。将大型多腔模具拆分为两套独立控温回路还能显著降低分流压降，使定动模分别获得更精准的 ±0.1°C PID 控温。"
           }
         }
       ]
@@ -131,17 +131,17 @@
       <div class="container topbar-inner">
         <div class="topbar-left">
           <div class="lang-switch" role="group" aria-label="Language switch">
-            <a href="../tools/mtc-power-calculator.html" class="lang-switch-btn active" aria-current="page" data-lang-link="en" hreflang="en">EN</a>
-            <a href="../zh/tools/mtc-power-calculator.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+            <a href="../tools/mtc-power-calculator.html" class="lang-switch-btn active" aria-current="page" data-lang-link="zh" hreflang="zh-CN">中文</a>
+            <a href="../en/tools/mtc-power-calculator.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
           </div>
-          <span class="topbar-slogan">ISO 9001:2015 &amp; CE Certified Source Manufacturer · 48-Hour Global Spare Parts Dispatch</span>
+          <span class="topbar-slogan">ISO 9001:2015 与 CE 认证源头制造商 · 48 小时全球备件速发</span>
         </div>
         <div class="topbar-links">
-          <a href="../tools/mtc-power-calculator.html">Calculators</a>
-          <a href="../markets/mexico-latam.html">Export Markets</a>
-          <a href="../factory.html">Factory &amp; QA</a>
-          <a href="../resources/index.html">Technical Guides</a>
-          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from BoYuan." class="topbar-wa">WhatsApp: <span data-wa-display>+86 158 1831 3531</span></a>
+          <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+          <a href="../markets/mexico-latam.html">出口市场</a>
+          <a href="../factory.html">工厂与品控</a>
+          <a href="../resources/index.html">技术指南</a>
+          <button type="button" data-quote="微信扫码联系博远工程师" class="topbar-wa" style="background:none;border:0;padding:0;cursor:pointer;font:inherit;">微信扫码联系 · 158-1831-3531</button>
         </div>
       </div>
     </div>
@@ -152,21 +152,20 @@
           <img src="../assets/images/logo.png?v=2" alt="BoYuan Logo" class="brand-mark" width="38" height="38" decoding="async">
           <span class="brand-text">
             <span class="brand-name" data-brand-name>BOYUAN</span>
-            <span class="brand-tag" data-brand-tagline>THERMAL &amp; AUXILIARY SYSTEMS</span>
+            <span class="brand-tag" data-brand-tagline>工业温控与塑机辅机系统</span>
           </span>
         </a>
         <nav class="main-nav" aria-label="Primary">
-            <a href="../products/index.html">Products</a>
-            <a href="../applications.html">Applications</a>
-            <a href="../factory.html">Factory &amp; QA</a>
-            <a href="../resources/index.html">Technical Guides</a>
-            <a href="../tools/mtc-power-calculator.html" class="active">Calculators</a>
-            <a href="../markets/mexico-latam.html">Export Markets</a>
-            <a href="../contact.html">Contact</a>
+            <a href="../products/index.html">产品中心</a>
+            <a href="../applications.html">行业应用</a>
+            <a href="../factory.html">工厂与品控</a>
+            <a href="../resources/index.html">技术指南</a>
+            <a href="../tools/mtc-power-calculator.html" class="active">选型计算器</a>
+            <a href="../markets/mexico-latam.html">出口市场</a>
+            <a href="../contact.html">联系我们</a>
         </nav>
         <div class="header-actions">
-          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from BoYuan." class="btn btn-wa btn-sm">WhatsApp</a>
-          <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary btn-sm">Request a Quote</button>
+          <button type="button" data-quote="微信扫码联系博远工程师" class="btn btn-wechat btn-sm">微信扫码咨询</button>
           <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
           </button>
@@ -174,13 +173,13 @@
       </div>
       <div id="mobileDrawer" class="mobile-drawer">
         <nav>
-          <a href="../products/index.html">Products</a>
-          <a href="../applications.html">Applications</a>
-          <a href="../factory.html">Factory &amp; QA</a>
-          <a href="../resources/index.html">Technical Guides</a>
-          <a href="../tools/mtc-power-calculator.html">Calculators</a>
-          <a href="../markets/mexico-latam.html">Export Markets</a>
-          <a href="../contact.html">Contact</a>
+          <a href="../products/index.html">产品中心</a>
+          <a href="../applications.html">行业应用</a>
+          <a href="../factory.html">工厂与品控</a>
+          <a href="../resources/index.html">技术指南</a>
+          <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+          <a href="../markets/mexico-latam.html">出口市场</a>
+          <a href="../contact.html">联系我们</a>
         </nav>
       </div>
     </header>
@@ -188,19 +187,19 @@
 
   <div class="breadcrumb">
     <div class="container breadcrumb-inner">
-      <a href="../index.html">Home</a> /
-      <strong>MTC kW Power Calculator</strong>
+      <a href="../index.html">首页</a> /
+      <strong>模温机加热功率 (kW) 计算器</strong>
     </div>
   </div>
 
   <section class="page-banner">
     <div class="container">
-      <span class="kicker kicker--light">FREE ENGINEERING TOOL · THERMAL SIZING</span>
-      <h1 class="h1">Mold Temperature Controller Heating Power (kW) Calculator</h1>
-      <p>Compute the exact heating capacity (kW) and minimum turbulent pump flow rate (L/min) required to heat your injection or die casting mold to setpoint within your target startup window. Select your mold mass, steel alloy, temperature delta, and insulation condition to get an immediate water or thermal oil MTC series recommendation.</p>
+      <span class="kicker kicker--light">免费工程选型工具 · 热控功率计算</span>
+      <h1 class="h1">模温机加热功率 (kW) 在线计算器</h1>
+      <p>精确计算在目标开机预热时间内将注塑或压铸模具升至设定温度所需的加热功率（kW）与最低湍流循环泵流量（L/min）。输入模具重量、模钢材质、升温温差与隔热条件，即可即时获得水式或导热油模温机系列推荐。</p>
       <div class="market-links-strip" style="margin-top:18px;">
-        <a href="mtc-power-calculator.html" class="market-link-chip active">MTC kW Power Calculator</a>
-        <a href="chiller-sizing-calculator.html" class="market-link-chip">Chiller Sizing Calculator</a>
+        <a href="mtc-power-calculator.html" class="market-link-chip active">模温机加热功率 (kW) 计算器</a>
+        <a href="chiller-sizing-calculator.html" class="market-link-chip">冷水机冷量选型计算器</a>
       </div>
     </div>
   </section>
@@ -210,59 +209,58 @@
       <div class="container">
         <div class="calc-layout">
           <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
-            <h2 class="h3" style="margin-bottom:20px;">Enter Your Mold &amp; Process Parameters</h2>
+            <h2 class="h3" style="margin-bottom:20px;">输入您的模具与工艺参数</h2>
             <div class="calc-field-row">
               <div class="calc-field">
-                <label for="mtcWeight">Mold Weight (kg)</label>
+                <label for="mtcWeight">模具总重量 (kg)</label>
                 <input id="mtcWeight" type="number" min="20" max="20000" step="10" value="500">
               </div>
               <div class="calc-field">
-                <label for="mtcMaterial">Mold Steel / Alloy Material</label>
+                <label for="mtcMaterial">模具钢材 / 合金材质</label>
                 <select id="mtcMaterial">
-                  <option value="steel">P20 / H13 Tool Steel (c = 0.46 kJ/kg·°C)</option>
-                  <option value="aluminum">Aluminum Alloy (c = 0.90 kJ/kg·°C)</option>
-                  <option value="copper">Beryllium Copper (c = 0.42 kJ/kg·°C)</option>
+                  <option value="steel">P20 / H13 模具钢 (c = 0.46 kJ/kg·°C)</option>
+                  <option value="aluminum">铝合金模具 (c = 0.90 kJ/kg·°C)</option>
+                  <option value="copper">铍铜合金 (c = 0.42 kJ/kg·°C)</option>
                 </select>
               </div>
             </div>
             <div class="calc-field-row">
               <div class="calc-field">
-                <label for="mtcStartTemp">Starting Ambient Temp (°C)</label>
+                <label for="mtcStartTemp">初始环境温度 (°C)</label>
                 <input id="mtcStartTemp" type="number" min="5" max="70" step="1" value="25">
               </div>
               <div class="calc-field">
-                <label for="mtcTargetTemp">Target Mold Temp (°C)</label>
+                <label for="mtcTargetTemp">目标模具温度 (°C)</label>
                 <input id="mtcTargetTemp" type="number" min="40" max="350" step="5" value="95">
               </div>
             </div>
             <div class="calc-field-row">
               <div class="calc-field">
-                <label for="mtcHeatTime">Desired Heat-Up Time (min)</label>
+                <label for="mtcHeatTime">期望升温预热时间 (分钟)</label>
                 <input id="mtcHeatTime" type="number" min="10" max="180" step="5" value="30">
               </div>
               <div class="calc-field">
-                <label for="mtcLossFactor">Press Insulation / Heat-Loss Factor</label>
+                <label for="mtcLossFactor">机台隔热 / 热损失安全系数</label>
                 <select id="mtcLossFactor">
-                  <option value="1.25">1.25× Standard Enclosed Injection Mold</option>
-                  <option value="1.35">1.35× Open Platen / Die Casting Mold</option>
+                  <option value="1.25">1.25× 标准带隔热板闭式注塑模</option>
+                  <option value="1.35">1.35× 敞开模板 / 高温压铸模具</option>
                 </select>
               </div>
             </div>
           </form>
 
           <div class="calc-result-card">
-            <span class="kicker kicker--light">RECOMMENDED SIZING OUTPUT</span>
+            <span class="kicker kicker--light">推荐选型计算结果</span>
             <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
             <div class="calc-kpi-grid">
-              <div class="calc-kpi"><span>Recommended Heater Size</span><strong id="resMtcKw">12 kW</strong></div>
-              <div class="calc-kpi"><span>Calculated Thermal Load</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
-              <div class="calc-kpi"><span>Minimum Pump Flow</span><strong id="resMtcFlow">57 L/min</strong></div>
-              <div class="calc-kpi"><span>Circulating Medium</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
+              <div class="calc-kpi"><span>推荐加热功率档位</span><strong id="resMtcKw">12 kW</strong></div>
+              <div class="calc-kpi"><span>理论计算热负荷</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
+              <div class="calc-kpi"><span>最低循环泵流量</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>适用传热介质</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
-              <button id="resMtcQuote" type="button" data-quote="MTC Custom Sizing" class="btn btn-primary">Request Exact Quote →</button>
-              <a id="resMtcWa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa">Send Sizing via WhatsApp</a>
-              <a id="resMtcLink" href="../products/water-mold-temperature-controller-120c.html" class="btn btn-ghost-dark">View Recommended Series →</a>
+              <button id="resMtcQuote" type="button" data-quote="MTC Custom Sizing" class="btn btn-wechat">微信扫码获取精准出厂报价 →</button>
+              <a id="resMtcLink" href="../products/water-mold-temperature-controller-120c.html" class="btn btn-ghost-dark">查看推荐机型系列 →</a>
             </div>
           </div>
         </div>
@@ -271,10 +269,10 @@
 
     <section class="section">
       <div class="container article-wrap article-body">
-        <h2 style="margin-top:0;">Engineering Formula Behind This Calculator</h2>
-        <p>The baseline sensible heat required to raise a mold from ambient temperature (T₁) to operating setpoint (T₂) is calculated using Q = m × c × ΔT, where m is total mold mass in kg, c is the specific heat capacity of the mold alloy (0.46 kJ/kg·°C for P20/H13 tool steel, 0.90 kJ/kg·°C for aluminum, or 0.42 kJ/kg·°C for beryllium copper), and ΔT = T₂ − T₁. Converting total energy Q (kJ) across your desired heat-up time t (seconds) gives raw heating power in kilowatts: P_raw (kW) = (m × c × ΔT) / (t × 60).</p>
-        <p>Because real molding presses continuously lose heat by radiation, convection, and conduction into machine platens, our sizing engine multiplies P_raw by a safety factor of 1.25× for standard insulated injection molds or 1.35× for open platens and high-temperature die casting dies, then rounds up to the next standard BoYuan heater tier (6 kW to 72 kW). Pump flow (L/min) is simultaneously sized to keep inlet-to-outlet ΔT within 2°C–3°C and maintain turbulent flow (Reynolds number Re &gt; 4,000) across mold cooling circuits so cavity walls heat and cool evenly.</p>
-        <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">Chiller Sizing Calculator →</a></p>
+        <h2 style="margin-top:0;">本计算器背后的热力学工程公式</h2>
+        <p>将模具从初始环境温度（T₁）加热至目标工作温度（T₂）所需的基准显热按公式 Q = m × c × ΔT 计算，其中 m 为模具总质量（kg），c 为模具合金比热容（P20/H13 模具钢取 0.46 kJ/kg·°C，铝合金取 0.90 kJ/kg·°C，铍铜取 0.42 kJ/kg·°C），ΔT = T₂ − T₁。将总热量 Q（kJ）除以期望升温秒数即可得到理论净加热功率：P_raw (kW) = (m × c × ΔT) / (t × 60)。</p>
+        <p>鉴于实际注塑与压铸机台会持续向模板传导以及向空气辐射和对流散热，我们的选型引擎将 P_raw 乘以安全系数（标准带隔热板注塑模取 1.25×，敞开模板或高温压铸模取 1.35×），随后向上圆整至 BoYuan 标准加热功率档位（6 kW 至 72 kW）。同时同步核算最低循环泵流量（L/min），确保模具进出水温差 ΔT 控制在 2°C–3°C 内并在冷却水路内维持充分湍流（雷诺数 Re &gt; 4,000），实现模腔均匀升降温。</p>
+        <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">冷水机冷量选型计算器 →</a></p>
       </div>
     </section>
 
@@ -282,26 +280,26 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="kicker">Frequently Asked Questions</span>
-            <h2 class="h2">Buyer &amp; Engineering FAQ</h2>
+            <span class="kicker">常见问题解答</span>
+            <h2 class="h2">采购与工程技术问答</h2>
           </div>
         </div>
         <div class="faq-list">
           <details class="faq-item">
-            <summary><span>Should I select a 180°C pressurized water MTC or a 200°C–350°C thermal oil MTC?</span><span class="faq-plus">+</span></summary>
-            <p>Whenever your target mold temperature is 180°C or below, pressurized water (MT-W120 or MT-W180) is almost always preferred because water carries roughly twice the specific heat capacity and higher thermal conductivity than heat transfer oil, yielding faster cycles and zero oil-replacement cost. Choose thermal oil (MT-O200 or MT-O350) when operating above 180°C—such as aluminum/zinc die casting, PEEK/PPS/PEI engineering polymers, or high-temperature extrusion rollers—where pressurized water would require heavy high-pressure vessels.</p>
+            <summary><span>应选择 180°C 高温水式模温机还是 200°C–350°C 导热油模温机？</span><span class="faq-plus">+</span></summary>
+            <p>只要目标模温不超过 180°C，几乎都应优先选用承压水式模温机（MT-W120 或 MT-W180），因为水的比热容约为导热油的两倍且导热系数更高，成型节拍更快且零换油耗材成本。仅当工艺温度高于 180°C（如铝/锌合金压铸、PEEK/PPS/PEI 特种工程塑料或高温挤出压光辊）时，由于水路需极高承压容器，才应改选导热油模温机（MT-O200 或 MT-O350）。</p>
           </details>
           <details class="faq-item">
-            <summary><span>Why does the calculator include a 1.25× or 1.35× heat-loss safety factor?</span><span class="faq-plus">+</span></summary>
-            <p>Even with fiberglass thermal insulation plates fitted between the mold and press platens, 15%–25% of input heating energy escapes into the surrounding air, manifold hoses, and clamping steel during warm-up. Open-platen presses and die casting dies running above 200°C lose up to 35% through radiation. Including the safety factor ensures your mold reaches operating setpoint on schedule without running the heater at 100% duty cycle continuously.</p>
+            <summary><span>为什么计算器中要乘以 1.25× 或 1.35× 热损失安全系数？</span><span class="faq-plus">+</span></summary>
+            <p>即便在模具与机台模板之间加装了玻纤隔热板，预热阶段仍有 15%–25% 的输入热能会散失到周围空气、连接软管与锁模机构中；而运行在 200°C 以上的敞开模板热压机与压铸模辐射散热更高达 35%。计入安全系数可确保模具按时升温到位，避免电热管长期 100% 满载超负荷运行。</p>
           </details>
           <details class="faq-item">
-            <summary><span>Why is pump flow rate (L/min) just as critical as heating power (kW)?</span><span class="faq-plus">+</span></summary>
-            <p>Heater kilowatts determine how fast the mold reaches temperature, whereas pump flow rate and head pressure govern temperature uniformity across the cavity during production. If fluid moves in laminar flow (Re &lt; 2,300), a stagnant boundary layer insulates the channel wall and creates hot spots, warping, and sink marks. Maintaining turbulent flow (Re &gt; 4,000) and a ≤2°C–3°C supply-to-return ΔT stabilizes part dimensions and shortens cycle times.</p>
+            <summary><span>为什么循环泵流量（L/min）与加热功率（kW）同等重要？</span><span class="faq-plus">+</span></summary>
+            <p>加热功率（kW）决定冷模预热有多快，而循环泵流量与扬程决定量产期间型腔各处温度有多均匀。若水路内流体退化为层流（Re &lt; 2,300），管壁滞留的隔热边界层会催生局部热点、翘曲变形与缩痕；保持充分湍流（Re &gt; 4,000）及 ≤2°C–3°C 进回水温差 ΔT 方能稳定制品尺寸并缩短成型周期。</p>
           </details>
           <details class="faq-item">
-            <summary><span>When do I need a dual-zone MTC instead of one larger single-zone unit?</span><span class="faq-plus">+</span></summary>
-            <p>Use a dual-zone MTC (MT-2Z series) when your fixed (cavity) and moving (core) mold halves require different temperature setpoints to control part shrinkage, gloss, or ejection release—common in automotive trim, deep-draw containers, and optical lenses. Splitting a large multi-cavity mold across two independent zones also reduces manifold pressure drop and gives tighter ±0.1°C PID control per half.</p>
+            <summary><span>什么情况下需要双机一体双回路模温机，而非一台大功率单回路机型？</span><span class="faq-plus">+</span></summary>
+            <p>当定模（型腔）与动模（型芯）需设定不同目标温度以调控收缩率、高光表面或顺畅脱模时（常见于汽车饰件、深腔容器及光学透镜），应选用双机一体模温机（MT-2Z 系列）。将大型多腔模具拆分为两套独立控温回路还能显著降低分流压降，使定动模分别获得更精准的 ±0.1°C PID 控温。</p>
           </details>
         </div>
       </div>
@@ -311,54 +309,54 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="kicker">Products</span>
-            <h2 class="h2">Recommended Equipment for This Process</h2>
+            <span class="kicker">产品中心</span>
+            <h2 class="h2">本工艺推荐配套设备</h2>
           </div>
-          <a href="../products/index.html" class="text-link">All 20 Models →</a>
+          <a href="../products/index.html" class="text-link">全部 20 款机型 →</a>
         </div>
         <div class="submodel-grid">
           <article class="submodel-card">
             <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
-              <picture><source srcset="../assets/images/mtc-water.webp?v=20261208b" type="image/webp"><img src="../assets/images/mtc-water.jpg?v=20261208b" alt="BoYuan MT-W120 standard 120°C water mold temperature controller front view" width="1200" height="900" decoding="async" loading="lazy"></picture>
+              <picture><source srcset="../assets/images/mtc-water.webp?v=20261208b" type="image/webp"><img src="../assets/images/mtc-water.jpg?v=20261208b" alt="BoYuan MT-W120 标准 120°C 水式模温机正面实景图" width="1200" height="900" decoding="async" loading="lazy"></picture>
             </a>
             <div class="submodel-body">
-              <div class="product-code">MT-W120 SERIES · STANDARD WATER TYPE (UP TO 120°C)</div>
-              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C Water Type MTC (MT-W120)</a></h3>
-              <p>Closed-loop 120°C water mold temperature controller with ±0.1°C PID accuracy and SUS 304 piping for high-efficiency injection and blow molding.</p>
-              <div class="submodel-meta"><span class="submodel-chip">MAX TEMP: 120°C</span><span class="submodel-chip">ACCURACY: ±0.1°C PID</span></div>
+              <div class="product-code">MT-W120 系列 · 标准水式模温机（最高 120°C）</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C 水式模温机 (MT-W120)</a></h3>
+              <p>闭式循环 120°C 水式模温机，具备 ±0.1°C PID 控温精度与 SUS 304 不锈钢管路，助力高效注塑与中空吹塑成型。</p>
+              <div class="submodel-meta"><span class="submodel-chip">最高控温: 120°C</span><span class="submodel-chip">ACCURACY: ±0.1°C PID</span></div>
               <div class="submodel-foot">
-                <span class="submodel-price" dir="ltr" data-price-val="mtc">From $200 USD</span>
-                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">View Full Specs →</a>
+                
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">查看完整参数 →</a>
               </div>
             </div>
           </article>
           <article class="submodel-card">
             <a href="../products/high-temp-water-mtc-180c.html" class="submodel-stage">
-              <picture><source srcset="../assets/images/mtc-studio.webp?v=20261208b" type="image/webp"><img src="../assets/images/mtc-studio.jpg?v=20261208b" alt="BoYuan MT-W180 180°C pressurized high-temperature water mold temperature controller" width="1200" height="900" decoding="async" loading="lazy"></picture>
+              <picture><source srcset="../assets/images/mtc-studio.webp?v=20261208b" type="image/webp"><img src="../assets/images/mtc-studio.jpg?v=20261208b" alt="BoYuan MT-W180 180°C 承压高温水式模温机外观图" width="1200" height="900" decoding="async" loading="lazy"></picture>
             </a>
             <div class="submodel-body">
-              <div class="product-code">MT-W180 SERIES · PRESSURIZED WATER (UP TO 180°C)</div>
-              <h3><a href="../products/high-temp-water-mtc-180c.html">180°C High-Temp Water MTC (MT-W180)</a></h3>
-              <p>Pressurized 180°C closed-loop water MTC with magnetic-drive sealless pump and indirect brazed-plate cooling for clean high-temperature engineering plastics.</p>
-              <div class="submodel-meta"><span class="submodel-chip">MAX TEMP: 180°C</span><span class="submodel-chip">PRESSURE: Up to 12 bar</span></div>
+              <div class="product-code">MT-W180 系列 · 承压高温水式（最高 180°C）</div>
+              <h3><a href="../products/high-temp-water-mtc-180c.html">180°C 高温水式模温机 (MT-W180)</a></h3>
+              <p>承压 180°C 闭式循环高温水式模温机，配备无轴封磁力驱动泵与间接钎焊板式换热冷却，满足洁净高温工程塑料控温需求。</p>
+              <div class="submodel-meta"><span class="submodel-chip">最高控温: 180°C</span><span class="submodel-chip">PRESSURE: 最高 12 bar</span></div>
               <div class="submodel-foot">
-                <span class="submodel-price" dir="ltr" data-price-val="mtc">From $200 USD</span>
-                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">View Full Specs →</a>
+                
+                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">查看完整参数 →</a>
               </div>
             </div>
           </article>
           <article class="submodel-card">
             <a href="../products/high-temp-oil-mtc-300c-350c.html" class="submodel-stage">
-              <picture><source srcset="../assets/images/mtc-studio.webp?v=20261208b" type="image/webp"><img src="../assets/images/mtc-studio.jpg?v=20261208b" alt="BoYuan MT-O350 350°C ultra-high temperature thermal oil heater unit" width="1200" height="900" decoding="async" loading="lazy"></picture>
+              <picture><source srcset="../assets/images/mtc-studio.webp?v=20261208b" type="image/webp"><img src="../assets/images/mtc-studio.jpg?v=20261208b" alt="BoYuan MT-O350 350°C 超高温导热油加热器整机实拍" width="1200" height="900" decoding="async" loading="lazy"></picture>
             </a>
             <div class="submodel-body">
-              <div class="product-code">MT-O350 SERIES · ULTRA-HIGH TEMP OIL (UP TO 350°C)</div>
-              <h3><a href="../products/high-temp-oil-mtc-300c-350c.html">300°C / 350°C High-Temp Oil Heater</a></h3>
-              <p>Heavy-duty 300°C–350°C thermal oil heater with ultra-low-watt-density elements and nitrogen-ready expansion tank for PEEK, carbon fiber, and hot-press tooling.</p>
-              <div class="submodel-meta"><span class="submodel-chip">MAX TEMP: 300°C / 350°C</span><span class="submodel-chip">ACCURACY: ±0.5°C PID</span></div>
+              <div class="product-code">MT-O350 系列 · 超高温导热油模温机（最高 350°C）</div>
+              <h3><a href="../products/high-temp-oil-mtc-300c-350c.html">300°C / 350°C 超高温油温机</a></h3>
+              <p>重型 300°C–350°C 超高温导热油加热器，配备超低表面负荷电热元件与氮封预留膨胀槽，专攻 PEEK、碳纤维及热压机模具控温。</p>
+              <div class="submodel-meta"><span class="submodel-chip">最高控温: 300°C / 350°C</span><span class="submodel-chip">ACCURACY: ±0.5°C PID</span></div>
               <div class="submodel-foot">
-                <span class="submodel-price" dir="ltr" data-price-val="mtc">From $200 USD</span>
-                <a href="../products/high-temp-oil-mtc-300c-350c.html" class="text-link">View Full Specs →</a>
+                
+                <a href="../products/high-temp-oil-mtc-300c-350c.html" class="text-link">查看完整参数 →</a>
               </div>
             </div>
           </article>
@@ -370,70 +368,70 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="kicker">Technical Guides</span>
-            <h2 class="h2">Related Engineering Guides</h2>
+            <span class="kicker">技术指南</span>
+            <h2 class="h2">相关工程技术指南</h2>
           </div>
-          <a href="../resources/index.html" class="text-link">All 16 Guides →</a>
+          <a href="../resources/index.html" class="text-link">全部 16 篇指南 →</a>
         </div>
         <div class="related-grid">
           <article class="related-card">
             <div>
-              <div class="case-top"><span>MOLD TEMP CONTROL</span><span>GUIDE 04</span></div>
-              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">How to Calculate Mold Temperature Controller Heating Power (kW Formula &amp; Examples)</a></h3>
-              <p>Master the mold temperature controller heating power formula with mold weight charts, thermal loss factors, turbulent pump flow math, and worked water and oil examples.</p>
+              <div class="case-top"><span>模具温控技术</span><span>技术指南 04</span></div>
+              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">如何精准计算模温机加热功率（kW 公式与工程算例）</a></h3>
+              <p>全面掌握模温机加热功率计算公式、模具重量功率对照表、热损系数、湍流循环泵流量核算以及水式与导热油模温机完整算例。</p>
             </div>
-            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">Read Full Guide →</a>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">阅读完整指南 →</a>
           </article>
           <article class="related-card">
             <div>
-              <div class="case-top"><span>MOLD TEMP CONTROL</span><span>GUIDE 01</span></div>
-              <h3><a href="../resources/water-vs-oil-mtc-guide.html">Water Type vs. Oil Type Mold Temperature Controller: How to Choose</a></h3>
-              <p>Compare heat transfer efficiency, operating temperature limits (120°C / 180°C / 350°C), maintenance cost, and ideal resin applications.</p>
+              <div class="case-top"><span>模具温控技术</span><span>GUIDE 01</span></div>
+              <h3><a href="../resources/water-vs-oil-mtc-guide.html">水式模温机与导热油模温机（油温机）对比：如何科学选型</a></h3>
+              <p>全面对比传热效率、控温上限（120°C / 180°C / 350°C）、运维成本及各类塑料树脂的理想适用范围。</p>
             </div>
-            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">Read Full Guide →</a>
+            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">阅读完整指南 →</a>
           </article>
           <article class="related-card">
             <div>
-              <div class="case-top"><span>MOLD TEMP CONTROL</span><span>GUIDE 05</span></div>
-              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">Mold Temperature Controller Common Alarms &amp; Field Troubleshooting Checklist</a></h3>
-              <p>Troubleshoot common mold temperature controller alarms—including reverse phase, low supply pressure, heater over-temperature, and hunting—using systematic electrical and hydraulic field checks.</p>
+              <div class="case-top"><span>模具温控技术</span><span>技术指南 05</span></div>
+              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">模温机常见故障报警与现场快速排查清单</a></h3>
+              <p>通过系统化电气与水力现场核查步骤，快速定位并解决逆相保护、缺水欠压、电热超温及温度震荡等模温机常见报警。</p>
             </div>
-            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">Read Full Guide →</a>
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">阅读完整指南 →</a>
           </article>
         </div>
       </div>
     </section>
   </main>
 
-  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — {weight}kg mold, {t1}°C to {t2}°C in {mins} min", "waTpl": "Hi, I calculated my MTC sizing on BoYuan: {quote}. Please send technical specs and factory price.", "series": {"w120": {"name": "MT-W120 Series (120°C Water MTC)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Water (≤120°C)"}, "w180": {"name": "MT-W180 Series (180°C Pressurized Water MTC)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Pressurized Water (≤180°C)"}, "o200": {"name": "MT-O200 Series (200°C Thermal Oil MTC)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Thermal Oil (≤200°C)"}, "o350": {"name": "MT-O350 Series (300°C–350°C Oil Heater)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "High-Temp Oil (≤350°C)"}}}</script>
+  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model}（{series}）— {weight}kg 模具，{mins} 分钟内从 {t1}°C 升至 {t2}°C", "waTpl": "您好，我在 BoYuan 完成了模温机选型计算：{quote}。请发送详细技术参数及出厂报价。", "series": {"w120": {"name": "MT-W120 系列（120°C 标准水式模温机）", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "水式循环（≤120°C）"}, "w180": {"name": "MT-W180 系列（180°C 高温水式模温机）", "href": "../products/high-temp-water-mtc-180c.html", "medium": "承压高温水（≤180°C）"}, "o200": {"name": "MT-O200 系列（200°C 导热油模温机）", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "导热油（≤200°C）"}, "o350": {"name": "MT-O350 系列（300°C–350°C 超高温油温机）", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "超高温合成导热油（≤350°C）"}}}</script>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
         <span>© 2026 <span data-brand-name>BOYUAN</span> Refrigeration Equipment Co., Ltd.</span>
         <span>
-          <a href="../index.html">Home</a> ·
-          <a href="../products/index.html">Products</a> ·
-          <a href="../resources/index.html">Technical Guides</a> ·
-          <a href="../applications.html">Applications</a> ·
-          <a href="../factory.html">Factory &amp; QA</a> ·
-          <a href="../contact.html">Contact</a> ·
-          <a href="../privacy.html">Privacy Policy &amp; Terms</a>
+          <a href="../index.html">首页</a> ·
+          <a href="../products/index.html">产品中心</a> ·
+          <a href="../resources/index.html">技术指南</a> ·
+          <a href="../applications.html">行业应用</a> ·
+          <a href="../factory.html">工厂与品控</a> ·
+          <a href="../contact.html">联系我们</a> ·
+          <a href="../privacy.html">隐私政策与条款</a>
         </span>
       </div>
       <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
-        <span>Free Engineering Sizing Tools:</span>
-        <a href="../tools/mtc-power-calculator.html">MTC kW Power Calculator</a>
-        <a href="../tools/chiller-sizing-calculator.html">Chiller Sizing Calculator</a>
-        <span style="margin-left:8px;">Global Export Markets:</span>
-        <a href="../markets/mexico-latam.html">Mexico &amp; LatAm</a>
-        <a href="../markets/middle-east.html">Middle East &amp; MENA</a>
-        <a href="../markets/southeast-asia.html">Southeast Asia</a>
-        <a href="../markets/india.html">India</a>
-        <a href="../markets/turkey.html">Türkiye</a>
+        <span>免费工程选型计算工具:</span>
+        <a href="../tools/mtc-power-calculator.html">模温机加热功率 (kW) 计算器</a>
+        <a href="../tools/chiller-sizing-calculator.html">冷水机冷量选型计算器</a>
+        <span style="margin-left:8px;">全球出口服务市场:</span>
+        <a href="../markets/mexico-latam.html">墨西哥与拉美市场</a>
+        <a href="../markets/middle-east.html">中东与北非 (MENA)</a>
+        <a href="../markets/southeast-asia.html">东南亚市场</a>
+        <a href="../markets/india.html">印度市场</a>
+        <a href="../markets/turkey.html">土耳其市场</a>
       </div>
       <nav class="footer-langs" aria-label="Language versions">
-        <a href="../tools/mtc-power-calculator.html" hreflang="en" data-footer-lang="en" class="active" aria-current="page">English</a>
-        <a href="../zh/tools/mtc-power-calculator.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../tools/mtc-power-calculator.html" hreflang="zh-CN" data-footer-lang="zh" class="active" aria-current="page">简体中文</a>
+        <a href="../en/tools/mtc-power-calculator.html" hreflang="en" data-footer-lang="en">English</a>
         <a href="../es/tools/mtc-power-calculator.html" hreflang="es" data-footer-lang="es">Español</a>
         <a href="../vi/tools/mtc-power-calculator.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
         <a href="../th/tools/mtc-power-calculator.html" hreflang="th" data-footer-lang="th">ไทย</a>
@@ -446,40 +444,40 @@
     </div>
   </footer>
 
-    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="float-wa" aria-label="Chat on WhatsApp">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
-    <span>Ask an Engineer</span>
-  </a>
+    <aside class="pc-float-qr-card" aria-label="微信扫码联系博远源头工厂">
+    <div class="pc-float-qr-head"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.7 4C4.9 4 2 6.6 2 9.8c0 1.8 1 3.5 2.6 4.6l-.7 2.2 2.4-1.2c.8.2 1.6.4 2.4.4.3 0 .6 0 .9-.1-.2-.6-.3-1.2-.3-1.9 0-3.2 2.9-5.8 6.6-5.8.3 0 .6 0 .9.1C16.1 5.7 12.7 4 8.7 4Zm-2.2 4.7a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm4.4 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm5 1.1c-3.1 0-5.7 2.1-5.7 4.8s2.6 4.8 5.7 4.8c.7 0 1.4-.1 2-.3l2 1-.6-1.9c1.3-.9 2.2-2.2 2.2-3.6 0-2.7-2.5-4.8-5.6-4.8Zm-1.9 3.9a.85.85 0 1 1 0-1.7.85.85 0 0 1 0 1.7Zm3.8 0a.85.85 0 1 1 0-1.7.85.85 0 0 1 0 1.7Z"/></svg><span>微信扫码咨询</span></div>
+    <div class="pc-float-qr-body">
+      <button type="button" class="pc-float-qr-imgbtn" data-quote="微信扫码获取博远出厂报价" aria-label="点击放大微信二维码">
+        <picture><source srcset="../assets/images/wechat-qr.webp" type="image/webp"><img src="../assets/images/wechat-qr.jpg" alt="微信扫码 · 博远模温机源头工厂" width="640" height="816" decoding="async"></picture>
+      </button>
+      <div class="pc-float-qr-label">博远源头工厂</div>
+      <a href="tel:+8615818313531" class="pc-float-qr-phone">158-1831-3531</a>
+    </div>
+  </aside>
 
   <div class="mobile-bar">
-    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
-    <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary">Request Quote</button>
+    <button type="button" data-quote="微信扫码联系博远工程师" class="btn btn-wechat">微信扫码咨询</button>
+    <a href="tel:+8615818313531" class="btn btn-primary">电话 158-1831-3531</a>
   </div>
 
   <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
-    <div class="modal-dialog">
-      <button type="button" class="modal-close" aria-label="Close">×</button>
+    <div class="modal-dialog" style="max-width:440px;text-align:center;">
+      <button type="button" class="modal-close" aria-label="关闭">×</button>
       <div id="quoteModalBody">
-        <span class="kicker">Factory Direct Quote</span>
-        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Request Factory Direct Quote</h3>
-        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
-        <p class="text-xs muted" style="margin-bottom:14px;">Our applications engineer will respond within 1 business hour with specs and factory pricing.</p>
-        <form class="lead-form" style="display:grid;gap:10px;">
-          <input type="hidden" name="product" value="">
-          <div class="field"><input type="text" name="name" required placeholder="Your Name *"></div>
-          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Phone (with country code) *"></div>
-          <div class="field"><input type="email" name="email" placeholder="Work Email *"></div>
-          <div class="field"><textarea name="message" rows="2" placeholder="Specify model, kW/HP capacity, local voltage (e.g. 380V 50Hz / 440V 60Hz), and quantity..."></textarea></div>
-          <button type="submit" class="btn btn-primary btn-block">Submit Inquiry for Factory Quote →</button>
-        </form>
-        <div class="modal-divider">Or Chat Directly on WhatsApp</div>
-        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+        <span class="wechat-badge">博远惠州源头工厂 · 微信直连</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">微信扫码获取出厂报价与选型</h3>
+        <p class="text-xs muted" style="margin:6px 0 8px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="line-height:1.6;">打开微信扫一扫（手机端长按识别二维码），直接联系惠州源头工厂工程师获取实时出厂价、技术参数与车间视频验厂。</p>
+        <div class="wechat-panel-qr" style="width:210px;margin:14px auto;">
+          <picture><source srcset="../assets/images/wechat-qr.webp" type="image/webp"><img src="../assets/images/wechat-qr.jpg" alt="微信扫码联系博远模温机源头工厂" width="640" height="816" decoding="async"></picture>
+        </div>
+        <div class="wechat-panel-tel">工厂服务热线：<a href="tel:+8615818313531">158-1831-3531</a></div>
       </div>
     </div>
   </div>
 
   <script src="../assets/js/site-config.js" defer></script>
-  <script src="../assets/js/i18n.js" defer></script>
+  <script src="../assets/js/i18n.js?v=20261215" defer></script>
   <script src="../assets/js/main.js" defer></script>
   <script src="../assets/js/calculators.js" defer></script>
 </body>
