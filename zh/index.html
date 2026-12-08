@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../assets/images/workshop-hero.webp?v=20261208b" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../assets/css/styles.css?v=20261211">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261212">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BoYuan">
   <meta property="og:locale" content="zh_CN">
@@ -71,6 +71,7 @@
       "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "sales",
+        "telephone": "+86-158-1831-3531",
         "email": "sales@boyuan-cooling.com",
         "availableLanguage": [
           "en",
@@ -104,7 +105,7 @@
           "name": "你们是源头生产工厂还是外贸公司？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "我们在中国广东惠州自有 35,000 平方米厂房和 12 条装配生产线，随时欢迎预约 WhatsApp 实时视频看厂或实地考察。"
+            "text": "我们在中国广东惠州自有 35,000 平方米厂房和 12 条装配生产线，随时欢迎预约 微信 实时视频看厂或实地考察。"
           }
         },
         {
@@ -155,7 +156,7 @@
           <a href="markets/mexico-latam.html">出口市场</a>
           <a href="factory.html">工厂与品控</a>
           <a href="resources/index.html">技术指南</a>
-          <a data-wa-msg="您好，我想与 BoYuan 工程师咨询设备选型与报价。" class="topbar-wa">WhatsApp: <span data-wa-display>+86 158 1831 3531</span></a>
+          <button type="button" data-quote="微信扫码联系博远工程师" class="topbar-wa" style="background:none;border:0;padding:0;cursor:pointer;font:inherit;">微信扫码联系 · 158-1831-3531</button>
         </div>
       </div>
     </div>
@@ -180,10 +181,7 @@
         </nav>
 
         <div class="header-actions">
-          <a data-wa-msg="您好，我对 BoYuan 模温机与塑机辅机感兴趣，请发送资料。" class="btn btn-wa btn-sm">
-            <svg width="15" height="15" viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"></path></svg>
-            在线咨询
-          </a>
+          <button type="button" data-quote="微信扫码获取博远出厂报价" class="btn btn-wechat btn-sm">在线咨询</button>
           <button type="button" data-quote="2026 厂家出厂报价单" class="btn btn-primary btn-sm">获取报价</button>
           <button type="button" id="menuToggle" class="menu-toggle" aria-label="打开菜单" aria-expanded="false">
             <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
@@ -204,7 +202,7 @@
           <a href="contact.html">联系我们与报价单</a>
         </nav>
         <div class="mobile-drawer-cta">
-          <a data-wa-msg="您好，我想获取出厂报价。" class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="微信扫码获取博远出厂报价" class="btn btn-wechat btn-sm">微信扫码咨询</button>
           <button type="button" data-quote="移动端菜单询价" class="btn btn-primary btn-sm">获取报价</button>
         </div>
       </div>
@@ -225,9 +223,7 @@
             <button type="button" data-quote="2026 厂家直供报价单与技术方案" class="btn btn-primary btn-lg">
               获取厂家报价单 →
             </button>
-            <a data-wa-msg="您好，我需要模温机/冷水机等辅机的选型建议和出厂报价。" class="btn btn-wa btn-lg">
-              工程师在线选型
-            </a>
+            <button type="button" data-quote="微信扫码获取博远出厂报价" class="btn btn-wechat btn-lg">工程师在线选型</button>
           </div>
           <div class="hero-meta">
             <button type="button" data-quote="2026 全系产品样本与报价表（PDF）">↓ 下载 2026 产品样本与报价表 (PDF)</button>
@@ -308,7 +304,6 @@
                 <dt>加热功率</dt><dd>6 kW – 48 kW</dd>
                 <dt>控温精度</dt><dd>±0.1°C PID</dd>
               </dl>
-              <div class="product-price-box"><div class="product-price-row"><span class="product-price-label">出厂参考价</span><span class="product-price-val"><span class="price-num" dir="ltr" data-price-val="mtc">$200</span> 美元起</span></div><div class="product-price-note">* 价格会因配置不同调整</div></div>
               <div class="product-foot">
                 <a href="products/mold-temperature-controller.html" class="text-link">查看技术参数 →</a>
                 <button type="button" data-quote="MT 系列模温机" class="btn btn-primary btn-sm">获取报价</button>
@@ -330,7 +325,6 @@
                 <dt>出水温度</dt><dd>5°C – 35°C</dd>
                 <dt>热带定制</dt><dd>耐受 48°C 环境高温</dd>
               </dl>
-              <div class="product-price-box"><div class="product-price-row"><span class="product-price-label">出厂参考价</span><span class="product-price-val"><span class="price-num" dir="ltr" data-price-val="chiller">$180</span> 美元起</span></div><div class="product-price-note">* 价格会因配置不同调整</div></div>
               <div class="product-foot">
                 <a href="products/industrial-chiller.html" class="text-link">查看技术参数 →</a>
                 <button type="button" data-quote="AC/WC 系列工业冷水机" class="btn btn-primary btn-sm">获取报价</button>
@@ -352,7 +346,6 @@
                 <dt>刀具材质</dt><dd>SKD-11 合金工具钢</dd>
                 <dt>降噪选配</dt><dd>双层隔音静音料斗</dd>
               </dl>
-              <div class="product-price-box"><div class="product-price-row"><span class="product-price-label">出厂参考价</span><span class="product-price-val"><span class="price-num" dir="ltr" data-price-val="granulator">$350</span> 美元起</span></div><div class="product-price-note">* 价格会因配置不同调整</div></div>
               <div class="product-foot">
                 <a href="products/plastic-granulator.html" class="text-link">查看技术参数 →</a>
                 <button type="button" data-quote="GR 系列塑料粉碎机" class="btn btn-primary btn-sm">获取报价</button>
@@ -398,7 +391,7 @@
             </div>
             <div class="tool-actions">
               <button type="button" id="fQuoteBtn" data-quote="MT-W 系列水式模温机" class="btn btn-primary">获取参数与报价 →</button>
-              <a id="fWaBtn" target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp</a>
+              <button type="button" id="fWaBtn" data-quote="微信扫码获取博远出厂报价" class="btn btn-wechat">微信扫码咨询</button>
             </div>
           </div>
         </div>
@@ -444,7 +437,7 @@
             </div>
             <div class="tool-actions">
               <button type="button" id="szQuoteBtn" data-quote="AC-10HP 风冷式冷水机" class="btn btn-primary">获取该型号报价 →</button>
-              <a id="szWaBtn" target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp</a>
+              <button type="button" id="szWaBtn" data-quote="微信扫码获取博远出厂报价" class="btn btn-wechat">微信扫码咨询</button>
             </div>
           </div>
         </div>
@@ -575,7 +568,7 @@
             <div class="pillar">
               <div class="pillar-num">03 / 透明验货品控</div>
               <h3>出货前实时视频验机</h3>
-              <p>付尾款前可预约 WhatsApp 视频实时观看您的设备满载运行测试，并享终身远程视频技术指导。</p>
+              <p>付尾款前可预约 微信 视频实时观看您的设备满载运行测试，并享终身远程视频技术指导。</p>
             </div>
             <div class="pillar">
               <div class="pillar-num">04 / 快速交付能力</div>
@@ -587,7 +580,7 @@
           <div class="faq-list">
             <details class="faq-item" open>
               <summary><span>你们是源头生产工厂还是外贸公司？</span><span class="faq-plus">+</span></summary>
-              <p>我们在中国广东惠州自有 35,000 平方米厂房和 12 条装配生产线，随时欢迎预约 WhatsApp 实时视频看厂或实地考察。</p>
+              <p>我们在中国广东惠州自有 35,000 平方米厂房和 12 条装配生产线，随时欢迎预约 微信 实时视频看厂或实地考察。</p>
             </details>
             <details class="faq-item">
               <summary><span>水式模温机和油式模温机应该怎么选？</span><span class="faq-plus">+</span></summary>
@@ -614,52 +607,29 @@
           <h2 class="h2" style="color:var(--white);margin-top:10px;">获取 2026 厂家报价表与选型方案</h2>
           <p style="color:#CBD5E1;margin-top:14px;font-size:0.94rem;">提交您的生产需求，1 个工作小时内由工程师发送最新出厂价目表、PDF 参数手册及免费选型建议。</p>
           <div style="margin-top:24px;">
-            <a data-wa-msg="您好，请发送 2026 年 BoYuan 厂家报价单和产品样本。" class="btn btn-wa btn-lg">WhatsApp 直连工程师 →</a>
+            <button type="button" data-quote="微信扫码获取博远出厂报价" class="btn btn-wechat btn-lg">微信扫码 直连工程师 →</button>
           </div>
           <div class="mono text-xs" style="margin-top:28px;padding-top:18px;border-top:1px solid var(--rule-dark);color:#CBD5E1;display:grid;gap:6px;">
             <div>工厂地址 · <span data-address-display>广东省惠州市仲恺高新区沥林镇科创大道9号（2号厂房）5楼</span></div>
             <div>企业邮箱 · <a data-email-display>sales@boyuan-cooling.com</a></div>
-            <div>WHATSAPP · <span data-wa-display>+86 158 1831 3531</span></div>
+            <div>服务热线 · <span data-wa-display>+86 158 1831 3531</span></div>
           </div>
         </div>
 
-        <form class="form-card lead-form">
-          <div style="padding-bottom:14px;margin-bottom:18px;border-bottom:1px solid var(--rule);">
-            <h3 class="h3">项目选型与报价申请</h3>
-            <p class="text-xs muted" style="margin:4px 0 0;">留下 WhatsApp / 电话回复最快，同时也支持企业邮箱接收报价单。</p>
+        <div class="wechat-panel-card">
+          <span class="wechat-badge">微信扫码直连 · 惠州源头工厂</span>
+          <h3 class="h3" style="margin-top:4px;color:var(--navy);">微信扫一扫 · 博远源头工厂直连报价</h3>
+          <p class="text-xs muted" style="margin-top:8px;line-height:1.6;">无需填表，打开微信扫一扫（手机端长按识别二维码），直接联系惠州工厂工程师选型报价。</p>
+          <div class="wechat-panel-qr">
+            <picture><source srcset="../assets/images/wechat-qr.webp" type="image/webp"><img src="../assets/images/wechat-qr.jpg" alt="微信扫码联系博远模温机源头工厂" width="640" height="816" loading="lazy" decoding="async"></picture>
           </div>
-          <div class="form-grid">
-            <div class="field">
-              <label for="hpName">您的姓名 *</label>
-              <input id="hpName" name="name" type="text" required placeholder="例如：张工 / 李经理">
-            </div>
-            <div class="field">
-              <label for="hpWa">联系电话 / WhatsApp *</label>
-              <input id="hpWa" name="whatsapp" type="text" required placeholder="例如：+86 138 0000 0000">
-            </div>
-            <div class="field">
-              <label for="hpEmail">企业邮箱（选填）</label>
-              <input id="hpEmail" name="email" type="email" placeholder="name@company.com">
-            </div>
-            <div class="field">
-              <label for="hpProd">咨询设备类别</label>
-              <select id="hpProd" name="product">
-                <option>模温机（水式 / 导热油式）</option>
-                <option>工业冷水机（风冷 / 水冷 / 螺杆）</option>
-                <option>塑料粉碎机 / 破碎机</option>
-                <option>整厂辅机一站式成套方案</option>
-              </select>
-            </div>
-            <div class="field field-full">
-              <label for="hpMsg">工艺与参数需求</label>
-              <textarea id="hpMsg" name="message" rows="3" placeholder="请填写注塑机吨位、目标控温温度、电压要求（如 380V 50Hz / 440V 60Hz）、采购数量等..."></textarea>
-            </div>
-          </div>
-          <div class="form-foot">
-            <span class="text-xs muted">🔒 严格保密 · 厂家工程师 1 小时内回复</span>
-            <button type="submit" class="btn btn-primary">提交并获取报价表 →</button>
-          </div>
-        </form>
+          <ul class="wechat-panel-steps">
+            <li>1. 打开微信扫一扫（手机可长按保存/识别二维码）</li>
+            <li>2. 发送您的工艺温度、注塑机吨位或所需机型</li>
+            <li>3. 工程师免费为您核算选型、发工厂直供价并支持视频验厂</li>
+          </ul>
+          <div class="wechat-panel-tel">工厂服务热线：<a href="tel:+8615818313531">158-1831-3531</a></div>
+        </div>
       </div>
     </section>
   
@@ -845,7 +815,7 @@
           <ul class="footer-list">
             <li data-address-display>广东省惠州市仲恺高新区沥林镇科创大道9号（2号厂房）5楼</li>
             <li><a data-email-display>sales@boyuan-cooling.com</a></li>
-            <li>WhatsApp: <span data-wa-display>+86 158 1831 3531</span></li>
+            <li>微信: <span data-wa-display>+86 158 1831 3531</span></li>
             <li>周一至周六 · 24/7 远程售后支持</li>
           </ul>
         </div>
@@ -872,7 +842,7 @@
   </footer>
 
   
-    <aside class="pc-float-dock" aria-label="Quick Contact">
+    <aside class="pc-float-dock" aria-label="微信扫码快捷联系">
     <div class="pc-float-item pc-float-wechat">
       <button type="button" class="pc-float-btn pc-float-btn--wechat" data-wechat-toggle aria-expanded="false">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.7 4C4.9 4 2 6.6 2 9.8c0 1.8 1 3.5 2.6 4.6l-.7 2.2 2.4-1.2c.8.2 1.6.4 2.4.4.3 0 .6 0 .9-.1-.2-.6-.3-1.2-.3-1.9 0-3.2 2.9-5.8 6.6-5.8.3 0 .6 0 .9.1C16.1 5.7 12.7 4 8.7 4Zm-2.2 4.7a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm4.4 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm5 1.1c-3.1 0-5.7 2.1-5.7 4.8s2.6 4.8 5.7 4.8c.7 0 1.4-.1 2-.3l2 1-.6-1.9c1.3-.9 2.2-2.2 2.2-3.6 0-2.7-2.5-4.8-5.6-4.8Zm-1.9 3.9a.85.85 0 1 1 0-1.7.85.85 0 0 1 0 1.7Zm3.8 0a.85.85 0 1 1 0-1.7.85.85 0 0 1 0 1.7Z"/></svg>
@@ -880,44 +850,34 @@
       </button>
       <div class="pc-float-qr-pop" role="region" aria-label="微信扫码 · 博远模温机源头工厂">
         <picture><source srcset="../assets/images/wechat-qr.webp" type="image/webp"><img src="../assets/images/wechat-qr.jpg" alt="微信扫码 · 博远模温机源头工厂" width="640" height="816" loading="lazy" decoding="async"></picture>
-        <div class="pc-float-qr-title">微信扫码 · 博远模温机源头工厂</div>
-        <div class="pc-float-qr-sub">打开微信扫一扫，直接联系惠州源头工厂工程师获取出厂价与实时视频验厂。</div>
+        <div class="pc-float-qr-title">博远模温机源头工厂</div>
+        <div class="pc-float-qr-sub">微信扫一扫直接联系工程师 · 158-1831-3531</div>
       </div>
     </div>
     <div class="pc-float-item">
-      <a data-wa-msg="您好，我想咨询 BoYuan 工程师获取设备方案。" class="pc-float-btn pc-float-btn--wa">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
-        <span>WhatsApp</span>
-      </a>
-    </div>
-    <div class="pc-float-item">
-      <button type="button" data-quote="工厂直供报价" class="pc-float-btn pc-float-btn--quote">获取报价</button>
+      <button type="button" data-quote="微信扫码获取博远出厂报价" class="pc-float-btn pc-float-btn--quote">扫码报价</button>
     </div>
   </aside>
 
   
   <div class="mobile-bar">
-    <a data-wa-msg="您好，请发送 BoYuan 厂家报价单。" class="btn btn-wa btn-sm">WhatsApp</a>
+    <button type="button" data-quote="微信扫码获取博远出厂报价" class="btn btn-wechat btn-sm">微信扫码咨询</button>
     <button type="button" data-quote="移动端底部询价" class="btn btn-primary btn-sm">获取报价</button>
   </div>
 
   
   <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
-    <div class="modal-dialog">
+    <div class="modal-dialog" style="max-width:440px;text-align:center;">
       <button type="button" class="modal-close" aria-label="关闭">×</button>
       <div id="quoteModalBody">
-        <span class="kicker">源头厂家直供报价</span>
-        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">获取报价表与技术参数手册</h3>
-        <p class="text-xs muted" style="margin:6px 0 16px;">已选项目：<strong id="modalProductName" style="color:var(--navy);"></strong></p>
-        <form class="lead-form" style="display:grid;gap:12px;">
-          <input type="hidden" name="product" value="">
-          <div class="field"><input name="name" type="text" required placeholder="您的姓名 *"></div>
-          <div class="field"><input name="whatsapp" type="text" required placeholder="电话 / WhatsApp 号码 *"></div>
-          <div class="field"><input name="email" type="email" placeholder="企业邮箱（选填）"></div>
-          <button type="submit" class="btn btn-primary btn-block">立即提交申请 →</button>
-        </form>
-        <div class="modal-divider">或直接与工程师在线沟通</div>
-        <a id="modalWaLink" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">立即 WhatsApp 咨询</a>
+        <span class="wechat-badge">博远惠州源头工厂 · 微信直连</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">微信扫码获取出厂报价与选型</h3>
+        <p class="text-xs muted" style="margin:6px 0 8px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="line-height:1.6;">打开微信扫一扫（手机端长按识别二维码），直接联系惠州源头工厂工程师获取实时出厂价、技术参数与车间视频验厂。</p>
+        <div class="wechat-panel-qr" style="width:210px;margin:14px auto;">
+          <picture><source srcset="../assets/images/wechat-qr.webp" type="image/webp"><img src="../assets/images/wechat-qr.jpg" alt="微信扫码联系博远模温机源头工厂" width="640" height="816" decoding="async"></picture>
+        </div>
+        <div class="wechat-panel-tel">工厂服务热线：<a href="tel:+8615818313531">158-1831-3531</a></div>
       </div>
     </div>
   </div>
@@ -933,8 +893,8 @@
         <picture><source srcset="../assets/images/workshop-site2.webp?v=20261208b" type="image/webp"><img src="../assets/images/workshop-site2.jpg?v=20261208b" alt="工厂测试区" style="width:100%;height:280px;object-fit:cover;opacity:0.75;" width="1200" height="896" decoding="async" loading="lazy"></picture>
         <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;color:var(--white);background:rgba(8,30,56,0.45);">
           <h3 style="color:var(--white);">可在此嵌入您的工厂宣传片 / 车间实拍视频</h3>
-          <p class="text-xs" style="max-width:420px;color:#E2E8F0;margin:8px 0 18px;">上线后可替换为真实车间视频播放代码，或直接邀请客户通过 WhatsApp 实时视频连线参观生产线。</p>
-          <a data-wa-msg="您好，我想预约一场实时视频验厂，参观生产车间。" class="btn btn-wa btn-sm">预约实时视频验厂</a>
+          <p class="text-xs" style="max-width:420px;color:#E2E8F0;margin:8px 0 18px;">上线后可替换为真实车间视频播放代码，或直接邀请客户通过 微信 实时视频连线参观生产线。</p>
+          <button type="button" data-quote="微信扫码获取博远出厂报价" class="btn btn-wechat btn-sm">预约实时视频验厂</button>
         </div>
       </div>
     </div>

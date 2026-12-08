@@ -13,9 +13,13 @@
     try { return JSON.parse(el.textContent || "{}"); } catch (_) { return {}; }
   }
 
+  function isZhLang() {
+    return (document.documentElement.lang || "").toLowerCase().startsWith("zh");
+  }
+
   function buildWa(msg) {
     const cfg = window.SITE_CONFIG || {};
-    const num = cfg.whatsappNumber || "8600000000000";
+    const num = cfg.whatsappNumber || "8615818313531";
     return `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
   }
 
@@ -90,7 +94,10 @@
       const qBtn = document.getElementById("resMtcQuote");
       const wBtn = document.getElementById("resMtcWa");
       if (qBtn) qBtn.setAttribute("data-quote", quoteTxt);
-      if (wBtn) wBtn.setAttribute("href", buildWa(waTxt));
+      if (wBtn) {
+        if (isZhLang()) wBtn.setAttribute("data-quote", quoteTxt);
+        else wBtn.setAttribute("href", buildWa(waTxt));
+      }
     }
 
     form.addEventListener("input", compute);
@@ -205,7 +212,10 @@
       const qBtn = document.getElementById("resChQuote");
       const wBtn = document.getElementById("resChWa");
       if (qBtn) qBtn.setAttribute("data-quote", quoteTxt);
-      if (wBtn) wBtn.setAttribute("href", buildWa(waTxt));
+      if (wBtn) {
+        if (isZhLang()) wBtn.setAttribute("data-quote", quoteTxt);
+        else wBtn.setAttribute("href", buildWa(waTxt));
+      }
     }
 
     modeBtns.forEach((btn) => {

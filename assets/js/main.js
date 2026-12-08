@@ -372,7 +372,10 @@
       const qBtn = document.getElementById("fQuoteBtn");
       const wBtn = document.getElementById("fWaBtn");
       if (qBtn) qBtn.dataset.quote = qText;
-      if (wBtn) wBtn.href = buildWhatsAppUrl(waText);
+      if (wBtn) {
+        if (zh) wBtn.dataset.quote = qText;
+        else wBtn.href = buildWhatsAppUrl(waText);
+      }
     }
 
     procWrap.addEventListener("click", (e) => {
@@ -432,7 +435,10 @@
       const qBtn = document.getElementById("szQuoteBtn");
       const wBtn = document.getElementById("szWaBtn");
       if (qBtn) qBtn.dataset.quote = msg;
-      if (wBtn) wBtn.href = buildWhatsAppUrl(waText);
+      if (wBtn) {
+        if (zh) wBtn.dataset.quote = msg;
+        else wBtn.href = buildWhatsAppUrl(waText);
+      }
     }
 
     tonEl.addEventListener("input", calc);
