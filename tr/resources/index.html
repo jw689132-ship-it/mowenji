@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="tr_TR">
@@ -92,7 +92,9 @@
           </div>
           <span class="topbar-slogan">KronTherm Teknik Kütüphane · Plastik Üreticileri İçin Pratik Mühendislik Rehberleri</span>
         </div>
-        <div class="topbar-links"><a data-wa-msg="Merhaba, yardımcı ekipman kapasite seçimi hakkında teknik bir sorum var." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Hesaplama Araçları</a>
+          <a href="../markets/mexico-latam.html">İhracat Pazarları</a><a data-wa-msg="Merhaba, yardımcı ekipman kapasite seçimi hakkında teknik bir sorum var." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
       </div>
     </div>
 
@@ -146,32 +148,148 @@
   <main>
     <section class="section">
       <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Teknik Rehberler</span>
+            <h2 class="h2">Mühendislik Bilgi Bankası (16 Teknik Rehber)</h2>
+            <p class="muted" style="margin-top:8px;">Fabrika yöneticileri ve makine satın alma uzmanları için hazırlanmış pratik mühendislik formülleri, model karşılaştırmaları ve alarm arıza giderme kontrol listeleri.</p>
+          </div>
+        </div>
+        <div class="filter-bar" data-filter-group="guides">
+          <button type="button" class="filter-pill active" data-filter="all">Tüm 16 Rehber</button>
+          <button type="button" class="filter-pill" data-filter="mtc">Kalıp Şartlandırma</button>
+          <button type="button" class="filter-pill" data-filter="chiller">Endüstriyel Chillerler</button>
+          <button type="button" class="filter-pill" data-filter="granulator">Plastik Kırma Makineleri</button>
+          <button type="button" class="filter-pill" data-filter="plant">Tesis Mühendisliği</button>
+        </div>
         <div class="cases-grid" style="margin-top:0;">
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
             <div>
-              <div class="case-top"><span>KALIP SICAKLIK KONTROLÜ</span><span>REHBER 01</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">Su Tipi ve Kızgın Yağ Tipi Kalıp Şartlandırıcı: Nasıl Seçilir?</a></h2>
-              <p>Isı transfer verimliliğini, çalışma sıcaklığı sınırlarını (120°C / 180°C / 350°C), bakım maliyetlerini ve ideal hammadde uygulamalarını karşılaştırın.</p>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>GUIDE 01</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">Su Tipi ve Yağ Tipi Kalıp Şartlandırıcı: Hangisini Seçmelisiniz?</a></h2>
+              <p>Isı transfer verimliliği, çalışma sıcaklığı sınırları (120°C / 180°C / 350°C), bakım maliyetleri ve ideal polimer uygulamalarını karşılaştırın.</p>
             </div>
             <div class="case-equip"><a href="water-vs-oil-mtc-guide.html" class="text-link">Rehberin Tamamını Oku →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
             <div>
-              <div class="case-top"><span>ENDÜSTRİYEL CHILLER</span><span>REHBER 02</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/industrial-chiller.html#sizer">Plastik Enjeksiyon Chiller Kapasite Hesaplama Formülü</a></h2>
-              <p>Kapama kuvveti, baskı ağırlığı, hammadde ergiyik ısısı ve 45°C yaz atölye sıcaklığının gerçek chiller HP ihtiyacınızı nasıl belirlediğini öğrenin.</p>
+              <div class="case-top"><span>ENDÜSTRİYEL CHİLLERLER</span><span>REHBER 02</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="injection-molding-chiller-sizing-formula.html">Plastik Enjeksiyon Chiller Tonaj ve HP Kapasite Hesaplama Formülü (100T–1000T Tablolu)</a></h2>
+              <p>Polimer entalpi formülleri, ortam sıcaklığı kapasite düşüm (derating) faktörleri ve doğrulanmış 100T–1000T makine tablosuyla kesin plastik enjeksiyon chiller tonajını, kW ve HP değerini hesaplayın.</p>
             </div>
-            <div class="case-equip"><a href="../products/industrial-chiller.html#sizer" class="text-link">İnteraktif Chiller Hesaplayıcıyı Aç →</a></div>
+            <div class="case-equip"><a href="injection-molding-chiller-sizing-formula.html" class="text-link">Rehberin Tamamını Oku →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
             <div>
               <div class="case-top"><span>PLASTİK KIRMA MAKİNELERİ</span><span>REHBER 03</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/plastic-granulator.html">Düşük Tozlu Kırım İçin Rotor Geometrisi ve SKD-11 Bıçak Seçimi</a></h2>
-              <p>Sert yolluklar, şişirme şişeler ve ekstrüzyon takozları için kademeli pençe rotor ile V-kesim düz bıçak seçimi ne zaman yapılmalıdır?</p>
+              <h2 class="h3" style="margin-top:14px;"><a href="plastic-granulator-rotor-blade-selection.html">Düşük Tozlu Plastik Kırma İçin Rotor Geometrisi ve SKD-11 Bıçak Seçimi</a></h2>
+              <p>%2'nin altında toz oranıyla homojen kırma elde etmek için en uygun rotor geometrisini, SKD-11 veya karbür bıçak alaşımını, bıçak boşluğunu ve elek göz açıklığını seçin.</p>
             </div>
-            <div class="case-equip"><a href="../products/plastic-granulator.html" class="text-link">Kırma Makinesi Teknik Verileri →</a></div>
+            <div class="case-equip"><a href="plastic-granulator-rotor-blade-selection.html" class="text-link">Rehberin Tamamını Oku →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>REHBER 04</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-heating-power-calculation-guide.html">Kalıp Şartlandırıcı Isıtma Gücü Nasıl Hesaplanır? (kW Formülü ve Örnekler)</a></h2>
+              <p>Kalıp ağırlığı tabloları, ısı kaybı faktörleri, türbülanslı pompa debisi hesapları ve çözümlü su/yağ örnekleriyle kalıp şartlandırıcı ısıtma gücü formülüne hakim olun.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-heating-power-calculation-guide.html" class="text-link">Rehberin Tamamını Oku →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>REHBER 05</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-common-alarms-troubleshooting.html">Kalıp Şartlandırıcı Yaygın Alarmları ve Saha Arıza Giderme Kontrol Listesi</a></h2>
+              <p>Sistematik elektriksel ve hidrolik saha kontrolleriyle ters faz, düşük besleme basıncı, rezistans aşırı sıcaklığı ve sıcaklık salınımı dahil yaygın kalıp şartlandırıcı alarmlarını giderin.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-common-alarms-troubleshooting.html" class="text-link">Rehberin Tamamını Oku →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>ENDÜSTRİYEL CHİLLERLER</span><span>REHBER 06</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="air-cooled-vs-water-cooled-chiller-guide.html">Hava Soğutmalı ve Su Soğutmalı Endüstriyel Chiller: 5 Yıllık Enerji, Su ve TCO Karşılaştırması</a></h2>
+              <p>Hava soğutmalı ve su soğutmalı endüstriyel chillerleri 5 yıllık elektrik tüketimi, soğutma kulesi su buharlaşması, kimyasal şartlandırma maliyetleri ve 40–60 HP TCO başa baş noktasına göre karşılaştırın.</p>
+            </div>
+            <div class="case-equip"><a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Rehberin Tamamını Oku →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>ENDÜSTRİYEL CHİLLERLER</span><span>REHBER 07</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="chiller-high-pressure-alarm-troubleshooting.html">Endüstriyel Chiller Yüksek Basınç, Akış ve Donma Alarmları: Kök Nedenler ve Saha Çözümleri</a></h2>
+              <p>Soğutucu akışkan basınç referansları, kondenser yaklaşım kontrolleri ve güvenli saha onarım prosedürleriyle endüstriyel chiller yüksek basınç, düşük akış ve evaporatör donma alarmlarını teşhis edip çözün.</p>
+            </div>
+            <div class="case-equip"><a href="chiller-high-pressure-alarm-troubleshooting.html" class="text-link">Rehberin Tamamını Oku →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>ENDÜSTRİYEL CHİLLERLER</span><span>REHBER 08</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="high-ambient-48c-chiller-guide.html">45°C–48°C Atölyeler İçin Endüstriyel Chiller Boyutlandırma: Orta Doğu, Hindistan ve Meksika Rehberi</a></h2>
+              <p>45°C–48°C chiller kapasite düşüm (derating) faktörleri, R134a T3 spesifikasyonları ve dış mekan kurulum kurallarıyla Orta Doğu, Hindistan ve Meksika tesislerinde öğleden sonra yüksek basınç duruşlarını önleyin.</p>
+            </div>
+            <div class="case-equip"><a href="high-ambient-48c-chiller-guide.html" class="text-link">Rehberin Tamamını Oku →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>REHBER 09</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="die-casting-mold-temperature-control-guide.html">Alüminyum ve Çinko Yüksek Basınçlı Metal Enjeksiyon Kalıp Ön Isıtma ve 350°C Kızgın Yağ Kontrol Rehberi</a></h2>
+              <p>300°C–350°C çift bölgeli kızgın yağ ön ısıtma, kararlı durum ısı çekimi ve manyetik kavramalı pompa güvenlik protokolleriyle alüminyum, çinko ve magnezyum yüksek basınçlı metal enjeksiyon kalitesini optimize edin.</p>
+            </div>
+            <div class="case-equip"><a href="die-casting-mold-temperature-control-guide.html" class="text-link">Rehberin Tamamını Oku →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>REHBER 10</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-vs-chiller-injection-molding-guide.html">Kalıp Şartlandırıcı ve Endüstriyel Chiller: İkisine de İhtiyacınız Var mı?</a></h2>
+              <p>Çevrim süresini ve parça kalitesini kontrol etmek için plastik enjeksiyon makinelerinin ne zaman yalnızca chillere, yalnızca şartlandırıcıya veya soğuk su beslemeli bir şartlandırıcı devresine ihtiyaç duyduğunu öğrenin.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">Rehberin Tamamını Oku →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>REHBER 11</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="prevent-warping-sink-marks-mold-temperature.html">Hassas Kalıp Sıcaklığı Çarpılma, Akış İzi ve Parlaklık Kusurlarını Nasıl Ortadan Kaldırır?</a></h2>
+              <p>Kararsız kalıp duvar sıcaklığının, laminer akışın ve dişi-maça ΔT farkının hassas plastik enjeksiyonda çarpılma, çöküntü izi ve cam elyaf çizgilerini nasıl tetiklediğini teşhis edin.</p>
+            </div>
+            <div class="case-equip"><a href="prevent-warping-sink-marks-mold-temperature.html" class="text-link">Rehberin Tamamını Oku →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>REHBER 12</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="thermal-oil-selection-carbon-prevention.html">300°C–350°C Kalıp Şartlandırıcılar İçin Isı Transfer Yağı Seçimi ve Karbon Birikimini Önleme</a></h2>
+              <p>200°C–350°C yağ şartlandırıcıları için doğru mineral veya sentetik termal akışkanı seçin ve karbonlaşmayı önlemek üzere kanıtlanmış soğutma, nem alma ve yağ analizi kurallarını uygulayın.</p>
+            </div>
+            <div class="case-equip"><a href="thermal-oil-selection-carbon-prevention.html" class="text-link">Rehberin Tamamını Oku →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
+            <div>
+              <div class="case-top"><span>PLASTİK KIRMA MAKİNELERİ</span><span>REHBER 13</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="granulator-blade-sharpening-gap-maintenance.html">Plastik Kırma Makinesi Bıçak Boşluğu Ayarı, Bileme Takvimi ve Toz Kontrolü</a></h2>
+              <p>Tutarlı orijinal karışım kalitesi için polimer kalınlığına göre kesin rotor-sabit bıçak boşlukları ayarlayın, toz artmadan ıslak bileme planlayın ve kırma tozunu kontrol altına alın.</p>
+            </div>
+            <div class="case-equip"><a href="granulator-blade-sharpening-gap-maintenance.html" class="text-link">Rehberin Tamamını Oku →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>ENDÜSTRİYEL CHİLLERLER</span><span>REHBER 14</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="closed-loop-vs-open-loop-cooling-systems.html">Plastik Fabrikaları İçin Kapalı Devre Soğuk Su ve Açık Soğutma Kulesi Sistemleri</a></h2>
+              <p>Kapalı devre soğuk su ile açık evaporatif soğutma kulelerini kireçlenme riski, su tüketimi, enerji maliyeti ve ideal iki devreli plastik fabrikası mimarisi açısından karşılaştırın.</p>
+            </div>
+            <div class="case-equip"><a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">Rehberin Tamamını Oku →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>TESİS MÜHENDİSLİĞİ</span><span>REHBER 15</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="industrial-voltage-frequency-export-guide.html">İhracat Voltaj ve Güç Rehberi: Plastik Yardımcı Ekipmanları İçin 380V/50Hz, 440V/60Hz ve 415V/50Hz</a></h2>
+              <p>50Hz'den 60Hz'e pompa benzerlik yasalarının, voltaj karesi rezistans yüklerinin ve nötrsüz üçgen (Delta) şebekelerin ihraç edilen şartlandırıcı, chiller ve plastik kırma makinelerini nasıl etkilediğini anlayın.</p>
+            </div>
+            <div class="case-equip"><a href="industrial-voltage-frequency-export-guide.html" class="text-link">Rehberin Tamamını Oku →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>TESİS MÜHENDİSLİĞİ</span><span>REHBER 16</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="central-auxiliary-plant-layout-guide.html">10–50 Plastik Enjeksiyon Makinesi İçin Merkezi Chiller, Kalıp Şartlandırıcı ve Kırma Sistemi Tasarımı</a></h2>
+              <p>10–50 plastik enjeksiyon makinesi için N+1 merkezi soğuk su devresi, ara depo, ters dönüşlü borulama kolektörü, makine yanı şartlandırıcı istasyonları ve akustik kırma odası kurgulayın.</p>
+            </div>
+            <div class="case-equip"><a href="central-auxiliary-plant-layout-guide.html" class="text-link">Rehberin Tamamını Oku →</a></div>
           </article>
         </div>
       </div>
@@ -185,6 +303,7 @@
         <span><a href="../index.html">Ana Sayfa</a> · <a href="../products/index.html">Ürünler</a> · <a href="../contact.html">İletişim</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>Ücretsiz Mühendislik Kapasite Hesaplama Araçları:</span> <a href="../tools/mtc-power-calculator.html">Kalıp Şartlandırıcı kW Güç Hesaplayıcı</a> <a href="../tools/chiller-sizing-calculator.html">Chiller Kapasite Hesaplayıcı</a> <span style="margin-left:8px;">Küresel İhracat Pazarları:</span> <a href="../markets/mexico-latam.html">Meksika ve Latin Amerika</a> <a href="../markets/middle-east.html">Orta Doğu ve MENA</a> <a href="../markets/southeast-asia.html">Güneydoğu Asya</a> <a href="../markets/india.html">Hindistan</a> <a href="../markets/turkey.html">Türkiye</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../resources/" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/resources/" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

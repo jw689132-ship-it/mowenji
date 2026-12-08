@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/prevent-warping-sink-marks-mold-temperature.html">
+  <title>ป้องกันชิ้นงานบิดงอและรอยยุบด้วยการคุมอุณหภูมิแม่พิมพ์ | KronTherm</title>
+  <meta name="description" content="ขจัดอาการบิดงอ รอยยุบ รอยคลื่นการไหล และลายใยแก้วในการฉีดพลาสติก ด้วยการควบคุมอุณหภูมิแม่พิมพ์ PID ±0.1°C, ΔT ≤ 2°C และการไหลแบบปั่นป่วน">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/th/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-studio.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="ป้องกันชิ้นงานบิดงอและรอยยุบด้วยการคุมอุณหภูมิแม่พิมพ์ | KronTherm">
+  <meta property="og:description" content="ขจัดอาการบิดงอ รอยยุบ รอยคลื่นการไหล และลายใยแก้วในการฉีดพลาสติก ด้วยการควบคุมอุณหภูมิแม่พิมพ์ PID ±0.1°C, ΔT ≤ 2°C และการไหลแบบปั่นป่วน">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/th/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-studio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ป้องกันชิ้นงานบิดงอและรอยยุบด้วยการคุมอุณหภูมิแม่พิมพ์ | KronTherm">
+  <meta name="twitter:description" content="ขจัดอาการบิดงอ รอยยุบ รอยคลื่นการไหล และลายใยแก้วในการฉีดพลาสติก ด้วยการควบคุมอุณหภูมิแม่พิมพ์ PID ±0.1°C, ΔT ≤ 2°C และการไหลแบบปั่นป่วน">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-studio.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "หน้าแรก",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "คู่มือทางเทคนิค",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ป้องกันการบิดงอและตำหนิผิวชิ้นงาน",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/resources/prevent-warping-sink-marks-mold-temperature.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "การควบคุมอุณหภูมิแม่พิมพ์ความแม่นยำสูงช่วยขจัดการบิดงอ รอยการไหล และปัญหาความเงาผิวได้อย่างไร",
+      "description": "ขจัดอาการบิดงอ รอยยุบ รอยคลื่นการไหล และลายใยแก้วในการฉีดพลาสติก ด้วยการควบคุมอุณหภูมิแม่พิมพ์ PID ±0.1°C, ΔT ≤ 2°C และการไหลแบบปั่นป่วน",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-studio.jpg"
+      ],
+      "inLanguage": "th",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/th/resources/prevent-warping-sink-marks-mold-temperature.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "เหตุใดชิ้นงาน PA66-GF30 จึงยังคงมีลายเส้นใยแก้วสีขาวแม้จะเพิ่มอุณหภูมิกระบอกหลอมแล้ว?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "การเพิ่มอุณหภูมิหลอมในกระบอกฉีดจะทำให้ความหนืดไนลอนเสื่อมลงโดยไม่ได้แก้ปัญหาผิวแข็งตัวเร็วเกินไปที่ผนังแม่พิมพ์ เมื่อเหล็กแม่พิมพ์เย็นกว่า 80°C ใยแก้วจะแข็งค้างที่ผิวก่อนที่เนื้อพอลิเมอร์จะไหลคลุมเป็นผิวเรซินเรียบ การเพิ่มอุณหภูมิผนังแม่พิมพ์ขึ้นเป็น 95°C–115°C ด้วยเครื่องแบบน้ำแรงดันสูง 180°C จะขจัดปัญหาใยแก้วลอยผิวได้ทันที"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ควรปรับแม่พิมพ์ให้ร้อนขึ้นหรือเย็นลงเพื่อแก้รอยยุบ (Sink Marks)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ขึ้นอยู่กับสาเหตุหลัก หากรอยยุบเกิดเหนือครีบหรือปุ่มหนาที่ยังคงหลอมเหลวหลังเกตปิดตัว การหล่อเย็นจุดร้อนเหล็กบริเวณนั้นให้แรงขึ้นด้วยแผ่นกั้น อินเสิร์ตโลหะผสมทองแดง และน้ำไหลแบบปั่นป่วนแรงสูงจะช่วยได้ ในทางกลับกัน หากแม่พิมพ์เย็นเกินไปจนแช่แข็งเกตเร็วเกินกว่าแรงดันย้ำจะอัดชดเชยการหดตัวได้ การเพิ่มอุณหภูมิแม่พิมพ์ขึ้น 5°C–10°C จะยืดหน้าต่างเวลาย้ำและแก้รอยยุบได้"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "จะตรวจสอบได้อย่างไรว่ารูหล่อเย็นแม่พิมพ์กำลังทำงานในการไหลแบบปั่นป่วนจริงหรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "วัดอัตราการไหลเชิงปริมาตร (L/min) ของแต่ละวงจรย่อย ไม่ใช่ดูแค่ท่อเมนรวม โดยใช้ท่อร่วมติดมาตรวัดการไหล แล้วเทียบกับเกณฑ์ตามเส้นผ่านศูนย์กลางและอุณหภูมิน้ำ (เช่น ≥ 2.4 L/min สำหรับ Ø8 mm ที่ 60°C หรือ ≥ 5.7 L/min ที่ 15°C) พร้อมยืนยันว่า ΔT ขาจ่าย-ขาคืนต่ำกว่า 2°C–3°C"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ผลต่างอุณหภูมิระหว่างโพรงแม่พิมพ์กับแกนแม่พิมพ์เท่าไรจึงทำให้เกิดการบิดงอที่มองเห็นได้?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "บนแผ่นเรียบหรือชิ้นงานพลาสติกวิศวกรรมกึ่งผลึกพิกัดความเผื่อแคบ (PA, POM, PP, PBT) ความไม่สมดุลของอุณหภูมิโดยไม่ได้ตั้งใจเพียง 4°C–6°C ระหว่างฝั่งตายตัวกับฝั่งเคลื่อนที่ก็เพียงพอที่จะทำให้เกิดการโก่งตัวที่วัดได้ การใช้เครื่องแบบสองโซน PID ±0.1°C ช่วยให้คุณปรับทั้งสองฝั่งให้เท่ากันภายใน 1°C หรือตั้งค่าชดเชยต้านการบิดงอได้อย่างแม่นยำ"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/prevent-warping-sink-marks-mold-temperature.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/prevent-warping-sink-marks-mold-temperature.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ผู้ผลิตต้นทางมาตรฐาน ISO 9001:2015 และ CE · จัดส่งอะไหล่ทั่วโลกภายใน 48 ชั่วโมง</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a>
+          <a data-wa-msg="สวัสดี ฉันต้องการขอราคาโรงงานและคำแนะนำในการเลือกขนาดเครื่องจาก KronTherm" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>ระบบควบคุมอุณหภูมิและอุปกรณ์เสริมอุตสาหกรรม</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">ผลิตภัณฑ์</a>
+            <a href="../applications.html">การใช้งาน</a>
+            <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+            <a href="../resources/index.html" class="active">คู่มือทางเทคนิค</a>
+            <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+            <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+            <a href="../contact.html">ติดต่อเรา</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="สวัสดี ฉันต้องการขอราคาโรงงานและคำแนะนำในการเลือกขนาดเครื่องจาก KronTherm" class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="ใบเสนอราคาตรงจากโรงงาน" class="btn btn-primary btn-sm">ขอใบเสนอราคา</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">ผลิตภัณฑ์</a>
+          <a href="../applications.html">การใช้งาน</a>
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a>
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+          <a href="../contact.html">ติดต่อเรา</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">หน้าแรก</a> /
+      <a href="index.html">คู่มือทางเทคนิค</a> /
+      <strong>ป้องกันการบิดงอและตำหนิผิวชิ้นงาน</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">คู่มือ 11 · การควบคุมอุณหภูมิแม่พิมพ์</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">การควบคุมอุณหภูมิแม่พิมพ์ความแม่นยำสูงช่วยขจัดการบิดงอ รอยการไหล และปัญหาความเงาผิวได้อย่างไร</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">โดยทีมวิศวกรรมความร้อน KronTherm · อัปเดตปี 2026 · ใช้เวลาอ่าน 7 นาที</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="การควบคุมอุณหภูมิแม่พิมพ์ความแม่นยำสูงช่วยขจัดการบิดงอ รอยการไหล และปัญหาความเงาผิวได้อย่างไร" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">หลักเกณฑ์วิศวกรรมฉบับย่อ</div>
+          <p>คุมผลต่างอุณหภูมิ ΔT ขาจ่าย-ขาคืนของน้ำหล่อเย็นไม่เกิน 2.0°C และคงการไหลแบบปั่นป่วน (เลขเรย์โนลด์ส ≥ 4,000) ในทุกวงจรขนานเพื่อคงความสม่ำเสมอของการหดตัวของชั้นผิวแข็งตัว และทุกครั้งที่ฉีดไนลอนผสมใยแก้ว PBT หรือ PC เชิงแสง ให้จับคู่เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำแรงดันสูง PID ±0.1°C เข้ากับการปรับสมดุลโพรง/แกนแบบสองโซน</p>
+        </div>
+
+      <h2>1. ฟิสิกส์ของอุณหภูมิผนังแม่พิมพ์ ชั้นผิวแข็งตัว (Frozen Layer) และการหดตัว</h2>
+      <p>ในเสี้ยววินาทีที่พลาสติกหลอมเหลวไหลเข้าสู่โพรงแม่พิมพ์ พอลิเมอร์ที่สัมผัสเหล็กที่เย็นกว่าจะแข็งตัวเป็น 'ชั้นผิวแข็งตัว' (Frozen Layer) บางๆ ขณะที่เนื้อพลาสติกหลอมร้อนยังคงไหลผ่านแกนกลาง เมื่ออุณหภูมิผนังแม่พิมพ์ต่ำเกินไป หรือแกว่งไปมา ±3°C ถึง ±5°C จากการควบคุมแบบเปิด/ปิดอย่างหยาบ ความหนาของชั้นผิวแข็งตัวจะเปลี่ยนไปในแต่ละช็อต ผิวแข็งตัวที่หนาขึ้นจะบีบช่องทางไหลให้แคบลง ดันแรงดันอัดในโพรงแม่พิมพ์พุ่งขึ้น 15–25% และกักความเค้นเฉือนโมเลกุลที่ไม่สมมาตรไว้ในชิ้นงาน</p>
+      <p>ความไวต่อความร้อนขึ้นอยู่กับโครงสร้างของพอลิเมอร์อย่างมาก เม็ดพลาสติกอสัณฐาน (ABS, PC, PMMA, PS) มีการหดตัวต่ำ (0.4–0.7%) และตอบสนองต่อแม่พิมพ์ที่เย็นเกินไปด้วยความเค้นจัดเรียงตัวตกค้างสูง การถ่ายทอดผิวหม่นด้าน และการแตกร้าวเมื่อสัมผัสตัวทำละลาย ส่วนเม็ดพลาสติกกึ่งผลึก (PP, PE, PA6, PA66, POM, PBT) มีการหดตัวสูง (1.2–2.5%) เพราะสายโซ่พอลิเมอร์พับเรียงเป็นผลึกหนาแน่นขณะเย็นตัว จุดร้อนต่างกันเพียง 15°C บนด้านหนึ่งของตัวเรือน PA66 จะทำให้เกิดการตกผลึกและหดตัวเฉพาะจุดสูงกว่า บิดชิ้นงานทั้งชิ้นจนเสียความเรียบ</p>
+      <ul><li>วัดอุณหภูมิเหล็กโพรงแม่พิมพ์จริงด้วยเทอร์โมคัปเปิลแบบสัมผัสที่สอบเทียบแล้ว ค่าบนหน้าจอ MTC มักต่ำกว่าผิวเหล็กบริเวณจุดร้อนจริงอยู่ 4°C–10°C</li><li>เปลี่ยนตัวควบคุมเทอร์โมสตัตกลไก (ฮิสเทอรีซิส ±3°C) เป็นเครื่องควบคุมอุณหภูมิแม่พิมพ์ PID ±0.1°C ขับด้วย SSR สำหรับแม่พิมพ์ทุกตัวที่เน้นพิกัดความเผื่อหรือผิวสวยงาม</li><li>รอให้เครื่องเดินครบ 15–20 รอบจนคงตัวหลังเปลี่ยนค่าตั้งอุณหภูมิทุกครั้ง ก่อนนำชิ้นงานไปวัดขนาดด้วยเครื่อง CMM หรือจิ๊กตรวจสอบ</li></ul>
+      <h2>2. ตารางวิเคราะห์ตำหนิงานฉีดเชื่อมโยงสู่สาเหตุทางความร้อน</h2>
+      <p>ก่อนปรับแก้โปรไฟล์ความเร็วฉีดหรือเพิ่มแรงดันย้ำจนใกล้เกิดครีบ (Flash) ให้ตรวจสอบก่อนว่าตำหนินั้นเกิดจากอุณหภูมิผนังแม่พิมพ์หรือความไม่สมดุลของน้ำหล่อเย็นหรือไม่ กว่า 60% ของงานเสียเรื้อรังจากการบิดงอ ความเงาผิวไม่เท่ากัน และลายใยแก้วโผล่จะหายไปทันทีเมื่อดึงอุณหภูมิแม่พิมพ์และ ΔT ของรูหล่อเย็นกลับเข้าเกณฑ์</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>ตำหนิงานฉีดพลาสติก</th><th>สาเหตุหลักทางความร้อน</th><th>การปรับแก้ทางความร้อนเป้าหมาย</th><th>เครื่อง MTC / ระบบไหลที่แนะนำ</th></tr></thead><tbody>
+            <tr><td>การบิดงอและการโก่งตัว (Warping &amp; Bowing)</td><td>อุณหภูมิโพรงกับแกนต่างกัน &gt; 5°C หรือการหล่อเย็นแต่ละรูไม่เท่ากันทำให้หดตัวไม่สมมาตร</td><td>ปรับสมดุล ΔT โพรง/แกนให้อยู่ใน 1–2°C หรือจงใจตั้งต่างกัน 5–15°C เพื่อหักล้างรูปทรงชิ้นงาน</td><td>เครื่องควบคุมอุณหภูมิแบบสองโซน + การปรับสมดุลการไหลท่อร่วมขนาน</td></tr>
+            <tr><td>รอยยุบและฟองอากาศภายใน (Sink Marks &amp; Voids)</td><td>จุดร้อนเฉพาะที่บริเวณครีบ/ปุ่มหนาทำให้แกนแข็งตัวช้า หรือเกตเย็นแข็งตัวก่อนจบช่วงย้ำ</td><td>หล่อเย็นจุดร้อนบริเวณครีบด้วยแผ่นกั้น/บับเบลอร์; เพิ่มอุณหภูมิโซนเกต 5–10°C เพื่อยืดเวลาช่วงย้ำ</td><td>เครื่อง MTC แบบน้ำแรงส่งสูง (4–6 bar) + อินเสิร์ตแบบ Conformal/Baffle</td></tr>
+            <tr><td>รอยคลื่นการไหลและลายเสือ (Flow Marks &amp; Tiger Striping)</td><td>ผนังโพรงแม่พิมพ์เย็นจัดแช่แข็งหน้าคลื่นพลาสติกหลอมเป็นจังหวะขณะฉีดเติม</td><td>เพิ่มอุณหภูมิผนังแม่พิมพ์ 10°C–20°C (เช่น ABS จาก 45°C เป็น 65°C) เพื่อคงความไหลลื่นของหน้าคลื่น</td><td>เครื่องควบคุมอุณหภูมิแบบน้ำ 120°C ควบคุม PID ±0.1°C</td></tr>
+            <tr><td>ลายเส้นใยแก้ว (PA66-GF / PBT-GF)</td><td>แม่พิมพ์ต่ำกว่า 80°C แช่แข็งใยแก้วติดผนังก่อนชั้นเรซินจะเคลือบผิวเหล็ก</td><td>เพิ่มผิวแม่พิมพ์เป็น 90°C–115°C เพื่อให้พอลิเมอร์ไหลคลุมรอบเส้นใยแก้วอย่างเรียบเนียน</td><td>เครื่องควบคุมอุณหภูมิแบบน้ำแรงดันสูง 180°C (หล่อเย็นทางอ้อม)</td></tr>
+            <tr><td>รอยประสานเห็นชัด / เปราะบาง (Weld Lines)</td><td>หน้าคลื่นหลอมสองสายเย็นต่ำกว่าอุณหภูมิพันเกี่ยวก่อนมาบรรจบกันหลังแกนพิน/รู</td><td>เพิ่มอุณหภูมิโพรงแม่พิมพ์ 15°C–25°C เพื่อชะลอการแข็งตัวของผิวบริเวณแนวบรรจบ</td><td>เครื่อง MTC แบบน้ำอุณหภูมิสูง หรือวงจรโซนร้อนเฉพาะจุด</td></tr>
+            <tr><td>ความเงาไม่สม่ำเสมอ / ปื้นด้าน (Gloss Variation)</td><td>จุดเย็นเฉพาะที่จากรูหล่อเย็นเป็นตะกรัน ฟองอากาศค้าง หรือโซนการไหลแบบราบเรียบ</td><td>ฟื้นฟูอุณหภูมิเหล็กให้สม่ำเสมอภายใน ±2°C ทั่วทั้งผิวลายเท็กซ์เจอร์/ผิวขัดเงา</td><td>ล้างตะกรันรูหล่อเย็น + ยืนยันการไหลแบบปั่นป่วน (Re ≥ 4,000)</td></tr>
+          </tbody></table></div>
+      <h2>3. เหตุใดค่า ΔT ของน้ำหล่อเย็นจึงสำคัญกว่าค่าอุณหภูมิที่ตั้งไว้เพียงอย่างเดียว</h2>
+      <p>การหมุนตั้งเครื่องควบคุมอุณหภูมิแม่พิมพ์ไว้ที่ 80°C ไม่รับประกันอะไรเลยหากน้ำไหลเข้าแม่พิมพ์ที่ 80°C แต่ไหลกลับออกมาที่ 88°C (ΔT = 8°C) ความต่าง 8°C ตลอดแนวรูหล่อเย็นหมายความว่าโพรงสุดท้ายในวงจรอนุกรม หรือปลายอีกด้านของกรอบแต่งรถยนต์ยาว 500 mm เย็นตัวช้ากว่าด้านทางเข้ามาก ทำให้สะสมความเค้นภายในแบบไม่สมมาตรในทุกรอบฉีด สำหรับชิ้นส่วนวิศวกรรมความแม่นยำสูง ตัวเรือนการแพทย์ และเลนส์เชิงแสง ควรจำกัด ΔT ขาไป-ขากลับไม่เกิน 2.0°C (และไม่เกิน 3.5°C สำหรับงานอุตสาหกรรมทั่วไป)</p>
+      <p>อัตราการไหลเชิงปริมาตรที่ต้องการคำนวณจาก Q (L/min) = [P_heat (kW) × 60] / (ρ × Cp × ΔT) ซึ่งลดรูปสำหรับน้ำเป็น Q (L/min) ≈ 14.3 × P_heat (kW) / ΔT (°C) การดึงความร้อนพอลิเมอร์ 10 kW ที่ ΔT แคบ 2.0°C ต้องใช้น้ำหมุนเวียนถึง 71.5 L/min หรือเป็นสองเท่าของอัตราไหลที่ ΔT หยาบ 4.0°C การใช้ปั๊ม MTC ขนาดเล็กเกินไปจะบังคับให้ ΔT สูงและรับประกันได้เลยว่าขนาดชิ้นงานในแม่พิมพ์หลายคาวิตี้จะเพี้ยนไม่เท่ากัน</p>
+      <ul><li>ติดตั้งมาตรวัดอัตราการไหลดิจิทัลพร้อมเซ็นเซอร์วัดอุณหภูมิขาจ่าย/ขาคืนบนท่อร่วมทุกวงจรเพื่ออ่านค่า L/min และ ΔT แบบเรียลไทม์</li><li>แบ่งวงจรหล่อเย็นแบบอนุกรมที่ยาวเกินไป (ซึ่งสะสม ΔT จากโค้งแรกถึงโค้งสุดท้าย) ออกเป็นวงจรท่อร่วมแบบขนานที่มีความยาวทางไฮดรอลิกเท่าๆ กัน</li><li>ตรวจข้อต่อสวมเร็ว: ข้อต่อแบบมีวาล์วกันน้ำขนาด 6 mm (1/4") มาตรฐานอาจกินแรงส่งปั๊มไปถึง 1.5–2.5 bar ควรเปลี่ยนเป็นข้อต่อรูเปิดเต็มแบบไร้ลิ้นวาล์วขนาด 10 mm หรือ 13 mm</li></ul>
+      <h2>4. การสร้างการไหลแบบปั่นป่วน (Re ≥ 4,000) ภายในรูหล่อเย็นแม่พิมพ์</h2>
+      <p>ประสิทธิภาพการถ่ายเทความร้อนภายในรูหล่อเย็นเหล็กจะพุ่งขึ้น 3× ถึง 5× เมื่อของไหลเปลี่ยนจากการไหลแบบราบเรียบ (เลขเรย์โนลด์ส Re &lt; 2,300) ซึ่งมีชั้นฟิล์มความร้อนหยุดนิ่งคอยกั้นเป็นฉนวนตามผนังรู ไปสู่การไหลแบบปั่นป่วน (Re ≥ 4,000) ที่คอยขัดล้างดึงความร้อนออกจากเหล็กอย่างต่อเนื่อง เนื่องจากความหนืดของน้ำลดลงฮวบเมื่ออุณหภูมิสูงขึ้น (ความหนืดจลน์ 1.14 mm²/s ที่ 15°C เทียบกับเพียง 0.47 mm²/s ที่ 60°C) น้ำร้อนจึงเกิดความปั่นป่วนได้ด้วยอัตราการไหลน้อยกว่าครึ่งหนึ่งของน้ำเย็น นี่คือข้อได้เปรียบสำคัญที่ซ่อนอยู่ของเครื่องแบบน้ำแรงดันสูงเหนือแบบน้ำมันร้อน (ซึ่งความหนืดสูงกว่ามากและมักยังไหลแบบราบเรียบเมื่อต่ำกว่า 150°C)</p>
+      <p>ใช้สูตรเลขเรย์โนลด์ส Re = (v × D) / ν หรือดูตารางอัตราการไหลแบบปั่นป่วนขั้นต่ำต่อวงจรด้านล่างเมื่อเลือกขนาดปั๊ม MTC และวาล์วแยกท่อร่วม</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>เส้นผ่านศูนย์กลางรูหล่อเย็นแม่พิมพ์</th><th>อัตราไหลปั่นป่วนขั้นต่ำ @ น้ำ 15°C (Re=4,000)</th><th>อัตราไหลปั่นป่วนขั้นต่ำ @ น้ำ 60°C (Re=4,000)</th><th>อัตราไหลปั่นป่วนขั้นต่ำ @ น้ำ 90°C (Re=4,000)</th></tr></thead><tbody>
+            <tr><td>Ø 6 mm</td><td>4.3 L/min</td><td>1.8 L/min</td><td>1.3 L/min</td></tr>
+            <tr><td>Ø 8 mm</td><td>5.7 L/min</td><td>2.4 L/min</td><td>1.7 L/min</td></tr>
+            <tr><td>Ø 10 mm</td><td>7.2 L/min</td><td>3.0 L/min</td><td>2.1 L/min</td></tr>
+            <tr><td>Ø 12 mm</td><td>8.6 L/min</td><td>3.6 L/min</td><td>2.5 L/min</td></tr>
+            <tr><td>Ø 14 mm</td><td>10.0 L/min</td><td>4.2 L/min</td><td>2.9 L/min</td></tr>
+          </tbody></table></div>
+      <h2>5. การทำความร้อนต่างอุณหภูมิสองโซนและการป้องกันน้ำรั่วด้วยแรงดันลบ</h2>
+      <p>อุณหภูมิที่สม่ำเสมอคือจุดเริ่มต้น แต่รูปทรงบางอย่าง เช่น กล่องลึก ตัวยึดรูปตัว U หรือฝาครอบอิเล็กทรอนิกส์ที่หนาบางไม่เท่ากัน มักหดตัวงุ้มเข้าหาด้านแกนในที่ร้อนกว่าตามธรรมชาติ ในกรณีนี้วิศวกรจะใช้เครื่องควบคุมอุณหภูมิแบบสองโซนเพื่อตั้งอุณหภูมิไม่สมมาตรอย่างจงใจ (เช่น โพรงแม่พิมพ์ 85°C และแกนแม่พิมพ์ 70°C หรือกลับกัน) เพื่อดัดหักล้างการโก่งตัวได้ 0.3–1.2 mm โดยไม่ต้องแก้ไขกัดเหล็กแม่พิมพ์ การรวมสองวงจร PID อิสระในตู้กะทัดรัดเครื่องเดียวยังช่วยประหยัดพื้นที่และทำเอกสารตั้งค่าได้ง่ายขึ้น</p>
+      <p>การเปลี่ยนแปลงอุณหภูมิซ้ำๆ ระหว่าง 20°C และ 120°C ยังทำให้โอริง แผ่นกั้นน้ำที่ร้าวเล็กๆ และซีลอินเสิร์ตเสื่อมสภาพ หากแม่พิมพ์เชิงแสงหรือการแพทย์ราคาสูงเกิดน้ำซึมเล็กน้อยกลางล็อตผลิต การสลับมาใช้เครื่องควบคุมอุณหภูมิแรงดันลบ (Negative-Pressure MTC) จะเปลี่ยนแรงดันวงจรจากแรงดันผลักบวก (+3 bar) เป็นแรงดูดสุญญากาศควบคุม (-0.2 ถึง -0.5 bar) ดึงน้ำผ่านแม่พิมพ์ได้อย่างสะอาดเพื่อให้ผลิตจนจบตามกำหนดโดยไม่เกิดคราบสนิมที่เส้นประกบแม่พิมพ์หรือต้องยกแม่พิมพ์ลงซ่อมฉุกเฉิน</p>
+      <ul><li>บันทึกค่าอุณหภูมิตั้งของโพรงและแกนแม่พิมพ์ อัตราไหล L/min ขั้นต่ำต่อวงจร และ ΔT ที่ยอมรับได้ลงบนใบตั้งค่าเครื่องฉีดทุกใบโดยตรง</li><li>ตรวจสอบและล้างตะกรันรูหล่อเย็นแม่พิมพ์ด้วยกรดอินทรีย์ผสมสารยับยั้งการกัดกร่อนทุก 250,000–500,000 รอบ เพื่อรักษาสภาพการไหลแบบปั่นป่วนของเรย์โนลด์ส</li><li>สำรองเครื่องควบคุมอุณหภูมิแรงดันลบแบบเคลื่อนที่ไว้อย่างน้อย 1 เครื่องในแผนกแม่พิมพ์ เพื่อกู้สถานการณ์แม่พิมพ์หลายคาวิตี้ที่แตกร้าวหรือมีน้ำซึมไม่ให้ส่งของลูกค้าล่าช้า</li></ul>
+
+        <h2 style="margin-top:42px;">คำถามที่พบบ่อย</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>เหตุใดชิ้นงาน PA66-GF30 จึงยังคงมีลายเส้นใยแก้วสีขาวแม้จะเพิ่มอุณหภูมิกระบอกหลอมแล้ว?</span><span class="faq-plus">+</span></summary><p>การเพิ่มอุณหภูมิหลอมในกระบอกฉีดจะทำให้ความหนืดไนลอนเสื่อมลงโดยไม่ได้แก้ปัญหาผิวแข็งตัวเร็วเกินไปที่ผนังแม่พิมพ์ เมื่อเหล็กแม่พิมพ์เย็นกว่า 80°C ใยแก้วจะแข็งค้างที่ผิวก่อนที่เนื้อพอลิเมอร์จะไหลคลุมเป็นผิวเรซินเรียบ การเพิ่มอุณหภูมิผนังแม่พิมพ์ขึ้นเป็น 95°C–115°C ด้วยเครื่องแบบน้ำแรงดันสูง 180°C จะขจัดปัญหาใยแก้วลอยผิวได้ทันที</p></details>
+        <details class="faq-item"><summary><span>ควรปรับแม่พิมพ์ให้ร้อนขึ้นหรือเย็นลงเพื่อแก้รอยยุบ (Sink Marks)?</span><span class="faq-plus">+</span></summary><p>ขึ้นอยู่กับสาเหตุหลัก หากรอยยุบเกิดเหนือครีบหรือปุ่มหนาที่ยังคงหลอมเหลวหลังเกตปิดตัว การหล่อเย็นจุดร้อนเหล็กบริเวณนั้นให้แรงขึ้นด้วยแผ่นกั้น อินเสิร์ตโลหะผสมทองแดง และน้ำไหลแบบปั่นป่วนแรงสูงจะช่วยได้ ในทางกลับกัน หากแม่พิมพ์เย็นเกินไปจนแช่แข็งเกตเร็วเกินกว่าแรงดันย้ำจะอัดชดเชยการหดตัวได้ การเพิ่มอุณหภูมิแม่พิมพ์ขึ้น 5°C–10°C จะยืดหน้าต่างเวลาย้ำและแก้รอยยุบได้</p></details>
+        <details class="faq-item"><summary><span>จะตรวจสอบได้อย่างไรว่ารูหล่อเย็นแม่พิมพ์กำลังทำงานในการไหลแบบปั่นป่วนจริงหรือไม่?</span><span class="faq-plus">+</span></summary><p>วัดอัตราการไหลเชิงปริมาตร (L/min) ของแต่ละวงจรย่อย ไม่ใช่ดูแค่ท่อเมนรวม โดยใช้ท่อร่วมติดมาตรวัดการไหล แล้วเทียบกับเกณฑ์ตามเส้นผ่านศูนย์กลางและอุณหภูมิน้ำ (เช่น ≥ 2.4 L/min สำหรับ Ø8 mm ที่ 60°C หรือ ≥ 5.7 L/min ที่ 15°C) พร้อมยืนยันว่า ΔT ขาจ่าย-ขาคืนต่ำกว่า 2°C–3°C</p></details>
+        <details class="faq-item"><summary><span>ผลต่างอุณหภูมิระหว่างโพรงแม่พิมพ์กับแกนแม่พิมพ์เท่าไรจึงทำให้เกิดการบิดงอที่มองเห็นได้?</span><span class="faq-plus">+</span></summary><p>บนแผ่นเรียบหรือชิ้นงานพลาสติกวิศวกรรมกึ่งผลึกพิกัดความเผื่อแคบ (PA, POM, PP, PBT) ความไม่สมดุลของอุณหภูมิโดยไม่ได้ตั้งใจเพียง 4°C–6°C ระหว่างฝั่งตายตัวกับฝั่งเคลื่อนที่ก็เพียงพอที่จะทำให้เกิดการโก่งตัวที่วัดได้ การใช้เครื่องแบบสองโซน PID ±0.1°C ช่วยให้คุณปรับทั้งสองฝั่งให้เท่ากันภายใน 1°C หรือตั้งค่าชดเชยต้านการบิดงอได้อย่างแม่นยำ</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">กำลังต่อสู้กับอาการชิ้นงานบิดงอหรือของเสียผิวชิ้นงานเรื้อรังอยู่หรือไม่?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">ส่งเกรดเม็ดพลาสติก ความหนาผนัง อุณหภูมิแม่พิมพ์ปัจจุบัน และรายละเอียดตำหนิให้เรา เพื่อรับการตรวจทานวงจรความร้อนและคำนวณขนาด MTC ความแม่นยำสูงฟรี</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="ขอรับการตรวจวิเคราะห์ตำหนิจากความร้อน" class="btn btn-primary btn-sm">ขอใบเสนอราคาจากโรงงาน →</button>
+            <a data-wa-msg="สวัสดี KronTherm ฉันได้อ่านคู่มือ 11 เรื่องตำหนิจากอุณหภูมิแม่พิมพ์และต้องการคำแนะนำเลือกเครื่องควบคุมอุณหภูมิแม่พิมพ์ PID ±0.1C หรือรุ่นสองโซนเพื่อแก้ปัญหาการบิดงอและรอยบนผิว" class="btn btn-wa btn-sm">แชท WhatsApp กับวิศวกร</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">ผลิตภัณฑ์</span>
+            <h2 class="h2">เครื่องจักรที่แนะนำสำหรับกระบวนการนี้</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">ทั้งหมด 20 รุ่น →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำแรงดันสูง 180°C KronTherm MT-W180" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W180 SERIES · แบบน้ำแรงดันสูง (สูงสุด 180°C)</div>
+              <h3><a href="../products/high-temp-water-mtc-180c.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำอุณหภูมิสูง 180°C (MT-W180)</a></h3>
+              <p>เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำวงจรปิดแรงดันสูง 180°C พร้อมปั๊มขับเคลื่อนด้วยแม่เหล็กไร้ซีลและระบบหล่อเย็นทางอ้อมแบบแผ่นแลกเปลี่ยนความร้อน สำหรับพลาสติกวิศวกรรมอุณหภูมิสูงที่สะอาด</p>
+              <div class="submodel-meta"><span class="submodel-chip">อุณหภูมิสูงสุด: 180°C</span><span class="submodel-chip">PRESSURE: สูงสุด 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">เริ่มต้น $200 USD</span>
+                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="แผงหน้าปัดเครื่องควบคุมอุณหภูมิแม่พิมพ์อิสระสองโซน KronTherm MT-2Z" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-2Z SERIES · สองวงจรอิสระในเครื่องเดียว</div>
+              <h3><a href="../products/dual-zone-mold-temperature-controller.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์อิสระสองโซน (MT-2Z)</a></h3>
+              <p>เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบสองโซนประหยัดพื้นที่ ให้วงจรควบคุม PID ±0.1°C อิสระสองวงจรในตู้เดียว สำหรับควบคุมโพรงแม่พิมพ์ แกนแม่พิมพ์ หรือฮอตรันเนอร์แยกกัน</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2 วงจรอิสระ</span><span class="submodel-chip">ความแม่นยำ: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">เริ่มต้น $200 USD</span>
+                <a href="../products/dual-zone-mold-temperature-controller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำแรงดันลบหยุดน้ำรั่ว KronTherm MT-NP" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-NP SERIES · แบบน้ำแรงดันลบระบบดูดสุญญากาศหยุดน้ำรั่ว</div>
+              <h3><a href="../products/negative-pressure-mold-temperature-controller.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์แรงดันลบ (MT-NP)</a></h3>
+              <p>เครื่องควบคุมอุณหภูมิแม่พิมพ์แรงดันลบหยุดน้ำรั่วแบบสองโหมด ใช้ระบบสุญญากาศดูดน้ำผ่านแม่พิมพ์ที่แตกร้าวหรือสึกหรอ เพื่อป้องกันน้ำรั่วและการหยุดสายการผลิต</p>
+              <div class="submodel-meta"><span class="submodel-chip">โหมดสุญญากาศ: สูงสุด 95°C</span><span class="submodel-chip">โหมดแรงดันบวก: สูงสุด 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">เริ่มต้น $200 USD</span>
+                <a href="../products/negative-pressure-mold-temperature-controller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">คู่มือทางเทคนิค</span>
+            <h2 class="h2">คู่มือวิศวกรรมที่เกี่ยวข้อง</h2>
+          </div>
+          <a href="index.html" class="text-link">คู่มือทั้งหมด 16 บทความ →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 10</span></div>
+              <h3><a href="mtc-vs-chiller-injection-molding-guide.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์ เทียบกับ เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์): คุณต้องใช้ทั้งสองอย่างหรือไม่?</a></h3>
+              <p>เรียนรู้ว่าเมื่อใดเครื่องฉีดพลาสติกต้องใช้ชิลเลอร์อย่างเดียว เครื่องควบคุมอุณหภูมิแม่พิมพ์อย่างเดียว หรือวงจรร่วมระหว่างน้ำเย็นชิลเลอร์กับเครื่องควบคุมอุณหภูมิแม่พิมพ์เพื่อคุมรอบเวลาและคุณภาพชิ้นงาน</p>
+            </div>
+            <a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">วิธีคำนวณกำลังฮีตเตอร์เครื่องควบคุมอุณหภูมิแม่พิมพ์ (สูตร kW และตัวอย่างจริง)</a></h3>
+              <p>เจาะลึกสูตรคำนวณกำลังฮีตเตอร์เครื่องควบคุมอุณหภูมิแม่พิมพ์ พร้อมตารางน้ำหนักแม่พิมพ์ ค่าแฟกเตอร์การสูญเสียความร้อน สมการอัตราไหลปั๊มแบบปั่นป่วน และตัวอย่างแบบน้ำและแบบน้ำมัน</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 05</span></div>
+              <h3><a href="mtc-common-alarms-troubleshooting.html">รายการตรวจสอบสัญญาณแจ้งเตือนที่พบบ่อยและการแก้ปัญหาหน้างานเครื่องควบคุมอุณหภูมิแม่พิมพ์</a></h3>
+              <p>แก้ไขสัญญาณแจ้งเตือนเครื่องควบคุมอุณหภูมิแม่พิมพ์ที่พบบ่อย ได้แก่ เฟสสลับ แรงดันขาเข้าต่ำ ฮีตเตอร์ร้อนเกิน และอุณหภูมิแกว่ง ด้วยขั้นตอนตรวจเช็กระบบไฟฟ้าและไฮดรอลิกอย่างเป็นระบบ</p>
+            </div>
+            <a href="mtc-common-alarms-troubleshooting.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">หน้าแรก</a> ·
+          <a href="../products/index.html">ผลิตภัณฑ์</a> ·
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a> ·
+          <a href="../applications.html">การใช้งาน</a> ·
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a> ·
+          <a href="../contact.html">ติดต่อเรา</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>เครื่องมือคำนวณขนาดเครื่องจักรทางวิศวกรรมฟรี:</span>
+        <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณกำลังไฟ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์</a>
+        <a href="../tools/chiller-sizing-calculator.html">เครื่องมือคำนวณขนาดชิลเลอร์</a>
+        <span style="margin-left:8px;">ตลาดส่งออกทั่วโลก:</span>
+        <a href="../markets/mexico-latam.html">เม็กซิโกและลาตินอเมริกา</a>
+        <a href="../markets/middle-east.html">ตะวันออกกลางและแอฟริกาเหนือ (MENA)</a>
+        <a href="../markets/southeast-asia.html">เอเชียตะวันออกเฉียงใต้</a>
+        <a href="../markets/india.html">อินเดีย</a>
+        <a href="../markets/turkey.html">ตุรกี</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="th" data-footer-lang="th" class="active" aria-current="page">ไทย</a>
+        <a href="../../id/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="สวัสดี ฉันต้องการปรึกษาวิศวกร KronTherm เรื่องการคำนวณขนาดเครื่องจักรและราคา" class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>ปรึกษาวิศวกร</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="สวัสดี ฉันต้องการปรึกษาวิศวกร KronTherm เรื่องการคำนวณขนาดเครื่องจักรและราคา" class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="ใบเสนอราคาตรงจากโรงงาน" class="btn btn-primary">ขอราคา</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">ใบเสนอราคาตรงจากโรงงาน</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">ขอใบเสนอราคาตรงจากโรงงาน</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">วิศวกรประยุกต์ของเราจะตอบกลับภายใน 1 ชั่วโมงทำการพร้อมสเปกและราคาโรงงาน</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="ชื่อของคุณ *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / เบอร์โทรศัพท์ (พร้อมรหัสประเทศ) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="อีเมลที่ทำงาน *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="ระบุรุ่น กำลัง kW/HP แรงดันไฟฟ้าท้องถิ่น (เช่น 380V 50Hz / 440V 60Hz) และจำนวน..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">ส่งคำขอใบเสนอราคาจากโรงงาน →</button>
+        </form>
+        <div class="modal-divider">หรือแชทโดยตรงทาง WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/th.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

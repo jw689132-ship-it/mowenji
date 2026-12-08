@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="zh_CN">
@@ -129,6 +129,51 @@
           "value": "CE, ISO 9001:2015, RoHS"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "水式模温机（120°C–180°C）与导热油模温机（200°C–350°C）应如何选择？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "当所需模具表面温度不超过 180°C 时，优先选用传统水式或高温水式模温机。水的比热容约为导热油的两倍，传热效率更高，运行洁净无油烟异味，且日常运行成本更低。温度超过 100°C 时，应选用 180°C 高温水式模温机通过系统加压使水保持液态而不汽化沸腾。当工艺温度需要 200°C–350°C（如铝合金/锌合金压铸、PEEK/PPS/LCP 工程塑料、橡胶硫化或无法承压的高温模具）时，则应选用导热油模温机（油温机）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何为注塑机计算所需的模温机加热功率（kW）与循环泵流量？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "加热功率取决于模具重量、目标升温温差及允许预热时间：Q (kW) = [模具重量 (kg) × 0.11 kcal/kg·°C × 温差 ΔT (°C) × 1.3 安全系数] ÷ [860 × 预热时间 (h)]。按现场经验速查：100–250T 注塑机通常配 6–9 kW 机型，300–650T 注塑机配 12–18 kW 机型，800–1600T 大型机台配 24–36 kW 机型。循环泵流量应确保模具水路内介质处于湍流雷诺数状态，使模腔进出水口温差 ΔT 控制在 1°C–2°C 以内。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "KronTherm 能否针对 220V、415V、440V 或 480V 60Hz 电压及工厂 PLC 通讯进行定制？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。标准机型采用 380V 三相 50Hz 电源，我们宁波工厂可根据客户出口需求定制 208V/220V/240V、415V、440V 或 480V 三相 50/60Hz 电气配置，配套对应的施耐德（Schneider）或欧姆龙（Omron）电器元件及双频水泵。出厂可选配 RS485 Modbus RTU、OPC-UA、EUROMAP 66 / 82.1 通讯接口、外置模内热电偶反馈及多机一体集成控制柜。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "模温机出厂前配备哪些安全联锁保护，并经过哪些质量检测？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "每台 KronTherm 模温机均标配 7 项安全联锁保护：电源逆相/缺相保护、循环泵过载继电器保护、缺介质低液位/低压力切断保护、双独立超温停机保护、旁通泄压保护、紧急停止开关，以及停机自动延时冷却功能（配备于高温油温机及高温水式模温机）。每台设备装箱出厂前均须通过水压密封测试，并严格按照 ISO 9001:2015 及 CE 标准完成 24 小时满载热循环烤机测试与品控记录。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "模温机的起订量（MOQ）、生产交期、质保范围及备件发运政策是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "标准电压与定制电压机型起订量均为 1 台，同时面向区域经销商和主机厂提供 OEM/ODM 贴牌生产及机身配色定制。常规 6–24 kW 机型交期为 7–12 个工作日；定制大功率（36–72 kW）或多回路系统交期为 12–20 个工作日。整机享受 12 个月质保，常备水泵、固态继电器（SSR）、加热管、温度传感器及温控表库存，支持 48 小时内通过 DHL/FedEx 全球速递发运。"
+          }
+        }
+      ]
     }
   ]
 }
@@ -147,6 +192,8 @@
           <span class="topbar-slogan">ISO 9001:2015 &amp; CE 认证源头工厂 · 48 小时全球备件速发</span>
         </div>
         <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+          <a href="../markets/mexico-latam.html">出口市场</a>
           <a href="../factory.html">工厂与品控</a>
           <a href="../resources/water-vs-oil-mtc-guide.html">水式 vs 油式选型指南</a>
           <a data-wa-msg="您好，请为我报价 MT 系列模温机。" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
@@ -218,10 +265,7 @@
           <h1 class="h1" style="margin-top:8px;font-size:clamp(1.7rem,2.8vw,2.3rem);">高精度模温机（6 kW – 48 kW）</h1>
           <p class="muted" style="margin-top:12px;">提供闭式高压水循环（最高 180°C）与高温导热油（最高 350°C）全系列机型，有效消除制品流痕与翘曲变形，稳定尺寸公差并缩短注塑周期。</p>
 
-          <div class="pd-price-card">
-            <div class="pd-price-main"><span class="pd-price-label">出厂参考价</span><span class="pd-price-val"><span class="price-num" dir="ltr" data-price-val="mtc">$200</span> 美元起</span></div>
-            <div class="pd-price-note">* 价格会因配置不同调整</div>
-          </div>
+          <div class="pd-price-card"><div class="pd-price-main"><span class="pd-price-label">出厂参考价</span><span class="pd-price-val"><span class="price-num" dir="ltr" data-price-val="mtc">$200</span> 美元起</span></div><div class="pd-price-note">* 价格会因配置不同调整</div></div>
 
           <div class="pd-metrics">
             <div class="pd-metric"><span>最高控温</span><strong>180°C / 350°C</strong></div>
@@ -364,7 +408,196 @@
         </div>
       </div>
     </section>
-  </main>
+  
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">产品中心</span>
+            <h2 class="h2">本系列专业细分机型</h2>
+            <p class="muted" style="margin-top:8px;">探索针对特定温区、冷却环境及塑胶回收工艺专门打造的细分机型。</p>
+          </div>
+          <a href="index.html#submodels" class="text-link">全部 20 款机型 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-W120 标准 120°C 水式模温机正面实景图" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 系列 · 标准水式模温机（最高 120°C）</div>
+              <h3><a href="water-mold-temperature-controller-120c.html">120°C 水式模温机 (MT-W120)</a></h3>
+              <p>闭式循环 120°C 水式模温机，具备 ±0.1°C PID 控温精度与 SUS 304 不锈钢管路，助力高效注塑与中空吹塑成型。</p>
+              <div class="submodel-meta"><span class="submodel-chip">最高控温: 120°C</span><span class="submodel-chip">ACCURACY: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 美元起</span>
+                <a href="water-mold-temperature-controller-120c.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-W180 180°C 承压高温水式模温机外观图" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W180 系列 · 承压高温水式（最高 180°C）</div>
+              <h3><a href="high-temp-water-mtc-180c.html">180°C 高温水式模温机 (MT-W180)</a></h3>
+              <p>承压 180°C 闭式循环高温水式模温机，配备无轴封磁力驱动泵与间接钎焊板式换热冷却，满足洁净高温工程塑料控温需求。</p>
+              <div class="submodel-meta"><span class="submodel-chip">最高控温: 180°C</span><span class="submodel-chip">PRESSURE: 最高 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 美元起</span>
+                <a href="high-temp-water-mtc-180c.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-O200 200°C 导热油模温机整机机柜" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-O200 系列 · 标准导热油模温机（最高 200°C）</div>
+              <h3><a href="oil-mold-temperature-controller-200c.html">200°C 导热油模温机 (MT-O200)</a></h3>
+              <p>低压运行 200°C 导热油模温机，配备间接壳管式冷却器与 SUS 304 不锈钢管路，适用于橡胶、热固性材料及工程塑料模具。</p>
+              <div class="submodel-meta"><span class="submodel-chip">最高控温: 200°C</span><span class="submodel-chip">ACCURACY: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 美元起</span>
+                <a href="oil-mold-temperature-controller-200c.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-oil-mtc-300c-350c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-O350 350°C 超高温导热油加热器整机实拍" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-O350 系列 · 超高温导热油模温机（最高 350°C）</div>
+              <h3><a href="high-temp-oil-mtc-300c-350c.html">300°C / 350°C 超高温油温机</a></h3>
+              <p>重型 300°C–350°C 超高温导热油加热器，配备超低表面负荷电热元件与氮封预留膨胀槽，专攻 PEEK、碳纤维及热压机模具控温。</p>
+              <div class="submodel-meta"><span class="submodel-chip">最高控温: 300°C / 350°C</span><span class="submodel-chip">ACCURACY: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 美元起</span>
+                <a href="high-temp-oil-mtc-300c-350c.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-2Z 双机一体独立双回路模温机正面面板" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-2Z 系列 · 双机一体独立双回路</div>
+              <h3><a href="dual-zone-mold-temperature-controller.html">双机一体模温机 (MT-2Z)</a></h3>
+              <p>节省空间的紧凑型双机一体模温机，单机柜内集成两套独立 ±0.1°C PID 温控回路，专为定模、动模或热流道分区分温控制打造。</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 双回路独立</span><span class="submodel-chip">ACCURACY: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 美元起</span>
+                <a href="dual-zone-mold-temperature-controller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="die-casting-mold-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-diecast.webp" type="image/webp"><img src="../../assets/images/app-diecast.jpg" alt="KronTherm MT-DC 320°C 导热油压铸模温机配套高压铝合金压铸岛" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-DC 系列 · 铝/锌合金压铸专用（最高 320°C）</div>
+              <h3><a href="die-casting-mold-temperature-controller.html">压铸模温机 (MT-DC)</a></h3>
+              <p>重型 320°C 导热油压铸模温机，配备大负荷壳管冷却器与自动吹气回油功能，显著降低冷隔废品并延缓模具热疲劳龟裂。</p>
+              <div class="submodel-meta"><span class="submodel-chip">最高控温: 320°C Oil</span><span class="submodel-chip">HEATING: 18–48 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 美元起</span>
+                <a href="die-casting-mold-temperature-controller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="extrusion-roller-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-extrusion.webp" type="image/webp"><img src="../../assets/images/app-extrusion.jpg" alt="KronTherm MT-ER 大流量温控机组接入塑料片材挤出三辊压光机" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-ER 系列 · 大流量辊筒温控 TCU（水式 / 油式）</div>
+              <h3><a href="extrusion-roller-temperature-controller.html">挤出辊筒温控机组 (MT-ER)</a></h3>
+              <p>大流量挤出压光辊筒温控机组，循环流量高达 350 L/min，配比例式冷却控制，将全幅宽辊面温差 ΔT 精准锁定在 ±0.5°C 以内。</p>
+              <div class="submodel-meta"><span class="submodel-chip">最大流量: 110–350 L/min</span><span class="submodel-chip">辊面温差 ΔT: &lt; 1.0°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 美元起</span>
+                <a href="extrusion-roller-temperature-controller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-NP 负压式防漏水式模温机整机外观" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-NP 系列 · 真空负压防漏水式模温机</div>
+              <h3><a href="negative-pressure-mold-temperature-controller.html">负压式模温机 (MT-NP)</a></h3>
+              <p>正负压双模式负压式模温机，通过真空负压将循环水抽吸通过开裂或老化模具水路，彻底止漏并避免紧急停机。</p>
+              <div class="submodel-meta"><span class="submodel-chip">负压真空模式: 最高 95°C</span><span class="submodel-chip">正压标准模式: 最高 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 美元起</span>
+                <a href="negative-pressure-mold-temperature-controller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+<section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">常见问题解答</span>
+            <h2 class="h2">采购与工程技术问答</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary><span>水式模温机（120°C–180°C）与导热油模温机（200°C–350°C）应如何选择？</span><span class="faq-plus">+</span></summary><p>当所需模具表面温度不超过 180°C 时，优先选用传统水式或高温水式模温机。水的比热容约为导热油的两倍，传热效率更高，运行洁净无油烟异味，且日常运行成本更低。温度超过 100°C 时，应选用 180°C 高温水式模温机通过系统加压使水保持液态而不汽化沸腾。当工艺温度需要 200°C–350°C（如铝合金/锌合金压铸、PEEK/PPS/LCP 工程塑料、橡胶硫化或无法承压的高温模具）时，则应选用导热油模温机（油温机）。</p></details>
+          <details class="faq-item"><summary><span>如何为注塑机计算所需的模温机加热功率（kW）与循环泵流量？</span><span class="faq-plus">+</span></summary><p>加热功率取决于模具重量、目标升温温差及允许预热时间：Q (kW) = [模具重量 (kg) × 0.11 kcal/kg·°C × 温差 ΔT (°C) × 1.3 安全系数] ÷ [860 × 预热时间 (h)]。按现场经验速查：100–250T 注塑机通常配 6–9 kW 机型，300–650T 注塑机配 12–18 kW 机型，800–1600T 大型机台配 24–36 kW 机型。循环泵流量应确保模具水路内介质处于湍流雷诺数状态，使模腔进出水口温差 ΔT 控制在 1°C–2°C 以内。</p></details>
+          <details class="faq-item"><summary><span>KronTherm 能否针对 220V、415V、440V 或 480V 60Hz 电压及工厂 PLC 通讯进行定制？</span><span class="faq-plus">+</span></summary><p>可以。标准机型采用 380V 三相 50Hz 电源，我们宁波工厂可根据客户出口需求定制 208V/220V/240V、415V、440V 或 480V 三相 50/60Hz 电气配置，配套对应的施耐德（Schneider）或欧姆龙（Omron）电器元件及双频水泵。出厂可选配 RS485 Modbus RTU、OPC-UA、EUROMAP 66 / 82.1 通讯接口、外置模内热电偶反馈及多机一体集成控制柜。</p></details>
+          <details class="faq-item"><summary><span>模温机出厂前配备哪些安全联锁保护，并经过哪些质量检测？</span><span class="faq-plus">+</span></summary><p>每台 KronTherm 模温机均标配 7 项安全联锁保护：电源逆相/缺相保护、循环泵过载继电器保护、缺介质低液位/低压力切断保护、双独立超温停机保护、旁通泄压保护、紧急停止开关，以及停机自动延时冷却功能（配备于高温油温机及高温水式模温机）。每台设备装箱出厂前均须通过水压密封测试，并严格按照 ISO 9001:2015 及 CE 标准完成 24 小时满载热循环烤机测试与品控记录。</p></details>
+          <details class="faq-item"><summary><span>模温机的起订量（MOQ）、生产交期、质保范围及备件发运政策是什么？</span><span class="faq-plus">+</span></summary><p>标准电压与定制电压机型起订量均为 1 台，同时面向区域经销商和主机厂提供 OEM/ODM 贴牌生产及机身配色定制。常规 6–24 kW 机型交期为 7–12 个工作日；定制大功率（36–72 kW）或多回路系统交期为 12–20 个工作日。整机享受 12 个月质保，常备水泵、固态继电器（SSR）、加热管、温度传感器及温控表库存，支持 48 小时内通过 DHL/FedEx 全球速递发运。</p></details>
+        </div>
+      </div>
+    </section>
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">技术指南</span>
+            <h2 class="h2">相关工程技术指南</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">全部 16 篇指南 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>模具温控技术</span><span>GUIDE 01</span></div>
+              <h3><a href="../resources/water-vs-oil-mtc-guide.html">水式模温机与导热油模温机（油温机）对比：如何科学选型</a></h3>
+              <p>全面对比传热效率、控温上限（120°C / 180°C / 350°C）、运维成本及各类塑料树脂的理想适用范围。</p>
+            </div>
+            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">阅读完整指南 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>模具温控技术</span><span>技术指南 04</span></div>
+              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">如何精准计算模温机加热功率（kW 公式与工程算例）</a></h3>
+              <p>全面掌握模温机加热功率计算公式、模具重量功率对照表、热损系数、湍流循环泵流量核算以及水式与导热油模温机完整算例。</p>
+            </div>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">阅读完整指南 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>模具温控技术</span><span>技术指南 05</span></div>
+              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">模温机常见故障报警与现场快速排查清单</a></h3>
+              <p>通过系统化电气与水力现场核查步骤，快速定位并解决逆相保护、缺水欠压、电热超温及温度震荡等模温机常见报警。</p>
+            </div>
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">阅读完整指南 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+</main>
 
   <footer class="site-footer">
     <div class="container">
@@ -373,6 +606,7 @@
         <span><a href="../index.html">首页</a> · <a href="index.html">产品中心</a> · <a href="../contact.html">联系我们</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>免费工程选型计算工具:</span> <a href="../tools/mtc-power-calculator.html">模温机加热功率 (kW) 计算器</a> <a href="../tools/chiller-sizing-calculator.html">冷水机冷量选型计算器</a> <span style="margin-left:8px;">全球出口服务市场:</span> <a href="../markets/mexico-latam.html">墨西哥与拉美市场</a> <a href="../markets/middle-east.html">中东与北非 (MENA)</a> <a href="../markets/southeast-asia.html">东南亚市场</a> <a href="../markets/india.html">印度市场</a> <a href="../markets/turkey.html">土耳其市场</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../products/mold-temperature-controller.html" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/products/mold-temperature-controller.html" hreflang="zh-CN" data-footer-lang="zh" class="active" aria-current="page">简体中文</a>

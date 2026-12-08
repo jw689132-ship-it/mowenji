@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="ms_MY">
@@ -129,6 +129,51 @@
           "value": "CE, ISO 9001:2015, RoHS"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Bagaimanakah cara memilih antara Pengawal Suhu Acuan (MTC) jenis air (120°C–180°C) dengan jenis minyak terma (200°C–350°C)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pilih MTC jenis air apabila suhu permukaan acuan yang diperlukan ialah 180°C atau ke bawah. Air memberikan kira-kira dua kali ganda muatan haba tentu dan kecekapan pemindahan haba yang lebih unggul berbanding minyak terma, beroperasi lebih bersih tanpa bau minyak, serta kos operasi yang lebih rendah. Gunakan unit air bertekanan 180°C bagi suhu melebihi 100°C supaya air kekal dalam bentuk cecair tanpa mendidih. Beralih kepada MTC minyak terma bagi proses yang memerlukan 200°C–350°C—seperti tuangan mati aluminium/zink, resin kejuruteraan PEEK/PPS/LCP, pemvulkanan getah, atau acuan suhu tinggi tanpa tekanan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimanakah cara mengira kuasa pemanasan (kW) dan kadar aliran pam MTC yang diperlukan untuk mesin pengacuan saya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kuasa pemanasan bergantung pada jisim acuan, kenaikan suhu sasaran, dan tempoh prapemanasan yang dibenarkan: Q (kW) = [Berat Acuan (kg) × 0.11 kcal/kg·°C × ΔT (°C) × 1.3 faktor keselamatan] ÷ [860 × Masa Prapemanasan (jam)]. Sebagai panduan lapangan pantas, mesin pengacuan suntikan 100–250T lazimnya menggunakan unit 6–9 kW, mesin 300–650T menggunakan 12–18 kW, dan mesin 800–1600T menggunakan 24–36 kW. Aliran pam perlu mengekalkan aliran Reynolds bergelora di dalam saluran acuan supaya ΔT bekalan-ke-pulangan kekal dalam lingkungan 1°C–2°C merentasi rongga acuan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bolehkah KronTherm menyesuaikan unit MTC untuk bekalan kuasa 220V, 415V, 440V, atau 480V 60Hz serta komunikasi PLC kilang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Unit standard dibina untuk 380V 3-fasa 50Hz, dan kilang kami di Ningbo membuat pendawaian khas untuk konfigurasi 208V/220V/240V, 415V, 440V, atau 480V 3-fasa 50/60Hz menggunakan peralatan suis Schneider atau Omron yang sepadan serta pam dwi-frekuensi. Antara muka pilihan yang dipasang di kilang termasuk RS485 Modbus RTU, OPC-UA, integrasi EUROMAP 66 / 82.1, suap balik termogandingan acuan luaran, dan kabinet berbilang zon bersepadu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah saling kunci keselamatan dan ujian QA kilang yang dijalankan sebelum MTC dihantar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Setiap MTC KronTherm dilengkapi saling kunci keselamatan 7-titik: perlindungan pembalikan turutan fasa, geganti beban lampau pam, pemutus aras/tekanan media rendah, pemadaman suhu lampau bebas berganda, pelega tekanan pintasan, hentian kecemasan, dan penyejukan pra-penutupan automatik (pada unit minyak suhu tinggi dan air bertekanan). Sebelum dibungkus dalam peti kayu, setiap mesin menjalani ujian tekanan hidrostatik dan ujian kitaran terma beban penuh selama 24 jam dengan laporan pemeriksaan QA yang direkodkan mengikut piawaian ISO 9001:2015 dan CE."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah syarat MOQ, tempoh pengeluaran, perlindungan waranti, dan penghantaran alat ganti?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MOQ ialah 1 unit bagi pesanan standard dan voltan khas, dengan penjenamaan label persendirian OEM/ODM serta warna kabinet khas tersedia untuk pengedar dan pembuat mesin. Model standard 6–24 kW dihantar dalam 7–12 hari bekerja; sistem kuasa tinggi khas (36–72 kW) atau sistem berbilang zon dihantar dalam 12–20 hari bekerja. Semua unit disertakan waranti 12 bulan yang disokong oleh penghantaran global DHL/FedEx dalam masa 48 jam bagi pam, SSR, pemanas, penderia, dan pengawal yang tersedia dalam stok."
+          }
+        }
+      ]
     }
   ]
 }
@@ -147,6 +192,8 @@
           <span class="topbar-slogan">Pengilang Sumber Diperakui ISO 9001:2015 &amp; CE · Penghantaran Alat Ganti Global 48 Jam</span>
         </div>
         <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasaran Eksport</a>
           <a href="../factory.html">Kilang &amp; QA</a>
           <a href="../resources/water-vs-oil-mtc-guide.html">Panduan Air vs. Minyak</a>
           <a data-wa-msg="Helo, sila berikan sebut harga bagi Pengawal Suhu Acuan Siri MT." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
@@ -218,10 +265,7 @@
           <h1 class="h1" style="margin-top:8px;font-size:clamp(1.7rem,2.8vw,2.3rem);">Pengawal Suhu Acuan (6 kW – 48 kW)</h1>
           <p class="muted" style="margin-top:12px;">Unit air bertekanan gelung tertutup (sehingga 180°C) dan minyak terma suhu tinggi (sehingga 350°C) yang dibina untuk menghapuskan kesan aliran, mengurangkan lengkungan, dan memendekkan masa kitaran suntikan.</p>
 
-          <div class="pd-price-card">
-            <div class="pd-price-main"><span class="pd-price-label">Harga rujukan kilang</span><span class="pd-price-val">Bermula <span class="price-num" dir="ltr" data-price-val="mtc">$200</span> USD</span></div>
-            <div class="pd-price-note">* Harga tertakluk kepada perubahan mengikut konfigurasi</div>
-          </div>
+          <div class="pd-price-card"><div class="pd-price-main"><span class="pd-price-label">Harga rujukan kilang</span><span class="pd-price-val">Bermula <span class="price-num" dir="ltr" data-price-val="mtc">$200</span> USD</span></div><div class="pd-price-note">* Harga tertakluk kepada perubahan mengikut konfigurasi</div></div>
 
           <div class="pd-metrics">
             <div class="pd-metric"><span>SUHU MAKS</span><strong>180°C / 350°C</strong></div>
@@ -364,7 +408,196 @@
         </div>
       </div>
     </section>
-  </main>
+  
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Produk</span>
+            <h2 class="h2">Sub-Model Khusus dalam Siri Ini</h2>
+            <p class="muted" style="margin-top:8px;">Terokai model khusus yang direka bentuk untuk julat suhu, persekitaran penyejukan, dan tugas kitar semula bahan tertentu.</p>
+          </div>
+          <a href="index.html#submodels" class="text-link">Semua 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Pandangan hadapan Pengawal Suhu Acuan air 120°C standard KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-W120 · JENIS AIR STANDARD (SEHINGGA 120°C)</div>
+              <h3><a href="water-mold-temperature-controller-120c.html">MTC Jenis Air 120°C (MT-W120)</a></h3>
+              <p>Pengawal suhu acuan air 120°C gelung tertutup dengan ketepatan PID ±0.1°C dan paip SUS 304 untuk pengacuan suntikan dan pengacuan tiupan berkecekapan tinggi.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 120°C</span><span class="submodel-chip">KETEPATAN: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="water-mold-temperature-controller-120c.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Pengawal Suhu Acuan air suhu tinggi bertekanan 180°C KronTherm MT-W180" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-W180 · AIR BERTEKANAN (SEHINGGA 180°C)</div>
+              <h3><a href="high-temp-water-mtc-180c.html">MTC Air Suhu Tinggi 180°C (MT-W180)</a></h3>
+              <p>MTC air gelung tertutup bertekanan 180°C dengan pam pacuan magnet tanpa pengedap dan penyejukan plat terpatri tidak terus untuk plastik kejuruteraan suhu tinggi yang bersih.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 180°C</span><span class="submodel-chip">PRESSURE: Sehingga 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="high-temp-water-mtc-180c.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Kabinet Pengawal Suhu Acuan minyak terma 200°C KronTherm MT-O200" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-O200 · MINYAK TERMA STANDARD (SEHINGGA 200°C)</div>
+              <h3><a href="oil-mold-temperature-controller-200c.html">MTC Minyak Terma 200°C (MT-O200)</a></h3>
+              <p>Pengawal suhu acuan minyak terma 200°C bertekanan rendah dengan penyejukan kelongsong-dan-tiub tidak terus dan paip SUS 304 untuk acuan getah, termoset, dan plastik kejuruteraan.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 200°C</span><span class="submodel-chip">KETEPATAN: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="oil-mold-temperature-controller-200c.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-oil-mtc-300c-350c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Unit pemanas minyak terma suhu ultra tinggi 350°C KronTherm MT-O350" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-O350 · MINYAK SUHU ULTRA TINGGI (SEHINGGA 350°C)</div>
+              <h3><a href="high-temp-oil-mtc-300c-350c.html">Pemanas Minyak Suhu Tinggi 300°C / 350°C</a></h3>
+              <p>Pemanas minyak terma tugas berat 300°C–350°C dengan elemen berketumpatan watt ultra rendah dan tangki pengembangan sedia nitrogen untuk PEEK, gentian karbon, dan peralatan tekan panas.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 300°C / 350°C</span><span class="submodel-chip">KETEPATAN: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="high-temp-oil-mtc-300c-350c.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Panel hadapan Pengawal Suhu Acuan bebas dwi-zon KronTherm MT-2Z" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-2Z · DUA LITAR BEBAS</div>
+              <h3><a href="dual-zone-mold-temperature-controller.html">MTC Bebas Dwi-Zon (MT-2Z)</a></h3>
+              <p>Pengawal suhu acuan dwi-zon jimat ruang yang menyediakan dua litar PID ±0.1°C bebas dalam satu kabinet untuk kawalan berasingan rongga, teras, atau hot-runner.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2 Litar Bebas</span><span class="submodel-chip">KETEPATAN: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="dual-zone-mold-temperature-controller.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="die-casting-mold-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-diecast.webp" type="image/webp"><img src="../../assets/images/app-diecast.jpg" alt="MTC minyak terma 320°C KronTherm MT-DC bersebelahan sel tuangan mati aluminium tekanan tinggi" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-DC · TUANGAN MATI ALUMINIUM &amp; ZINK (SEHINGGA 320°C)</div>
+              <h3><a href="die-casting-mold-temperature-controller.html">MTC Tuangan Mati (MT-DC)</a></h3>
+              <p>MTC tuangan mati minyak terma 320°C tugas berat dengan penyejukan kelongsong-dan-tiub berkuasa tinggi dan tiupan balik minyak automatik bagi mengurangkan sisa tuangan tidak sebati serta keletihan terma.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 320°C Oil</span><span class="submodel-chip">PEMANASAN: 18–48 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="die-casting-mold-temperature-controller.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="extrusion-roller-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-extrusion.webp" type="image/webp"><img src="../../assets/images/app-extrusion.jpg" alt="TCU aliran tinggi KronTherm MT-ER disambungkan ke susunan tiga-penggelek penyemperitan kepingan plastik" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-ER · TCU PENGGELEK ALIRAN TINGGI (AIR / MINYAK)</div>
+              <h3><a href="extrusion-roller-temperature-controller.html">TCU Penggelek Penyemperitan (MT-ER)</a></h3>
+              <p>TCU penggelek penyemperitan dan kalendar aliran tinggi yang memberikan peredaran sehingga 350 L/min serta penyejukan berkadar bagi mengekalkan ΔT rentas web penggelek dalam ±0.5°C.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ALIRAN MAKS: 110–350 L/min</span><span class="submodel-chip">ΔT PENGGELEK: &lt; 1.0°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="extrusion-roller-temperature-controller.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Pengawal Suhu Acuan air henti-bocor tekanan negatif KronTherm MT-NP" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-NP · MTC AIR HENTI-BOCOR SEDUTAN VAKUM</div>
+              <h3><a href="negative-pressure-mold-temperature-controller.html">MTC Tekanan Negatif (MT-NP)</a></h3>
+              <p>Pengawal suhu acuan henti-bocor tekanan negatif dwi-mod yang menyedut air melalui acuan retak atau haus di bawah vakum bagi mencegah kebocoran dan masa henti.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MOD VAKUM: Sehingga 95°C</span><span class="submodel-chip">MOD POSITIF: Sehingga 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="negative-pressure-mold-temperature-controller.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+<section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Soalan Lazim</span>
+            <h2 class="h2">Soalan Lazim Pembeli &amp; Kejuruteraan</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary><span>Bagaimanakah cara memilih antara Pengawal Suhu Acuan (MTC) jenis air (120°C–180°C) dengan jenis minyak terma (200°C–350°C)?</span><span class="faq-plus">+</span></summary><p>Pilih MTC jenis air apabila suhu permukaan acuan yang diperlukan ialah 180°C atau ke bawah. Air memberikan kira-kira dua kali ganda muatan haba tentu dan kecekapan pemindahan haba yang lebih unggul berbanding minyak terma, beroperasi lebih bersih tanpa bau minyak, serta kos operasi yang lebih rendah. Gunakan unit air bertekanan 180°C bagi suhu melebihi 100°C supaya air kekal dalam bentuk cecair tanpa mendidih. Beralih kepada MTC minyak terma bagi proses yang memerlukan 200°C–350°C—seperti tuangan mati aluminium/zink, resin kejuruteraan PEEK/PPS/LCP, pemvulkanan getah, atau acuan suhu tinggi tanpa tekanan.</p></details>
+          <details class="faq-item"><summary><span>Bagaimanakah cara mengira kuasa pemanasan (kW) dan kadar aliran pam MTC yang diperlukan untuk mesin pengacuan saya?</span><span class="faq-plus">+</span></summary><p>Kuasa pemanasan bergantung pada jisim acuan, kenaikan suhu sasaran, dan tempoh prapemanasan yang dibenarkan: Q (kW) = [Berat Acuan (kg) × 0.11 kcal/kg·°C × ΔT (°C) × 1.3 faktor keselamatan] ÷ [860 × Masa Prapemanasan (jam)]. Sebagai panduan lapangan pantas, mesin pengacuan suntikan 100–250T lazimnya menggunakan unit 6–9 kW, mesin 300–650T menggunakan 12–18 kW, dan mesin 800–1600T menggunakan 24–36 kW. Aliran pam perlu mengekalkan aliran Reynolds bergelora di dalam saluran acuan supaya ΔT bekalan-ke-pulangan kekal dalam lingkungan 1°C–2°C merentasi rongga acuan.</p></details>
+          <details class="faq-item"><summary><span>Bolehkah KronTherm menyesuaikan unit MTC untuk bekalan kuasa 220V, 415V, 440V, atau 480V 60Hz serta komunikasi PLC kilang?</span><span class="faq-plus">+</span></summary><p>Ya. Unit standard dibina untuk 380V 3-fasa 50Hz, dan kilang kami di Ningbo membuat pendawaian khas untuk konfigurasi 208V/220V/240V, 415V, 440V, atau 480V 3-fasa 50/60Hz menggunakan peralatan suis Schneider atau Omron yang sepadan serta pam dwi-frekuensi. Antara muka pilihan yang dipasang di kilang termasuk RS485 Modbus RTU, OPC-UA, integrasi EUROMAP 66 / 82.1, suap balik termogandingan acuan luaran, dan kabinet berbilang zon bersepadu.</p></details>
+          <details class="faq-item"><summary><span>Apakah saling kunci keselamatan dan ujian QA kilang yang dijalankan sebelum MTC dihantar?</span><span class="faq-plus">+</span></summary><p>Setiap MTC KronTherm dilengkapi saling kunci keselamatan 7-titik: perlindungan pembalikan turutan fasa, geganti beban lampau pam, pemutus aras/tekanan media rendah, pemadaman suhu lampau bebas berganda, pelega tekanan pintasan, hentian kecemasan, dan penyejukan pra-penutupan automatik (pada unit minyak suhu tinggi dan air bertekanan). Sebelum dibungkus dalam peti kayu, setiap mesin menjalani ujian tekanan hidrostatik dan ujian kitaran terma beban penuh selama 24 jam dengan laporan pemeriksaan QA yang direkodkan mengikut piawaian ISO 9001:2015 dan CE.</p></details>
+          <details class="faq-item"><summary><span>Apakah syarat MOQ, tempoh pengeluaran, perlindungan waranti, dan penghantaran alat ganti?</span><span class="faq-plus">+</span></summary><p>MOQ ialah 1 unit bagi pesanan standard dan voltan khas, dengan penjenamaan label persendirian OEM/ODM serta warna kabinet khas tersedia untuk pengedar dan pembuat mesin. Model standard 6–24 kW dihantar dalam 7–12 hari bekerja; sistem kuasa tinggi khas (36–72 kW) atau sistem berbilang zon dihantar dalam 12–20 hari bekerja. Semua unit disertakan waranti 12 bulan yang disokong oleh penghantaran global DHL/FedEx dalam masa 48 jam bagi pam, SSR, pemanas, penderia, dan pengawal yang tersedia dalam stok.</p></details>
+        </div>
+      </div>
+    </section>
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Panduan Teknikal</span>
+            <h2 class="h2">Panduan Kejuruteraan Berkaitan</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">Semua 16 Panduan →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>GUIDE 01</span></div>
+              <h3><a href="../resources/water-vs-oil-mtc-guide.html">Pengawal Suhu Acuan (MTC) Jenis Air lwn. Jenis Minyak: Cara Memilih</a></h3>
+              <p>Bandingkan kecekapan pemindahan haba, had suhu operasi (120°C / 180°C / 350°C), kos penyelenggaraan, dan aplikasi resin yang ideal.</p>
+            </div>
+            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">Baca Panduan Penuh →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 04</span></div>
+              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">Cara Mengira Kuasa Pemanasan Pengawal Suhu Acuan (MTC) (Formula kW &amp; Contoh)</a></h3>
+              <p>Kuasai formula kuasa pemanasan pengawal suhu acuan dengan carta berat acuan, faktor kehilangan terma, pengiraan aliran pam bergelora, serta contoh kiraan air dan minyak.</p>
+            </div>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">Baca Panduan Penuh →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 05</span></div>
+              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">Penggera Lazim Pengawal Suhu Acuan (MTC) &amp; Senarai Semak Penyelesaian Masalah Lapangan</a></h3>
+              <p>Selesaikan masalah penggera lazim pengawal suhu acuan—termasuk fasa songsang, tekanan bekalan rendah, suhu lampau pemanas, dan ayunan suhu—menggunakan semakan elektrik dan hidraulik lapangan yang sistematik.</p>
+            </div>
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">Baca Panduan Penuh →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+</main>
 
   <footer class="site-footer">
     <div class="container">
@@ -373,6 +606,7 @@
         <span><a href="../index.html">Utama</a> · <a href="index.html">Produk</a> · <a href="../contact.html">Hubungi Kami</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>Alat Penentuan Saiz Kejuruteraan Percuma:</span> <a href="../tools/mtc-power-calculator.html">Kalkulator Kuasa kW MTC</a> <a href="../tools/chiller-sizing-calculator.html">Kalkulator Penentuan Saiz Chiller</a> <span style="margin-left:8px;">Pasaran Eksport Global:</span> <a href="../markets/mexico-latam.html">Mexico &amp; Amerika Latin</a> <a href="../markets/middle-east.html">Timur Tengah &amp; MENA</a> <a href="../markets/southeast-asia.html">Asia Tenggara</a> <a href="../markets/india.html">India</a> <a href="../markets/turkey.html">Türkiye</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../products/mold-temperature-controller.html" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/products/mold-temperature-controller.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/injection-molding-chiller-sizing-formula.html">
+  <title>Plastik Enjeksiyon Chiller Kapasite Hesaplama Formülü ve Tablosu | KronTherm</title>
+  <meta name="description" content="KronTherm&#x27;in polimer entalpi formülleri, çözümlü örnekleri ve 100T–1000T seçim tablosuyla kesin plastik enjeksiyon chiller tonajı ve HP değerini hesaplayın.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/chiller-air.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:title" content="Plastik Enjeksiyon Chiller Kapasite Hesaplama Formülü ve Tablosu | KronTherm">
+  <meta property="og:description" content="KronTherm&#x27;in polimer entalpi formülleri, çözümlü örnekleri ve 100T–1000T seçim tablosuyla kesin plastik enjeksiyon chiller tonajı ve HP değerini hesaplayın.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/tr/resources/injection-molding-chiller-sizing-formula.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Plastik Enjeksiyon Chiller Kapasite Hesaplama Formülü ve Tablosu | KronTherm">
+  <meta name="twitter:description" content="KronTherm&#x27;in polimer entalpi formülleri, çözümlü örnekleri ve 100T–1000T seçim tablosuyla kesin plastik enjeksiyon chiller tonajı ve HP değerini hesaplayın.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Ana Sayfa",
+          "item": "https://jw689132-ship-it.github.io/mowenji/tr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Teknik Rehberler",
+          "item": "https://jw689132-ship-it.github.io/mowenji/tr/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Chiller Tonaj ve HP Kapasite Formülü",
+          "item": "https://jw689132-ship-it.github.io/mowenji/tr/resources/injection-molding-chiller-sizing-formula.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Plastik Enjeksiyon Chiller Tonaj ve HP Kapasite Hesaplama Formülü (100T–1000T Tablolu)",
+      "description": "KronTherm'in polimer entalpi formülleri, çözümlü örnekleri ve 100T–1000T seçim tablosuyla kesin plastik enjeksiyon chiller tonajı ve HP değerini hesaplayın.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg"
+      ],
+      "inLanguage": "tr",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/tr/resources/injection-molding-chiller-sizing-formula.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "500 tonluk bir plastik enjeksiyon makinesi için kaç ton chiller kapasitesine ihtiyacım var?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "500T bir makinede genel amaçlı PP veya ABS enjeksiyonu (80–130 kg/h kapasite) için kalıp soğutması tipik olarak 11–17,5 kW (3,1–5,0 RT) gerektirir; bu da 35°C ortamda 8–10 HP hava soğutmalı chillere karşılık gelir. Makine 180+ kg/h hızında ince etli ambalaj basıyorsa veya 45°C atölyede çalışıyorsa 12–15 HP'ye çıkın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Plastik enjeksiyon chillerim makinenin hidrolik yağını da soğutmalı mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Çoğu tesiste hayır. Hidrolik yağ 28°C–32°C soğutma suyu ister ve bunu düşük maliyetli bir soğutma kulesi verimli biçimde karşılar. Hidrolik yağı 10°C chillere bağlamak fazladan %25–%35 chiller tonajı tüketir ve uzaklaştırılan kW başına elektrik maliyetini ikiye katlar; bu yüzden yağı yalnızca su kıtlığı olan kapalı devre tesislerde veya 1–2 makineli kompakt atölyelerde chillere bağlayın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir plastik enjeksiyon kalıbında ideal soğuk su ΔT farkı nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hassas parçalar için kalıp giriş ve çıkışı arasında 2°C–3°C sıcaklık farkı (ΔT) hedefleyin ve asla 5°C'yi aşmayın. 5°C üzerindeki ΔT yetersiz akış hızını gösterir; bu da dengesiz çekmeye, çarpılmaya ve kalın burçlar veya yolluk girişleri yakınında sıcak noktalara neden olur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "1 chiller HP değeri kW ve Soğutma Tonuna (RT) nasıl çevrilir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standart derecelendirmede (7°C–10°C çıkış suyu, 35°C ortam) endüstriyel plastik chillerlerinde 1 nominal HP, hava soğutmalı ünitelerde yaklaşık 2,9–3,0 kW (0,83–0,85 RT), su soğutmalı ünitelerde ise 3,3–3,5 kW (0,94–1,00 RT) verir. Yalnızca motor HP değerine güvenmek yerine daima beyan edilen soğutma kW değerini doğrulayın."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 ve CE Sertifikalı Doğrudan Üretici · 48 Saatte Küresel Yedek Parça Sevkiyatı</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Hesaplama Araçları</a>
+          <a href="../markets/mexico-latam.html">İhracat Pazarları</a>
+          <a href="../factory.html">Fabrika ve Kalite Güvence</a>
+          <a href="../resources/index.html">Teknik Rehberler</a>
+          <a data-wa-msg="Merhaba, KronTherm&#x27;den fabrika fiyatı ve kapasite seçimi desteği almak istiyorum." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>TERMAL &amp; YARDIMCI SİSTEMLER</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Ürünler</a>
+            <a href="../applications.html">Uygulamalar</a>
+            <a href="../factory.html">Fabrika ve Kalite Güvence</a>
+            <a href="../resources/index.html" class="active">Teknik Rehberler</a>
+            <a href="../tools/mtc-power-calculator.html">Hesaplama Araçları</a>
+            <a href="../markets/mexico-latam.html">İhracat Pazarları</a>
+            <a href="../contact.html">İletişim</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Merhaba, KronTherm&#x27;den fabrika fiyatı ve kapasite seçimi desteği almak istiyorum." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Doğrudan Fabrika Teklifi" class="btn btn-primary btn-sm">Teklif İste</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Ürünler</a>
+          <a href="../applications.html">Uygulamalar</a>
+          <a href="../factory.html">Fabrika ve Kalite Güvence</a>
+          <a href="../resources/index.html">Teknik Rehberler</a>
+          <a href="../tools/mtc-power-calculator.html">Hesaplama Araçları</a>
+          <a href="../markets/mexico-latam.html">İhracat Pazarları</a>
+          <a href="../contact.html">İletişim</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Ana Sayfa</a> /
+      <a href="index.html">Teknik Rehberler</a> /
+      <strong>Chiller Tonaj ve HP Kapasite Formülü</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">REHBER 02 · ENDÜSTRİYEL CHİLLERLER</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Plastik Enjeksiyon Chiller Tonaj ve HP Kapasite Hesaplama Formülü (100T–1000T Tablolu)</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">KronTherm Termal Mühendislik Ekibi · 2026 Güncellemesi · 8 dk okuma</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Plastik Enjeksiyon Chiller Tonaj ve HP Kapasite Hesaplama Formülü (100T–1000T Tablolu)" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Pratik Mühendislik Kuralı</div>
+          <p>Hızlı ön boyutlandırma için hızlı çevrimli yarı kristalin polimerlerde (PP, HDPE, PA) her 50–60 ton kapama kuvvetine 1 soğutma tonu (3,52 kW), amorf polimerlerde (ABS, PS, PC) ise her 70–85 tona 1 soğutma tonu ayırın. Kesin satın alma öncesinde net kalıp ısı çekimini daima saatlik hammadde işleme miktarından (kg/h × ΔH ÷ 3.600) doğrulayın, 1,20–1,30 emniyet katsayısıyla çarpın ve atölye havası 35°C'yi aşıyorsa ortam derating faktörünü uygulayın.</p>
+        </div>
+
+      <h2>1. Temel Hammadde Kapasitesine Dayalı Chiller Boyutlandırma Formülü</h2>
+      <p>Plastik enjeksiyon chillerini yalnızca makine kapama tonajına göre seçmek, ince etli ambalaj hatlarını %30 küçük, kalın etli teknik parça makinelerini ise %40 gereğinden büyük boyutlandırmaya sıkça yol açar. Kalıp gözlerine giren kesin ısı yükü, saatte enjekte edilen erimiş plastik kütlesinden ve eriyik enjeksiyon sıcaklığı ile parça çıkış sıcaklığı arasında uzaklaştırılan toplam entalpiden (duyulur ısı artı kristallenme gizli ısısı) gelir.</p>
+      <p>Temel Kalıp Soğutma Formülü: Q_mold (kW) = [M (kg/h) × ΔH (kJ/kg)] ÷ 3.600. kW değerini Soğutma Tonuna (RT) çevirmek için 3,517'ye bölün (1 RT = 3,517 kW = 3.024 kcal/h = 12.000 BTU/h). Standart 35°C ortam ve 7°C–10°C su çıkışında nominal hava soğutmalı chiller beygir gücünü (HP) bulmak için tasarım soğutma yükünü (kW) 2,9–3,0 kW/HP'ye (su soğutmalı chillerler için 3,3–3,5 kW/HP'ye) bölün.</p>
+      <ul><li>Saatlik hammadde işleme kapasitesi M (kg/h) = [Soğuk yolluklar dahil toplam baskı ağırlığı (g) ÷ 1.000] × [3.600 ÷ Çevrim Süresi (sn)].</li><li>Yarı kristalin polimerler (PP, HDPE, LDPE, POM, PA) katılaşırken yüksek miktarda erime/kristallenme gizli ısısı açığa çıkarır ve amorf polimerlere (ABS, PS, PMMA) kıyasla kg başına %55–%85 daha fazla soğutma kapasitesi gerektirir.</li><li>Sıcak yolluk manifoldu radyasyon ısısı, soğuk su hattı ısı kazancı ve gelecekteki çevrim süresi iyileştirmelerini karşılamak için 1,20–1,25 tasarım emniyet katsayısı ekleyin.</li><li>Mümkün olduğunca hidrolik yağ soğutmasını ayrı bir 28°C–32°C soğutma kulesi devresinde tutun; hidrolik yağı 10°C chiller suyuyla soğutmak chiller kapasitesinin %25–%35'ini düşük seviyeli ısıya harcar.</li></ul>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Hammadde Tipi</th><th>Polimer Yapısı</th><th>Eriyik → Çıkış Sıcaklığı</th><th>Isı Uzaklaştırma ΔH (kJ/kg)</th><th>1 RT (3,52 kW) Başına Kapasite</th></tr></thead><tbody>
+            <tr><td>HDPE</td><td>Yarı kristalin</td><td>220°C → 65°C</td><td>550 kJ/kg</td><td>23.0 kg/h</td></tr>
+            <tr><td>PA6 / PA66 (Polyamid)</td><td>Yarı kristalin</td><td>275°C → 95°C</td><td>510 kJ/kg</td><td>24.8 kg/h</td></tr>
+            <tr><td>PP (Polipropilen)</td><td>Yarı kristalin</td><td>220°C → 70°C</td><td>460 kJ/kg</td><td>27.5 kg/h</td></tr>
+            <tr><td>LDPE</td><td>Yarı kristalin</td><td>200°C → 60°C</td><td>470 kJ/kg</td><td>26.9 kg/h</td></tr>
+            <tr><td>PET (Preformlar)</td><td>Hızlı soğutmalı</td><td>275°C → 75°C</td><td>400 kJ/kg</td><td>31.6 kg/h</td></tr>
+            <tr><td>PC (Polikarbonat)</td><td>Amorf</td><td>290°C → 110°C</td><td>330 kJ/kg</td><td>38.4 kg/h</td></tr>
+            <tr><td>ABS</td><td>Amorf</td><td>230°C → 75°C</td><td>300 kJ/kg</td><td>42.2 kg/h</td></tr>
+            <tr><td>PS / GPPS</td><td>Amorf</td><td>210°C → 70°C</td><td>250 kJ/kg</td><td>50.6 kg/h</td></tr>
+            <tr><td>Sert PVC</td><td>Amorf</td><td>185°C → 65°C</td><td>195 kJ/kg</td><td>64.9 kg/h</td></tr>
+          </tbody></table></div>
+      <h2>2. Adım Adım Çözümlü Boyutlandırma Örneği (350T PP Enjeksiyon Makinesi)</h2>
+      <p>Polipropilen (PP) otomotiv trim klipsi üreten 350 tonluk servo-hidrolik bir plastik enjeksiyon makinesini ele alalım. 4 gözlü soğuk yolluklu kalıbın toplam baskı ağırlığı 420 g (0,42 kg), çevrim süresi 24 saniye ve atölye yaz ortam sıcaklığı 40°C'dir. Hidrolik yağ soğutucusu mevcut soğutma kulesinde çalıştığından chiller yalnızca kalıp soğutmasını üstlenir.</p>
+      <p>Adım 1 — Saatlik kapasiteyi hesaplayın: 3.600 ÷ 24 sn = 150 baskı/saat; M = 0,42 kg × 150 = 63 kg/h. Adım 2 — Net kalıp ısı yükü: Q_mold = (63 × 460) ÷ 3.600 = 8,05 kW (2,29 RT). Adım 3 — Manifold kayıpları ve çevrim payı için 1,25 emniyet katsayısı uygulayın: Q_design = 8,05 × 1,25 = 10,06 kW (2,86 RT). Adım 4 — 40°C ortam havasına göre kapasite düşümü (derating) uygulayın (standart hava soğutmalı chillerler 35°C katalog değerine kıyasla 40°C'de ~%12 kapasite kaybeder): Q_nominal = 10,06 ÷ 0,88 = 11,43 kW (3,25 RT). Adım 5 — Hava soğutmalı HP'ye çevirin: 11,43 ÷ 2,9 = 3,94 HP; dolayısıyla 5 HP hava soğutmalı endüstriyel chiller (35°C'de ~14,5 kW nominal) seçin.</p>
+      <ul><li>Soğuk Su Debi Kontrolü: Debi (L/min) = (Q_design kW × 14,33) ÷ ΔT. Sıkı bir 3°C kalıp sıcaklık artışında 10,06 kW için gereken debi = (10,06 × 14,33) ÷ 3 = 48,1 L/min (2,88 m³/h).</li><li>Pompa Basma Yüksekliği Kontrolü: Hızlı kaplinli standart çok gözlü kalıplar, paralel devrelerde türbülanslı akışı (Reynolds sayısı Re &gt; 4.000) sürdürmek için 2,5–3,5 bar (25–35 mSS) diferansiyel basınç gerektirir.</li><li>Bu makine ayrıca 6,0 kW hidrolik yağ ısısını da chillere verseydi toplam tasarım yükü 17,5 kW'a fırlayacak ve 5 HP yerine 8 HP chiller seçmek gerekecekti.</li></ul>
+      <h2>3. 100T–1000T Plastik Enjeksiyon Chiller Boyutlandırma Tablosu</h2>
+      <p>Kesin kalıp baskı ağırlıkları netleşmeden önce yeni bir enjeksiyon holü planlarken veya merkezi soğutma tesisi bütçelerken aşağıdaki makine tonajı referans tablosunu kullanın. Değerler 10°C–12°C besleme suyunda özel kalıp soğutmasını, 35°C ortam havasını ve tipik soğuk yolluk oranlarıyla karma PP/ABS üretimini varsayar.</p>
+      <p>Yüksek hızlı ince etli ambalaj makinelerinde (ör. 5–8 saniyelik IML gıda kabı çevrimleri) veya PET preform hatlarında saatlik kg/h hammadde işleme miktarı genel amaçlı enjeksiyonun yaklaşık iki katı olduğundan standart sütunun bir ila iki kademe üzerindeki chiller boyutunu seçin.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Makine Kapama Kuvveti</th><th>Tipik Kapasite (kg/h)</th><th>Net Kalıp Yükü (kW / RT)</th><th>Önerilen Hava Soğutmalı HP</th><th>Hedef Debi (ΔT 3°C'de L/min)</th></tr></thead><tbody>
+            <tr><td>100T</td><td>15–25 kg/h</td><td>2.0–3.2 kW (0.6–0.9 RT)</td><td>2–3 HP</td><td>10–16 L/min</td></tr>
+            <tr><td>160T</td><td>25–40 kg/h</td><td>3.5–5.5 kW (1.0–1.6 RT)</td><td>3 HP</td><td>17–26 L/min</td></tr>
+            <tr><td>250T</td><td>40–65 kg/h</td><td>5.5–8.5 kW (1.6–2.4 RT)</td><td>5 HP</td><td>26–41 L/min</td></tr>
+            <tr><td>350T</td><td>55–90 kg/h</td><td>7.5–12.0 kW (2.1–3.4 RT)</td><td>5–8 HP</td><td>36–57 L/min</td></tr>
+            <tr><td>500T</td><td>80–130 kg/h</td><td>11.0–17.5 kW (3.1–5.0 RT)</td><td>8–10 HP</td><td>53–84 L/min</td></tr>
+            <tr><td>650T</td><td>110–175 kg/h</td><td>15.0–23.0 kW (4.3–6.5 RT)</td><td>10–12 HP</td><td>72–110 L/min</td></tr>
+            <tr><td>800T</td><td>140–220 kg/h</td><td>19.0–29.0 kW (5.4–8.2 RT)</td><td>12–15 HP</td><td>91–139 L/min</td></tr>
+            <tr><td>1,000T</td><td>180–280 kg/h</td><td>24.0–37.0 kW (6.8–10.5 RT)</td><td>15–20 HP</td><td>115–177 L/min</td></tr>
+          </tbody></table></div>
+      <h2>4. Çok Makineli Tesisler İçin Merkezi Chiller Eş Zamanlılık (Diversite) Faktörleri</h2>
+      <p>6 ila 30 plastik enjeksiyon makinesini besleyen merkezi bir soğuk su sistemini boyutlandırırken, eş zamanlılık faktörü uygulamadan her makinenin pik etiket yükünü toplamak tesisi gereğinden büyük boyutlandırır ve düşük yüklü vardiyalarda sık dur-kalk çalışmasına yol açar. Tersine, aşırı düşük bir eş zamanlılık faktörü varsaymak da her makinenin aynı anda PP kap bastığı yaz öğleden sonralarında kalıpları soğutmasız bırakır.</p>
+      <p>Çok makineli tesislerde karma üretim programları için 4–8 makinede 0,85, 9–15 makinede 0,80 ve 16+ makinede 0,75 eş zamanlılık faktörü uygulayın—ancak tüm makineler 7/24 kesintisiz aynı ambalaj kalıplarını basıyorsa 0,95–1,00 kullanın. Su sıcaklığını ±0,5°C içinde sabit tutmak için merkezi sistemleri çift devreli scroll veya Hanbell vidalı chillerler (%25–%50–%75–%100 kapasite kademelendirme) ve soğutma kW başına 10–15 litre hacimli izoleli ara depo ile eşleştirin.</p>
+      <ul><li>Ara depo pratik kuralı: 100 kW merkezi bir chiller, kalıp değişimleri sırasında sık kompresör yeniden başlatmalarını önlemek için 1.000–1.500 L izoleli paslanmaz çelik ara depoya ihtiyaç duyar.</li><li>4 makine veya 20 makine açıkken kolektör basıncının 3,5–4,0 bar'da sabit kalması için sekonder frekans invertörlü (VFD) bir proses pompa hattı kurun.</li><li>Planlı kondenser temizliğinin üretimi asla durdurmaması için 60 HP üzerindeki tesislerde çift bağımsız chiller (N+1 veya 2×%50 yedeklilik) kullanın.</li></ul>
+      <h2>5. Çevrim Süresi Kaymasına Yol Açan Dört Boyutlandırma Tuzağı</h2>
+      <p>Hesaplanan kW kağıt üzerinde hammadde yüküyle eşleşse bile gerçek üretim holleri soğuk su sıcaklığı uyumsuzluğu, ortam ısısı ve yetersiz hidrolik tasarım yüzünden etkin soğutma kapasitesi kaybeder. Ekipman seçimi aşamasında bu dört faktörü düzeltmek kronik yaz çevrim uzamalarını önler.</p>
+      <p>Nominal HP değerinin tüm üreticiler veya çalışma noktaları arasında aynı soğutmayı verdiğini asla varsaymayın. Soğuk su besleme sıcaklığını 12°C'den 6°C'ye düşürmek emiş gazı yoğunluğunu azalttığı için kompresör soğutma çıkışını yaklaşık %15–%18 düşürür. Chiller kapasite eğrisini her zaman tam çıkış suyu sıcaklığınıza (LWT) ve yaz pik ortam sıcaklığınıza göre talep edin.</p>
+      <ul><li>Çıkış suyu sıcaklığını (LWT) göz ardı etmek: 12°C LWT'de 30 kW veren 10 HP bir chiller, 6°C LWT'de yalnızca 25 kW verebilir.</li><li>Küçük çaplı kalıp hortumları ve hızlı kaplinler: Hortum iç çapını 12 mm'den 8 mm'ye düşürmek basınç düşümünü dört katına çıkarır, akışı laminer rejime (Re &lt; 2.300) düşürür ve ısı transferini %50 azaltır.</li><li>Nemli atölyelerde kalıp terlemesi: %75+ bağıl nemli iklimlerde (Güneydoğu Asya, Hindistan kıyıları, Güney Çin) 12°C–14°C altındaki soğuk su kalıp yüzeylerinde yoğuşma yapar—körlemesine 7°C ayarlamak yerine çiğlenme noktası kontrolü veya kalıp nem alma ünitesi kullanın.</li><li>Hava soğutmalı chillerleri egzoz kanalı olmadan kapalı mekana koymak: Her 10 HP chiller odaya ~38 kW ısı atarak ortam havasını 42°C üzerine çıkarır ve yüksek basınç duruşlarını tetikler.</li></ul>
+
+        <h2 style="margin-top:42px;">Sıkça Sorulan Sorular</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>500 tonluk bir plastik enjeksiyon makinesi için kaç ton chiller kapasitesine ihtiyacım var?</span><span class="faq-plus">+</span></summary><p>500T bir makinede genel amaçlı PP veya ABS enjeksiyonu (80–130 kg/h kapasite) için kalıp soğutması tipik olarak 11–17,5 kW (3,1–5,0 RT) gerektirir; bu da 35°C ortamda 8–10 HP hava soğutmalı chillere karşılık gelir. Makine 180+ kg/h hızında ince etli ambalaj basıyorsa veya 45°C atölyede çalışıyorsa 12–15 HP'ye çıkın.</p></details>
+        <details class="faq-item"><summary><span>Plastik enjeksiyon chillerim makinenin hidrolik yağını da soğutmalı mı?</span><span class="faq-plus">+</span></summary><p>Çoğu tesiste hayır. Hidrolik yağ 28°C–32°C soğutma suyu ister ve bunu düşük maliyetli bir soğutma kulesi verimli biçimde karşılar. Hidrolik yağı 10°C chillere bağlamak fazladan %25–%35 chiller tonajı tüketir ve uzaklaştırılan kW başına elektrik maliyetini ikiye katlar; bu yüzden yağı yalnızca su kıtlığı olan kapalı devre tesislerde veya 1–2 makineli kompakt atölyelerde chillere bağlayın.</p></details>
+        <details class="faq-item"><summary><span>Bir plastik enjeksiyon kalıbında ideal soğuk su ΔT farkı nedir?</span><span class="faq-plus">+</span></summary><p>Hassas parçalar için kalıp giriş ve çıkışı arasında 2°C–3°C sıcaklık farkı (ΔT) hedefleyin ve asla 5°C'yi aşmayın. 5°C üzerindeki ΔT yetersiz akış hızını gösterir; bu da dengesiz çekmeye, çarpılmaya ve kalın burçlar veya yolluk girişleri yakınında sıcak noktalara neden olur.</p></details>
+        <details class="faq-item"><summary><span>1 chiller HP değeri kW ve Soğutma Tonuna (RT) nasıl çevrilir?</span><span class="faq-plus">+</span></summary><p>Standart derecelendirmede (7°C–10°C çıkış suyu, 35°C ortam) endüstriyel plastik chillerlerinde 1 nominal HP, hava soğutmalı ünitelerde yaklaşık 2,9–3,0 kW (0,83–0,85 RT), su soğutmalı ünitelerde ise 3,3–3,5 kW (0,94–1,00 RT) verir. Yalnızca motor HP değerine güvenmek yerine daima beyan edilen soğutma kW değerini doğrulayın.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Makineleriniz İçin Ücretsiz Chiller Kapasite Hesabı İster misiniz?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Makine tonajınızı, hammadde tipinizi, saatlik kg/h işleme miktarınızı ve yaz pik ortam sıcaklığınızı paylaşın—bir KronTherm mühendisi 1 saat içinde kesin kW/HP boyutlandırma formunu iletsin.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Plastik Enjeksiyon Chiller Kapasite Hesabı ve Teklifi" class="btn btn-primary btn-sm">Fabrika Teklifi İste →</button>
+            <a data-wa-msg="Merhaba KronTherm, plastik enjeksiyon chiller boyutlandırma rehberinizi okudum ve makinelerim için kesin chiller HP hesabında destek rica ediyorum." class="btn btn-wa btn-sm">WhatsApp Mühendis Hattı</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Ürünler</span>
+            <h2 class="h2">Bu Proses İçin Önerilen Ekipmanlar</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Tüm 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="KronTherm AC Serisi hava soğutmalı paket tip endüstriyel chiller ön görünüm" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC Serisi · Tak-Çalıştır Proses Soğutma</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">Hava Soğutmalı Paket Tip Chiller (AC Serisi)</a></h3>
+              <p>Copeland scroll kompresörlü ve dahili paslanmaz tanklı, soğutma kulesi gerektirmeyen 3 ila 60 HP arası tak-çalıştır hava soğutmalı paket tip chiller (su soğutma grubu).</p>
+              <div class="submodel-meta"><span class="submodel-chip">KAPASİTE: 3–60 HP</span><span class="submodel-chip">ÇIKIŞ SICAKLIĞI: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 USD'den başlayan</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="KronTherm WCS Serisi merkezi su soğutmalı çift vidalı chiller" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WCS Serisi · Ağır Hizmet Merkezi Tesis</div>
+              <h3><a href="../products/water-cooled-screw-chiller.html">Su Soğutmalı Vidalı Chiller (WCS Serisi)</a></h3>
+              <p>7/24 tesis geneli soğutma için Hanbell veya Bitzer kompresörlü ve Siemens PLC kontrollü 40 ila 200 HP merkezi su soğutmalı çift vidalı chillerler.</p>
+              <div class="submodel-meta"><span class="submodel-chip">KAPASİTE: 40–200 HP</span><span class="submodel-chip">SOĞUTMA YÜKÜ: 135–675 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 USD'den başlayan</span>
+                <a href="../products/water-cooled-screw-chiller.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="KronTherm AC-T48 48°C yüksek ortam sıcaklığı tropikalize hava soğutmalı endüstriyel chiller" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC-T48 Serisi · Gerçek T3 Yüksek Ortam Sınıfı</div>
+              <h3><a href="../products/tropical-48c-industrial-chiller.html">48°C Tropikal Chiller (AC-T48 Serisi)</a></h3>
+              <p>Yaz aylarındaki yüksek basınç duruşlarını ortadan kaldıran R134a kompresörlü ve büyütülmüş epoksi kaplı kondenserli, 48°C ortam sıcaklığına derecelendirilmiş gerçek T3 tropikalize endüstriyel chillerler.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAKS. ORTAM: 48°C'ye kadar (T3)</span><span class="submodel-chip">REFRIGERANT: Düşük Basınç R134a</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 USD'den başlayan</span>
+                <a href="../products/tropical-48c-industrial-chiller.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Teknik Rehberler</span>
+            <h2 class="h2">İlgili Mühendislik Rehberleri</h2>
+          </div>
+          <a href="index.html" class="text-link">Tüm 16 Rehber →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>ENDÜSTRİYEL CHİLLERLER</span><span>REHBER 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">Hava Soğutmalı ve Su Soğutmalı Endüstriyel Chiller: 5 Yıllık Enerji, Su ve TCO Karşılaştırması</a></h3>
+              <p>Hava soğutmalı ve su soğutmalı endüstriyel chillerleri 5 yıllık elektrik tüketimi, soğutma kulesi su buharlaşması, kimyasal şartlandırma maliyetleri ve 40–60 HP TCO başa baş noktasına göre karşılaştırın.</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Rehberin Tamamını Oku →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>ENDÜSTRİYEL CHİLLERLER</span><span>REHBER 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">45°C–48°C Atölyeler İçin Endüstriyel Chiller Boyutlandırma: Orta Doğu, Hindistan ve Meksika Rehberi</a></h3>
+              <p>45°C–48°C chiller kapasite düşüm (derating) faktörleri, R134a T3 spesifikasyonları ve dış mekan kurulum kurallarıyla Orta Doğu, Hindistan ve Meksika tesislerinde öğleden sonra yüksek basınç duruşlarını önleyin.</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">Rehberin Tamamını Oku →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>REHBER 10</span></div>
+              <h3><a href="mtc-vs-chiller-injection-molding-guide.html">Kalıp Şartlandırıcı ve Endüstriyel Chiller: İkisine de İhtiyacınız Var mı?</a></h3>
+              <p>Çevrim süresini ve parça kalitesini kontrol etmek için plastik enjeksiyon makinelerinin ne zaman yalnızca chillere, yalnızca şartlandırıcıya veya soğuk su beslemeli bir şartlandırıcı devresine ihtiyaç duyduğunu öğrenin.</p>
+            </div>
+            <a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">Rehberin Tamamını Oku →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Ana Sayfa</a> ·
+          <a href="../products/index.html">Ürünler</a> ·
+          <a href="../resources/index.html">Teknik Rehberler</a> ·
+          <a href="../applications.html">Uygulamalar</a> ·
+          <a href="../factory.html">Fabrika ve Kalite Güvence</a> ·
+          <a href="../contact.html">İletişim</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Ücretsiz Mühendislik Kapasite Hesaplama Araçları:</span>
+        <a href="../tools/mtc-power-calculator.html">Kalıp Şartlandırıcı kW Güç Hesaplayıcı</a>
+        <a href="../tools/chiller-sizing-calculator.html">Chiller Kapasite Hesaplayıcı</a>
+        <span style="margin-left:8px;">Küresel İhracat Pazarları:</span>
+        <a href="../markets/mexico-latam.html">Meksika ve Latin Amerika</a>
+        <a href="../markets/middle-east.html">Orta Doğu ve MENA</a>
+        <a href="../markets/southeast-asia.html">Güneydoğu Asya</a>
+        <a href="../markets/india.html">Hindistan</a>
+        <a href="../markets/turkey.html">Türkiye</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/injection-molding-chiller-sizing-formula.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/injection-molding-chiller-sizing-formula.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/injection-molding-chiller-sizing-formula.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/injection-molding-chiller-sizing-formula.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/injection-molding-chiller-sizing-formula.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/injection-molding-chiller-sizing-formula.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/injection-molding-chiller-sizing-formula.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/injection-molding-chiller-sizing-formula.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/injection-molding-chiller-sizing-formula.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/injection-molding-chiller-sizing-formula.html" hreflang="tr" data-footer-lang="tr" class="active" aria-current="page">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Merhaba, ekipman boyutlandırma ve fiyatlandırma konusunda bir KronTherm mühendisiyle görüşmek istiyorum." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Mühendise Sor</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Merhaba, ekipman boyutlandırma ve fiyatlandırma konusunda bir KronTherm mühendisiyle görüşmek istiyorum." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Doğrudan Fabrika Teklifi" class="btn btn-primary">Teklif Al</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Doğrudan Fabrika Teklifi</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Doğrudan Fabrika Teklifi İste</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Uygulama mühendisimiz teknik özellikler ve fabrika fiyatlarıyla 1 iş saati içinde yanıt verecektir.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Adınız Soyadınız *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Telefon (ülke koduyla) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Kurumsal E-posta *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Model, kW/HP kapasite, yerel voltaj (ör. 380V 50Hz / 440V 60Hz) ve adet bilgisini belirtin..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Fabrika Teklifi İçin Talebi Gönder →</button>
+        </form>
+        <div class="modal-divider">Veya Doğrudan WhatsApp'tan Yazın</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/tr.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

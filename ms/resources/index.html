@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="ms_MY">
@@ -92,7 +92,9 @@
           </div>
           <span class="topbar-slogan">Perpustakaan Teknikal KronTherm · Panduan Kejuruteraan Praktikal Untuk Pengilang Plastik</span>
         </div>
-        <div class="topbar-links"><a data-wa-msg="Helo, saya ada soalan teknikal mengenai pemilihan saiz peralatan sokongan plastik." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasaran Eksport</a><a data-wa-msg="Helo, saya ada soalan teknikal mengenai pemilihan saiz peralatan sokongan plastik." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
       </div>
     </div>
 
@@ -146,32 +148,148 @@
   <main>
     <section class="section">
       <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Panduan Teknikal</span>
+            <h2 class="h2">Pangkalan Pengetahuan Kejuruteraan (16 Panduan Teknikal)</h2>
+            <p class="muted" style="margin-top:8px;">Formula kejuruteraan praktikal, perbandingan model, dan senarai semak penyelesaian masalah penggera yang ditulis untuk pengurus kilang serta pembeli peralatan.</p>
+          </div>
+        </div>
+        <div class="filter-bar" data-filter-group="guides">
+          <button type="button" class="filter-pill active" data-filter="all">Semua 16 Panduan</button>
+          <button type="button" class="filter-pill" data-filter="mtc">Kawalan Suhu Acuan</button>
+          <button type="button" class="filter-pill" data-filter="chiller">Penyejuk Industri (Chiller)</button>
+          <button type="button" class="filter-pill" data-filter="granulator">Mesin Pengisar / Penghancur Plastik</button>
+          <button type="button" class="filter-pill" data-filter="plant">Kejuruteraan Kilang</button>
+        </div>
         <div class="cases-grid" style="margin-top:0;">
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
             <div>
-              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 01</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">Pengawal Suhu Acuan Jenis Air vs. Jenis Minyak: Cara Memilih</a></h2>
-              <p>Bandingkan kecekapan pemindahan haba, had suhu operasi (120°C / 180°C / 350°C), kos penyelenggaraan, dan aplikasi resin yang paling sesuai.</p>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>GUIDE 01</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">Pengawal Suhu Acuan (MTC) Jenis Air lwn. Jenis Minyak: Cara Memilih</a></h2>
+              <p>Bandingkan kecekapan pemindahan haba, had suhu operasi (120°C / 180°C / 350°C), kos penyelenggaraan, dan aplikasi resin yang ideal.</p>
             </div>
             <div class="case-equip"><a href="water-vs-oil-mtc-guide.html" class="text-link">Baca Panduan Penuh →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
             <div>
               <div class="case-top"><span>PENYEJUK INDUSTRI (CHILLER)</span><span>PANDUAN 02</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/industrial-chiller.html#sizer">Formula Pengiraan Tan Chiller Pengacuan Suntikan</a></h2>
-              <p>Bagaimana daya pengapitan, berat suntikan, haba leburan resin, dan suhu persekitaran bengkel 45°C menentukan keperluan HP chiller sebenar anda.</p>
+              <h2 class="h3" style="margin-top:14px;"><a href="injection-molding-chiller-sizing-formula.html">Formula Penentuan Saiz Tan &amp; HP Penyejuk Pengacuan Suntikan (Dengan Carta 100T–1000T)</a></h2>
+              <p>Kira tan penyejukan, kW, dan HP penyejuk pengacuan suntikan yang tepat menggunakan formula entalpi resin, faktor pengurangan ambien, dan carta saiz mesin 100T–1000T yang disahkan.</p>
             </div>
-            <div class="case-equip"><a href="../products/industrial-chiller.html#sizer" class="text-link">Buka Pengira Saiz Chiller Interaktif →</a></div>
+            <div class="case-equip"><a href="injection-molding-chiller-sizing-formula.html" class="text-link">Baca Panduan Penuh →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
             <div>
-              <div class="case-top"><span>MESIN PENGISAR PLASTIK</span><span>PANDUAN 03</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/plastic-granulator.html">Memilih Geometri Rotor &amp; Bilah SKD-11 Untuk Bahan Kisar Semula Kurang Habuk</a></h2>
-              <p>Bila perlu memilih rotor cakar berperingkat berbanding bilah rata potongan-V untuk spru keras, botol acuan tiupan, dan sisa penyemperitan.</p>
+              <div class="case-top"><span>MESIN PENGISAR / PENGHANCUR PLASTIK</span><span>PANDUAN 03</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="plastic-granulator-rotor-blade-selection.html">Memilih Geometri Rotor Mesin Pengisar &amp; Bilah SKD-11 untuk Bahan Kisar Semula Plastik Berhabuk Rendah</a></h2>
+              <p>Pilih geometri rotor mesin pengisar optimum, aloi bilah SKD-11 atau karbida, kelegaan rotor, dan jaring skrin bagi mencapai bahan kisar semula seragam dengan habuk di bawah 2%.</p>
             </div>
-            <div class="case-equip"><a href="../products/plastic-granulator.html" class="text-link">Lihat Spesifikasi Pengisar →</a></div>
+            <div class="case-equip"><a href="plastic-granulator-rotor-blade-selection.html" class="text-link">Baca Panduan Penuh →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 04</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-heating-power-calculation-guide.html">Cara Mengira Kuasa Pemanasan Pengawal Suhu Acuan (MTC) (Formula kW &amp; Contoh)</a></h2>
+              <p>Kuasai formula kuasa pemanasan pengawal suhu acuan dengan carta berat acuan, faktor kehilangan terma, pengiraan aliran pam bergelora, serta contoh kiraan air dan minyak.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-heating-power-calculation-guide.html" class="text-link">Baca Panduan Penuh →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 05</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-common-alarms-troubleshooting.html">Penggera Lazim Pengawal Suhu Acuan (MTC) &amp; Senarai Semak Penyelesaian Masalah Lapangan</a></h2>
+              <p>Selesaikan masalah penggera lazim pengawal suhu acuan—termasuk fasa songsang, tekanan bekalan rendah, suhu lampau pemanas, dan ayunan suhu—menggunakan semakan elektrik dan hidraulik lapangan yang sistematik.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-common-alarms-troubleshooting.html" class="text-link">Baca Panduan Penuh →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>PENYEJUK INDUSTRI (CHILLER)</span><span>PANDUAN 06</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="air-cooled-vs-water-cooled-chiller-guide.html">Penyejuk Industri (Chiller) Sejukan Udara lwn. Sejukan Air: Perbandingan Kuasa, Air &amp; TCO 5 Tahun</a></h2>
+              <p>Bandingkan penyejuk industri sejukan udara dan sejukan air merentasi penggunaan elektrik 5 tahun, penyejatan air menara penyejuk, kos rawatan kimia, dan titik silang TCO 40–60 HP.</p>
+            </div>
+            <div class="case-equip"><a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Baca Panduan Penuh →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>PENYEJUK INDUSTRI (CHILLER)</span><span>PANDUAN 07</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="chiller-high-pressure-alarm-troubleshooting.html">Penggera Tekanan Tinggi, Aliran &amp; Beku Penyejuk Industri (Chiller): Punca Utama &amp; Pembaikan Lapangan</a></h2>
+              <p>Kenal pasti dan selesaikan penggera tekanan tinggi, aliran rendah, serta anti-beku penyejat penyejuk industri menggunakan garis dasar tekanan bahan pendingin, semakan pendekatan pemeluwap, dan prosedur pembaikan lapangan selamat.</p>
+            </div>
+            <div class="case-equip"><a href="chiller-high-pressure-alarm-troubleshooting.html" class="text-link">Baca Panduan Penuh →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>PENYEJUK INDUSTRI (CHILLER)</span><span>PANDUAN 08</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="high-ambient-48c-chiller-guide.html">Menentukan Saiz Penyejuk Industri untuk Bengkel 45°C–48°C: Panduan Timur Tengah, India &amp; Mexico</a></h2>
+              <p>Cegah hentian tekanan tinggi tengah hari di kilang Timur Tengah, India, dan Mexico dengan faktor pengurangan penyejuk 45°C–48°C, spesifikasi T3 R134a, dan garis panduan pemasangan luar.</p>
+            </div>
+            <div class="case-equip"><a href="high-ambient-48c-chiller-guide.html" class="text-link">Baca Panduan Penuh →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 09</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="die-casting-mold-temperature-control-guide.html">Panduan Prapemanasan Acuan Tuangan Mati Aluminium &amp; Zink serta Kawalan Minyak Terma 350°C</a></h2>
+              <p>Optimumkan kualiti tuangan mati aluminium, zink, dan magnesium dengan prapemanasan minyak terma dwi-zon 300°C–350°C, penyingkiran haba keadaan mantap, serta protokol keselamatan pam pacuan magnet.</p>
+            </div>
+            <div class="case-equip"><a href="die-casting-mold-temperature-control-guide.html" class="text-link">Baca Panduan Penuh →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 10</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-vs-chiller-injection-molding-guide.html">Pengawal Suhu Acuan (MTC) lwn. Penyejuk Industri (Chiller): Adakah Anda Memerlukan Kedua-duanya?</a></h2>
+              <p>Ketahui bilakah mesin pengacuan suntikan memerlukan penyejuk sahaja, MTC sahaja, atau gelung MTC air sejuk berganding untuk mengawal masa kitaran dan kualiti produk.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">Baca Panduan Penuh →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 11</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="prevent-warping-sink-marks-mold-temperature.html">Bagaimana Suhu Acuan Berketepatan Tinggi Menghapuskan Lengkungan, Tanda Aliran &amp; Kecacatan Kilat</a></h2>
+              <p>Diagnosis bagaimana suhu dinding acuan tidak stabil, aliran penyejuk laminar, dan ΔT rongga-ke-teras mencetuskan lengkungan, kesan lekukan, dan jalur gentian kaca dalam pengacuan berketepatan tinggi.</p>
+            </div>
+            <div class="case-equip"><a href="prevent-warping-sink-marks-mold-temperature.html" class="text-link">Baca Panduan Penuh →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 12</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="thermal-oil-selection-carbon-prevention.html">Memilih Minyak Pemindahan Haba untuk MTC 300°C–350°C &amp; Mencegah Pengumpulan Karbon</a></h2>
+              <p>Pilih bendalir terma mineral atau sintetik yang tepat bagi MTC minyak 200°C–350°C dan amalkan peraturan penyejukan, penyahairan, serta ujian minyak terbukti untuk mencegah pengkarbonan.</p>
+            </div>
+            <div class="case-equip"><a href="thermal-oil-selection-carbon-prevention.html" class="text-link">Baca Panduan Penuh →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
+            <div>
+              <div class="case-top"><span>MESIN PENGISAR / PENGHANCUR PLASTIK</span><span>PANDUAN 13</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="granulator-blade-sharpening-gap-maintenance.html">Pelarasan Kelegaan Bilah Mesin Pengisar Plastik, Jadual Pengasahan &amp; Kawalan Habuk</a></h2>
+              <p>Tetapkan kelegaan bilah rotor-ke-stator yang tepat mengikut ketebalan resin, jadualkan pengasahan basah sebelum habuk halus melonjak, dan kawal habuk bahan kisar semula untuk kualiti campuran dara yang konsisten.</p>
+            </div>
+            <div class="case-equip"><a href="granulator-blade-sharpening-gap-maintenance.html" class="text-link">Baca Panduan Penuh →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>PENYEJUK INDUSTRI (CHILLER)</span><span>PANDUAN 14</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="closed-loop-vs-open-loop-cooling-systems.html">Sistem Air Sejuk Gelung Tertutup lwn. Menara Penyejuk Terbuka bagi Kilang Plastik</a></h2>
+              <p>Bandingkan air sejuk gelung tertutup dan menara penyejuk penyejatan terbuka dari segi risiko kerak, penggunaan air, kos kuasa, serta seni bina kilang plastik dua gelung optimum.</p>
+            </div>
+            <div class="case-equip"><a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">Baca Panduan Penuh →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>KEJURUTERAAN KILANG</span><span>PANDUAN 15</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="industrial-voltage-frequency-export-guide.html">Panduan Voltan &amp; Kuasa Eksport: 380V/50Hz lwn. 440V/60Hz lwn. 415V/50Hz bagi Peralatan Bantu Plastik</a></h2>
+              <p>Fahami bagaimana hukum afiniti pam 50Hz-ke-60Hz, beban pemanas kuasa dua voltan, dan grid Delta tanpa neutral menjejaskan MTC, penyejuk, serta mesin pengisar plastik eksport.</p>
+            </div>
+            <div class="case-equip"><a href="industrial-voltage-frequency-export-guide.html" class="text-link">Baca Panduan Penuh →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>KEJURUTERAAN KILANG</span><span>PANDUAN 16</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="central-auxiliary-plant-layout-guide.html">Mereka Bentuk Sistem Penyejuk Berpusat, MTC &amp; Pengisaran Semula bagi 10–50 Mesin Pengacuan</a></h2>
+              <p>Rancang gelung air sejuk berpusat N+1, tangki penampan, saluran kepala paip pulangan-terbalik, stesen MTC di sisi mesin, dan bilik pengisaran akustik bagi 10–50 mesin pengacuan.</p>
+            </div>
+            <div class="case-equip"><a href="central-auxiliary-plant-layout-guide.html" class="text-link">Baca Panduan Penuh →</a></div>
           </article>
         </div>
       </div>
@@ -185,6 +303,7 @@
         <span><a href="../index.html">Utama</a> · <a href="../products/index.html">Produk</a> · <a href="../contact.html">Hubungi Kami</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>Alat Penentuan Saiz Kejuruteraan Percuma:</span> <a href="../tools/mtc-power-calculator.html">Kalkulator Kuasa kW MTC</a> <a href="../tools/chiller-sizing-calculator.html">Kalkulator Penentuan Saiz Chiller</a> <span style="margin-left:8px;">Pasaran Eksport Global:</span> <a href="../markets/mexico-latam.html">Mexico &amp; Amerika Latin</a> <a href="../markets/middle-east.html">Timur Tengah &amp; MENA</a> <a href="../markets/southeast-asia.html">Asia Tenggara</a> <a href="../markets/india.html">India</a> <a href="../markets/turkey.html">Türkiye</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../resources/" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/resources/" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../">
+  <meta name="kt-page" content="resources/injection-molding-chiller-sizing-formula.html">
+  <title>Injection Molding Chiller Sizing Formula Chart | KronTherm</title>
+  <meta name="description" content="Calculate exact injection molding chiller tonnage and HP with resin enthalpy formulas, worked examples, and a 100T–1000T sizing chart from KronTherm.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../assets/images/chiller-air.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Injection Molding Chiller Sizing Formula Chart | KronTherm">
+  <meta property="og:description" content="Calculate exact injection molding chiller tonnage and HP with resin enthalpy formulas, worked examples, and a 100T–1000T sizing chart from KronTherm.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Injection Molding Chiller Sizing Formula Chart | KronTherm">
+  <meta name="twitter:description" content="Calculate exact injection molding chiller tonnage and HP with resin enthalpy formulas, worked examples, and a 100T–1000T sizing chart from KronTherm.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://jw689132-ship-it.github.io/mowenji/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Technical Guides",
+          "item": "https://jw689132-ship-it.github.io/mowenji/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Chiller Tonnage & HP Sizing Formula",
+          "item": "https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Injection Molding Chiller Tonnage & HP Sizing Formula (With 100T–1000T Chart)",
+      "description": "Calculate exact injection molding chiller tonnage and HP with resin enthalpy formulas, worked examples, and a 100T–1000T sizing chart from KronTherm.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg"
+      ],
+      "inLanguage": "en",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many tons of chiller capacity do I need for a 500-ton injection molding machine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For general-purpose PP or ABS molding on a 500T press (80–130 kg/h throughput), mold cooling typically requires 11–17.5 kW (3.1–5.0 RT), matched to an 8–10 HP air-cooled chiller at 35°C ambient. If the press runs high-speed thin-wall packaging at 180+ kg/h or operates in a 45°C shop, step up to 12–15 HP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should my injection molding chiller also cool the press hydraulic oil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In most plants, no. Hydraulic oil needs 28°C–32°C cooling water, which a low-cost cooling tower handles efficiently. Routing hydraulic oil to a 10°C chiller consumes 25%–35% extra chiller tonnage and doubles electricity cost per kW removed, so only use the chiller for oil on closed-loop water-scarce sites or compact 1–2 press workshops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the ideal chilled-water ΔT across an injection mold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Target a 2°C–3°C temperature difference (ΔT) between mold inlet and outlet for precision parts, and never exceed 5°C. A ΔT above 5°C indicates insufficient flow velocity, creating uneven shrinkage, warpage, and hot spots near thick bosses or gates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does 1 chiller HP convert to kW and Refrigeration Tons (RT)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In industrial plastics chillers at standard rating (7°C–10°C outlet water, 35°C ambient), 1 nominal HP delivers approximately 2.9–3.0 kW (0.83–0.85 RT) for air-cooled units and 3.3–3.5 kW (0.94–1.00 RT) for water-cooled units. Always verify rated cooling kW rather than relying on motor HP alone."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn active" aria-current="page" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../zh/resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 &amp; CE Certified Source Manufacturer · 48-Hour Global Spare Parts Dispatch</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Calculators</a>
+          <a href="../markets/mexico-latam.html">Export Markets</a>
+          <a href="../factory.html">Factory &amp; QA</a>
+          <a href="../resources/index.html">Technical Guides</a>
+          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>THERMAL &amp; AUXILIARY SYSTEMS</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Products</a>
+            <a href="../applications.html">Applications</a>
+            <a href="../factory.html">Factory &amp; QA</a>
+            <a href="../resources/index.html" class="active">Technical Guides</a>
+            <a href="../tools/mtc-power-calculator.html">Calculators</a>
+            <a href="../markets/mexico-latam.html">Export Markets</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from KronTherm." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary btn-sm">Request a Quote</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Products</a>
+          <a href="../applications.html">Applications</a>
+          <a href="../factory.html">Factory &amp; QA</a>
+          <a href="../resources/index.html">Technical Guides</a>
+          <a href="../tools/mtc-power-calculator.html">Calculators</a>
+          <a href="../markets/mexico-latam.html">Export Markets</a>
+          <a href="../contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Home</a> /
+      <a href="index.html">Technical Guides</a> /
+      <strong>Chiller Tonnage &amp; HP Sizing Formula</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">GUIDE 02 · INDUSTRIAL CHILLERS</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Injection Molding Chiller Tonnage &amp; HP Sizing Formula (With 100T–1000T Chart)</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">By KronTherm Thermal Engineering Team · Updated 2026 · 8 min read</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../assets/images/chiller-air.webp" type="image/webp"><img src="../assets/images/chiller-air.jpg" alt="Injection Molding Chiller Tonnage &amp; HP Sizing Formula (With 100T–1000T Chart)" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Quick Engineering Rule of Thumb</div>
+          <p>For rapid preliminary sizing, allocate 1 refrigeration ton (3.52 kW) per 50–60 tons of clamping force for fast-cycling semi-crystalline resins (PP, HDPE, PA) or per 70–85 tons for amorphous polymers (ABS, PS, PC). For final procurement, always verify net mold heat extraction from hourly resin throughput (kg/h × ΔH ÷ 3,600), multiply by a 1.20–1.30 safety factor, and apply ambient derating when workshop air exceeds 35°C.</p>
+        </div>
+
+      <h2>1. The Core Resin Throughput Chiller Sizing Formula</h2>
+      <p>Sizing an injection molding chiller strictly by press clamping tonnage often under-sizes thin-wall packaging lines by 30% and over-sizes thick-wall technical molding presses by 40%. The exact thermal load entering your mold cavities comes from the mass of molten plastic injected per hour and the total enthalpy (sensible heat plus latent heat of crystallization) removed between melt injection temperature and part ejection temperature.</p>
+      <p>Core Mold Cooling Formula: Q_mold (kW) = [M (kg/h) × ΔH (kJ/kg)] ÷ 3,600. Convert kW to Refrigeration Tons (RT) by dividing by 3.517 (1 RT = 3.517 kW = 3,024 kcal/h = 12,000 BTU/h). To obtain nominal air-cooled chiller horsepower (HP) at standard 35°C ambient and 7°C–10°C outlet water, divide the design cooling load (kW) by 2.9–3.0 kW/HP (or 3.3–3.5 kW/HP for water-cooled chillers).</p>
+      <ul><li>Hourly resin throughput M (kg/h) = [Total Shot Weight including cold runners (g) ÷ 1,000] × [3,600 ÷ Cycle Time (s)].</li><li>Semi-crystalline polymers (PP, HDPE, LDPE, POM, PA) release significant latent heat of fusion while solidifying and require 55%–85% more cooling capacity per kg than amorphous resins (ABS, PS, PMMA).</li><li>Add a 1.20–1.25 design safety factor to cover hot-runner manifold radiation, chilled-water pipe thermal gain, and future cycle-time optimization.</li><li>Keep hydraulic oil cooling on a separate 28°C–32°C cooling tower loop whenever possible; cooling hydraulic oil with 10°C chilled water wastes 25%–35% of chiller capacity on low-grade heat.</li></ul>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Resin Type</th><th>Polymer Structure</th><th>Melt → Ejection Temp</th><th>Heat Removal ΔH (kJ/kg)</th><th>Throughput per 1 RT (3.52 kW)</th></tr></thead><tbody>
+            <tr><td>HDPE</td><td>Semi-crystalline</td><td>220°C → 65°C</td><td>550 kJ/kg</td><td>23.0 kg/h</td></tr>
+            <tr><td>PA6 / PA66 (Nylon)</td><td>Semi-crystalline</td><td>275°C → 95°C</td><td>510 kJ/kg</td><td>24.8 kg/h</td></tr>
+            <tr><td>PP (Polypropylene)</td><td>Semi-crystalline</td><td>220°C → 70°C</td><td>460 kJ/kg</td><td>27.5 kg/h</td></tr>
+            <tr><td>LDPE</td><td>Semi-crystalline</td><td>200°C → 60°C</td><td>470 kJ/kg</td><td>26.9 kg/h</td></tr>
+            <tr><td>PET (Preforms)</td><td>Fast-quenched</td><td>275°C → 75°C</td><td>400 kJ/kg</td><td>31.6 kg/h</td></tr>
+            <tr><td>PC (Polycarbonate)</td><td>Amorphous</td><td>290°C → 110°C</td><td>330 kJ/kg</td><td>38.4 kg/h</td></tr>
+            <tr><td>ABS</td><td>Amorphous</td><td>230°C → 75°C</td><td>300 kJ/kg</td><td>42.2 kg/h</td></tr>
+            <tr><td>PS / GPPS</td><td>Amorphous</td><td>210°C → 70°C</td><td>250 kJ/kg</td><td>50.6 kg/h</td></tr>
+            <tr><td>Rigid PVC</td><td>Amorphous</td><td>185°C → 65°C</td><td>195 kJ/kg</td><td>64.9 kg/h</td></tr>
+          </tbody></table></div>
+      <h2>2. Step-by-Step Worked Sizing Example (350T PP Molding Press)</h2>
+      <p>Consider a 350-ton servo-hydraulic injection molding machine producing polypropylene (PP) automotive trim clips. The 4-cavity cold-runner mold has a total shot weight of 420 g (0.42 kg) running at a 24-second cycle time in a workshop where summer air reaches 40°C. The hydraulic oil cooler runs on an existing cooling tower, so the chiller handles mold cooling exclusively.</p>
+      <p>Step 1 — Calculate hourly throughput: 3,600 ÷ 24 s = 150 shots/h; M = 0.42 kg × 150 = 63 kg/h. Step 2 — Net mold heat load: Q_mold = (63 × 460) ÷ 3,600 = 8.05 kW (2.29 RT). Step 3 — Apply a 1.25 safety factor for manifold losses and cycle headroom: Q_design = 8.05 × 1.25 = 10.06 kW (2.86 RT). Step 4 — Derate for 40°C ambient air (standard air-cooled chillers lose ~12% capacity at 40°C vs. 35°C catalog rating): Q_nominal = 10.06 ÷ 0.88 = 11.43 kW (3.25 RT). Step 5 — Convert to air-cooled HP: 11.43 ÷ 2.9 = 3.94 HP, so specify a 5 HP air-cooled industrial chiller (~14.5 kW nominal at 35°C).</p>
+      <ul><li>Chilled Water Flow Check: Flow (L/min) = (Q_design kW × 14.33) ÷ ΔT. For 10.06 kW at a tight 3°C mold temperature rise, required flow = (10.06 × 14.33) ÷ 3 = 48.1 L/min (2.88 m³/h).</li><li>Pump Head Check: Standard multi-cavity molds with quick-couplers require 2.5–3.5 bar (25–35 m head) differential pressure to sustain turbulent flow (Reynolds number Re &gt; 4,000) across parallel circuits.</li><li>If this press also dumped 6.0 kW of hydraulic oil heat onto the chiller, total design load would jump to 17.5 kW, forcing an 8 HP chiller instead of 5 HP.</li></ul>
+      <h2>3. 100T–1000T Injection Molding Chiller Sizing Chart</h2>
+      <p>When laying out a new molding hall or budgeting a central cooling plant before exact mold shot weights are finalized, use the press-tonnage reference chart below. Values assume dedicated mold cooling at 10°C–12°C supply water, 35°C ambient air, and mixed PP/ABS production with typical cold-runner ratios.</p>
+      <p>For high-speed thin-wall packaging presses (e.g., 5–8 second IML food container cycles) or PET preform lines, step up one to two chiller sizes above the standard column because hourly kg/h throughput is roughly double that of general-purpose molding.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Press Clamping Force</th><th>Typical Throughput (kg/h)</th><th>Net Mold Load (kW / RT)</th><th>Recommended Air-Cooled HP</th><th>Target Flow (L/min at ΔT 3°C)</th></tr></thead><tbody>
+            <tr><td>100T</td><td>15–25 kg/h</td><td>2.0–3.2 kW (0.6–0.9 RT)</td><td>2–3 HP</td><td>10–16 L/min</td></tr>
+            <tr><td>160T</td><td>25–40 kg/h</td><td>3.5–5.5 kW (1.0–1.6 RT)</td><td>3 HP</td><td>17–26 L/min</td></tr>
+            <tr><td>250T</td><td>40–65 kg/h</td><td>5.5–8.5 kW (1.6–2.4 RT)</td><td>5 HP</td><td>26–41 L/min</td></tr>
+            <tr><td>350T</td><td>55–90 kg/h</td><td>7.5–12.0 kW (2.1–3.4 RT)</td><td>5–8 HP</td><td>36–57 L/min</td></tr>
+            <tr><td>500T</td><td>80–130 kg/h</td><td>11.0–17.5 kW (3.1–5.0 RT)</td><td>8–10 HP</td><td>53–84 L/min</td></tr>
+            <tr><td>650T</td><td>110–175 kg/h</td><td>15.0–23.0 kW (4.3–6.5 RT)</td><td>10–12 HP</td><td>72–110 L/min</td></tr>
+            <tr><td>800T</td><td>140–220 kg/h</td><td>19.0–29.0 kW (5.4–8.2 RT)</td><td>12–15 HP</td><td>91–139 L/min</td></tr>
+            <tr><td>1,000T</td><td>180–280 kg/h</td><td>24.0–37.0 kW (6.8–10.5 RT)</td><td>15–20 HP</td><td>115–177 L/min</td></tr>
+          </tbody></table></div>
+      <h2>4. Central Chiller Diversity Factors for Multi-Press Plants</h2>
+      <p>When sizing a central chilled-water system serving 6 to 30 injection molding machines, adding every press's peak nameplate load without a diversity factor oversizes the plant and causes short-cycling on low-load shifts. Conversely, assuming too low a diversity factor leaves molds starving for cooling during peak summer afternoons when every press runs PP containers simultaneously.</p>
+      <p>In multi-press facilities, apply a diversity factor of 0.85 for 4–8 presses, 0.80 for 9–15 presses, and 0.75 for 16+ presses running mixed product schedules—unless all presses run identical 24/7 continuous packaging molds, in which case use 0.95–1.00. Pair central systems with dual-circuit scroll or Hanbell screw chillers (25%–50%–75%–100% capacity staging) plus an insulated buffer tank sized at 10–15 liters per cooling kW to stabilize water temperature within ±0.5°C.</p>
+      <ul><li>Buffer tank rule of thumb: A 100 kW central chiller needs a 1,000–1,500 L insulated stainless-steel buffer tank to prevent frequent compressor restarts during mold changes.</li><li>Install a secondary variable-frequency drive (VFD) process pump loop so header pressure stays constant at 3.5–4.0 bar whether 4 presses or 20 presses are open.</li><li>Use dual independent chillers (N+1 or 2×50% redundancy) on plants above 60 HP so scheduled condenser cleaning never halts production.</li></ul>
+      <h2>5. Four Sizing Traps That Cause Cycle-Time Drift</h2>
+      <p>Even when calculated kW matches the resin load on paper, real-world molding halls lose effective cooling capacity through chilled-water temperature mismatch, ambient heat, and poor hydraulic design. Correcting these four factors during equipment selection prevents chronic summer cycle extensions.</p>
+      <p>Never assume nominal HP equals uniform cooling across manufacturers or operating points. Dropping chilled-water supply temperature from 12°C down to 6°C reduces compressor cooling output by roughly 15%–18% because suction gas density falls. Always request the chiller capacity curve at your exact leaving water temperature (LWT) and peak summer ambient temperature.</p>
+      <ul><li>Ignoring leaving water temperature (LWT): A 10 HP chiller delivering 30 kW at 12°C LWT may deliver only 25 kW at 6°C LWT.</li><li>Undersized mold hoses and quick-couplers: Dropping from 12 mm to 8 mm hose ID quadruples pressure drop, cutting flow into laminar regime (Re &lt; 2,300) and slashing heat transfer by 50%.</li><li>Mold sweating in humid workshops: In 75%+ RH climates (Southeast Asia, coastal India, southern China), chilled water below 12°C–14°C condenses water on mold faces—use a dew-point check or mold dehumidifier instead of blindly setting 7°C.</li><li>Placing air-cooled chillers indoors without exhaust ducting: Every 10 HP chiller rejects ~38 kW of heat into the room, driving ambient air above 42°C and triggering high-pressure trips.</li></ul>
+
+        <h2 style="margin-top:42px;">Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>How many tons of chiller capacity do I need for a 500-ton injection molding machine?</span><span class="faq-plus">+</span></summary><p>For general-purpose PP or ABS molding on a 500T press (80–130 kg/h throughput), mold cooling typically requires 11–17.5 kW (3.1–5.0 RT), matched to an 8–10 HP air-cooled chiller at 35°C ambient. If the press runs high-speed thin-wall packaging at 180+ kg/h or operates in a 45°C shop, step up to 12–15 HP.</p></details>
+        <details class="faq-item"><summary><span>Should my injection molding chiller also cool the press hydraulic oil?</span><span class="faq-plus">+</span></summary><p>In most plants, no. Hydraulic oil needs 28°C–32°C cooling water, which a low-cost cooling tower handles efficiently. Routing hydraulic oil to a 10°C chiller consumes 25%–35% extra chiller tonnage and doubles electricity cost per kW removed, so only use the chiller for oil on closed-loop water-scarce sites or compact 1–2 press workshops.</p></details>
+        <details class="faq-item"><summary><span>What is the ideal chilled-water ΔT across an injection mold?</span><span class="faq-plus">+</span></summary><p>Target a 2°C–3°C temperature difference (ΔT) between mold inlet and outlet for precision parts, and never exceed 5°C. A ΔT above 5°C indicates insufficient flow velocity, creating uneven shrinkage, warpage, and hot spots near thick bosses or gates.</p></details>
+        <details class="faq-item"><summary><span>How does 1 chiller HP convert to kW and Refrigeration Tons (RT)?</span><span class="faq-plus">+</span></summary><p>In industrial plastics chillers at standard rating (7°C–10°C outlet water, 35°C ambient), 1 nominal HP delivers approximately 2.9–3.0 kW (0.83–0.85 RT) for air-cooled units and 3.3–3.5 kW (0.94–1.00 RT) for water-cooled units. Always verify rated cooling kW rather than relying on motor HP alone.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Need Free Chiller Sizing for Your Presses?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Share your press tonnage, resin type, hourly kg/h throughput, and peak summer ambient temperature—a KronTherm engineer will return an exact kW/HP sizing sheet within 1 hour.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Injection Molding Chiller Sizing &amp; Quote" class="btn btn-primary btn-sm">Request Factory Quote →</button>
+            <a data-wa-msg="Hi KronTherm, I read your injection molding chiller sizing guide and need help calculating the exact chiller HP for my presses." class="btn btn-wa btn-sm">WhatsApp Engineer</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Products</span>
+            <h2 class="h2">Recommended Equipment for This Process</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">All 20 Models →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../assets/images/chiller-air.webp" type="image/webp"><img src="../assets/images/chiller-air.jpg" alt="KronTherm AC Series air-cooled box-type industrial chiller front view" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC Series · Plug-and-Play Process Cooling</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">Air-Cooled Box Chiller (AC Series)</a></h3>
+              <p>Plug-and-play air-cooled box chillers from 3 to 60 HP with Copeland scroll compressors and built-in stainless tanks requiring no cooling tower.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 3–60 HP</span><span class="submodel-chip">OUTLET TEMP: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">From $180 USD</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../assets/images/chiller-blue.webp" type="image/webp"><img src="../assets/images/chiller-blue.jpg" alt="KronTherm WCS Series central water-cooled twin-screw chiller" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WCS Series · Heavy-Duty Central Plant</div>
+              <h3><a href="../products/water-cooled-screw-chiller.html">Water-Cooled Screw Chiller (WCS Series)</a></h3>
+              <p>Central water-cooled twin-screw chillers from 40 to 200 HP with Hanbell or Bitzer compressors and Siemens PLC control for 24/7 plant-wide cooling.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 40–200 HP</span><span class="submodel-chip">COOLING LOAD: 135–675 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">From $180 USD</span>
+                <a href="../products/water-cooled-screw-chiller.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../assets/images/chiller-air.webp" type="image/webp"><img src="../assets/images/chiller-air.jpg" alt="KronTherm AC-T48 48°C high-ambient tropicalized air-cooled industrial chiller" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC-T48 Series · True T3 High-Ambient Duty</div>
+              <h3><a href="../products/tropical-48c-industrial-chiller.html">48°C Tropical Chiller (AC-T48 Series)</a></h3>
+              <p>True T3 tropicalized industrial chillers rated to 48°C ambient with R134a compressors and oversized epoxy-coated condensers that eliminate summer high-pressure trips.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAX AMBIENT: Up to 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: Low-Press R134a</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">From $180 USD</span>
+                <a href="../products/tropical-48c-industrial-chiller.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Technical Guides</span>
+            <h2 class="h2">Related Engineering Guides</h2>
+          </div>
+          <a href="index.html" class="text-link">All 16 Guides →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>INDUSTRIAL CHILLERS</span><span>GUIDE 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">Air-Cooled vs. Water-Cooled Industrial Chiller: 5-Year Power, Water &amp; TCO Comparison</a></h3>
+              <p>Compare air-cooled and water-cooled industrial chillers across 5-year electricity consumption, cooling tower water evaporation, chemical treatment costs, and the 40–60 HP TCO crossover point.</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Read Full Guide →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>INDUSTRIAL CHILLERS</span><span>GUIDE 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">Sizing Industrial Chillers for 45°C–48°C Workshops: Middle East, India &amp; Mexico Guide</a></h3>
+              <p>Prevent afternoon high-pressure trips in Middle East, India, and Mexico plants with 45°C–48°C chiller derating factors, R134a T3 specifications, and outdoor installation guidelines.</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">Read Full Guide →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>MOLD TEMP CONTROL</span><span>GUIDE 10</span></div>
+              <h3><a href="mtc-vs-chiller-injection-molding-guide.html">Mold Temperature Controller vs. Industrial Chiller: Do You Need Both?</a></h3>
+              <p>Learn when injection molding presses require a chiller alone, an MTC alone, or a coupled chilled-water MTC loop to control cycle time and part quality.</p>
+            </div>
+            <a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">Read Full Guide →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Home</a> ·
+          <a href="../products/index.html">Products</a> ·
+          <a href="../resources/index.html">Technical Guides</a> ·
+          <a href="../applications.html">Applications</a> ·
+          <a href="../factory.html">Factory &amp; QA</a> ·
+          <a href="../contact.html">Contact</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Free Engineering Sizing Tools:</span>
+        <a href="../tools/mtc-power-calculator.html">MTC kW Power Calculator</a>
+        <a href="../tools/chiller-sizing-calculator.html">Chiller Sizing Calculator</a>
+        <span style="margin-left:8px;">Global Export Markets:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; LatAm</a>
+        <a href="../markets/middle-east.html">Middle East &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Southeast Asia</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Türkiye</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../resources/injection-molding-chiller-sizing-formula.html" hreflang="en" data-footer-lang="en" class="active" aria-current="page">English</a>
+        <a href="../zh/resources/injection-molding-chiller-sizing-formula.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../es/resources/injection-molding-chiller-sizing-formula.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../vi/resources/injection-molding-chiller-sizing-formula.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../th/resources/injection-molding-chiller-sizing-formula.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../id/resources/injection-molding-chiller-sizing-formula.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../ms/resources/injection-molding-chiller-sizing-formula.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../hi/resources/injection-molding-chiller-sizing-formula.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../ar/resources/injection-molding-chiller-sizing-formula.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../tr/resources/injection-molding-chiller-sizing-formula.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Hi, I would like to talk to a KronTherm engineer about equipment sizing and pricing." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Ask an Engineer</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hi, I would like to talk to a KronTherm engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary">Request Quote</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Factory Direct Quote</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Request Factory Direct Quote</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Our applications engineer will respond within 1 business hour with specs and factory pricing.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Your Name *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Phone (with country code) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Work Email *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Specify model, kW/HP capacity, local voltage (e.g. 380V 50Hz / 440V 60Hz), and quantity..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Submit Inquiry for Factory Quote →</button>
+        </form>
+        <div class="modal-divider">Or Chat Directly on WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/js/site-config.js" defer></script>
+  <script src="../assets/js/i18n.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

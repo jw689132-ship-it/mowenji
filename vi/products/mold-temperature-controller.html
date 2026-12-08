@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="vi_VN">
@@ -129,6 +129,51 @@
           "value": "CE, ISO 9001:2015, RoHS"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Làm thế nào để chọn giữa máy điều khiển nhiệt độ khuôn dùng nước (120°C–180°C) và dùng dầu tải nhiệt (200°C–350°C)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hãy chọn máy điều khiển nhiệt độ khuôn dùng nước bất cứ khi nào nhiệt độ bề mặt khuôn yêu cầu từ 180°C trở xuống. Nước có nhiệt dung riêng gần gấp đôi và hiệu suất truyền nhiệt vượt trội so với dầu tải nhiệt, vận hành sạch sẽ không mùi dầu và chi phí vận hành thấp hơn. Sử dụng máy dùng nước có áp suất 180°C khi nhiệt độ trên 100°C để nước giữ trạng thái lỏng không bị sôi. Chuyển sang máy dùng dầu tải nhiệt cho các quy trình yêu cầu 200°C–350°C—như đúc áp lực nhôm/kẽm, ép nhựa kỹ thuật PEEK/PPS/LCP, lưu hóa cao su hoặc khuôn nhiệt độ cao không chịu áp suất."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Làm thế nào để tính toán công suất gia nhiệt (kW) và lưu lượng bơm cần thiết của máy điều khiển nhiệt độ khuôn cho máy ép nhựa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Công suất gia nhiệt phụ thuộc vào khối lượng khuôn, mức chênh lệch nhiệt độ mục tiêu và thời gian gia nhiệt ban đầu cho phép: Q (kW) = [Khối lượng khuôn (kg) × 0,11 kcal/kg·°C × ΔT (°C) × hệ số an toàn 1,3] ÷ [860 × Thời gian gia nhiệt (giờ)]. Theo kinh nghiệm thực tế tại xưởng, máy ép phun nhựa 100–250T thường dùng máy 6–9 kW, máy ép 300–650T dùng 12–18 kW và máy ép 800–1600T dùng 24–36 kW. Lưu lượng bơm cần duy trì dòng chảy rối (số Reynolds) bên trong kênh làm mát khuôn để độ chênh lệch nhiệt độ cấp-hồi ΔT nằm trong khoảng 1°C–2°C trên toàn bộ lòng khuôn."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "KronTherm có thể tùy chỉnh máy điều khiển nhiệt độ khuôn theo nguồn điện 220V, 415V, 440V hoặc 480V 60Hz và kết nối PLC nhà máy không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Các model tiêu chuẩn được lắp ráp cho nguồn 380V 3 pha 50Hz, và nhà máy Ninh Ba của chúng tôi nhận đấu nối tùy chỉnh cấu hình 208V/220V/240V, 415V, 440V hoặc 480V 3 pha 50/60Hz bằng thiết bị đóng cắt Schneider hoặc Omron tương thích cùng bơm lưỡng tần. Các giao diện tùy chọn lắp đặt tại nhà máy bao gồm RS485 Modbus RTU, OPC-UA, tích hợp EUROMAP 66 / 82.1, phản hồi cặp nhiệt điện gắn ngoài khuôn và tủ tích hợp đa vùng nhiệt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Máy điều khiển nhiệt độ khuôn có những khóa liên động an toàn nào và trải qua kiểm định QA nào tại nhà máy trước khi xuất xưởng?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mỗi máy điều khiển nhiệt độ khuôn KronTherm đều tích hợp hệ thống khóa liên động an toàn 7 điểm: bảo vệ ngược pha, rơ-le quá tải bơm, ngắt bảo vệ thiếu môi chất/áp suất thấp, ngắt quá nhiệt độc lập kép, van xả áp nhánh rẽ (bypass), nút dừng khẩn cấp và chức năng tự động làm nguội trước khi tắt máy (trên dòng dầu nhiệt độ cao và nước áp suất cao). Trước khi đóng kiện, mọi thiết bị đều trải qua thử nghiệm áp suất thủy tĩnh và chạy thử tải toàn phần theo chu kỳ nhiệt trong 24 giờ kèm biên bản kiểm tra QA theo tiêu chuẩn ISO 9001:2015 và CE."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Số lượng đặt hàng tối thiểu (MOQ), thời gian sản xuất, chính sách bảo hành và điều khoản giao phụ tùng thay thế như thế nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MOQ là 1 máy cho cả đơn hàng tiêu chuẩn lẫn tùy chỉnh điện áp, có hỗ trợ gia công nhãn hiệu riêng OEM/ODM và màu sơn vỏ máy theo yêu cầu cho nhà phân phối và hãng chế tạo máy. Các model tiêu chuẩn 6–24 kW giao hàng trong 7–12 ngày làm việc; hệ thống công suất lớn tùy chỉnh (36–72 kW) hoặc hệ thống đa vùng giao trong 12–20 ngày làm việc. Toàn bộ thiết bị được bảo hành 12 tháng, hỗ trợ giao phụ tùng tồn kho (bơm, SSR, thanh nhiệt, cảm biến, bộ điều khiển) toàn cầu qua DHL/FedEx trong 48 giờ."
+          }
+        }
+      ]
     }
   ]
 }
@@ -147,6 +192,8 @@
           <span class="topbar-slogan">Nhà sản xuất gốc đạt chuẩn ISO 9001:2015 &amp; CE · Giao phụ tùng toàn cầu trong 48 giờ</span>
         </div>
         <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+          <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
           <a href="../factory.html">Nhà máy &amp; QA</a>
           <a href="../resources/water-vs-oil-mtc-guide.html">Hướng dẫn Nước vs. Dầu</a>
           <a data-wa-msg="Xin chào, vui lòng báo giá máy điều khiển nhiệt độ khuôn Dòng MT." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
@@ -218,10 +265,7 @@
           <h1 class="h1" style="margin-top:8px;font-size:clamp(1.7rem,2.8vw,2.3rem);">Máy điều khiển nhiệt độ khuôn (6 kW – 48 kW)</h1>
           <p class="muted" style="margin-top:12px;">Máy nước áp suất cao tuần hoàn kín (đến 180°C) và máy dầu truyền nhiệt cao (đến 350°C) giúp loại bỏ vết chảy nhựa, giảm cong vênh và rút ngắn chu kỳ ép phun.</p>
 
-          <div class="pd-price-card">
-            <div class="pd-price-main"><span class="pd-price-label">Giá tham khảo tại xưởng</span><span class="pd-price-val">Từ <span class="price-num" dir="ltr" data-price-val="mtc">$200</span> USD</span></div>
-            <div class="pd-price-note">* Giá có thể thay đổi tùy theo cấu hình</div>
-          </div>
+          <div class="pd-price-card"><div class="pd-price-main"><span class="pd-price-label">Giá tham khảo tại xưởng</span><span class="pd-price-val">Từ <span class="price-num" dir="ltr" data-price-val="mtc">$200</span> USD</span></div><div class="pd-price-note">* Giá có thể thay đổi tùy theo cấu hình</div></div>
 
           <div class="pd-metrics">
             <div class="pd-metric"><span>NHIỆT TỐI ĐA</span><strong>180°C / 350°C</strong></div>
@@ -364,7 +408,196 @@
         </div>
       </div>
     </section>
-  </main>
+  
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Sản phẩm</span>
+            <h2 class="h2">Các model chuyên biệt trong dòng này</h2>
+            <p class="muted" style="margin-top:8px;">Khám phá các model chuyên dụng được thiết kế cho từng dải nhiệt độ, môi trường làm mát và nhu cầu tái chế vật liệu cụ thể.</p>
+          </div>
+          <a href="index.html#submodels" class="text-link">Tất cả 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Góc nhìn chính diện máy điều khiển nhiệt độ khuôn dùng nước 120°C tiêu chuẩn KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-W120 · DÙNG NƯỚC TIÊU CHUẨN (LÊN ĐẾN 120°C)</div>
+              <h3><a href="water-mold-temperature-controller-120c.html">Máy điều khiển nhiệt độ khuôn dùng nước 120°C (MT-W120)</a></h3>
+              <p>Máy điều khiển nhiệt độ khuôn dùng nước 120°C mạch kín độ chính xác PID ±0,1°C và hệ thống ống SUS 304 cho ép phun nhựa và ép thổi hiệu suất cao.</p>
+              <div class="submodel-meta"><span class="submodel-chip">NHIỆT ĐỘ TỐI ĐA: 120°C</span><span class="submodel-chip">ĐỘ CHÍNH XÁC: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="water-mold-temperature-controller-120c.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Máy điều khiển nhiệt độ khuôn dùng nước áp suất cao 180°C KronTherm MT-W180" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-W180 · NƯỚC ÁP SUẤT CAO (LÊN ĐẾN 180°C)</div>
+              <h3><a href="high-temp-water-mtc-180c.html">Máy điều khiển nhiệt độ khuôn dùng nước nhiệt độ cao 180°C (MT-W180)</a></h3>
+              <p>Máy điều khiển nhiệt độ khuôn dùng nước mạch kín áp suất cao 180°C với bơm dẫn động từ không phớt và làm mát gián tiếp tấm hàn đồng cho nhựa kỹ thuật nhiệt độ cao sạch sẽ.</p>
+              <div class="submodel-meta"><span class="submodel-chip">NHIỆT ĐỘ TỐI ĐA: 180°C</span><span class="submodel-chip">PRESSURE: Lên đến 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="high-temp-water-mtc-180c.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Tủ máy điều khiển nhiệt độ khuôn dùng dầu tải nhiệt 200°C KronTherm MT-O200" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-O200 · DẦU TẢI NHIỆT TIÊU CHUẨN (LÊN ĐẾN 200°C)</div>
+              <h3><a href="oil-mold-temperature-controller-200c.html">Máy điều khiển nhiệt độ khuôn dùng dầu 200°C (MT-O200)</a></h3>
+              <p>Máy điều khiển nhiệt độ khuôn dùng dầu tải nhiệt 200°C áp suất thấp với bộ làm mát gián tiếp ống chùm và đường ống SUS 304 cho khuôn cao su, nhựa nhiệt rắn và nhựa kỹ thuật.</p>
+              <div class="submodel-meta"><span class="submodel-chip">NHIỆT ĐỘ TỐI ĐA: 200°C</span><span class="submodel-chip">ĐỘ CHÍNH XÁC: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="oil-mold-temperature-controller-200c.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-oil-mtc-300c-350c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Máy gia nhiệt dầu tải nhiệt siêu cao 350°C KronTherm MT-O350" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-O350 · DẦU NHIỆT ĐỘ SIÊU CAO (LÊN ĐẾN 350°C)</div>
+              <h3><a href="high-temp-oil-mtc-300c-350c.html">Máy gia nhiệt dầu nhiệt độ cao 300°C / 350°C</a></h3>
+              <p>Máy gia nhiệt dầu tải nhiệt hạng nặng 300°C–350°C trang bị thanh nhiệt mật độ công suất siêu thấp và bình giãn nở sẵn sàng phủ khí nitơ cho PEEK, sợi cacbon và khuôn ép nóng.</p>
+              <div class="submodel-meta"><span class="submodel-chip">NHIỆT ĐỘ TỐI ĐA: 300°C / 350°C</span><span class="submodel-chip">ĐỘ CHÍNH XÁC: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="high-temp-oil-mtc-300c-350c.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Mặt trước bảng điều khiển máy điều khiển nhiệt độ khuôn hai vùng độc lập KronTherm MT-2Z" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-2Z · HAI MẠCH NHIỆT ĐỘC LẬP</div>
+              <h3><a href="dual-zone-mold-temperature-controller.html">Máy điều khiển nhiệt độ khuôn hai vùng độc lập (MT-2Z)</a></h3>
+              <p>Máy điều khiển nhiệt độ khuôn hai vùng tiết kiệm diện tích cung cấp hai mạch điều khiển PID ±0,1°C độc lập trong một tủ máy để kiểm soát riêng biệt lòng khuôn, lõi khuôn hoặc hệ thống kênh dẫn nóng.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2 mạch độc lập</span><span class="submodel-chip">ĐỘ CHÍNH XÁC: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="dual-zone-mold-temperature-controller.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="die-casting-mold-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-diecast.webp" type="image/webp"><img src="../../assets/images/app-diecast.jpg" alt="Máy điều khiển nhiệt độ khuôn dùng dầu 320°C KronTherm MT-DC lắp cạnh tổ hợp đúc áp lực nhôm cao áp" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-DC · ĐÚC ÁP LỰC NHÔM &amp; KẼM (LÊN ĐẾN 320°C)</div>
+              <h3><a href="die-casting-mold-temperature-controller.html">Máy điều khiển nhiệt độ khuôn đúc áp lực (MT-DC)</a></h3>
+              <p>Máy điều khiển nhiệt độ khuôn đúc áp lực dùng dầu 320°C hạng nặng tích hợp bộ làm mát ống chùm công suất lớn và thổi khí thu hồi dầu tự động giúp giảm phế phẩm nguội dòng và mỏi nhiệt.</p>
+              <div class="submodel-meta"><span class="submodel-chip">NHIỆT ĐỘ TỐI ĐA: 320°C Oil</span><span class="submodel-chip">GIA NHIỆT: 18–48 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="die-casting-mold-temperature-controller.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="extrusion-roller-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-extrusion.webp" type="image/webp"><img src="../../assets/images/app-extrusion.jpg" alt="Bộ điều khiển nhiệt lưu lượng cao KronTherm MT-ER kết nối với cụm ba trục đùn tấm nhựa" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-ER · BỘ ĐIỀU KHIỂN NHIỆT TRỤC LĂN LƯU LƯỢNG CAO (NƯỚC / DẦU)</div>
+              <h3><a href="extrusion-roller-temperature-controller.html">Bộ điều khiển nhiệt độ trục lăn đùn (MT-ER)</a></h3>
+              <p>Bộ điều khiển nhiệt độ trục lăn đùn và cán màng lưu lượng cao đạt tuần hoàn lên tới 350 L/min cùng van làm mát tỷ lệ giữ ΔT dọc chiều ngang trục trong phạm vi ±0,5°C.</p>
+              <div class="submodel-meta"><span class="submodel-chip">LƯU LƯỢNG TỐI ĐA: 110–350 L/min</span><span class="submodel-chip">ĐỘ CHÊNH NHIỆT TRỤC ΔT: &lt; 1.0°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="extrusion-roller-temperature-controller.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Máy điều khiển nhiệt độ khuôn dùng nước áp suất âm chống rò rỉ KronTherm MT-NP" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-NP · DÙNG NƯỚC ÁP SUẤT ÂM HÚT CHÂN KHÔNG CHỐNG RÒ RỈ</div>
+              <h3><a href="negative-pressure-mold-temperature-controller.html">Máy điều khiển nhiệt độ khuôn áp suất âm (MT-NP)</a></h3>
+              <p>Máy điều khiển nhiệt độ khuôn áp suất âm hai chế độ hút nước qua các bộ khuôn bị nứt hoặc mòn phớt dưới áp suất chân không để ngăn rò rỉ và dừng máy.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CHẾ ĐỘ CHÂN KHÔNG: Lên đến 95°C</span><span class="submodel-chip">CHẾ ĐỘ ÁP DƯƠNG: Lên đến 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="negative-pressure-mold-temperature-controller.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+<section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Câu hỏi thường gặp</span>
+            <h2 class="h2">Câu hỏi thường gặp cho Bộ phận Mua hàng &amp; Kỹ thuật</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary><span>Làm thế nào để chọn giữa máy điều khiển nhiệt độ khuôn dùng nước (120°C–180°C) và dùng dầu tải nhiệt (200°C–350°C)?</span><span class="faq-plus">+</span></summary><p>Hãy chọn máy điều khiển nhiệt độ khuôn dùng nước bất cứ khi nào nhiệt độ bề mặt khuôn yêu cầu từ 180°C trở xuống. Nước có nhiệt dung riêng gần gấp đôi và hiệu suất truyền nhiệt vượt trội so với dầu tải nhiệt, vận hành sạch sẽ không mùi dầu và chi phí vận hành thấp hơn. Sử dụng máy dùng nước có áp suất 180°C khi nhiệt độ trên 100°C để nước giữ trạng thái lỏng không bị sôi. Chuyển sang máy dùng dầu tải nhiệt cho các quy trình yêu cầu 200°C–350°C—như đúc áp lực nhôm/kẽm, ép nhựa kỹ thuật PEEK/PPS/LCP, lưu hóa cao su hoặc khuôn nhiệt độ cao không chịu áp suất.</p></details>
+          <details class="faq-item"><summary><span>Làm thế nào để tính toán công suất gia nhiệt (kW) và lưu lượng bơm cần thiết của máy điều khiển nhiệt độ khuôn cho máy ép nhựa?</span><span class="faq-plus">+</span></summary><p>Công suất gia nhiệt phụ thuộc vào khối lượng khuôn, mức chênh lệch nhiệt độ mục tiêu và thời gian gia nhiệt ban đầu cho phép: Q (kW) = [Khối lượng khuôn (kg) × 0,11 kcal/kg·°C × ΔT (°C) × hệ số an toàn 1,3] ÷ [860 × Thời gian gia nhiệt (giờ)]. Theo kinh nghiệm thực tế tại xưởng, máy ép phun nhựa 100–250T thường dùng máy 6–9 kW, máy ép 300–650T dùng 12–18 kW và máy ép 800–1600T dùng 24–36 kW. Lưu lượng bơm cần duy trì dòng chảy rối (số Reynolds) bên trong kênh làm mát khuôn để độ chênh lệch nhiệt độ cấp-hồi ΔT nằm trong khoảng 1°C–2°C trên toàn bộ lòng khuôn.</p></details>
+          <details class="faq-item"><summary><span>KronTherm có thể tùy chỉnh máy điều khiển nhiệt độ khuôn theo nguồn điện 220V, 415V, 440V hoặc 480V 60Hz và kết nối PLC nhà máy không?</span><span class="faq-plus">+</span></summary><p>Có. Các model tiêu chuẩn được lắp ráp cho nguồn 380V 3 pha 50Hz, và nhà máy Ninh Ba của chúng tôi nhận đấu nối tùy chỉnh cấu hình 208V/220V/240V, 415V, 440V hoặc 480V 3 pha 50/60Hz bằng thiết bị đóng cắt Schneider hoặc Omron tương thích cùng bơm lưỡng tần. Các giao diện tùy chọn lắp đặt tại nhà máy bao gồm RS485 Modbus RTU, OPC-UA, tích hợp EUROMAP 66 / 82.1, phản hồi cặp nhiệt điện gắn ngoài khuôn và tủ tích hợp đa vùng nhiệt.</p></details>
+          <details class="faq-item"><summary><span>Máy điều khiển nhiệt độ khuôn có những khóa liên động an toàn nào và trải qua kiểm định QA nào tại nhà máy trước khi xuất xưởng?</span><span class="faq-plus">+</span></summary><p>Mỗi máy điều khiển nhiệt độ khuôn KronTherm đều tích hợp hệ thống khóa liên động an toàn 7 điểm: bảo vệ ngược pha, rơ-le quá tải bơm, ngắt bảo vệ thiếu môi chất/áp suất thấp, ngắt quá nhiệt độc lập kép, van xả áp nhánh rẽ (bypass), nút dừng khẩn cấp và chức năng tự động làm nguội trước khi tắt máy (trên dòng dầu nhiệt độ cao và nước áp suất cao). Trước khi đóng kiện, mọi thiết bị đều trải qua thử nghiệm áp suất thủy tĩnh và chạy thử tải toàn phần theo chu kỳ nhiệt trong 24 giờ kèm biên bản kiểm tra QA theo tiêu chuẩn ISO 9001:2015 và CE.</p></details>
+          <details class="faq-item"><summary><span>Số lượng đặt hàng tối thiểu (MOQ), thời gian sản xuất, chính sách bảo hành và điều khoản giao phụ tùng thay thế như thế nào?</span><span class="faq-plus">+</span></summary><p>MOQ là 1 máy cho cả đơn hàng tiêu chuẩn lẫn tùy chỉnh điện áp, có hỗ trợ gia công nhãn hiệu riêng OEM/ODM và màu sơn vỏ máy theo yêu cầu cho nhà phân phối và hãng chế tạo máy. Các model tiêu chuẩn 6–24 kW giao hàng trong 7–12 ngày làm việc; hệ thống công suất lớn tùy chỉnh (36–72 kW) hoặc hệ thống đa vùng giao trong 12–20 ngày làm việc. Toàn bộ thiết bị được bảo hành 12 tháng, hỗ trợ giao phụ tùng tồn kho (bơm, SSR, thanh nhiệt, cảm biến, bộ điều khiển) toàn cầu qua DHL/FedEx trong 48 giờ.</p></details>
+        </div>
+      </div>
+    </section>
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Hướng dẫn kỹ thuật</span>
+            <h2 class="h2">Tài liệu hướng dẫn kỹ thuật liên quan</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">Tất cả 16 hướng dẫn →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>GUIDE 01</span></div>
+              <h3><a href="../resources/water-vs-oil-mtc-guide.html">Máy điều khiển nhiệt độ khuôn dùng nước và dùng dầu: Cách lựa chọn</a></h3>
+              <p>So sánh hiệu suất truyền nhiệt, giới hạn nhiệt độ vận hành (120°C / 180°C / 350°C), chi phí bảo trì và các loại nhựa ứng dụng lý tưởng.</p>
+            </div>
+            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>HƯỚNG DẪN 04</span></div>
+              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">Cách tính công suất gia nhiệt Máy điều khiển nhiệt độ khuôn (Công thức kW &amp; Ví dụ)</a></h3>
+              <p>Nắm vững công thức tính công suất gia nhiệt máy điều khiển nhiệt độ khuôn kèm bảng tra khối lượng khuôn, hệ số tổn thất nhiệt, tính lưu lượng bơm chảy rối và ví dụ máy nước &amp; dầu.</p>
+            </div>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>HƯỚNG DẪN 05</span></div>
+              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">Danh mục chẩn đoán &amp; xử lý tại chỗ các cảnh báo thường gặp của Máy điều khiển nhiệt độ khuôn</a></h3>
+              <p>Khắc phục các lỗi cảnh báo phổ biến của máy điều khiển nhiệt độ khuôn—gồm ngược pha, áp suất cấp thấp, quá nhiệt thanh nhiệt và dao động nhiệt—thông qua kiểm tra điện và thủy lực bài bản.</p>
+            </div>
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+</main>
 
   <footer class="site-footer">
     <div class="container">
@@ -373,6 +606,7 @@
         <span><a href="../index.html">Trang chủ</a> · <a href="index.html">Sản phẩm</a> · <a href="../contact.html">Liên hệ</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>Công cụ tính chọn kỹ thuật miễn phí:</span> <a href="../tools/mtc-power-calculator.html">Công cụ tính công suất kW máy điều khiển nhiệt độ khuôn</a> <a href="../tools/chiller-sizing-calculator.html">Công cụ tính chọn công suất Chiller</a> <span style="margin-left:8px;">Thị trường xuất khẩu toàn cầu:</span> <a href="../markets/mexico-latam.html">Mexico &amp; Mỹ Latinh</a> <a href="../markets/middle-east.html">Trung Đông &amp; MENA</a> <a href="../markets/southeast-asia.html">Đông Nam Á</a> <a href="../markets/india.html">Ấn Độ</a> <a href="../markets/turkey.html">Thổ Nhĩ Kỳ</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../products/mold-temperature-controller.html" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/products/mold-temperature-controller.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

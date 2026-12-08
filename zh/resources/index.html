@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="zh_CN">
@@ -92,7 +92,9 @@
           </div>
           <span class="topbar-slogan">KronTherm 技术资料库 · 面向塑料加工企业的实用工程选型指南</span>
         </div>
-        <div class="topbar-links"><a data-wa-msg="您好，我有关于塑机辅机选型的技术问题想咨询工程师。" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+          <a href="../markets/mexico-latam.html">出口市场</a><a data-wa-msg="您好，我有关于塑机辅机选型的技术问题想咨询工程师。" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
       </div>
     </div>
 
@@ -146,32 +148,148 @@
   <main>
     <section class="section">
       <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">技术指南</span>
+            <h2 class="h2">工程技术知识库（16 篇专业指南）</h2>
+            <p class="muted" style="margin-top:8px;">专为工厂负责人及设备采购人员编写的实用工程计算公式、机型对比选型与报警故障排查清单。</p>
+          </div>
+        </div>
+        <div class="filter-bar" data-filter-group="guides">
+          <button type="button" class="filter-pill active" data-filter="all">全部 16 篇指南</button>
+          <button type="button" class="filter-pill" data-filter="mtc">模具温控技术</button>
+          <button type="button" class="filter-pill" data-filter="chiller">工业冷水机</button>
+          <button type="button" class="filter-pill" data-filter="granulator">塑料粉碎机</button>
+          <button type="button" class="filter-pill" data-filter="plant">整厂工程规划</button>
+        </div>
         <div class="cases-grid" style="margin-top:0;">
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
             <div>
-              <div class="case-top"><span>模具温控</span><span>指南 01</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">水式模温机 vs 油式模温机：应该如何选型？</a></h2>
-              <p>系统对比导热效率、工作温度区间（120°C / 180°C / 350°C）、运行维护成本及各常见塑料原料的适用建议。</p>
+              <div class="case-top"><span>模具温控技术</span><span>GUIDE 01</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">水式模温机与导热油模温机（油温机）对比：如何科学选型</a></h2>
+              <p>全面对比传热效率、控温上限（120°C / 180°C / 350°C）、运维成本及各类塑料树脂的理想适用范围。</p>
             </div>
             <div class="case-equip"><a href="water-vs-oil-mtc-guide.html" class="text-link">阅读完整指南 →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
             <div>
-              <div class="case-top"><span>工业冷水机</span><span>指南 02</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/industrial-chiller.html#sizer">注塑车间工业冷水机匹数选型计算方法</a></h2>
-              <p>了解注塑机锁模力、单次射胶量、原料熔融热量及 45°C 夏季高温车间环境如何影响实际所需的冷水机匹数。</p>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 02</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="injection-molding-chiller-sizing-formula.html">注塑成型工业冷水机冷吨与匹数（HP）精准选型公式（附 100T–1000T 对照表）</a></h2>
+              <p>借助树脂焓变传热公式、高温环境衰减修正系数及经实战验证的 100T–1000T 注塑机配机对照表，精准核算注塑冷水机冷吨、kW 与 HP 匹数。</p>
             </div>
-            <div class="case-equip"><a href="../products/industrial-chiller.html#sizer" class="text-link">打开在线匹数计算器 →</a></div>
+            <div class="case-equip"><a href="injection-molding-chiller-sizing-formula.html" class="text-link">阅读完整指南 →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
             <div>
-              <div class="case-top"><span>塑料粉碎机</span><span>指南 03</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/plastic-granulator.html">如何选择刀架结构与 SKD-11 刀具降低破碎粉尘</a></h2>
-              <p>解析交错爪型刀与 V 型片刀在硬质水口、吹塑中空瓶及挤出大块机头料破碎中的差异与维护要点。</p>
+              <div class="case-top"><span>塑料粉碎机</span><span>技术指南 03</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="plastic-granulator-rotor-blade-selection.html">如何选择塑料粉碎机转子刀型与 SKD-11 合金钢刀片以产出低粉尘回收颗粒</a></h2>
+              <p>精准选配塑料粉碎机转子结构、SKD-11 或硬质合金刀具钢材、刀片间隙与筛网孔径，稳定产出细粉率低于 2% 的均匀回收颗粒。</p>
             </div>
-            <div class="case-equip"><a href="../products/plastic-granulator.html" class="text-link">查看粉碎机参数 →</a></div>
+            <div class="case-equip"><a href="plastic-granulator-rotor-blade-selection.html" class="text-link">阅读完整指南 →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>模具温控技术</span><span>技术指南 04</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-heating-power-calculation-guide.html">如何精准计算模温机加热功率（kW 公式与工程算例）</a></h2>
+              <p>全面掌握模温机加热功率计算公式、模具重量功率对照表、热损系数、湍流循环泵流量核算以及水式与导热油模温机完整算例。</p>
+            </div>
+            <div class="case-equip"><a href="mtc-heating-power-calculation-guide.html" class="text-link">阅读完整指南 →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>模具温控技术</span><span>技术指南 05</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-common-alarms-troubleshooting.html">模温机常见故障报警与现场快速排查清单</a></h2>
+              <p>通过系统化电气与水力现场核查步骤，快速定位并解决逆相保护、缺水欠压、电热超温及温度震荡等模温机常见报警。</p>
+            </div>
+            <div class="case-equip"><a href="mtc-common-alarms-troubleshooting.html" class="text-link">阅读完整指南 →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 06</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="air-cooled-vs-water-cooled-chiller-guide.html">风冷式与水冷式工业冷水机深度对比：5 年电费、水耗与总拥有成本 (TCO) 核算</a></h2>
+              <p>从 5 年运行电费、冷却水塔蒸发补水、药剂清洗维护成本及 40–60 HP 成本分水岭出发，全面量化对比风冷与水冷工业冷水机。</p>
+            </div>
+            <div class="case-equip"><a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">阅读完整指南 →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 07</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="chiller-high-pressure-alarm-troubleshooting.html">工业冷水机高压、水流与防冻报警：根本原因与现场快速修复</a></h2>
+              <p>依托冷媒运行压力基准、冷凝器逼近温差核查及安全现场修复规程，精准定位并彻底解决工业冷水机高压、缺水低流量与蒸发器防冻报警。</p>
+            </div>
+            <div class="case-equip"><a href="chiller-high-pressure-alarm-troubleshooting.html" class="text-link">阅读完整指南 →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 08</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="high-ambient-48c-chiller-guide.html">45°C–48°C 高温车间工业冷水机选型指南：中东、印度与墨西哥实战规范</a></h2>
+              <p>借助 45°C–48°C 高温冷量衰减系数、R134a T3 热带技术规格及户外安装最佳实践，彻底消除中东、印度及墨西哥工厂午后高压跳机难题。</p>
+            </div>
+            <div class="case-equip"><a href="high-ambient-48c-chiller-guide.html" class="text-link">阅读完整指南 →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>模具温控技术</span><span>技术指南 09</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="die-casting-mold-temperature-control-guide.html">铝合金与锌合金压铸模具预热及 350°C 导热油精准控温指南</a></h2>
+              <p>运用 300°C–350°C 双机一体双回路导热油预热、稳态强力散热及无轴封磁力泵安全规范，全面提升铝、锌、镁合金压铸品质。</p>
+            </div>
+            <div class="case-equip"><a href="die-casting-mold-temperature-control-guide.html" class="text-link">阅读完整指南 →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>模具温控技术</span><span>技术指南 10</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-vs-chiller-injection-molding-guide.html">模温机 vs. 工业冷水机：注塑成型需要两者同时配备吗？</a></h2>
+              <p>一文看懂注塑机何时只需单独配冷水机、何时单配模温机，以及何时需要冷水机+模温机联动回路以兼顾周期与外观品质。</p>
+            </div>
+            <div class="case-equip"><a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">阅读完整指南 →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>模具温控技术</span><span>技术指南 11</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="prevent-warping-sink-marks-mold-temperature.html">精密模温控制如何彻底消除注塑件翘曲、流痕与光泽不均缺陷</a></h2>
+              <p>深度剖析模面温度波动、层流冷却及动定模温差 ΔT 如何在精密注塑中诱发翘曲变形、缩痕与浮纤白纹，并给出针对性热控对策。</p>
+            </div>
+            <div class="case-equip"><a href="prevent-warping-sink-marks-mold-temperature.html" class="text-link">阅读完整指南 →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>模具温控技术</span><span>技术指南 12</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="thermal-oil-selection-carbon-prevention.html">300°C–350°C 高温导热油模温机油品选型与防积碳结焦全攻略</a></h2>
+              <p>精准选配 200°C–350°C 油温机适用的矿物质或全合成导热油，并落实停机延时冷却、煮油脱水与定期油样检测规程，根除碳化结焦。</p>
+            </div>
+            <div class="case-equip"><a href="thermal-oil-selection-carbon-prevention.html" class="text-link">阅读完整指南 →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
+            <div>
+              <div class="case-top"><span>塑料粉碎机</span><span>技术指南 13</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="granulator-blade-sharpening-gap-maintenance.html">塑料粉碎机动定刀隙校准、科学磨刀周期与粉尘控制实战手册</a></h2>
+              <p>按塑料壁厚精准设定动定刀隙、在细粉飙升前安排湿式精磨，并系统化控制粉碎料粉尘与静电，保障回料媲美新料品质。</p>
+            </div>
+            <div class="case-equip"><a href="granulator-blade-sharpening-gap-maintenance.html" class="text-link">阅读完整指南 →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 14</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="closed-loop-vs-open-loop-cooling-systems.html">塑料加工厂闭式冷冻水系统 vs. 开式冷却水塔深度选型指南</a></h2>
+              <p>围绕结垢风险、日常水耗、运行电费及黄金双回路工厂冷却架构，系统对比闭式工业冷水机与开式蒸发冷却水塔。</p>
+            </div>
+            <div class="case-equip"><a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">阅读完整指南 →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>整厂工程规划</span><span>技术指南 15</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="industrial-voltage-frequency-export-guide.html">塑料辅机出口电压与频率指南：380V/50Hz vs. 440V/60Hz vs. 415V/50Hz 避坑手册</a></h2>
+              <p>深度解析 50Hz 转 60Hz 水泵相似定律、电压平方倍增加热负荷及三角形无零线电网对出口模温机、冷水机与粉碎机的致命影响。</p>
+            </div>
+            <div class="case-equip"><a href="industrial-voltage-frequency-export-guide.html" class="text-link">阅读完整指南 →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>整厂工程规划</span><span>技术指南 16</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="central-auxiliary-plant-layout-guide.html">10–50 台注塑机工厂中央冷水机、模温机与粉碎回收系统整厂工程设计</a></h2>
+              <p>全方位构建适配 10–50 台注塑机的 N+1 中央冷冻水环网、保温缓冲水箱、同程环形总管、机边模温机工位及隔音集中破碎房。</p>
+            </div>
+            <div class="case-equip"><a href="central-auxiliary-plant-layout-guide.html" class="text-link">阅读完整指南 →</a></div>
           </article>
         </div>
       </div>
@@ -185,6 +303,7 @@
         <span><a href="../index.html">首页</a> · <a href="../products/index.html">产品中心</a> · <a href="../contact.html">联系我们</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>免费工程选型计算工具:</span> <a href="../tools/mtc-power-calculator.html">模温机加热功率 (kW) 计算器</a> <a href="../tools/chiller-sizing-calculator.html">冷水机冷量选型计算器</a> <span style="margin-left:8px;">全球出口服务市场:</span> <a href="../markets/mexico-latam.html">墨西哥与拉美市场</a> <a href="../markets/middle-east.html">中东与北非 (MENA)</a> <a href="../markets/southeast-asia.html">东南亚市场</a> <a href="../markets/india.html">印度市场</a> <a href="../markets/turkey.html">土耳其市场</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../resources/" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/resources/" hreflang="zh-CN" data-footer-lang="zh" class="active" aria-current="page">简体中文</a>

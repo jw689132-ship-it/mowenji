@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-vs-chiller-injection-molding-guide.html">
+  <title>เครื่องควบคุมอุณหภูมิแม่พิมพ์ เทียบกับ ชิลเลอร์: ต้องใช้ทั้งสองอย่างหรือไม่? | KronTherm</title>
+  <meta name="description" content="เปรียบเทียบเครื่องควบคุมอุณหภูมิแม่พิมพ์และเครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์) สำหรับงานฉีดพลาสติก: ช่วงอุณหภูมิ เกณฑ์เม็ดพลาสติก การเดินท่อ และการคำนวณขนาดวงจรคู่">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/app-injection.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="เครื่องควบคุมอุณหภูมิแม่พิมพ์ เทียบกับ ชิลเลอร์: ต้องใช้ทั้งสองอย่างหรือไม่? | KronTherm">
+  <meta property="og:description" content="เปรียบเทียบเครื่องควบคุมอุณหภูมิแม่พิมพ์และเครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์) สำหรับงานฉีดพลาสติก: ช่วงอุณหภูมิ เกณฑ์เม็ดพลาสติก การเดินท่อ และการคำนวณขนาดวงจรคู่">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/app-injection.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="805">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="เครื่องควบคุมอุณหภูมิแม่พิมพ์ เทียบกับ ชิลเลอร์: ต้องใช้ทั้งสองอย่างหรือไม่? | KronTherm">
+  <meta name="twitter:description" content="เปรียบเทียบเครื่องควบคุมอุณหภูมิแม่พิมพ์และเครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์) สำหรับงานฉีดพลาสติก: ช่วงอุณหภูมิ เกณฑ์เม็ดพลาสติก การเดินท่อ และการคำนวณขนาดวงจรคู่">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/app-injection.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "หน้าแรก",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "คู่มือทางเทคนิค",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "เครื่องควบคุมอุณหภูมิแม่พิมพ์ เทียบกับ ชิลเลอร์อุตสาหกรรม",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-vs-chiller-injection-molding-guide.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "เครื่องควบคุมอุณหภูมิแม่พิมพ์ เทียบกับ เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์): คุณต้องใช้ทั้งสองอย่างหรือไม่?",
+      "description": "เปรียบเทียบเครื่องควบคุมอุณหภูมิแม่พิมพ์และเครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์) สำหรับงานฉีดพลาสติก: ช่วงอุณหภูมิ เกณฑ์เม็ดพลาสติก การเดินท่อ และการคำนวณขนาดวงจรคู่",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/app-injection.jpg"
+      ],
+      "inLanguage": "th",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-vs-chiller-injection-molding-guide.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "สามารถตั้งอุณหภูมิชิลเลอร์อุตสาหกรรมไว้ที่ 60°C แทนการซื้อเครื่องควบคุมอุณหภูมิแม่พิมพ์ได้หรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ไม่ได้ ชิลเลอร์อุตสาหกรรมมาตรฐานออกแบบสำหรับอุณหภูมิน้ำขาออกระหว่าง 5°C ถึง 35°C การปล่อยน้ำร้อนเกิน 35°C–40°C ผ่านอีวาโปเรเตอร์จะดันแรงดันดูดพุ่งสูงและสั่งตัดระบบป้องกันโอเวอร์โหลดคอมเพรสเซอร์ อีกทั้งชิลเลอร์ไม่มีฮีตเตอร์ไฟฟ้าสำหรับอุ่นเหล็กแม่พิมพ์ช่วงเปิดเครื่อง"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ 120°C ยังจำเป็นต้องต่อชิลเลอร์เข้าที่ช่องน้ำหล่อเย็นหรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ในงานฉีดพลาสติกต่อเนื่องส่วนใหญ่ จำเป็น ต้องป้อนน้ำเย็นจากชิลเลอร์วงจรปิด (12°C–15°C) หรือวงจรคูลลิ่งทาวเวอร์สะอาด (<30°C) เข้าที่พอร์ตหล่อเย็นของ MTC เมื่อแม่พิมพ์ถึงค่าตั้งแล้ว พลาสติกหลอมเหลวจะเติมความร้อนเข้ามาทุกช็อต หากไม่มีน้ำหล่อเย็นขาเข้าที่ความดันต่าง 2–4 bar เครื่อง MTC จะระบายความร้อนจากการฉีดออกไม่ได้และอุณหภูมิจะไหลพุ่งขึ้น"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "จะป้องกันหยดน้ำกลั่นตัวบนแม่พิมพ์ได้อย่างไรเมื่อเดินน้ำเย็นกับแม่พิมพ์ PP ผนังบางหรือพรีฟอร์ม PET?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "คำนวณจุดน้ำค้างของโรงงานจากอุณหภูมิแวดล้อมและความชื้นสัมพัทธ์ เช่น 30°C ที่ความชื้นสัมพัทธ์ 70% มีจุดน้ำค้าง 23.9°C ให้คุมอุณหภูมิน้ำแม่พิมพ์สูงกว่าจุดน้ำค้างอย่างน้อย 3°C หรือหากความเร็วรอบผลิตบังคับต้องใช้น้ำเย็น 8°C–12°C ให้ติดตั้งตู้ครอบลดความชื้นแม่พิมพ์แบบดูดความชื้นรอบเสาไทบาร์เพื่อลดจุดน้ำค้างเฉพาะพื้นที่ลงต่ำกว่า 4°C"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "หากต่อเครื่องควบคุมอุณหภูมิแม่พิมพ์ขนาด 12 kW เข้ากับชิลเลอร์รวมศูนย์ ต้องบวก 12 kW เข้าไปในการคำนวณขนาดชิลเลอร์หรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ไม่ต้อง ฮีตเตอร์ 12 kW ของ MTC ใช้สำหรับอุ่นเหล็กแม่พิมพ์เย็นก่อนเริ่มผลิตเป็นหลัก ในระหว่างการฉีดสภาวะคงตัวฮีตเตอร์จะหยุดทำงานเกือบตลอดเวลาขณะที่วาล์วหล่อเย็นระบายความร้อนที่มาจากพลาสติกหลอมเหลว ดังนั้นให้คำนวณจากภาระความร้อนของพลาสติกในเครื่องฉีดนั้น (โดยทั่วไป 0.35–0.55 kW ต่อปริมาณพลาสติก 1 kg/h) แทนที่จะใช้พิกัดกำลังฮีตเตอร์ของ MTC"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-vs-chiller-injection-molding-guide.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/mtc-vs-chiller-injection-molding-guide.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ผู้ผลิตต้นทางมาตรฐาน ISO 9001:2015 และ CE · จัดส่งอะไหล่ทั่วโลกภายใน 48 ชั่วโมง</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a>
+          <a data-wa-msg="สวัสดี ฉันต้องการขอราคาโรงงานและคำแนะนำในการเลือกขนาดเครื่องจาก KronTherm" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>ระบบควบคุมอุณหภูมิและอุปกรณ์เสริมอุตสาหกรรม</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">ผลิตภัณฑ์</a>
+            <a href="../applications.html">การใช้งาน</a>
+            <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+            <a href="../resources/index.html" class="active">คู่มือทางเทคนิค</a>
+            <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+            <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+            <a href="../contact.html">ติดต่อเรา</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="สวัสดี ฉันต้องการขอราคาโรงงานและคำแนะนำในการเลือกขนาดเครื่องจาก KronTherm" class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="ใบเสนอราคาตรงจากโรงงาน" class="btn btn-primary btn-sm">ขอใบเสนอราคา</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">ผลิตภัณฑ์</a>
+          <a href="../applications.html">การใช้งาน</a>
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a>
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+          <a href="../contact.html">ติดต่อเรา</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">หน้าแรก</a> /
+      <a href="index.html">คู่มือทางเทคนิค</a> /
+      <strong>เครื่องควบคุมอุณหภูมิแม่พิมพ์ เทียบกับ ชิลเลอร์อุตสาหกรรม</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">คู่มือ 10 · การควบคุมอุณหภูมิแม่พิมพ์</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">เครื่องควบคุมอุณหภูมิแม่พิมพ์ เทียบกับ เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์): คุณต้องใช้ทั้งสองอย่างหรือไม่?</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">โดยทีมวิศวกรรมความร้อน KronTherm · อัปเดตปี 2026 · ใช้เวลาอ่าน 7 นาที</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/app-injection.webp" type="image/webp"><img src="../../assets/images/app-injection.jpg" alt="เครื่องควบคุมอุณหภูมิแม่พิมพ์ เทียบกับ เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์): คุณต้องใช้ทั้งสองอย่างหรือไม่?" width="1200" height="805" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">หลักเกณฑ์วิศวกรรมฉบับย่อ</div>
+          <p>ใช้ชิลเลอร์อุตสาหกรรมเพียงอย่างเดียวเฉพาะกับพลาสติกทั่วไปผนังบางที่ตั้งอุณหภูมิแม่พิมพ์ 10°C–25°C ซึ่งความเค้นผิวมิใช่ประเด็นหลัก ส่วนพลาสติกวิศวกรรม (ABS, PC, PA, POM, PBT) ที่ต้องการผนังแม่พิมพ์ 55°C–140°C ให้ใช้เครื่องควบคุมอุณหภูมิแม่พิมพ์ความแม่นยำสูงโดยป้อนน้ำเย็น 12°C–15°C จากชิลเลอร์เข้าที่ช่องหล่อเย็นขาเข้า</p>
+        </div>
+
+      <h2>1. ความแตกต่างด้านหน้าที่หลัก: การดึงความร้อนออก เทียบกับ การรักษาเสถียรภาพความร้อน</h2>
+      <p>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์) และเครื่องควบคุมอุณหภูมิแม่พิมพ์ (MTC) ทำหน้าที่แก้โจทย์อุณหพลศาสตร์ของการฉีดพลาสติกคนละด้าน ชิลเลอร์คือแหล่งดูดความร้อนเชิงทำความเย็นที่ออกแบบมาเพื่อดึงความร้อนปริมาณมากที่อุณหภูมิต่ำ (โดยทั่วไปน้ำขาออก 5°C–20°C) ด้วยคอมเพรสเซอร์ คอนเดนเซอร์ วาล์วขยายตัว และอีวาโปเรเตอร์ ภารกิจหลักคือกำลังทำความเย็นดิบเพื่อย่นเวลาแข็งตัวของชิ้นงาน</p>
+      <p>ส่วนเครื่องควบคุมอุณหภูมิแม่พิมพ์คือชุดรักษาเสถียรภาพความร้อนแบบวงจรปิดที่ออกแบบมาเพื่อคุมเหล็กแม่พิมพ์ให้อยู่ที่อุณหภูมิสูงอย่างแม่นยำ ตั้งแต่ 30°C ถึง 180°C ด้วยน้ำ หรือสูงสุด 350°C ด้วยน้ำมันร้อน ภายใต้ความแม่นยำ PID ±0.1°C โดยผสานฮีตเตอร์จุ่มไฟฟ้า ปั๊มหมุนเวียนแรงส่งสูงเพื่อบังคับการไหลแบบปั่นป่วน (Re &gt; 4,000) และโซลินอยด์หล่อเย็นแบบสัดส่วนหรือเครื่องแลกเปลี่ยนความร้อนทางอ้อมที่คายความร้อนส่วนเกินจากการฉีดออกทันทีเมื่อพลังงานจากพลาสติกหลอมดันอุณหภูมิแม่พิมพ์เกินค่าตั้ง</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>ปัจจัยทางวิศวกรรม</th><th>ชิลเลอร์อุตสาหกรรมอย่างเดียว</th><th>เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ / น้ำมันอย่างเดียว</th><th>วงจรร่วม ชิลเลอร์ + เครื่องควบคุมอุณหภูมิแม่พิมพ์</th></tr></thead><tbody>
+            <tr><td>ช่วงอุณหภูมิใช้งาน</td><td>5°C – 20°C (ไกลคอลต่ำสุดถึง -25°C)</td><td>30°C – 180°C (แบบน้ำ) / 350°C (แบบน้ำมัน)</td><td>30°C – 350°C เสถียรด้วยแหล่งหล่อเย็นแบบแอ็กทีฟ</td></tr>
+            <tr><td>ความแม่นยำในการควบคุม</td><td>±1.0°C – ±2.0°C (การแบ่งสเตจคอมเพรสเซอร์)</td><td>±0.1°C – ±0.5°C PID (หากน้ำหล่อเย็นขาเข้าเย็นพอ)</td><td>±0.1°C PID คงที่ตลอดทุกฤดูกาล</td></tr>
+            <tr><td>หน้าที่หลัก</td><td>ดึงความร้อนสูงสุดและเร่งรอบเวลาผลิตให้เร็ว</td><td>อุ่นแม่พิมพ์และคุมอุณหภูมิผนังแม่พิมพ์สูงให้เสถียร</td><td>อุ่นเครื่องเริ่มต้นเร็ว + คายความร้อนกำลังสูง</td></tr>
+            <tr><td>ความเสี่ยงหยดน้ำกลั่นตัว</td><td>สูง เมื่อต่ำกว่าจุดน้ำค้างแวดล้อม</td><td>เป็นศูนย์ เมื่อสูงกว่าจุดน้ำค้าง</td><td>เป็นศูนย์ที่แม่พิมพ์ (น้ำเย็นชิลเลอร์อยู่เฉพาะในชุดแลกเปลี่ยนความร้อนของ MTC)</td></tr>
+            <tr><td>งานที่เหมาะสมที่สุด</td><td>บรรจุภัณฑ์ผนังบาง PP/PE, พรีฟอร์ม PET, ฝาขวด</td><td>งานยางช็อตเล็ก, งานหล่อฉีดโลหะที่รับน้ำจากคูลลิ่งทาวเวอร์</td><td>ABS, PC, PA6/PA66-GF, POM, PBT, ชิ้นส่วนเชิงแสงและการแพทย์</td></tr>
+          </tbody></table></div>
+      <h2>2. เมื่อใดที่ชิลเลอร์อุตสาหกรรมเพียงอย่างเดียวก็เพียงพอ (และจุดใดที่ใช้ไม่ได้ผล)</h2>
+      <p>การเดินน้ำเย็นจากท่อเมนชิลเลอร์เข้าแม่พิมพ์โดยตรงเหมาะอย่างยิ่งกับสินค้าพลาสติกทั่วไปผนังบางกำลังการผลิตสูง เช่น กล่องอาหาร PP ฝาขวด HDPE ช้อนส้อม PS และพรีฟอร์ม PET ที่ผนังหนา 0.4–1.5 mm และความเร็วรอบผลิตเป็นตัวกำหนดกำไรต่อชิ้น ในงานเหล่านี้การลดอุณหภูมิน้ำหล่อเย็นทุกๆ 1°C ช่วยย่นเวลาหล่อเย็นลงราว 1.5–2.5% และแม่พิมพ์ไม่จำเป็นต้องอุ่นล่วงหน้าก่อนเริ่มผลิต</p>
+      <p>อย่างไรก็ตาม การเดินน้ำเย็น 10°C–15°C เข้าแม่พิมพ์โดยตรงสำหรับพลาสติกอสัณฐานหรือพลาสติกวิศวกรรมจะสร้างของเสียรุนแรง ประการแรก เมื่อเหล็กแม่พิมพ์เย็นกว่าจุดน้ำค้างในโรงงาน (เช่น อากาศ 32°C ความชื้นสัมพัทธ์ 75% มีจุดน้ำค้าง 27.0°C) ความชื้นจะกลั่นตัวเป็นหยดน้ำบนผิวโพรงแม่พิมพ์ ทำให้เกิดรอยด่างน้ำ ผิวพอง และเหล็กแม่พิมพ์ขึ้นสนิมเร็ว ประการที่สอง เหล็กที่เย็นจัดจะแช่แข็งผิวพลาสติกที่กำลังไหลเร็วเกินไป ดันแรงดันฉีดสูงขึ้น 20–30% กักความเค้นตกค้าง และทำให้รอยประสานแยกตัวหรือชิ้นงานแตกร้าวก่อนกำหนด</p>
+      <ul><li>ตรวจสอบจุดน้ำค้างก่อนตั้งอุณหภูมิต่ำกว่า 20°C เสมอ: รักษาอุณหภูมิผิวแม่พิมพ์ให้สูงกว่าจุดน้ำค้างท้องถิ่นอย่างน้อย 3°C หรือครอบพื้นที่ชุดปิดแม่พิมพ์ด้วยเครื่องลดความชื้นแม่พิมพ์</li><li>ห้ามใช้ชิลเลอร์เพียงอย่างเดียวกับเม็ดพลาสติกเสริมใยแก้ว (PA66-GF, PBT-GF, PPS-GF): ผนังเย็นจัดจะบีบให้ใยแก้วลอยขึ้นมาที่ผิวเกิดเป็นลายเส้นสีขาวด้าน</li><li>หลีกเลี่ยงการหรี่บอลวาล์วชิลเลอร์เพื่อแกล้งทำให้แม่พิมพ์อุ่นขึ้น: การอั้นการไหลจะเปลี่ยนรูหล่อเย็นจากการไหลแบบปั่นป่วนเป็นการไหลแบบราบเรียบ สร้างจุดร้อน 8°C–12°C และทำให้ชิ้นงานบิดงอรุนแรง</li></ul>
+      <h2>3. เหตุใดเม็ดพลาสติกวิศวกรรมจึงต้องใช้ทั้งเครื่องควบคุมอุณหภูมิแม่พิมพ์และน้ำเย็นจากชิลเลอร์</h2>
+      <p>ผู้ซื้อจำนวนมากเข้าใจว่าเมื่อแม่พิมพ์โพลีคาร์บอเนตเดินที่ 90°C หรือแม่พิมพ์ PA66-GF30 เดินที่ 100°C ก็ต้องการแค่เครื่องทำความร้อนโดยไม่ต้องใช้ชิลเลอร์ แต่ในความเป็นจริง ทันทีที่เครื่องควบคุมอุณหภูมิแม่พิมพ์ใช้เวลา 25–40 นาทีอุ่นเหล็กถึงค่าตั้ง พลาสติกหลอมเหลวที่ฉีดเข้ามาที่ 270°C–300°C จะเติมความร้อน 380–550 kJ ต่อน้ำหนักช็อตหนึ่งกิโลกรัมในทุกรอบการฉีด ดังนั้นในช่วงผลิตสภาวะคงตัว เครื่องควบคุมอุณหภูมิแม่พิมพ์จึงทำงานในโหมดหล่อเย็นถึง 80–95% ของเวลาทั้งหมด</p>
+      <p>เพื่อรักษาความแม่นยำ ±0.1°C โดยไม่อุณหภูมิไหล เครื่องควบคุมอุณหภูมิแม่พิมพ์ต้องคายความร้อนจากการฉีดนั้นออกสู่น้ำหล่อเย็นภายนอกอย่างต่อเนื่อง หากช่องน้ำหล่อเย็นขาเข้าต่อกับคูลลิ่งทาวเวอร์แบบเปิดที่อุ่นถึง 34°C ในบ่ายฤดูร้อนที่ชื้นแฉะ ผลต่างอุณหภูมิ (ΔT) ที่แคบลงจะทำให้ชุดแลกเปลี่ยนความร้อนขาดกำลังหล่อเย็น ส่งผลให้อุณหภูมิแม่พิมพ์ค่อยๆ ไหลขึ้น 5°C–10°C และทำให้รอบเวลาช้าลง การป้อนน้ำเย็นสะอาด 12°C–15°C จากชิลเลอร์เข้าสู่ช่องหล่อเย็นของเครื่องควบคุมอุณหภูมิแม่พิมพ์จะมอบอำนาจการหล่อเย็นที่รวดเร็วและแม่นยำให้ตัวควบคุม PID ตลอดทั้งปี</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>พอลิเมอร์ / ประเภทชิ้นงาน</th><th>อุณหภูมิแม่พิมพ์เป้าหมาย</th><th>เครื่องคุมแม่พิมพ์หลัก</th><th>แหล่งน้ำหล่อเย็นที่ต้องการ</th><th>ความเสี่ยงหากกำหนดสเปกผิด</th></tr></thead><tbody>
+            <tr><td>บรรจุภัณฑ์ผนังบาง PP / HDPE</td><td>10°C – 25°C</td><td>ชิลเลอร์อุตสาหกรรมอย่างเดียว</td><td>วงจรน้ำเย็นระบบปิดโดยตรง</td><td>รอบเวลาผลิตช้าหากใช้น้ำทาวเวอร์อุ่น</td></tr>
+            <tr><td>พรีฟอร์มขวด PET</td><td>7°C – 12°C</td><td>ชิลเลอร์อุณหภูมิต่ำ / ชิลเลอร์กระบวนการผลิต</td><td>ชิลเลอร์ตรง + เครื่องลดความชื้นแม่พิมพ์</td><td>เกิดฝ้าขุ่น (การตกผลึก) หรือหยดน้ำเกาะหากไม่มีลมแห้ง</td></tr>
+            <tr><td>ชิ้นงานเน้นผิวสวยงาม ABS / SAN / ASA</td><td>55°C – 75°C</td><td>เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ 120°C</td><td>น้ำเย็นชิลเลอร์ 12°C–15°C เข้าพอร์ตหล่อเย็น MTC</td><td>ผิวด้านไม่เงา รอยคลื่นการไหล ความเค้นตกค้างในชิ้นงานสูง</td></tr>
+            <tr><td>งานเชิงแสง PC / PC-ABS / PMMA</td><td>80°C – 110°C</td><td>เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ 120°C หรือ 180°C</td><td>น้ำเย็นชิลเลอร์ 12°C–15°C เข้าชุดแลกเปลี่ยนทางอ้อมของ MTC</td><td>การหักเหแสงสองแนว (Birefringence) แตกร้าวจากความเค้น บิดงอ</td></tr>
+            <tr><td>PA6 / PA66-GF30 / POM / PBT</td><td>85°C – 120°C</td><td>เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำแรงดันสูง 180°C</td><td>น้ำเย็นชิลเลอร์ 12°C–15°C เข้าชุดแลกเปลี่ยนทางอ้อมของ MTC</td><td>ใยแก้วลอยผิว ขนาดชิ้นงานเพี้ยนหลังฉีด</td></tr>
+            <tr><td>PEEK / PPS / LCP / PEI</td><td>150°C – 210°C</td><td>200°C – 300°C Oil MTC</td><td>ชิลเลอร์ระบบปิดหรือน้ำทาวเวอร์สะอาดเข้าชุดหล่อเย็นน้ำมัน</td><td>การตกผลึกไม่สมบูรณ์ ชิ้นงานเปราะแตกหัก</td></tr>
+          </tbody></table></div>
+      <h2>4. สถาปัตยกรรมการเดินท่อไฮดรอลิกที่ถูกต้องสำหรับเซลล์ ชิลเลอร์ + เครื่องควบคุมอุณหภูมิแม่พิมพ์</h2>
+      <p>การต่อชิลเลอร์และเครื่องควบคุมอุณหภูมิแม่พิมพ์ผิดรูปแบบเป็นข้อผิดพลาดที่พบบ่อยช่วงเดินเครื่อง น้ำเย็นจากท่อเมนชิลเลอร์รวมศูนย์ (12°C–15°C, แรงดันจ่าย 3.0–4.0 bar) ควรแยกจ่ายขนานไปยังจุดใช้งานที่เครื่องฉีด ได้แก่ ชุดหล่อเย็นน้ำมันไฮดรอลิก (หรือแยกไปวงจรคูลลิ่งทาวเวอร์สำหรับเซอร์โวไดรฟ์), บล็อกคอป้อนเม็ดพลาสติก และพอร์ตน้ำหล่อเย็นขาเข้าของเครื่องควบคุมอุณหภูมิแม่พิมพ์ จากนั้นเครื่องควบคุมอุณหภูมิแม่พิมพ์จะรักษาวงจรปิดแรงดันสูงอัตราไหลสูงของตัวเองหมุนเวียนตรงผ่านท่อร่วมแม่พิมพ์</p>
+      <p>เลือกระหว่างเครื่องควบคุมอุณหภูมิแม่พิมพ์แบบหล่อเย็นทางตรงกับแบบหล่อเย็นทางอ้อมตามคุณภาพน้ำและค่าอุณหภูมิตั้ง แบบหล่อเย็นทางตรง (รุ่นน้ำถึง 120°C) จะฉีดน้ำเย็นขาเข้าสู่วงจรหมุนเวียนโดยตรงพร้อมระบายน้ำร้อนออกในปริมาตรเท่ากัน ให้การตอบสนองลดอุณหภูมิเร็วที่สุดและราคาประหยัดสุดตราบที่ความกระด้างน้ำต่ำกว่า 100 ppm ส่วนแบบหล่อเย็นทางอ้อม (บังคับในรุ่นน้ำแรงดันสูง 180°C และรุ่นน้ำมันร้อนทั้งหมด) จะส่งน้ำเย็นผ่านแผ่นแลกเปลี่ยนความร้อนสเตนเลสหรือแบบเปลือกและท่อ ทำให้งานวงจรแม่พิมพ์ถูกแยกปิดสนิทจากตะกรันและแรงดันกระชาก</p>
+      <ul><li>รักษาความดันต่างระหว่างท่อน้ำหล่อเย็นขาเข้าและท่อเมนขาคืนของเครื่องควบคุมอุณหภูมิแม่พิมพ์อย่างน้อย 1.5–2.5 bar เพื่อให้โซลินอยด์หล่อเย็นระบายออกได้อย่างเสถียร</li><li>ติดตั้งตัวกรอง Y-Strainer ขนาด 40–60 เมชและบอลวาล์วแยกท่อหน้าช่องน้ำหล่อเย็นขาเข้าของเครื่องควบคุมอุณหภูมิแม่พิมพ์ทุกเครื่อง เพื่อกันสนิมท่อไปขัดบ่าวาล์วโซลินอยด์</li><li>ห้ามเดินท่อน้ำเย็นจากชิลเลอร์เข้าแผ่นหล่อเย็นท่อร่วมฮอตรันเนอร์โดยตรงโดยไม่ตรวจสอบตัวจำกัดการไหล เพราะการหล่อเย็นมากเกินไปจะทำให้ปลายเกตแข็งตัวอุดตัน</li></ul>
+      <h2>5. รูปแบบสองโซนและไฮบริดเพื่อผลตอบแทนการลงทุน (ROI) สูงสุดของเครื่องฉีด</h2>
+      <p>แม่พิมพ์หลายคาวิตี้ความแม่นยำสูงและแม่พิมพ์ทรงลึกมักต้องการอุณหภูมิแตกต่างกันระหว่างฝั่งตายตัว (โพรงแม่พิมพ์) กับฝั่งเคลื่อนที่ (แกนแม่พิมพ์) เช่น คุมโพรงแม่พิมพ์ที่ 85°C เพื่อขจัดรอยประสานและให้ผิวเงาสูงสุด ขณะที่คุมแกนแม่พิมพ์ที่ 60°C เพื่อให้ชิ้นงานหดรัดลงบนเข็มกระทุ้งอย่างเรียบร้อยไม่เสียรูป การใช้เครื่องควบคุมอุณหภูมิแบบสองโซน หรือจับคู่รุ่นน้ำโซนเดียวที่ฝั่งโพรงกับน้ำเย็นที่ฝั่งแกน มักช่วยย่นรอบเวลาผลิตได้ 12–18% เมื่อเทียบกับการตั้งร้อนทั้งสองฝั่ง</p>
+      <p>เมื่อคำนวณขนาดเครื่องทั้งสองร่วมกัน ให้แยกภาระอุ่นเครื่องตอนเริ่มต้นออกจากภาระหล่อเย็นในสภาวะคงตัว คำนวณกำลังฮีตเตอร์ MTC สำหรับเวลาอุ่นจาก kW = (M_mold × 0.46 × ΔT) / (3600 × t_hours) × 1.3 โดย M_mold คือมวลเหล็กแม่พิมพ์ (kg) และคำนวณภาระทำความเย็นชิลเลอร์จากปริมาณพลาสติกต่อชั่วโมง (ประมาณ 0.35–0.55 kW ความเย็นต่อเม็ดพลาสติก 1 kg/h บวกความร้อนน้ำมันไฮดรอลิกหากต่อเข้าชิลเลอร์) แม้เครื่อง MTC จะมีฮีตเตอร์ 12 kW แต่ภาระที่ส่งให้ชิลเลอร์ในสภาวะคงตัวจะเท่ากับภาระความร้อนจากพลาสติก ไม่ใช่พิกัดกำลังฮีตเตอร์</p>
+      <ul><li>ตรวจสอบกลุ่มเครื่องฉีดแต่ละชุด: โรงงาน 10 เครื่องฉีดมักต้องใช้ชิลเลอร์รวมศูนย์ 1 เครื่อง (30–50 HP) จ่ายให้เครื่อง MTC ข้างเครื่อง 6–8 เครื่อง บวกแม่พิมพ์พลาสติกทั่วไปหล่อเย็นตรงอีก 2–4 เครื่อง</li><li>เลือกแรงส่งปั๊ม MTC (4–6 bar) ให้เหมาะกับแรงดันตกของแม่พิมพ์แทนการขยายขนาดฮีตเตอร์เกินจำเป็น เพราะอัตราการไหลที่สูงควบคุมคุณภาพชิ้นงานได้มากกว่ากำลังฮีตเตอร์ส่วนเกินอย่างมาก</li><li>ตรวจสอบอุณหภูมิน้ำหล่อเย็นขาคืนที่ท่อร่วมเครื่องฉีด หาก ΔT คร่อมชุดแลกเปลี่ยนความร้อนของ MTC เกิน 6°C ให้ขยายขนาดท่อน้ำเย็นขาจ่าย</li></ul>
+
+        <h2 style="margin-top:42px;">คำถามที่พบบ่อย</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>สามารถตั้งอุณหภูมิชิลเลอร์อุตสาหกรรมไว้ที่ 60°C แทนการซื้อเครื่องควบคุมอุณหภูมิแม่พิมพ์ได้หรือไม่?</span><span class="faq-plus">+</span></summary><p>ไม่ได้ ชิลเลอร์อุตสาหกรรมมาตรฐานออกแบบสำหรับอุณหภูมิน้ำขาออกระหว่าง 5°C ถึง 35°C การปล่อยน้ำร้อนเกิน 35°C–40°C ผ่านอีวาโปเรเตอร์จะดันแรงดันดูดพุ่งสูงและสั่งตัดระบบป้องกันโอเวอร์โหลดคอมเพรสเซอร์ อีกทั้งชิลเลอร์ไม่มีฮีตเตอร์ไฟฟ้าสำหรับอุ่นเหล็กแม่พิมพ์ช่วงเปิดเครื่อง</p></details>
+        <details class="faq-item"><summary><span>เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ 120°C ยังจำเป็นต้องต่อชิลเลอร์เข้าที่ช่องน้ำหล่อเย็นหรือไม่?</span><span class="faq-plus">+</span></summary><p>ในงานฉีดพลาสติกต่อเนื่องส่วนใหญ่ จำเป็น ต้องป้อนน้ำเย็นจากชิลเลอร์วงจรปิด (12°C–15°C) หรือวงจรคูลลิ่งทาวเวอร์สะอาด (&lt;30°C) เข้าที่พอร์ตหล่อเย็นของ MTC เมื่อแม่พิมพ์ถึงค่าตั้งแล้ว พลาสติกหลอมเหลวจะเติมความร้อนเข้ามาทุกช็อต หากไม่มีน้ำหล่อเย็นขาเข้าที่ความดันต่าง 2–4 bar เครื่อง MTC จะระบายความร้อนจากการฉีดออกไม่ได้และอุณหภูมิจะไหลพุ่งขึ้น</p></details>
+        <details class="faq-item"><summary><span>จะป้องกันหยดน้ำกลั่นตัวบนแม่พิมพ์ได้อย่างไรเมื่อเดินน้ำเย็นกับแม่พิมพ์ PP ผนังบางหรือพรีฟอร์ม PET?</span><span class="faq-plus">+</span></summary><p>คำนวณจุดน้ำค้างของโรงงานจากอุณหภูมิแวดล้อมและความชื้นสัมพัทธ์ เช่น 30°C ที่ความชื้นสัมพัทธ์ 70% มีจุดน้ำค้าง 23.9°C ให้คุมอุณหภูมิน้ำแม่พิมพ์สูงกว่าจุดน้ำค้างอย่างน้อย 3°C หรือหากความเร็วรอบผลิตบังคับต้องใช้น้ำเย็น 8°C–12°C ให้ติดตั้งตู้ครอบลดความชื้นแม่พิมพ์แบบดูดความชื้นรอบเสาไทบาร์เพื่อลดจุดน้ำค้างเฉพาะพื้นที่ลงต่ำกว่า 4°C</p></details>
+        <details class="faq-item"><summary><span>หากต่อเครื่องควบคุมอุณหภูมิแม่พิมพ์ขนาด 12 kW เข้ากับชิลเลอร์รวมศูนย์ ต้องบวก 12 kW เข้าไปในการคำนวณขนาดชิลเลอร์หรือไม่?</span><span class="faq-plus">+</span></summary><p>ไม่ต้อง ฮีตเตอร์ 12 kW ของ MTC ใช้สำหรับอุ่นเหล็กแม่พิมพ์เย็นก่อนเริ่มผลิตเป็นหลัก ในระหว่างการฉีดสภาวะคงตัวฮีตเตอร์จะหยุดทำงานเกือบตลอดเวลาขณะที่วาล์วหล่อเย็นระบายความร้อนที่มาจากพลาสติกหลอมเหลว ดังนั้นให้คำนวณจากภาระความร้อนของพลาสติกในเครื่องฉีดนั้น (โดยทั่วไป 0.35–0.55 kW ต่อปริมาณพลาสติก 1 kg/h) แทนที่จะใช้พิกัดกำลังฮีตเตอร์ของ MTC</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">ต้องการคำนวณขนาดเครื่องควบคุมอุณหภูมิแม่พิมพ์และชิลเลอร์ทีละเครื่องฉีดหรือไม่?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">ส่งขนาดตันเครื่องฉีด เกรดเม็ดพลาสติก น้ำหนักช็อต และอุณหภูมิแวดล้อมให้เรา วิศวกรจะคำนวณขนาดชิลเลอร์ (HP) และเครื่องควบคุมอุณหภูมิแม่พิมพ์ (kW) ที่แม่นยำให้ฟรีภายใน 1 ชั่วโมง</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="ขอคำนวณขนาด MTC + ชิลเลอร์" class="btn btn-primary btn-sm">ขอใบเสนอราคาจากโรงงาน →</button>
+            <a data-wa-msg="สวัสดี KronTherm ฉันได้อ่านคู่มือ 10 (เครื่องควบคุมอุณหภูมิแม่พิมพ์ เทียบกับ ชิลเลอร์) และต้องการความช่วยเหลือในการคำนวณชุดเครื่องควบคุมอุณหภูมิแม่พิมพ์และชิลเลอร์สำหรับเครื่องฉีดพลาสติกของเรา" class="btn btn-wa btn-sm">แชท WhatsApp กับวิศวกร</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">ผลิตภัณฑ์</span>
+            <h2 class="h2">เครื่องจักรที่แนะนำสำหรับกระบวนการนี้</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">ทั้งหมด 20 รุ่น →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="ภาพด้านหน้าเครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ 120°C รุ่นมาตรฐาน KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 SERIES · แบบน้ำมาตรฐาน (สูงสุด 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ 120°C (MT-W120)</a></h3>
+              <p>เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำวงจรปิด 120°C ความแม่นยำ PID ±0.1°C และท่อ SUS 304 สำหรับการฉีดพลาสติกและการเป่าพลาสติกประสิทธิภาพสูง</p>
+              <div class="submodel-meta"><span class="submodel-chip">อุณหภูมิสูงสุด: 120°C</span><span class="submodel-chip">ความแม่นยำ: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">เริ่มต้น $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="แผงหน้าปัดเครื่องควบคุมอุณหภูมิแม่พิมพ์อิสระสองโซน KronTherm MT-2Z" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-2Z SERIES · สองวงจรอิสระในเครื่องเดียว</div>
+              <h3><a href="../products/dual-zone-mold-temperature-controller.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์อิสระสองโซน (MT-2Z)</a></h3>
+              <p>เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบสองโซนประหยัดพื้นที่ ให้วงจรควบคุม PID ±0.1°C อิสระสองวงจรในตู้เดียว สำหรับควบคุมโพรงแม่พิมพ์ แกนแม่พิมพ์ หรือฮอตรันเนอร์แยกกัน</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2 วงจรอิสระ</span><span class="submodel-chip">ความแม่นยำ: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">เริ่มต้น $200 USD</span>
+                <a href="../products/dual-zone-mold-temperature-controller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="ภาพด้านหน้าเครื่องทำน้ำเย็นอุตสาหกรรมแบบกล่องระบายความร้อนด้วยอากาศ KronTherm AC Series" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC Series · ระบบหล่อเย็นพร้อมเสียบปลั๊กใช้งานทันที</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">ชิลเลอร์แบบกล่องระบายความร้อนด้วยอากาศ (AC Series)</a></h3>
+              <p>ชิลเลอร์แบบกล่องระบายความร้อนด้วยอากาศพร้อมใช้งานขนาด 3 ถึง 60 HP ใช้คอมเพรสเซอร์สโครล Copeland และถังสเตนเลสในตัวโดยไม่ต้องใช้คูลลิ่งทาวเวอร์</p>
+              <div class="submodel-meta"><span class="submodel-chip">กำลังการทำความเย็น: 3–60 HP</span><span class="submodel-chip">อุณหภูมิน้ำออก: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">เริ่มต้น $180 USD</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">คู่มือทางเทคนิค</span>
+            <h2 class="h2">คู่มือวิศวกรรมที่เกี่ยวข้อง</h2>
+          </div>
+          <a href="index.html" class="text-link">คู่มือทั้งหมด 16 บทความ →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ เทียบกับ แบบน้ำมัน: วิธีเลือกให้เหมาะสม</a></h3>
+              <p>เปรียบเทียบประสิทธิภาพการถ่ายเทความร้อน ขีดจำกัดอุณหภูมิใช้งาน (120°C / 180°C / 350°C) ต้นทุนบำรุงรักษา และประเภทเม็ดพลาสติกที่เหมาะสม</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 02</span></div>
+              <h3><a href="injection-molding-chiller-sizing-formula.html">สูตรคำนวณตันความเย็นและแรงม้า (HP) ชิลเลอร์สำหรับงานฉีดพลาสติก (พร้อมตาราง 100T–1000T)</a></h3>
+              <p>คำนวณขนาดตันความเย็น kW และ HP ที่แม่นยำสำหรับชิลเลอร์งานฉีดพลาสติกด้วยสูตรเอนทาลปีเม็ดพลาสติก ค่าลดทอนตามอุณหภูมิแวดล้อม และตารางเทียบเครื่องฉีด 100T–1000T ที่ผ่านการตรวจสอบแล้ว</p>
+            </div>
+            <a href="injection-molding-chiller-sizing-formula.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">วิธีคำนวณกำลังฮีตเตอร์เครื่องควบคุมอุณหภูมิแม่พิมพ์ (สูตร kW และตัวอย่างจริง)</a></h3>
+              <p>เจาะลึกสูตรคำนวณกำลังฮีตเตอร์เครื่องควบคุมอุณหภูมิแม่พิมพ์ พร้อมตารางน้ำหนักแม่พิมพ์ ค่าแฟกเตอร์การสูญเสียความร้อน สมการอัตราไหลปั๊มแบบปั่นป่วน และตัวอย่างแบบน้ำและแบบน้ำมัน</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">หน้าแรก</a> ·
+          <a href="../products/index.html">ผลิตภัณฑ์</a> ·
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a> ·
+          <a href="../applications.html">การใช้งาน</a> ·
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a> ·
+          <a href="../contact.html">ติดต่อเรา</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>เครื่องมือคำนวณขนาดเครื่องจักรทางวิศวกรรมฟรี:</span>
+        <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณกำลังไฟ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์</a>
+        <a href="../tools/chiller-sizing-calculator.html">เครื่องมือคำนวณขนาดชิลเลอร์</a>
+        <span style="margin-left:8px;">ตลาดส่งออกทั่วโลก:</span>
+        <a href="../markets/mexico-latam.html">เม็กซิโกและลาตินอเมริกา</a>
+        <a href="../markets/middle-east.html">ตะวันออกกลางและแอฟริกาเหนือ (MENA)</a>
+        <a href="../markets/southeast-asia.html">เอเชียตะวันออกเฉียงใต้</a>
+        <a href="../markets/india.html">อินเดีย</a>
+        <a href="../markets/turkey.html">ตุรกี</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="th" data-footer-lang="th" class="active" aria-current="page">ไทย</a>
+        <a href="../../id/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="สวัสดี ฉันต้องการปรึกษาวิศวกร KronTherm เรื่องการคำนวณขนาดเครื่องจักรและราคา" class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>ปรึกษาวิศวกร</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="สวัสดี ฉันต้องการปรึกษาวิศวกร KronTherm เรื่องการคำนวณขนาดเครื่องจักรและราคา" class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="ใบเสนอราคาตรงจากโรงงาน" class="btn btn-primary">ขอราคา</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">ใบเสนอราคาตรงจากโรงงาน</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">ขอใบเสนอราคาตรงจากโรงงาน</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">วิศวกรประยุกต์ของเราจะตอบกลับภายใน 1 ชั่วโมงทำการพร้อมสเปกและราคาโรงงาน</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="ชื่อของคุณ *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / เบอร์โทรศัพท์ (พร้อมรหัสประเทศ) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="อีเมลที่ทำงาน *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="ระบุรุ่น กำลัง kW/HP แรงดันไฟฟ้าท้องถิ่น (เช่น 380V 50Hz / 440V 60Hz) และจำนวน..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">ส่งคำขอใบเสนอราคาจากโรงงาน →</button>
+        </form>
+        <div class="modal-divider">หรือแชทโดยตรงทาง WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/th.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

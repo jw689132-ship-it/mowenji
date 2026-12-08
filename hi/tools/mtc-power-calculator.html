@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="tools/mtc-power-calculator.html">
+  <title>मोल्ड तापमान नियंत्रक kW कैलकुलेटर | KronTherm</title>
+  <meta name="description" content="इंजेक्शन मोल्डिंग और डाई कास्टिंग के लिए मोल्ड तापमान नियंत्रक (MTC) हीटिंग पावर (kW), टर्बुलेंट पंप फ़्लो (L/min) तथा वॉटर बनाम ऑयल MTC साइज़िंग की गणना करें।">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/hi/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/tools/mtc-power-calculator.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="hi_IN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="मोल्ड तापमान नियंत्रक kW कैलकुलेटर | KronTherm">
+  <meta property="og:description" content="इंजेक्शन मोल्डिंग और डाई कास्टिंग के लिए मोल्ड तापमान नियंत्रक (MTC) हीटिंग पावर (kW), टर्बुलेंट पंप फ़्लो (L/min) तथा वॉटर बनाम ऑयल MTC साइज़िंग की गणना करें।">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/hi/tools/mtc-power-calculator.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="मोल्ड तापमान नियंत्रक kW कैलकुलेटर | KronTherm">
+  <meta name="twitter:description" content="इंजेक्शन मोल्डिंग और डाई कास्टिंग के लिए मोल्ड तापमान नियंत्रक (MTC) हीटिंग पावर (kW), टर्बुलेंट पंप फ़्लो (L/min) तथा वॉटर बनाम ऑयल MTC साइज़िंग की गणना करें।">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "होम",
+          "item": "https://jw689132-ship-it.github.io/mowenji/hi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "कैलकुलेटर",
+          "item": "https://jw689132-ship-it.github.io/mowenji/hi/tools/mtc-power-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "मोल्ड तापमान नियंत्रक (MTC) हीटिंग पावर (kW) कैलकुलेटर",
+      "description": "इंजेक्शन मोल्डिंग और डाई कास्टिंग के लिए मोल्ड तापमान नियंत्रक (MTC) हीटिंग पावर (kW), टर्बुलेंट पंप फ़्लो (L/min) तथा वॉटर बनाम ऑयल MTC साइज़िंग की गणना करें।",
+      "url": "https://jw689132-ship-it.github.io/mowenji/hi/tools/mtc-power-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "hi",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "मुझे 180°C प्रेशराइज्ड वॉटर MTC या 200°C–350°C थर्मल ऑयल MTC में से किसे चुनना चाहिए?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "जब भी आपका लक्षित मोल्ड तापमान 180°C या उससे कम हो, प्रेशराइज्ड वॉटर (MT-W120 या MT-W180) को लगभग हमेशा प्राथमिकता दी जाती है क्योंकि पानी की विशिष्ट ऊष्मा क्षमता लगभग दोगुनी और थर्मल चालकता हीट ट्रांसफ़र ऑयल से अधिक होती है, जिससे तेज़ साइकिल और शून्य ऑयल-रिप्लेसमेंट लागत मिलती है। 180°C से ऊपर संचालन—जैसे एल्युमिनियम/ज़िंक डाई कास्टिंग, PEEK/PPS/PEI इंजीनियरिंग पॉलिमर या हाई-टेम्परेचर एक्सट्रूज़न रोलर्स—के लिए थर्मल ऑयल (MT-O200 या MT-O350) चुनें, जहाँ प्रेशराइज्ड पानी के लिए भारी हाई-प्रेशर वेसल की आवश्यकता होगी।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "कैलकुलेटर में 1.25× या 1.35× हीट-लॉस सुरक्षा गुणांक क्यों शामिल है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "मोल्ड और प्रेस प्लैटन के बीच फ़ाइबरग्लास थर्मल इंसुलेशन प्लेट लगी होने पर भी, वार्म-अप के दौरान इनपुट हीटिंग ऊर्जा का 15%–25% आसपास की हवा, मैनिफ़ोल्ड होज़ और क्लैंपिंग स्टील में चला जाता है। 200°C से ऊपर चलने वाली ओपन-प्लैटन प्रेस और डाई कास्टिंग डाई विकिरण से 35% तक ऊष्मा खोती हैं। सुरक्षा गुणांक शामिल करने से सुनिश्चित होता है कि हीटर को लगातार 100% ड्यूटी साइकिल पर चलाए बिना आपका मोल्ड समय पर ऑपरेटिंग सेटपॉइंट पर पहुँचे।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "पंप फ़्लो रेट (L/min) हीटिंग पावर (kW) जितना ही महत्वपूर्ण क्यों है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हीटर किलोवॉट यह तय करता है कि मोल्ड कितनी जल्दी तापमान पर पहुँचेगा, जबकि पंप फ़्लो रेट और हेड प्रेशर उत्पादन के दौरान कैविटी में तापमान एकरूपता को नियंत्रित करते हैं। यदि द्रव लैमिनार फ़्लो (Re < 2,300) में बहता है, तो स्थिर बाउंड्री लेयर चैनल दीवार को इंसुलेट कर देती है जिससे हॉट स्पॉट, वॉरपेज और सिंक मार्क बनते हैं। टर्बुलेंट फ़्लो (Re > 4,000) और ≤2°C–3°C सप्लाई-से-रिटर्न ΔT बनाए रखने से पार्ट आयाम स्थिर होते हैं और साइकिल टाइम घटता है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "मुझे एक बड़े सिंगल-ज़ोन यूनिट के बजाय डुअल-ज़ोन MTC की आवश्यकता कब होती है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "जब आपके फ़िक्स्ड (कैविटी) और मूविंग (कोर) मोल्ड हाफ़ को पार्ट श्रिंकेज, चमक या इजेक्शन रिलीज़ नियंत्रित करने के लिए अलग-अलग तापमान सेटपॉइंट की आवश्यकता हो—जो ऑटोमोटिव ट्रिम, डीप-ड्रॉ कंटेनर और ऑप्टिकल लेंस में सामान्य है—तब डुअल-ज़ोन MTC (MT-2Z सीरीज़) उपयोग करें। बड़े मल्टी-कैविटी मोल्ड को दो स्वतंत्र ज़ोन में बाँटने से मैनिफ़ोल्ड प्रेशर ड्रॉप भी घटता है और प्रत्येक हाफ़ पर सटीक ±0.1°C PID नियंत्रण मिलता है।"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../tools/mtc-power-calculator.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/tools/mtc-power-calculator.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 और CE प्रमाणित मूल निर्माता · 48 घंटे में वैश्विक स्पेयर पार्ट्स डिस्पैच</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">कैलकुलेटर</a>
+          <a href="../markets/mexico-latam.html">निर्यात बाज़ार</a>
+          <a href="../factory.html">फ़ैक्टरी और गुणवत्ता आश्वासन (QA)</a>
+          <a href="../resources/index.html">तकनीकी गाइड</a>
+          <a data-wa-msg="नमस्ते, मुझे KronTherm से फ़ैक्टरी मूल्य और उपकरण साइज़िंग सलाह चाहिए।" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>थर्मल व ऑक्सिलरी सिस्टम</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">उत्पाद</a>
+            <a href="../applications.html">अनुप्रयोग</a>
+            <a href="../factory.html">फ़ैक्टरी और गुणवत्ता आश्वासन (QA)</a>
+            <a href="../resources/index.html">तकनीकी गाइड</a>
+            <a href="../tools/mtc-power-calculator.html" class="active">कैलकुलेटर</a>
+            <a href="../markets/mexico-latam.html">निर्यात बाज़ार</a>
+            <a href="../contact.html">संपर्क</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="नमस्ते, मुझे KronTherm से फ़ैक्टरी मूल्य और उपकरण साइज़िंग सलाह चाहिए।" class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="फ़ैक्टरी डायरेक्ट कोटेशन" class="btn btn-primary btn-sm">कोटेशन माँगें</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">उत्पाद</a>
+          <a href="../applications.html">अनुप्रयोग</a>
+          <a href="../factory.html">फ़ैक्टरी और गुणवत्ता आश्वासन (QA)</a>
+          <a href="../resources/index.html">तकनीकी गाइड</a>
+          <a href="../tools/mtc-power-calculator.html">कैलकुलेटर</a>
+          <a href="../markets/mexico-latam.html">निर्यात बाज़ार</a>
+          <a href="../contact.html">संपर्क</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">होम</a> /
+      <strong>MTC kW पावर कैलकुलेटर</strong>
+    </div>
+  </div>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="kicker kicker--light">निःशुल्क इंजीनियरिंग टूल · थर्मल साइज़िंग</span>
+      <h1 class="h1">मोल्ड तापमान नियंत्रक (MTC) हीटिंग पावर (kW) कैलकुलेटर</h1>
+      <p>अपने लक्षित स्टार्टअप समय के भीतर इंजेक्शन या डाई कास्टिंग मोल्ड को सेटपॉइंट तक गर्म करने के लिए आवश्यक सटीक हीटिंग क्षमता (kW) और न्यूनतम टर्बुलेंट पंप फ़्लो रेट (L/min) की गणना करें। तुरंत वॉटर या थर्मल ऑयल MTC सीरीज़ अनुशंसा पाने के लिए अपना मोल्ड भार, स्टील एलॉय, तापमान अंतर और इंसुलेशन स्थिति चुनें।</p>
+      <div class="market-links-strip" style="margin-top:18px;">
+        <a href="mtc-power-calculator.html" class="market-link-chip active">MTC kW पावर कैलकुलेटर</a>
+        <a href="chiller-sizing-calculator.html" class="market-link-chip">चिलर साइज़िंग कैलकुलेटर</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section section--surface">
+      <div class="container">
+        <div class="calc-layout">
+          <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
+            <h2 class="h3" style="margin-bottom:20px;">अपने मोल्ड और प्रोसेस पैरामीटर दर्ज करें</h2>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcWeight">मोल्ड भार (kg)</label>
+                <input id="mtcWeight" type="number" min="20" max="20000" step="10" value="500">
+              </div>
+              <div class="calc-field">
+                <label for="mtcMaterial">मोल्ड स्टील / एलॉय मटेरियल</label>
+                <select id="mtcMaterial">
+                  <option value="steel">P20 / H13 टूल स्टील (c = 0.46 kJ/kg·°C)</option>
+                  <option value="aluminum">एल्युमिनियम एलॉय (c = 0.90 kJ/kg·°C)</option>
+                  <option value="copper">बेरिलियम कॉपर (c = 0.42 kJ/kg·°C)</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcStartTemp">प्रारंभिक परिवेश तापमान (°C)</label>
+                <input id="mtcStartTemp" type="number" min="5" max="70" step="1" value="25">
+              </div>
+              <div class="calc-field">
+                <label for="mtcTargetTemp">लक्षित मोल्ड तापमान (°C)</label>
+                <input id="mtcTargetTemp" type="number" min="40" max="350" step="5" value="95">
+              </div>
+            </div>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcHeatTime">वांछित हीट-अप समय (मिनट)</label>
+                <input id="mtcHeatTime" type="number" min="10" max="180" step="5" value="30">
+              </div>
+              <div class="calc-field">
+                <label for="mtcLossFactor">प्रेस इंसुलेशन / हीट-लॉस गुणांक</label>
+                <select id="mtcLossFactor">
+                  <option value="1.25">1.25× मानक बंद इंजेक्शन मोल्ड</option>
+                  <option value="1.35">1.35× ओपन प्लैटन / डाई कास्टिंग मोल्ड</option>
+                </select>
+              </div>
+            </div>
+          </form>
+
+          <div class="calc-result-card">
+            <span class="kicker kicker--light">अनुशंसित साइज़िंग परिणाम</span>
+            <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
+            <div class="calc-kpi-grid">
+              <div class="calc-kpi"><span>अनुशंसित हीटर आकार</span><strong id="resMtcKw">12 kW</strong></div>
+              <div class="calc-kpi"><span>गणना किया गया थर्मल लोड</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
+              <div class="calc-kpi"><span>न्यूनतम पंप फ़्लो</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>सर्कुलेटिंग माध्यम</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
+              <button id="resMtcQuote" type="button" data-quote="MTC Custom Sizing" class="btn btn-primary">सटीक कोटेशन माँगें →</button>
+              <a id="resMtcWa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp से साइज़िंग भेजें</a>
+              <a id="resMtcLink" href="../products/water-mold-temperature-controller-120c.html" class="btn btn-ghost-dark">अनुशंसित सीरीज़ देखें →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container article-wrap article-body">
+        <h2 style="margin-top:0;">इस कैलकुलेटर के पीछे का इंजीनियरिंग फ़ॉर्मूला</h2>
+        <p>किसी मोल्ड को परिवेश तापमान (T₁) से ऑपरेटिंग सेटपॉइंट (T₂) तक बढ़ाने के लिए आवश्यक आधारभूत संवेदी ऊष्मा की गणना Q = m × c × ΔT से की जाती है, जहाँ m कुल मोल्ड द्रव्यमान (kg) है, c मोल्ड एलॉय की विशिष्ट ऊष्मा क्षमता (P20/H13 टूल स्टील के लिए 0.46 kJ/kg·°C, एल्युमिनियम के लिए 0.90 kJ/kg·°C या बेरिलियम कॉपर के लिए 0.42 kJ/kg·°C) है, और ΔT = T₂ − T₁ है। कुल ऊर्जा Q (kJ) को आपके वांछित हीट-अप समय t (सेकंड) में विभाजित करने पर किलोवॉट में शुद्ध हीटिंग पावर मिलती है: P_raw (kW) = (m × c × ΔT) / (t × 60)।</p>
+        <p>चूँकि वास्तविक मोल्डिंग प्रेस विकिरण, संवहन और मशीन प्लैटन में चालन के माध्यम से लगातार ऊष्मा खोती हैं, इसलिए हमारा साइज़िंग इंजन मानक इंसुलेटेड इंजेक्शन मोल्ड के लिए P_raw को 1.25× या ओपन प्लैटन और उच्च-तापमान डाई कास्टिंग डाई के लिए 1.35× सुरक्षा गुणांक से गुणा करता है, फिर उसे अगले मानक KronTherm हीटर स्तर (6 kW से 72 kW) तक राउंड अप करता है। पंप फ़्लो (L/min) का आकार साथ-साथ इस तरह तय किया जाता है कि इनलेट-से-आउटलेट ΔT 2°C–3°C के भीतर रहे और मोल्ड कूलिंग सर्किट में टर्बुलेंट फ़्लो (रेनॉल्ड्स संख्या Re &gt; 4,000) बना रहे, जिससे कैविटी दीवारें एकसमान गर्म और ठंडी हों।</p>
+        <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">चिलर साइज़िंग कैलकुलेटर →</a></p>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">अक्सर पूछे जाने वाले प्रश्न (FAQ)</span>
+            <h2 class="h2">खरीदार और इंजीनियरिंग FAQ</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span>मुझे 180°C प्रेशराइज्ड वॉटर MTC या 200°C–350°C थर्मल ऑयल MTC में से किसे चुनना चाहिए?</span><span class="faq-plus">+</span></summary>
+            <p>जब भी आपका लक्षित मोल्ड तापमान 180°C या उससे कम हो, प्रेशराइज्ड वॉटर (MT-W120 या MT-W180) को लगभग हमेशा प्राथमिकता दी जाती है क्योंकि पानी की विशिष्ट ऊष्मा क्षमता लगभग दोगुनी और थर्मल चालकता हीट ट्रांसफ़र ऑयल से अधिक होती है, जिससे तेज़ साइकिल और शून्य ऑयल-रिप्लेसमेंट लागत मिलती है। 180°C से ऊपर संचालन—जैसे एल्युमिनियम/ज़िंक डाई कास्टिंग, PEEK/PPS/PEI इंजीनियरिंग पॉलिमर या हाई-टेम्परेचर एक्सट्रूज़न रोलर्स—के लिए थर्मल ऑयल (MT-O200 या MT-O350) चुनें, जहाँ प्रेशराइज्ड पानी के लिए भारी हाई-प्रेशर वेसल की आवश्यकता होगी।</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>कैलकुलेटर में 1.25× या 1.35× हीट-लॉस सुरक्षा गुणांक क्यों शामिल है?</span><span class="faq-plus">+</span></summary>
+            <p>मोल्ड और प्रेस प्लैटन के बीच फ़ाइबरग्लास थर्मल इंसुलेशन प्लेट लगी होने पर भी, वार्म-अप के दौरान इनपुट हीटिंग ऊर्जा का 15%–25% आसपास की हवा, मैनिफ़ोल्ड होज़ और क्लैंपिंग स्टील में चला जाता है। 200°C से ऊपर चलने वाली ओपन-प्लैटन प्रेस और डाई कास्टिंग डाई विकिरण से 35% तक ऊष्मा खोती हैं। सुरक्षा गुणांक शामिल करने से सुनिश्चित होता है कि हीटर को लगातार 100% ड्यूटी साइकिल पर चलाए बिना आपका मोल्ड समय पर ऑपरेटिंग सेटपॉइंट पर पहुँचे।</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>पंप फ़्लो रेट (L/min) हीटिंग पावर (kW) जितना ही महत्वपूर्ण क्यों है?</span><span class="faq-plus">+</span></summary>
+            <p>हीटर किलोवॉट यह तय करता है कि मोल्ड कितनी जल्दी तापमान पर पहुँचेगा, जबकि पंप फ़्लो रेट और हेड प्रेशर उत्पादन के दौरान कैविटी में तापमान एकरूपता को नियंत्रित करते हैं। यदि द्रव लैमिनार फ़्लो (Re &lt; 2,300) में बहता है, तो स्थिर बाउंड्री लेयर चैनल दीवार को इंसुलेट कर देती है जिससे हॉट स्पॉट, वॉरपेज और सिंक मार्क बनते हैं। टर्बुलेंट फ़्लो (Re &gt; 4,000) और ≤2°C–3°C सप्लाई-से-रिटर्न ΔT बनाए रखने से पार्ट आयाम स्थिर होते हैं और साइकिल टाइम घटता है।</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>मुझे एक बड़े सिंगल-ज़ोन यूनिट के बजाय डुअल-ज़ोन MTC की आवश्यकता कब होती है?</span><span class="faq-plus">+</span></summary>
+            <p>जब आपके फ़िक्स्ड (कैविटी) और मूविंग (कोर) मोल्ड हाफ़ को पार्ट श्रिंकेज, चमक या इजेक्शन रिलीज़ नियंत्रित करने के लिए अलग-अलग तापमान सेटपॉइंट की आवश्यकता हो—जो ऑटोमोटिव ट्रिम, डीप-ड्रॉ कंटेनर और ऑप्टिकल लेंस में सामान्य है—तब डुअल-ज़ोन MTC (MT-2Z सीरीज़) उपयोग करें। बड़े मल्टी-कैविटी मोल्ड को दो स्वतंत्र ज़ोन में बाँटने से मैनिफ़ोल्ड प्रेशर ड्रॉप भी घटता है और प्रत्येक हाफ़ पर सटीक ±0.1°C PID नियंत्रण मिलता है।</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">उत्पाद</span>
+            <h2 class="h2">इस प्रक्रिया के लिए अनुशंसित उपकरण</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">सभी 20 मॉडल →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-W120 मानक 120°C वॉटर मोल्ड तापमान नियंत्रक का फ्रंट व्यू" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 सीरीज़ · मानक वॉटर टाइप (120°C तक)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C वॉटर टाइप MTC (MT-W120)</a></h3>
+              <p>उच्च-दक्षता इंजेक्शन और ब्लो मोल्डिंग के लिए ±0.1°C PID सटीकता और SUS 304 पाइपिंग वाला क्लोज्ड-लूप 120°C वॉटर मोल्ड तापमान नियंत्रक (MTC)।</p>
+              <div class="submodel-meta"><span class="submodel-chip">अधिकतम तापमान: 120°C</span><span class="submodel-chip">सटीकता: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-W180 180°C प्रेशराइज्ड उच्च-तापमान वॉटर मोल्ड तापमान नियंत्रक" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W180 सीरीज़ · प्रेशराइज्ड वॉटर (180°C तक)</div>
+              <h3><a href="../products/high-temp-water-mtc-180c.html">180°C हाई-टेम्प वॉटर MTC (MT-W180)</a></h3>
+              <p>स्वच्छ उच्च-तापमान इंजीनियरिंग प्लास्टिक के लिए मैग्नेटिक-ड्राइव सीललेस पंप और इनडायरेक्ट ब्रेज़्ड-प्लेट कूलिंग वाला प्रेशराइज्ड 180°C क्लोज्ड-लूप वॉटर MTC।</p>
+              <div class="submodel-meta"><span class="submodel-chip">अधिकतम तापमान: 180°C</span><span class="submodel-chip">PRESSURE: 12 bar तक</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-oil-mtc-300c-350c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-O350 350°C अल्ट्रा-हाई टेम्परेचर थर्मल ऑयल हीटर यूनिट" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-O350 सीरीज़ · अल्ट्रा-हाई टेम्प ऑयल (350°C तक)</div>
+              <h3><a href="../products/high-temp-oil-mtc-300c-350c.html">300°C / 350°C हाई-टेम्प ऑयल हीटर</a></h3>
+              <p>PEEK, कार्बन फ़ाइबर और हॉट-प्रेस टूलिंग के लिए अल्ट्रा-लो-वॉट-डेंसिटी एलिमेंट और नाइट्रोजन-रेडी एक्सपेंशन टैंक वाला हेवी-ड्यूटी 300°C–350°C थर्मल ऑयल हीटर।</p>
+              <div class="submodel-meta"><span class="submodel-chip">अधिकतम तापमान: 300°C / 350°C</span><span class="submodel-chip">सटीकता: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="../products/high-temp-oil-mtc-300c-350c.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">तकनीकी गाइड</span>
+            <h2 class="h2">संबंधित इंजीनियरिंग गाइड</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">सभी 16 गाइड →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>गाइड 04</span></div>
+              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">मोल्ड तापमान नियंत्रक (MTC) हीटिंग पावर की गणना कैसे करें (kW फ़ॉर्मूला और उदाहरण)</a></h3>
+              <p>मोल्ड भार चार्ट, थर्मल हानि कारक, टर्बुलेंट पंप फ़्लो गणित तथा हल किए गए वॉटर और ऑयल उदाहरणों के साथ मोल्ड तापमान नियंत्रक हीटिंग पावर फ़ॉर्मूला समझें।</p>
+            </div>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">पूरी गाइड पढ़ें →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>GUIDE 01</span></div>
+              <h3><a href="../resources/water-vs-oil-mtc-guide.html">वॉटर टाइप बनाम ऑयल टाइप मोल्ड तापमान नियंत्रक (MTC): सही चयन कैसे करें</a></h3>
+              <p>ऊष्मा अंतरण दक्षता, ऑपरेटिंग तापमान सीमा (120°C / 180°C / 350°C), रखरखाव लागत और उपयुक्त रेज़िन अनुप्रयोगों की तुलना करें।</p>
+            </div>
+            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">पूरी गाइड पढ़ें →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>गाइड 05</span></div>
+              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">मोल्ड तापमान नियंत्रक (MTC) के सामान्य अलार्म और फ़ील्ड ट्रबलशूटिंग चेकलिस्ट</a></h3>
+              <p>व्यवस्थित इलेक्ट्रिकल और हाइड्रोलिक फ़ील्ड जाँच का उपयोग करके सामान्य मोल्ड तापमान नियंत्रक अलार्म—जैसे रिवर्स फ़ेज़, लो सप्लाई प्रेशर, हीटर ओवर-टेम्परेचर और टेम्परेचर हंटिंग—का निवारण करें।</p>
+            </div>
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">पूरी गाइड पढ़ें →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — {weight}kg मोल्ड, {mins} मिनट में {t1}°C से {t2}°C", "waTpl": "नमस्ते, मैंने KronTherm पर अपनी MTC साइज़िंग की गणना की है: {quote}। कृपया तकनीकी विशिष्टताएँ और फ़ैक्टरी मूल्य भेजें।", "series": {"w120": {"name": "MT-W120 सीरीज़ (120°C वॉटर MTC)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "वॉटर (≤120°C)"}, "w180": {"name": "MT-W180 सीरीज़ (180°C प्रेशराइज्ड वॉटर MTC)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "प्रेशराइज्ड वॉटर (≤180°C)"}, "o200": {"name": "MT-O200 सीरीज़ (200°C थर्मल ऑयल MTC)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "थर्मल ऑयल (≤200°C)"}, "o350": {"name": "MT-O350 सीरीज़ (300°C–350°C ऑयल हीटर)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "हाई-टेम्प ऑयल (≤350°C)"}}}</script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">होम</a> ·
+          <a href="../products/index.html">उत्पाद</a> ·
+          <a href="../resources/index.html">तकनीकी गाइड</a> ·
+          <a href="../applications.html">अनुप्रयोग</a> ·
+          <a href="../factory.html">फ़ैक्टरी और गुणवत्ता आश्वासन (QA)</a> ·
+          <a href="../contact.html">संपर्क</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>निःशुल्क इंजीनियरिंग साइज़िंग टूल:</span>
+        <a href="../tools/mtc-power-calculator.html">MTC kW पावर कैलकुलेटर</a>
+        <a href="../tools/chiller-sizing-calculator.html">चिलर साइज़िंग कैलकुलेटर</a>
+        <span style="margin-left:8px;">वैश्विक निर्यात बाज़ार:</span>
+        <a href="../markets/mexico-latam.html">मेक्सिको और लैटिन अमेरिका</a>
+        <a href="../markets/middle-east.html">मध्य पूर्व और MENA</a>
+        <a href="../markets/southeast-asia.html">दक्षिण-पूर्व एशिया</a>
+        <a href="../markets/india.html">भारत</a>
+        <a href="../markets/turkey.html">तुर्किये</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../tools/mtc-power-calculator.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/tools/mtc-power-calculator.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/tools/mtc-power-calculator.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/tools/mtc-power-calculator.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/tools/mtc-power-calculator.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/tools/mtc-power-calculator.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/tools/mtc-power-calculator.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/tools/mtc-power-calculator.html" hreflang="hi" data-footer-lang="hi" class="active" aria-current="page">हिन्दी</a>
+        <a href="../../ar/tools/mtc-power-calculator.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/tools/mtc-power-calculator.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="नमस्ते, मैं उपकरण साइज़िंग और मूल्य के बारे में KronTherm इंजीनियर से बात करना चाहता हूँ।" class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>इंजीनियर से पूछें</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="नमस्ते, मैं उपकरण साइज़िंग और मूल्य के बारे में KronTherm इंजीनियर से बात करना चाहता हूँ।" class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="फ़ैक्टरी डायरेक्ट कोटेशन" class="btn btn-primary">कोटेशन लें</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">फ़ैक्टरी डायरेक्ट कोटेशन</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">फ़ैक्टरी डायरेक्ट कोटेशन माँगें</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">हमारे एप्लिकेशन इंजीनियर 1 कार्य-घंटे के भीतर तकनीकी विशिष्टताओं और फ़ैक्टरी मूल्य के साथ उत्तर देंगे।</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="आपका नाम *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / फ़ोन (कंट्री कोड सहित) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="कार्य ईमेल *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="मॉडल, kW/HP क्षमता, स्थानीय वोल्टेज (जैसे 380V 50Hz / 440V 60Hz) और मात्रा बताएँ..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">फ़ैक्टरी कोटेशन के लिए पूछताछ भेजें →</button>
+        </form>
+        <div class="modal-divider">या सीधे WhatsApp पर चैट करें</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/hi.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+  <script src="../../assets/js/calculators.js" defer></script>
+</body>
+</html>

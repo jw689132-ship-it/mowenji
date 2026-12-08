@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/injection-molding-chiller-sizing-formula.html">
+  <title>Công thức &amp; Bảng tính chọn công suất Chiller cho ép phun nhựa | KronTherm</title>
+  <meta name="description" content="Tính chính xác tấn lạnh và HP của Chiller ép phun nhựa bằng công thức entanpi nhựa, ví dụ tính toán chi tiết và bảng tra 100T–1000T từ KronTherm.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/chiller-air.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Công thức &amp; Bảng tính chọn công suất Chiller cho ép phun nhựa | KronTherm">
+  <meta property="og:description" content="Tính chính xác tấn lạnh và HP của Chiller ép phun nhựa bằng công thức entanpi nhựa, ví dụ tính toán chi tiết và bảng tra 100T–1000T từ KronTherm.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/vi/resources/injection-molding-chiller-sizing-formula.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Công thức &amp; Bảng tính chọn công suất Chiller cho ép phun nhựa | KronTherm">
+  <meta name="twitter:description" content="Tính chính xác tấn lạnh và HP của Chiller ép phun nhựa bằng công thức entanpi nhựa, ví dụ tính toán chi tiết và bảng tra 100T–1000T từ KronTherm.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Trang chủ",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hướng dẫn kỹ thuật",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Công thức tính Tấn lạnh & HP Chiller",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/resources/injection-molding-chiller-sizing-formula.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Công thức tính Tấn lạnh & HP Chiller cho Ép phun nhựa (Kèm bảng tra 100T–1000T)",
+      "description": "Tính chính xác tấn lạnh và HP của Chiller ép phun nhựa bằng công thức entanpi nhựa, ví dụ tính toán chi tiết và bảng tra 100T–1000T từ KronTherm.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg"
+      ],
+      "inLanguage": "vi",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/vi/resources/injection-molding-chiller-sizing-formula.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Tôi cần Chiller bao nhiêu tấn lạnh cho máy ép phun nhựa 500 tấn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Đối với ép phun nhựa PP hoặc ABS thông dụng trên máy ép 500T (sản lượng 80–130 kg/h), làm mát khuôn thường cần 11–17,5 kW (3,1–5,0 RT), tương ứng Chiller giải nhiệt gió 8–10 HP ở môi trường 35°C. Nếu máy ép chạy bao bì thành mỏng tốc độ cao trên 180 kg/h hoặc đặt trong xưởng 45°C, hãy nâng lên 12–15 HP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Chiller làm mát khuôn ép phun có nên làm mát luôn dầu thủy lực máy ép không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ở hầu hết nhà máy là không. Dầu thủy lực chỉ cần nước làm mát 28°C–32°C mà tháp giải nhiệt giá rẻ đáp ứng rất hiệu quả. Đưa dầu thủy lực vào Chiller 10°C tiêu tốn thêm 25%–35% công suất Chiller và tăng gấp đôi tiền điện cho mỗi kW nhiệt tách ra, nên chỉ dùng Chiller làm mát dầu tại nơi khan hiếm nước cần mạch kín hoặc xưởng nhỏ 1–2 máy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Độ chênh lệch nhiệt độ ΔT nước lạnh lý tưởng qua khuôn ép phun là bao nhiêu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hướng tới độ chênh nhiệt độ (ΔT) 2°C–3°C giữa đầu vào và đầu ra khuôn cho linh kiện chính xác, và không bao giờ vượt quá 5°C. ΔT trên 5°C cho thấy vận tốc dòng chảy chưa đủ, gây co ngót không đều, cong vênh và điểm nóng cục bộ tại gân dày hoặc miệng phun."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "1 HP Chiller quy đổi sang kW và Tấn lạnh (RT) như thế nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Đối với Chiller nhựa công nghiệp tại định mức tiêu chuẩn (nước ra 7°C–10°C, môi trường 35°C), 1 HP danh định cung cấp khoảng 2,9–3,0 kW (0,83–0,85 RT) cho dòng giải nhiệt gió và 3,3–3,5 kW (0,94–1,00 RT) cho dòng giải nhiệt nước. Luôn kiểm tra công suất lạnh định mức kW thay vì chỉ nhìn vào HP động cơ."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Nhà sản xuất gốc đạt chuẩn ISO 9001:2015 &amp; CE · Giao phụ tùng toàn cầu trong 48 giờ</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+          <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+          <a href="../factory.html">Nhà máy &amp; QA</a>
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a>
+          <a data-wa-msg="Chào KronTherm, tôi muốn nhận báo giá gốc nhà máy và tư vấn tính chọn công suất thiết bị." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>HỆ THỐNG ĐIỀU NHIỆT &amp; PHỤ TRỢ</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Sản phẩm</a>
+            <a href="../applications.html">Ứng dụng</a>
+            <a href="../factory.html">Nhà máy &amp; QA</a>
+            <a href="../resources/index.html" class="active">Hướng dẫn kỹ thuật</a>
+            <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+            <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+            <a href="../contact.html">Liên hệ</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Chào KronTherm, tôi muốn nhận báo giá gốc nhà máy và tư vấn tính chọn công suất thiết bị." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Báo giá trực tiếp nhà máy" class="btn btn-primary btn-sm">Yêu cầu báo giá</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Sản phẩm</a>
+          <a href="../applications.html">Ứng dụng</a>
+          <a href="../factory.html">Nhà máy &amp; QA</a>
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a>
+          <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+          <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+          <a href="../contact.html">Liên hệ</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Trang chủ</a> /
+      <a href="index.html">Hướng dẫn kỹ thuật</a> /
+      <strong>Công thức tính Tấn lạnh &amp; HP Chiller</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">HƯỚNG DẪN 02 · CHILLER CÔNG NGHIỆP</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Công thức tính Tấn lạnh &amp; HP Chiller cho Ép phun nhựa (Kèm bảng tra 100T–1000T)</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">Bởi Đội ngũ Kỹ thuật Nhiệt KronTherm · Cập nhật 2026 · 8 phút đọc</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Công thức tính Tấn lạnh &amp; HP Chiller cho Ép phun nhựa (Kèm bảng tra 100T–1000T)" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Quy tắc ước tính kỹ thuật nhanh</div>
+          <p>Để ước lượng sơ bộ nhanh, tính 1 tấn lạnh (3,52 kW) cho mỗi 50–60 tấn lực kẹp đối với nhựa bán kết tinh chu kỳ nhanh (PP, HDPE, PA) hoặc cho mỗi 70–85 tấn đối với nhựa vô định hình (ABS, PS, PC). Khi chốt mua sắm chính thức, luôn kiểm tra lại tải tách nhiệt ròng của khuôn từ sản lượng nhựa mỗi giờ (kg/h × ΔH ÷ 3.600), nhân với hệ số an toàn 1,20–1,30 và áp dụng hệ số suy giảm nhiệt độ môi trường khi không khí xưởng vượt quá 35°C.</p>
+        </div>
+
+      <h2>1. Công thức cốt lõi tính công suất Chiller theo sản lượng nhựa</h2>
+      <p>Chọn Chiller ép phun nhựa chỉ dựa vào lực kẹp máy ép thường bị thiếu tới 30% công suất cho dây chuyền bao bì thành mỏng và dư tới 40% cho máy ép chi tiết kỹ thuật thành dày. Tải nhiệt thực tế đi vào lòng khuôn đến từ khối lượng nhựa nóng chảy phun vào mỗi giờ và tổng entanpi (nhiệt hiện cộng nhiệt ẩn kết tinh) cần rút ra giữa nhiệt độ phun nóng chảy và nhiệt độ đẩy sản phẩm khỏi khuôn.</p>
+      <p>Công thức làm mát khuôn cốt lõi: Q_mold (kW) = [M (kg/h) × ΔH (kJ/kg)] ÷ 3.600. Đổi từ kW sang Tấn lạnh (RT) bằng cách chia cho 3,517 (1 RT = 3,517 kW = 3.024 kcal/h = 12.000 BTU/h). Để ra mã lực (HP) danh định của Chiller giải nhiệt gió tại điều kiện chuẩn môi trường 35°C và nước ra 7°C–10°C, lấy tải lạnh thiết kế (kW) chia cho 2,9–3,0 kW/HP (hoặc 3,3–3,5 kW/HP đối với Chiller giải nhiệt nước).</p>
+      <ul><li>Sản lượng nhựa theo giờ M (kg/h) = [Tổng trọng lượng 1 phát ép kể cả kênh dẫn nguội (g) ÷ 1.000] × [3.600 ÷ Thời gian chu kỳ (giây)].</li><li>Nhựa bán kết tinh (PP, HDPE, LDPE, POM, PA) giải phóng lượng nhiệt ẩn đông đặc lớn khi hóa rắn và cần công suất làm lạnh trên mỗi kg cao hơn 55%–85% so với nhựa vô định hình (ABS, PS, PMMA).</li><li>Cộng thêm hệ số an toàn thiết kế 1,20–1,25 để bù bức xạ nhiệt từ ống chia kênh dẫn nóng, tổn thất nhiệt dọc đường ống nước lạnh và dự phòng rút ngắn chu kỳ ép trong tương lai.</li><li>Tách làm mát dầu thủy lực sang vòng tháp giải nhiệt riêng 28°C–32°C bất cứ khi nào có thể; dùng nước lạnh 10°C làm mát dầu thủy lực sẽ lãng phí 25%–35% công suất Chiller cho nguồn nhiệt cấp thấp.</li></ul>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Loại nhựa</th><th>Cấu trúc polyme</th><th>Nhiệt nóng chảy → Đẩy khuôn</th><th>Nhiệt lượng tách ΔH (kJ/kg)</th><th>Sản lượng trên 1 RT (3,52 kW)</th></tr></thead><tbody>
+            <tr><td>HDPE</td><td>Bán kết tinh</td><td>220°C → 65°C</td><td>550 kJ/kg</td><td>23.0 kg/h</td></tr>
+            <tr><td>PA6 / PA66 (Nylon)</td><td>Bán kết tinh</td><td>275°C → 95°C</td><td>510 kJ/kg</td><td>24.8 kg/h</td></tr>
+            <tr><td>PP (Polypropylene)</td><td>Bán kết tinh</td><td>220°C → 70°C</td><td>460 kJ/kg</td><td>27.5 kg/h</td></tr>
+            <tr><td>LDPE</td><td>Bán kết tinh</td><td>200°C → 60°C</td><td>470 kJ/kg</td><td>26.9 kg/h</td></tr>
+            <tr><td>PET (Phôi chai)</td><td>Làm nguội nhanh (vô định hình hóa)</td><td>275°C → 75°C</td><td>400 kJ/kg</td><td>31.6 kg/h</td></tr>
+            <tr><td>PC (Polycarbonate)</td><td>Vô định hình</td><td>290°C → 110°C</td><td>330 kJ/kg</td><td>38.4 kg/h</td></tr>
+            <tr><td>ABS</td><td>Vô định hình</td><td>230°C → 75°C</td><td>300 kJ/kg</td><td>42.2 kg/h</td></tr>
+            <tr><td>PS / GPPS</td><td>Vô định hình</td><td>210°C → 70°C</td><td>250 kJ/kg</td><td>50.6 kg/h</td></tr>
+            <tr><td>PVC cứng</td><td>Vô định hình</td><td>185°C → 65°C</td><td>195 kJ/kg</td><td>64.9 kg/h</td></tr>
+          </tbody></table></div>
+      <h2>2. Ví dụ tính toán từng bước (Máy ép phun nhựa PP 350T)</h2>
+      <p>Xét một máy ép phun thủy lực servo 350 tấn sản xuất chốt kẹp nội thất ô tô bằng nhựa polypropylene (PP). Bộ khuôn 4 lòng kênh dẫn nguội có tổng trọng lượng phát ép là 420 g (0,42 kg) chạy chu kỳ 24 giây trong xưởng có nhiệt độ không khí mùa hè đạt 40°C. Bộ làm mát dầu thủy lực chạy bằng tháp giải nhiệt có sẵn, do đó Chiller chỉ chuyên làm mát khuôn.</p>
+      <p>Bước 1 — Tính sản lượng theo giờ: 3.600 ÷ 24 giây = 150 phát/giờ; M = 0,42 kg × 150 = 63 kg/h. Bước 2 — Tải nhiệt ròng của khuôn: Q_mold = (63 × 460) ÷ 3.600 = 8,05 kW (2,29 RT). Bước 3 — Áp dụng hệ số an toàn 1,25 cho tổn thất ống góp và biên độ chu kỳ: Q_design = 8,05 × 1,25 = 10,06 kW (2,86 RT). Bước 4 — Suy giảm công suất cho môi trường 40°C (Chiller giải nhiệt gió tiêu chuẩn mất ~12% công suất ở 40°C so với định mức catalogue 35°C): Q_nominal = 10,06 ÷ 0,88 = 11,43 kW (3,25 RT). Bước 5 — Quy đổi sang HP giải nhiệt gió: 11,43 ÷ 2,9 = 3,94 HP, do đó chọn Chiller công nghiệp giải nhiệt gió 5 HP (~14,5 kW danh định tại 35°C).</p>
+      <ul><li>Kiểm tra lưu lượng nước lạnh: Lưu lượng (L/min) = (Q_design kW × 14,33) ÷ ΔT. Với 10,06 kW ở mức chênh nhiệt khuôn chặt 3°C, lưu lượng cần = (10,06 × 14,33) ÷ 3 = 48,1 L/min (2,88 m³/h).</li><li>Kiểm tra cột áp bơm: Khuôn nhiều lòng tiêu chuẩn dùng khớp nối nhanh yêu cầu chênh áp 2,5–3,5 bar (cột áp 25–35 m) để duy trì chế độ dòng chảy rối (số Reynolds Re &gt; 4.000) qua các mạch song song.</li><li>Nếu máy ép này xả thêm 6,0 kW nhiệt dầu thủy lực vào Chiller, tổng tải thiết kế sẽ vọt lên 17,5 kW, bắt buộc phải chọn Chiller 8 HP thay vì 5 HP.</li></ul>
+      <h2>3. Bảng tra công suất Chiller cho máy ép phun nhựa 100T–1000T</h2>
+      <p>Khi bố trí xưởng ép mới hoặc lập ngân sách trạm lạnh trung tâm trước khi chốt trọng lượng phát ép chính xác của từng khuôn, hãy dùng bảng tham chiếu theo lực kẹp máy ép dưới đây. Các giá trị giả định làm mát khuôn độc lập ở nước cấp 10°C–12°C, không khí môi trường 35°C và sản xuất hỗn hợp PP/ABS với tỷ lệ kênh dẫn nguội điển hình.</p>
+      <p>Đối với máy ép bao bì thành mỏng tốc độ cao (ví dụ: chu kỳ 5–8 giây cho hộp thực phẩm IML) hoặc dây chuyền phôi PET, hãy chọn tăng thêm một đến hai cấp công suất Chiller so với cột tiêu chuẩn vì sản lượng kg/h gần gấp đôi ép phun thông thường.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Lực kẹp máy ép</th><th>Sản lượng điển hình (kg/h)</th><th>Tải nhiệt khuôn ròng (kW / RT)</th><th>Công suất HP giải nhiệt gió khuyên dùng</th><th>Lưu lượng mục tiêu (L/min tại ΔT 3°C)</th></tr></thead><tbody>
+            <tr><td>100T</td><td>15–25 kg/h</td><td>2.0–3.2 kW (0.6–0.9 RT)</td><td>2–3 HP</td><td>10–16 L/min</td></tr>
+            <tr><td>160T</td><td>25–40 kg/h</td><td>3.5–5.5 kW (1.0–1.6 RT)</td><td>3 HP</td><td>17–26 L/min</td></tr>
+            <tr><td>250T</td><td>40–65 kg/h</td><td>5.5–8.5 kW (1.6–2.4 RT)</td><td>5 HP</td><td>26–41 L/min</td></tr>
+            <tr><td>350T</td><td>55–90 kg/h</td><td>7.5–12.0 kW (2.1–3.4 RT)</td><td>5–8 HP</td><td>36–57 L/min</td></tr>
+            <tr><td>500T</td><td>80–130 kg/h</td><td>11.0–17.5 kW (3.1–5.0 RT)</td><td>8–10 HP</td><td>53–84 L/min</td></tr>
+            <tr><td>650T</td><td>110–175 kg/h</td><td>15.0–23.0 kW (4.3–6.5 RT)</td><td>10–12 HP</td><td>72–110 L/min</td></tr>
+            <tr><td>800T</td><td>140–220 kg/h</td><td>19.0–29.0 kW (5.4–8.2 RT)</td><td>12–15 HP</td><td>91–139 L/min</td></tr>
+            <tr><td>1,000T</td><td>180–280 kg/h</td><td>24.0–37.0 kW (6.8–10.5 RT)</td><td>15–20 HP</td><td>115–177 L/min</td></tr>
+          </tbody></table></div>
+      <h2>4. Hệ số đồng thời Chiller trung tâm cho nhà máy nhiều máy ép</h2>
+      <p>Khi tính toán hệ thống nước lạnh trung tâm phục vụ từ 6 đến 30 máy ép phun nhựa, việc cộng dồn tải đỉnh danh định của mọi máy mà không nhân hệ số đồng thời sẽ làm dư công suất quá mức và khiến máy nén đóng ngắt liên tục vào ca tải thấp. Ngược lại, chọn hệ số đồng thời quá thấp sẽ khiến khuôn thiếu lạnh vào buổi chiều hè cao điểm khi mọi máy cùng chạy hộp PP.</p>
+      <p>Tại nhà máy đa máy ép, áp dụng hệ số đồng thời 0,85 cho 4–8 máy, 0,80 cho 9–15 máy và 0,75 cho từ 16 máy trở lên chạy lịch sản xuất đa dạng—trừ khi toàn bộ máy chạy liên tục 24/7 cùng loại khuôn bao bì, khi đó dùng 0,95–1,00. Kết hợp hệ thống trung tâm với Chiller xoắn ốc hai mạch hoặc Chiller trục vít Hanbell (phân tải 25%–50%–75%–100%) cùng bồn đệm bảo ôn dung tích 10–15 lít trên mỗi kW lạnh để giữ ổn định nhiệt độ nước trong phạm vi ±0,5°C.</p>
+      <ul><li>Quy tắc chọn bồn đệm: Một máy Chiller trung tâm 100 kW cần bồn đệm thép không gỉ bảo ôn dung tích 1.000–1.500 L để ngăn máy nén khởi động lại liên tục khi thay khuôn.</li><li>Lắp vòng bơm quy trình thứ cấp có biến tần (VFD) để áp suất ống góp chính luôn ổn định ở 3,5–4,0 bar dù đang mở 4 máy hay 20 máy ép.</li><li>Sử dụng hai máy Chiller độc lập (dự phòng N+1 hoặc 2×50%) cho nhà máy trên 60 HP để việc vệ sinh bình ngưng định kỳ không bao giờ làm gián đoạn sản xuất.</li></ul>
+      <h2>5. Bốn sai lầm chọn máy khiến thời gian chu kỳ ép bị kéo dài</h2>
+      <p>Ngay cả khi công suất kW tính toán khớp tải nhựa trên giấy, thực tế xưởng ép vẫn mất công suất lạnh hiệu dụng do lệch nhiệt độ nước lạnh, nhiệt môi trường và thiết kế thủy lực kém. Khắc phục bốn yếu tố này ngay khi chọn thiết bị sẽ ngăn chặn tình trạng kéo dài chu kỳ ép triền miên vào mùa hè.</p>
+      <p>Không bao giờ mặc định mã lực HP danh định cho công suất lạnh giống nhau giữa các hãng hay các điểm vận hành khác nhau. Hạ nhiệt độ nước lạnh cấp từ 12°C xuống 6°C làm giảm công suất lạnh máy nén khoảng 15%–18% do mật độ hơi hút giảm. Luôn yêu cầu đường đặc tính công suất Chiller tại đúng nhiệt độ nước ra (LWT) và nhiệt độ đỉnh mùa hè thực tế của bạn.</p>
+      <ul><li>Bỏ qua nhiệt độ nước lạnh đầu ra (LWT): Một máy Chiller 10 HP đạt 30 kW tại LWT 12°C có thể chỉ còn 25 kW tại LWT 6°C.</li><li>Ống mềm khuôn và khớp nối nhanh quá nhỏ: Giảm đường kính trong ống từ 12 mm xuống 8 mm làm tổn thất áp suất tăng gấp bốn lần, kéo dòng chảy về chế độ chảy tầng (Re &lt; 2.300) và làm giảm 50% hiệu suất truyền nhiệt.</li><li>Đọng sương bề mặt khuôn trong xưởng ẩm: Tại vùng khí hậu độ ẩm tương đối trên 75% RH (Đông Nam Á, ven biển Ấn Độ, miền nam Trung Quốc), nước lạnh dưới 12°C–14°C gây ngưng tụ hơi nước trên mặt khuôn—hãy kiểm tra điểm sương hoặc dùng máy tách ẩm khuôn thay vì cài cứng 7°C.</li><li>Đặt Chiller giải nhiệt gió trong nhà mà không lắp ống thoát gió nóng: Mỗi máy Chiller 10 HP xả ~38 kW nhiệt vào phòng, đẩy nhiệt độ không khí xung quanh vượt 42°C và kích hoạt lỗi áp suất cao.</li></ul>
+
+        <h2 style="margin-top:42px;">Câu hỏi thường gặp</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Tôi cần Chiller bao nhiêu tấn lạnh cho máy ép phun nhựa 500 tấn?</span><span class="faq-plus">+</span></summary><p>Đối với ép phun nhựa PP hoặc ABS thông dụng trên máy ép 500T (sản lượng 80–130 kg/h), làm mát khuôn thường cần 11–17,5 kW (3,1–5,0 RT), tương ứng Chiller giải nhiệt gió 8–10 HP ở môi trường 35°C. Nếu máy ép chạy bao bì thành mỏng tốc độ cao trên 180 kg/h hoặc đặt trong xưởng 45°C, hãy nâng lên 12–15 HP.</p></details>
+        <details class="faq-item"><summary><span>Chiller làm mát khuôn ép phun có nên làm mát luôn dầu thủy lực máy ép không?</span><span class="faq-plus">+</span></summary><p>Ở hầu hết nhà máy là không. Dầu thủy lực chỉ cần nước làm mát 28°C–32°C mà tháp giải nhiệt giá rẻ đáp ứng rất hiệu quả. Đưa dầu thủy lực vào Chiller 10°C tiêu tốn thêm 25%–35% công suất Chiller và tăng gấp đôi tiền điện cho mỗi kW nhiệt tách ra, nên chỉ dùng Chiller làm mát dầu tại nơi khan hiếm nước cần mạch kín hoặc xưởng nhỏ 1–2 máy.</p></details>
+        <details class="faq-item"><summary><span>Độ chênh lệch nhiệt độ ΔT nước lạnh lý tưởng qua khuôn ép phun là bao nhiêu?</span><span class="faq-plus">+</span></summary><p>Hướng tới độ chênh nhiệt độ (ΔT) 2°C–3°C giữa đầu vào và đầu ra khuôn cho linh kiện chính xác, và không bao giờ vượt quá 5°C. ΔT trên 5°C cho thấy vận tốc dòng chảy chưa đủ, gây co ngót không đều, cong vênh và điểm nóng cục bộ tại gân dày hoặc miệng phun.</p></details>
+        <details class="faq-item"><summary><span>1 HP Chiller quy đổi sang kW và Tấn lạnh (RT) như thế nào?</span><span class="faq-plus">+</span></summary><p>Đối với Chiller nhựa công nghiệp tại định mức tiêu chuẩn (nước ra 7°C–10°C, môi trường 35°C), 1 HP danh định cung cấp khoảng 2,9–3,0 kW (0,83–0,85 RT) cho dòng giải nhiệt gió và 3,3–3,5 kW (0,94–1,00 RT) cho dòng giải nhiệt nước. Luôn kiểm tra công suất lạnh định mức kW thay vì chỉ nhìn vào HP động cơ.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Cần tính chọn công suất Chiller miễn phí cho dàn máy ép của bạn?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Chia sẻ lực kẹp máy ép, loại nhựa, sản lượng kg/h và nhiệt độ đỉnh mùa hè—kỹ sư KronTherm sẽ gửi lại bảng tính kW/HP chuẩn xác trong vòng 1 giờ.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Tính chọn công suất &amp; Báo giá Chiller ép phun nhựa" class="btn btn-primary btn-sm">Yêu cầu báo giá gốc nhà máy →</button>
+            <a data-wa-msg="Chào KronTherm, tôi đã đọc hướng dẫn tính chọn Chiller ép phun nhựa của bạn và cần hỗ trợ tính chính xác công suất HP Chiller cho dàn máy ép của tôi." class="btn btn-wa btn-sm">Kỹ sư WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Sản phẩm</span>
+            <h2 class="h2">Thiết bị khuyên dùng cho quy trình này</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Tất cả 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Góc nhìn chính diện Chiller công nghiệp giải nhiệt gió dạng hộp KronTherm dòng AC" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Dòng AC · Làm mát quy trình kiểu Cắm-và-Chạy</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">Chiller giải nhiệt gió dạng hộp (Dòng AC)</a></h3>
+              <p>Chiller giải nhiệt gió dạng hộp kiểu cắm-và-chạy từ 3 đến 60 HP sử dụng máy nén xoắn ốc Copeland và bồn inox tích hợp, không cần tháp giải nhiệt.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CÔNG SUẤT: 3–60 HP</span><span class="submodel-chip">NHIỆT ĐỘ NƯỚC RA: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Từ $180 USD</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="Chiller trục vít đôi giải nhiệt nước trung tâm KronTherm dòng WCS" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Dòng WCS · Hệ thống lạnh trung tâm hạng nặng</div>
+              <h3><a href="../products/water-cooled-screw-chiller.html">Chiller trục vít giải nhiệt nước (Dòng WCS)</a></h3>
+              <p>Chiller trục vít đôi giải nhiệt nước trung tâm từ 40 đến 200 HP với máy nén Hanbell hoặc Bitzer và điều khiển PLC Siemens cho hệ thống làm mát toàn nhà máy 24/7.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CÔNG SUẤT: 40–200 HP</span><span class="submodel-chip">TẢI LẠNH: 135–675 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Từ $180 USD</span>
+                <a href="../products/water-cooled-screw-chiller.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Chiller công nghiệp giải nhiệt gió nhiệt đới hóa chịu nhiệt 48°C KronTherm AC-T48" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Dòng AC-T48 · Chuẩn T3 chịu nhiệt môi trường cao thực thụ</div>
+              <h3><a href="../products/tropical-48c-industrial-chiller.html">Chiller nhiệt đới hóa 48°C (Dòng AC-T48)</a></h3>
+              <p>Chiller công nghiệp nhiệt đới hóa chuẩn T3 thực thụ chịu nhiệt độ môi trường tới 48°C với máy nén R134a và dàn ngưng phủ epoxy quá cỡ triệt tiêu lỗi áp suất cao mùa hè.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MÔI TRƯỜNG TỐI ĐA: Lên đến 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: R134a áp suất thấp</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Từ $180 USD</span>
+                <a href="../products/tropical-48c-industrial-chiller.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Hướng dẫn kỹ thuật</span>
+            <h2 class="h2">Tài liệu hướng dẫn kỹ thuật liên quan</h2>
+          </div>
+          <a href="index.html" class="text-link">Tất cả 16 hướng dẫn →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLER CÔNG NGHIỆP</span><span>HƯỚNG DẪN 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">Chiller công nghiệp giải nhiệt gió so với giải nhiệt nước: So sánh Điện năng, Nước &amp; Tổng chi phí sở hữu (TCO) 5 năm</a></h3>
+              <p>So sánh Chiller công nghiệp giải nhiệt gió và giải nhiệt nước qua tiêu thụ điện 5 năm, lượng nước bay hơi tháp giải nhiệt, chi phí hóa chất xử lý và điểm giao cắt TCO 40–60 HP.</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLER CÔNG NGHIỆP</span><span>HƯỚNG DẪN 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">Tính chọn Chiller công nghiệp cho nhà xưởng 45°C–48°C: Cẩm nang cho Trung Đông, Ấn Độ &amp; Mexico</a></h3>
+              <p>Ngăn chặn lỗi ngắt áp suất cao buổi chiều tại các nhà máy Trung Đông, Ấn Độ và Mexico bằng hệ số suy giảm công suất 45°C–48°C, tiêu chuẩn R134a T3 và hướng dẫn lắp đặt ngoài trời.</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>HƯỚNG DẪN 10</span></div>
+              <h3><a href="mtc-vs-chiller-injection-molding-guide.html">Máy điều khiển nhiệt độ khuôn so với Chiller công nghiệp: Bạn có cần cả hai không?</a></h3>
+              <p>Tìm hiểu khi nào máy ép phun nhựa chỉ cần Chiller, khi nào chỉ cần MTC, hoặc khi nào cần ghép nối vòng nước lạnh Chiller cấp cho MTC để tối ưu chu kỳ và chất lượng sản phẩm.</p>
+            </div>
+            <a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Trang chủ</a> ·
+          <a href="../products/index.html">Sản phẩm</a> ·
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a> ·
+          <a href="../applications.html">Ứng dụng</a> ·
+          <a href="../factory.html">Nhà máy &amp; QA</a> ·
+          <a href="../contact.html">Liên hệ</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Công cụ tính chọn kỹ thuật miễn phí:</span>
+        <a href="../tools/mtc-power-calculator.html">Công cụ tính công suất kW máy điều khiển nhiệt độ khuôn</a>
+        <a href="../tools/chiller-sizing-calculator.html">Công cụ tính chọn công suất Chiller</a>
+        <span style="margin-left:8px;">Thị trường xuất khẩu toàn cầu:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; Mỹ Latinh</a>
+        <a href="../markets/middle-east.html">Trung Đông &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Đông Nam Á</a>
+        <a href="../markets/india.html">Ấn Độ</a>
+        <a href="../markets/turkey.html">Thổ Nhĩ Kỳ</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/injection-molding-chiller-sizing-formula.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/injection-molding-chiller-sizing-formula.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/injection-molding-chiller-sizing-formula.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/injection-molding-chiller-sizing-formula.html" hreflang="vi" data-footer-lang="vi" class="active" aria-current="page">Tiếng Việt</a>
+        <a href="../../th/resources/injection-molding-chiller-sizing-formula.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/injection-molding-chiller-sizing-formula.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/injection-molding-chiller-sizing-formula.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/injection-molding-chiller-sizing-formula.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/injection-molding-chiller-sizing-formula.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/injection-molding-chiller-sizing-formula.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Chào KronTherm, tôi muốn trao đổi với kỹ sư về tính chọn công suất và báo giá thiết bị." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Hỏi kỹ sư tư vấn</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Chào KronTherm, tôi muốn trao đổi với kỹ sư về tính chọn công suất và báo giá thiết bị." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Báo giá trực tiếp nhà máy" class="btn btn-primary">Nhận báo giá</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Báo giá trực tiếp nhà máy</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Yêu cầu báo giá trực tiếp từ nhà máy</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Kỹ sư ứng dụng của chúng tôi sẽ phản hồi trong vòng 1 giờ làm việc kèm thông số kỹ thuật và giá xuất xưởng.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Họ và tên *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Số điện thoại (kèm mã quốc gia) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Email công việc *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Nêu rõ model, công suất kW/HP, điện áp địa phương (ví dụ: 380V 50Hz / 440V 60Hz) và số lượng..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Gửi yêu cầu nhận báo giá nhà máy →</button>
+        </form>
+        <div class="modal-divider">Hoặc trao đổi trực tiếp qua WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/vi.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

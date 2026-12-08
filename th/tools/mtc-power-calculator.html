@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="tools/mtc-power-calculator.html">
+  <title>เครื่องมือคำนวณกำลังไฟ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์ | KronTherm</title>
+  <meta name="description" content="คำนวณกำลังทำความร้อน (kW) อัตราการไหลปั๊มแบบปั่นป่วน (L/min) และเลือกขนาดเครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำเทียบกับแบบน้ำมัน สำหรับการฉีดพลาสติกและการหล่อฉีดโลหะ">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/th/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/tools/mtc-power-calculator.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="เครื่องมือคำนวณกำลังไฟ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์ | KronTherm">
+  <meta property="og:description" content="คำนวณกำลังทำความร้อน (kW) อัตราการไหลปั๊มแบบปั่นป่วน (L/min) และเลือกขนาดเครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำเทียบกับแบบน้ำมัน สำหรับการฉีดพลาสติกและการหล่อฉีดโลหะ">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/th/tools/mtc-power-calculator.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="เครื่องมือคำนวณกำลังไฟ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์ | KronTherm">
+  <meta name="twitter:description" content="คำนวณกำลังทำความร้อน (kW) อัตราการไหลปั๊มแบบปั่นป่วน (L/min) และเลือกขนาดเครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำเทียบกับแบบน้ำมัน สำหรับการฉีดพลาสติกและการหล่อฉีดโลหะ">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "หน้าแรก",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "เครื่องมือคำนวณ",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/tools/mtc-power-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "เครื่องมือคำนวณกำลังทำความร้อน (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์",
+      "description": "คำนวณกำลังทำความร้อน (kW) อัตราการไหลปั๊มแบบปั่นป่วน (L/min) และเลือกขนาดเครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำเทียบกับแบบน้ำมัน สำหรับการฉีดพลาสติกและการหล่อฉีดโลหะ",
+      "url": "https://jw689132-ship-it.github.io/mowenji/th/tools/mtc-power-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "th",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ควรเลือกเครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำแรงดันสูง 180°C หรือแบบน้ำมันร้อน 200°C–350°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "เมื่ออุณหภูมิแม่พิมพ์เป้าหมายไม่เกิน 180°C แบบน้ำแรงดันสูง (MT-W120 หรือ MT-W180) มักเป็นตัวเลือกที่ดีกว่าเสมอ เพราะน้ำมีความจุความร้อนจำเพาะสูงกว่าเกือบสองเท่าและนำความร้อนได้ดีกว่าน้ำมันถ่ายเทความร้อน จึงให้รอบเวลาผลิตเร็วกว่าและไม่มีค่าเปลี่ยนถ่ายน้ำมัน ส่วนแบบน้ำมันร้อน (MT-O200 หรือ MT-O350) ให้เลือกเมื่อใช้งานเกิน 180°C เช่น การหล่อฉีดโลหะอะลูมิเนียม/สังกะสี พอลิเมอร์วิศวกรรม PEEK/PPS/PEI หรือลูกกลิ้งเครื่องรีดอุณหภูมิสูง ซึ่งการใช้น้ำแรงดันสูงต้องใช้ถังรับแรงดันหนาหนัก"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เหตุใดเครื่องมือคำนวณจึงรวมค่าเผื่อการสูญเสียความร้อน 1.25× หรือ 1.35× ไว้ด้วย?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "แม้จะติดตั้งแผ่นฉนวนไฟเบอร์กลาสระหว่างแม่พิมพ์กับเพลทเครื่องฉีดแล้ว พลังงานความร้อนขาเข้า 15%–25% ก็ยังคงสูญเสียไปกับอากาศรอบข้าง สายท่อร่วม และเหล็กจับยึดระหว่างการอุ่นเครื่อง ส่วนเครื่องแบบเพลทเปิดและแม่พิมพ์หล่อฉีดโลหะที่เดินเกิน 200°C สูญเสียจากการแผ่รังสีได้ถึง 35% การรวมค่าเผื่อความปลอดภัยจึงมั่นใจได้ว่าแม่พิมพ์จะถึงอุณหภูมิใช้งานตรงเวลาโดยไม่ต้องเร่งฮีตเตอร์ทำงาน 100% ตลอดเวลา"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เหตุใดอัตราการไหลของปั๊ม (L/min) จึงสำคัญพอๆ กับกำลังฮีตเตอร์ (kW)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "กำลังฮีตเตอร์กิโลวัตต์เป็นตัวกำหนดว่าแม่พิมพ์ร้อนถึงจุดตั้งเร็วแค่ไหน แต่อัตราการไหลและแรงดันส่งของปั๊มเป็นตัวกำหนดความสม่ำเสมอของอุณหภูมิทั่วโพรงแม่พิมพ์ระหว่างการผลิต หากของไหลไหลแบบราบเรียบ (Re < 2,300) ชั้นขอบหยุดนิ่งจะกั้นเป็นฉนวนตามผนังรูจนเกิดจุดร้อน ชิ้นงานบิดงอ และรอยยุบ การคงการไหลแบบปั่นป่วน (Re > 4,000) และ ΔT ขาไป-ขากลับ ≤2°C–3°C จะช่วยรักษาความแม่นยำของขนาดชิ้นงานและลดรอบเวลาผลิต"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เมื่อใดที่ต้องใช้เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบสองโซนแทนเครื่องโซนเดียวขนาดใหญ่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ใช้เครื่องแบบสองโซน (ซีรีส์ MT-2Z) เมื่อแม่พิมพ์ฝั่งตายตัว (โพรงแม่พิมพ์) และฝั่งเคลื่อนที่ (แกนแม่พิมพ์) ต้องการอุณหภูมิตั้งต่างกันเพื่อควบคุมการหดตัว ความเงา หรือการปลดชิ้นงาน ซึ่งพบบ่อยในชิ้นส่วนแต่งรถยนต์ ภาชนะทรงลึก และเลนส์เชิงแสง นอกจากนี้การแยกแม่พิมพ์หลายคาวิตี้ขนาดใหญ่ออกเป็นสองวงจรอิสระยังลดแรงดันตกในท่อร่วมและให้การคุม PID ±0.1°C ที่แน่นยิ่งขึ้นในแต่ละฝั่ง"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../tools/mtc-power-calculator.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/tools/mtc-power-calculator.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ผู้ผลิตต้นทางมาตรฐาน ISO 9001:2015 และ CE · จัดส่งอะไหล่ทั่วโลกภายใน 48 ชั่วโมง</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a>
+          <a data-wa-msg="สวัสดี ฉันต้องการขอราคาโรงงานและคำแนะนำในการเลือกขนาดเครื่องจาก KronTherm" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>ระบบควบคุมอุณหภูมิและอุปกรณ์เสริมอุตสาหกรรม</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">ผลิตภัณฑ์</a>
+            <a href="../applications.html">การใช้งาน</a>
+            <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+            <a href="../resources/index.html">คู่มือทางเทคนิค</a>
+            <a href="../tools/mtc-power-calculator.html" class="active">เครื่องมือคำนวณ</a>
+            <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+            <a href="../contact.html">ติดต่อเรา</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="สวัสดี ฉันต้องการขอราคาโรงงานและคำแนะนำในการเลือกขนาดเครื่องจาก KronTherm" class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="ใบเสนอราคาตรงจากโรงงาน" class="btn btn-primary btn-sm">ขอใบเสนอราคา</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">ผลิตภัณฑ์</a>
+          <a href="../applications.html">การใช้งาน</a>
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a>
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+          <a href="../contact.html">ติดต่อเรา</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">หน้าแรก</a> /
+      <strong>เครื่องมือคำนวณกำลังไฟ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์</strong>
+    </div>
+  </div>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="kicker kicker--light">เครื่องมือวิศวกรรมฟรี · การคำนวณขนาดระบบความร้อน</span>
+      <h1 class="h1">เครื่องมือคำนวณกำลังทำความร้อน (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์</h1>
+      <p>คำนวณกำลังทำความร้อนที่แม่นยำ (kW) และอัตราการไหลปั๊มแบบปั่นป่วนขั้นต่ำ (L/min) ที่จำเป็นในการอุ่นแม่พิมพ์ฉีดพลาสติกหรือแม่พิมพ์หล่อฉีดโลหะให้ถึงค่าตั้งภายในเวลาเริ่มต้นที่ต้องการ เลือกมวลแม่พิมพ์ ชนิดเหล็ก/โลหะผสม ผลต่างอุณหภูมิ และสภาพฉนวน เพื่อรับคำแนะนำซีรีส์เครื่องควบคุมอุณหภูมิแบบน้ำหรือแบบน้ำมันทันที</p>
+      <div class="market-links-strip" style="margin-top:18px;">
+        <a href="mtc-power-calculator.html" class="market-link-chip active">เครื่องมือคำนวณกำลังไฟ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์</a>
+        <a href="chiller-sizing-calculator.html" class="market-link-chip">เครื่องมือคำนวณขนาดชิลเลอร์</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section section--surface">
+      <div class="container">
+        <div class="calc-layout">
+          <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
+            <h2 class="h3" style="margin-bottom:20px;">กรอกพารามิเตอร์แม่พิมพ์และกระบวนการผลิตของคุณ</h2>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcWeight">น้ำหนักแม่พิมพ์ (kg)</label>
+                <input id="mtcWeight" type="number" min="20" max="20000" step="10" value="500">
+              </div>
+              <div class="calc-field">
+                <label for="mtcMaterial">วัสดุเหล็กแม่พิมพ์ / โลหะผสม</label>
+                <select id="mtcMaterial">
+                  <option value="steel">เหล็กกล้าแม่พิมพ์ P20 / H13 (c = 0.46 kJ/kg·°C)</option>
+                  <option value="aluminum">โลหะผสมอะลูมิเนียม (c = 0.90 kJ/kg·°C)</option>
+                  <option value="copper">เบริลเลียมคอปเปอร์ (c = 0.42 kJ/kg·°C)</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcStartTemp">อุณหภูมิแวดล้อมเริ่มต้น (°C)</label>
+                <input id="mtcStartTemp" type="number" min="5" max="70" step="1" value="25">
+              </div>
+              <div class="calc-field">
+                <label for="mtcTargetTemp">อุณหภูมิแม่พิมพ์เป้าหมาย (°C)</label>
+                <input id="mtcTargetTemp" type="number" min="40" max="350" step="5" value="95">
+              </div>
+            </div>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcHeatTime">เวลาอุ่นแม่พิมพ์ที่ต้องการ (นาที)</label>
+                <input id="mtcHeatTime" type="number" min="10" max="180" step="5" value="30">
+              </div>
+              <div class="calc-field">
+                <label for="mtcLossFactor">ค่าแฟกเตอร์ฉนวนเครื่องฉีด / การสูญเสียความร้อน</label>
+                <select id="mtcLossFactor">
+                  <option value="1.25">1.25× แม่พิมพ์ฉีดพลาสติกแบบปิดมาตรฐาน</option>
+                  <option value="1.35">1.35× เพลทเปิด / แม่พิมพ์หล่อฉีดโลหะ</option>
+                </select>
+              </div>
+            </div>
+          </form>
+
+          <div class="calc-result-card">
+            <span class="kicker kicker--light">ผลลัพธ์ขนาดเครื่องที่แนะนำ</span>
+            <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
+            <div class="calc-kpi-grid">
+              <div class="calc-kpi"><span>ขนาดฮีตเตอร์ที่แนะนำ</span><strong id="resMtcKw">12 kW</strong></div>
+              <div class="calc-kpi"><span>ภาระความร้อนที่คำนวณได้</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
+              <div class="calc-kpi"><span>อัตราการไหลปั๊มขั้นต่ำ</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>ตัวกลางถ่ายเทความร้อน</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
+              <button id="resMtcQuote" type="button" data-quote="MTC Custom Sizing" class="btn btn-primary">ขอใบเสนอราคาตรงสเปก →</button>
+              <a id="resMtcWa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa">ส่งผลการคำนวณทาง WhatsApp</a>
+              <a id="resMtcLink" href="../products/water-mold-temperature-controller-120c.html" class="btn btn-ghost-dark">ดูซีรีส์ที่แนะนำ →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container article-wrap article-body">
+        <h2 style="margin-top:0;">สูตรวิศวกรรมเบื้องหลังเครื่องมือคำนวณนี้</h2>
+        <p>ความร้อนสัมผัสพื้นฐานที่ต้องใช้ในการเพิ่มอุณหภูมิแม่พิมพ์จากอุณหภูมิแวดล้อม (T₁) ไปยังค่าตั้งทำงาน (T₂) คำนวณจาก Q = m × c × ΔT โดย m คือมวลแม่พิมพ์ทั้งหมดในหน่วย kg, c คือความจุความร้อนจำเพาะของโลหะแม่พิมพ์ (0.46 kJ/kg·°C สำหรับเหล็กเครื่องมือ P20/H13, 0.90 kJ/kg·°C สำหรับอะลูมิเนียม หรือ 0.42 kJ/kg·°C สำหรับเบริลเลียมคอปเปอร์) และ ΔT = T₂ − T₁ เมื่อแปลงพลังงานรวม Q (kJ) เทียบกับเวลาอุ่นเครื่องที่ต้องการ t (วินาที) จะได้กำลังทำความร้อนดิบในหน่วยกิโลวัตต์: P_raw (kW) = (m × c × ΔT) / (t × 60)</p>
+        <p>เนื่องจากเครื่องฉีดพลาสติกหน้างานจริงสูญเสียความร้อนอย่างต่อเนื่องจากการแผ่รังสี การพาความร้อน และการนำความร้อนเข้าสู่เพลทเครื่อง ระบบคำนวณของเราจึงคูณ P_raw ด้วยค่าเผื่อความปลอดภัย 1.25× สำหรับแม่พิมพ์ฉีดพลาสติกหุ้มฉนวนมาตรฐาน หรือ 1.35× สำหรับเพลทเปิดและแม่พิมพ์หล่อฉีดโลหะอุณหภูมิสูง แล้วปัดขึ้นสู่ระดับกำลังฮีตเตอร์มาตรฐานถัดไปของ KronTherm (6 kW ถึง 72 kW) พร้อมกันนี้อัตราการไหลปั๊ม (L/min) จะถูกคำนวณเพื่อรักษา ΔT ขาเข้า-ขาออกให้อยู่ในช่วง 2°C–3°C และคงสภาพการไหลแบบปั่นป่วน (เลขเรย์โนลด์ส Re &gt; 4,000) ทั่ววงจรแม่พิมพ์เพื่อให้ผนังโพรงร้อนและเย็นสม่ำเสมอ</p>
+        <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">เครื่องมือคำนวณขนาดชิลเลอร์ →</a></p>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">คำถามที่พบบ่อย</span>
+            <h2 class="h2">คำถามที่พบบ่อยสำหรับฝ่ายจัดซื้อและวิศวกร</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span>ควรเลือกเครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำแรงดันสูง 180°C หรือแบบน้ำมันร้อน 200°C–350°C?</span><span class="faq-plus">+</span></summary>
+            <p>เมื่ออุณหภูมิแม่พิมพ์เป้าหมายไม่เกิน 180°C แบบน้ำแรงดันสูง (MT-W120 หรือ MT-W180) มักเป็นตัวเลือกที่ดีกว่าเสมอ เพราะน้ำมีความจุความร้อนจำเพาะสูงกว่าเกือบสองเท่าและนำความร้อนได้ดีกว่าน้ำมันถ่ายเทความร้อน จึงให้รอบเวลาผลิตเร็วกว่าและไม่มีค่าเปลี่ยนถ่ายน้ำมัน ส่วนแบบน้ำมันร้อน (MT-O200 หรือ MT-O350) ให้เลือกเมื่อใช้งานเกิน 180°C เช่น การหล่อฉีดโลหะอะลูมิเนียม/สังกะสี พอลิเมอร์วิศวกรรม PEEK/PPS/PEI หรือลูกกลิ้งเครื่องรีดอุณหภูมิสูง ซึ่งการใช้น้ำแรงดันสูงต้องใช้ถังรับแรงดันหนาหนัก</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>เหตุใดเครื่องมือคำนวณจึงรวมค่าเผื่อการสูญเสียความร้อน 1.25× หรือ 1.35× ไว้ด้วย?</span><span class="faq-plus">+</span></summary>
+            <p>แม้จะติดตั้งแผ่นฉนวนไฟเบอร์กลาสระหว่างแม่พิมพ์กับเพลทเครื่องฉีดแล้ว พลังงานความร้อนขาเข้า 15%–25% ก็ยังคงสูญเสียไปกับอากาศรอบข้าง สายท่อร่วม และเหล็กจับยึดระหว่างการอุ่นเครื่อง ส่วนเครื่องแบบเพลทเปิดและแม่พิมพ์หล่อฉีดโลหะที่เดินเกิน 200°C สูญเสียจากการแผ่รังสีได้ถึง 35% การรวมค่าเผื่อความปลอดภัยจึงมั่นใจได้ว่าแม่พิมพ์จะถึงอุณหภูมิใช้งานตรงเวลาโดยไม่ต้องเร่งฮีตเตอร์ทำงาน 100% ตลอดเวลา</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>เหตุใดอัตราการไหลของปั๊ม (L/min) จึงสำคัญพอๆ กับกำลังฮีตเตอร์ (kW)?</span><span class="faq-plus">+</span></summary>
+            <p>กำลังฮีตเตอร์กิโลวัตต์เป็นตัวกำหนดว่าแม่พิมพ์ร้อนถึงจุดตั้งเร็วแค่ไหน แต่อัตราการไหลและแรงดันส่งของปั๊มเป็นตัวกำหนดความสม่ำเสมอของอุณหภูมิทั่วโพรงแม่พิมพ์ระหว่างการผลิต หากของไหลไหลแบบราบเรียบ (Re &lt; 2,300) ชั้นขอบหยุดนิ่งจะกั้นเป็นฉนวนตามผนังรูจนเกิดจุดร้อน ชิ้นงานบิดงอ และรอยยุบ การคงการไหลแบบปั่นป่วน (Re &gt; 4,000) และ ΔT ขาไป-ขากลับ ≤2°C–3°C จะช่วยรักษาความแม่นยำของขนาดชิ้นงานและลดรอบเวลาผลิต</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>เมื่อใดที่ต้องใช้เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบสองโซนแทนเครื่องโซนเดียวขนาดใหญ่?</span><span class="faq-plus">+</span></summary>
+            <p>ใช้เครื่องแบบสองโซน (ซีรีส์ MT-2Z) เมื่อแม่พิมพ์ฝั่งตายตัว (โพรงแม่พิมพ์) และฝั่งเคลื่อนที่ (แกนแม่พิมพ์) ต้องการอุณหภูมิตั้งต่างกันเพื่อควบคุมการหดตัว ความเงา หรือการปลดชิ้นงาน ซึ่งพบบ่อยในชิ้นส่วนแต่งรถยนต์ ภาชนะทรงลึก และเลนส์เชิงแสง นอกจากนี้การแยกแม่พิมพ์หลายคาวิตี้ขนาดใหญ่ออกเป็นสองวงจรอิสระยังลดแรงดันตกในท่อร่วมและให้การคุม PID ±0.1°C ที่แน่นยิ่งขึ้นในแต่ละฝั่ง</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">ผลิตภัณฑ์</span>
+            <h2 class="h2">เครื่องจักรที่แนะนำสำหรับกระบวนการนี้</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">ทั้งหมด 20 รุ่น →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="ภาพด้านหน้าเครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ 120°C รุ่นมาตรฐาน KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 SERIES · แบบน้ำมาตรฐาน (สูงสุด 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ 120°C (MT-W120)</a></h3>
+              <p>เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำวงจรปิด 120°C ความแม่นยำ PID ±0.1°C และท่อ SUS 304 สำหรับการฉีดพลาสติกและการเป่าพลาสติกประสิทธิภาพสูง</p>
+              <div class="submodel-meta"><span class="submodel-chip">อุณหภูมิสูงสุด: 120°C</span><span class="submodel-chip">ความแม่นยำ: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">เริ่มต้น $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำแรงดันสูง 180°C KronTherm MT-W180" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W180 SERIES · แบบน้ำแรงดันสูง (สูงสุด 180°C)</div>
+              <h3><a href="../products/high-temp-water-mtc-180c.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำอุณหภูมิสูง 180°C (MT-W180)</a></h3>
+              <p>เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำวงจรปิดแรงดันสูง 180°C พร้อมปั๊มขับเคลื่อนด้วยแม่เหล็กไร้ซีลและระบบหล่อเย็นทางอ้อมแบบแผ่นแลกเปลี่ยนความร้อน สำหรับพลาสติกวิศวกรรมอุณหภูมิสูงที่สะอาด</p>
+              <div class="submodel-meta"><span class="submodel-chip">อุณหภูมิสูงสุด: 180°C</span><span class="submodel-chip">PRESSURE: สูงสุด 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">เริ่มต้น $200 USD</span>
+                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-oil-mtc-300c-350c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="เครื่องทำความร้อนน้ำมันร้อนอุณหภูมิสูงพิเศษ 350°C KronTherm MT-O350" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-O350 SERIES · น้ำมันร้อนอุณหภูมิสูงพิเศษ (สูงสุด 350°C)</div>
+              <h3><a href="../products/high-temp-oil-mtc-300c-350c.html">เครื่องทำความร้อนน้ำมันอุณหภูมิสูง 300°C / 350°C</a></h3>
+              <p>เครื่องทำความร้อนน้ำมันร้อนงานหนัก 300°C–350°C พร้อมฮีตเตอร์ความหนาแน่นวัตต์ต่ำพิเศษและถังขยายตัวรองรับก๊าซไนโตรเจน สำหรับงาน PEEK คาร์บอนไฟเบอร์ และแม่พิมพ์อัดร้อน</p>
+              <div class="submodel-meta"><span class="submodel-chip">อุณหภูมิสูงสุด: 300°C / 350°C</span><span class="submodel-chip">ความแม่นยำ: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">เริ่มต้น $200 USD</span>
+                <a href="../products/high-temp-oil-mtc-300c-350c.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">คู่มือทางเทคนิค</span>
+            <h2 class="h2">คู่มือวิศวกรรมที่เกี่ยวข้อง</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">คู่มือทั้งหมด 16 บทความ →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 04</span></div>
+              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">วิธีคำนวณกำลังฮีตเตอร์เครื่องควบคุมอุณหภูมิแม่พิมพ์ (สูตร kW และตัวอย่างจริง)</a></h3>
+              <p>เจาะลึกสูตรคำนวณกำลังฮีตเตอร์เครื่องควบคุมอุณหภูมิแม่พิมพ์ พร้อมตารางน้ำหนักแม่พิมพ์ ค่าแฟกเตอร์การสูญเสียความร้อน สมการอัตราไหลปั๊มแบบปั่นป่วน และตัวอย่างแบบน้ำและแบบน้ำมัน</p>
+            </div>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>GUIDE 01</span></div>
+              <h3><a href="../resources/water-vs-oil-mtc-guide.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ เทียบกับ แบบน้ำมัน: วิธีเลือกให้เหมาะสม</a></h3>
+              <p>เปรียบเทียบประสิทธิภาพการถ่ายเทความร้อน ขีดจำกัดอุณหภูมิใช้งาน (120°C / 180°C / 350°C) ต้นทุนบำรุงรักษา และประเภทเม็ดพลาสติกที่เหมาะสม</p>
+            </div>
+            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 05</span></div>
+              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">รายการตรวจสอบสัญญาณแจ้งเตือนที่พบบ่อยและการแก้ปัญหาหน้างานเครื่องควบคุมอุณหภูมิแม่พิมพ์</a></h3>
+              <p>แก้ไขสัญญาณแจ้งเตือนเครื่องควบคุมอุณหภูมิแม่พิมพ์ที่พบบ่อย ได้แก่ เฟสสลับ แรงดันขาเข้าต่ำ ฮีตเตอร์ร้อนเกิน และอุณหภูมิแกว่ง ด้วยขั้นตอนตรวจเช็กระบบไฟฟ้าและไฮดรอลิกอย่างเป็นระบบ</p>
+            </div>
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — แม่พิมพ์หนัก {weight}kg, {t1}°C ถึง {t2}°C ภายใน {mins} นาที", "waTpl": "สวัสดี ฉันคำนวณขนาดเครื่องควบคุมอุณหภูมิแม่พิมพ์บน KronTherm ได้: {quote} กรุณาส่งสเปกทางเทคนิคและราคาโรงงาน", "series": {"w120": {"name": "ซีรีส์ MT-W120 (เครื่องควบคุมอุณหภูมิแบบน้ำ 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "น้ำ (≤120°C)"}, "w180": {"name": "ซีรีส์ MT-W180 (เครื่องควบคุมอุณหภูมิแบบน้ำแรงดันสูง 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "น้ำแรงดันสูง (≤180°C)"}, "o200": {"name": "ซีรีส์ MT-O200 (เครื่องควบคุมอุณหภูมิแบบน้ำมันร้อน 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "น้ำมันถ่ายเทความร้อน (≤200°C)"}, "o350": {"name": "ซีรีส์ MT-O350 (เครื่องทำความร้อนน้ำมัน 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "น้ำมันอุณหภูมิสูง (≤350°C)"}}}</script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">หน้าแรก</a> ·
+          <a href="../products/index.html">ผลิตภัณฑ์</a> ·
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a> ·
+          <a href="../applications.html">การใช้งาน</a> ·
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a> ·
+          <a href="../contact.html">ติดต่อเรา</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>เครื่องมือคำนวณขนาดเครื่องจักรทางวิศวกรรมฟรี:</span>
+        <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณกำลังไฟ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์</a>
+        <a href="../tools/chiller-sizing-calculator.html">เครื่องมือคำนวณขนาดชิลเลอร์</a>
+        <span style="margin-left:8px;">ตลาดส่งออกทั่วโลก:</span>
+        <a href="../markets/mexico-latam.html">เม็กซิโกและลาตินอเมริกา</a>
+        <a href="../markets/middle-east.html">ตะวันออกกลางและแอฟริกาเหนือ (MENA)</a>
+        <a href="../markets/southeast-asia.html">เอเชียตะวันออกเฉียงใต้</a>
+        <a href="../markets/india.html">อินเดีย</a>
+        <a href="../markets/turkey.html">ตุรกี</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../tools/mtc-power-calculator.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/tools/mtc-power-calculator.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/tools/mtc-power-calculator.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/tools/mtc-power-calculator.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/tools/mtc-power-calculator.html" hreflang="th" data-footer-lang="th" class="active" aria-current="page">ไทย</a>
+        <a href="../../id/tools/mtc-power-calculator.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/tools/mtc-power-calculator.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/tools/mtc-power-calculator.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/tools/mtc-power-calculator.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/tools/mtc-power-calculator.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="สวัสดี ฉันต้องการปรึกษาวิศวกร KronTherm เรื่องการคำนวณขนาดเครื่องจักรและราคา" class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>ปรึกษาวิศวกร</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="สวัสดี ฉันต้องการปรึกษาวิศวกร KronTherm เรื่องการคำนวณขนาดเครื่องจักรและราคา" class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="ใบเสนอราคาตรงจากโรงงาน" class="btn btn-primary">ขอราคา</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">ใบเสนอราคาตรงจากโรงงาน</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">ขอใบเสนอราคาตรงจากโรงงาน</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">วิศวกรประยุกต์ของเราจะตอบกลับภายใน 1 ชั่วโมงทำการพร้อมสเปกและราคาโรงงาน</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="ชื่อของคุณ *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / เบอร์โทรศัพท์ (พร้อมรหัสประเทศ) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="อีเมลที่ทำงาน *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="ระบุรุ่น กำลัง kW/HP แรงดันไฟฟ้าท้องถิ่น (เช่น 380V 50Hz / 440V 60Hz) และจำนวน..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">ส่งคำขอใบเสนอราคาจากโรงงาน →</button>
+        </form>
+        <div class="modal-divider">หรือแชทโดยตรงทาง WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/th.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+  <script src="../../assets/js/calculators.js" defer></script>
+</body>
+</html>

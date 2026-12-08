@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="es_MX">
@@ -92,7 +92,9 @@
           </div>
           <span class="topbar-slogan">Biblioteca Técnica KronTherm · Guías Prácticas de Ingeniería para Procesadores de Plástico</span>
         </div>
-        <div class="topbar-links"><a data-wa-msg="Hola, tengo una consulta técnica sobre el dimensionamiento de equipos auxiliares." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Calculadoras</a>
+          <a href="../markets/mexico-latam.html">Mercados de Exportación</a><a data-wa-msg="Hola, tengo una consulta técnica sobre el dimensionamiento de equipos auxiliares." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
       </div>
     </div>
 
@@ -146,32 +148,148 @@
   <main>
     <section class="section">
       <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Guías Técnicas</span>
+            <h2 class="h2">Base de Conocimiento de Ingeniería (16 Guías Técnicas)</h2>
+            <p class="muted" style="margin-top:8px;">Fórmulas prácticas de ingeniería, comparativas de modelos y listas de verificación para diagnóstico de alarmas redactadas para gerentes de planta y compradores de maquinaria.</p>
+          </div>
+        </div>
+        <div class="filter-bar" data-filter-group="guides">
+          <button type="button" class="filter-pill active" data-filter="all">Todas las 16 Guías</button>
+          <button type="button" class="filter-pill" data-filter="mtc">Control de Temperatura de Moldes</button>
+          <button type="button" class="filter-pill" data-filter="chiller">Chillers Industriales</button>
+          <button type="button" class="filter-pill" data-filter="granulator">Molinos de Plástico</button>
+          <button type="button" class="filter-pill" data-filter="plant">Ingeniería de Planta</button>
+        </div>
         <div class="cases-grid" style="margin-top:0;">
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
             <div>
-              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUÍA 01</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">Termorregulador de Moldes de Agua vs. Aceite: Cómo Elegir</a></h2>
-              <p>Compare eficiencia de transferencia térmica, límites de temperatura de operación (120°C / 180°C / 350°C), costos de mantenimiento y resinas ideales para cada aplicación.</p>
+              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUIDE 01</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">Termorregulador de Moldes de Agua vs. de Aceite: Cómo Elegir</a></h2>
+              <p>Compare la eficiencia de transferencia térmica, los límites de temperatura de operación (120°C / 180°C / 350°C), el costo de mantenimiento y las aplicaciones ideales por resina.</p>
             </div>
             <div class="case-equip"><a href="water-vs-oil-mtc-guide.html" class="text-link">Leer Guía Completa →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
             <div>
               <div class="case-top"><span>CHILLERS INDUSTRIALES</span><span>GUÍA 02</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/industrial-chiller.html#sizer">Fórmula de Cálculo de Capacidad de Chiller para Inyección de Plástico</a></h2>
-              <p>Cómo la fuerza de cierre, el peso de inyección, el calor de fusión de la resina y una temperatura ambiente de 45°C en verano determinan los HP reales de su chiller.</p>
+              <h2 class="h3" style="margin-top:14px;"><a href="injection-molding-chiller-sizing-formula.html">Fórmula de Dimensionamiento de Tonelaje y HP de Chiller para Inyección de Plástico (Con Tabla 100T–1000T)</a></h2>
+              <p>Calcule exactamente las toneladas, kW y HP de su chiller para inyección de plástico usando fórmulas de entalpía de resina, factores de derrateo ambiental y tabla verificada para prensas de 100T–1000T.</p>
             </div>
-            <div class="case-equip"><a href="../products/industrial-chiller.html#sizer" class="text-link">Abrir Calculadora Interactiva de Chiller →</a></div>
+            <div class="case-equip"><a href="injection-molding-chiller-sizing-formula.html" class="text-link">Leer Guía Completa →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
             <div>
               <div class="case-top"><span>MOLINOS DE PLÁSTICO</span><span>GUÍA 03</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/plastic-granulator.html">Selección de Geometría de Rotor y Cuchillas SKD-11 para Remolido Bajo en Polvo</a></h2>
-              <p>Cuándo elegir rotores de garra escalonados frente a cuchillas planas con corte en V para coladas rígidas, botellas sopladas y purgas de extrusión.</p>
+              <h2 class="h3" style="margin-top:14px;"><a href="plastic-granulator-rotor-blade-selection.html">Cómo Elegir la Geometría de Rotor y Cuchillas SKD-11 para Material Molido de Plástico con Bajo Polvo</a></h2>
+              <p>Seleccione la geometría óptima del rotor de molino, aleación de cuchillas SKD-11 o carburo, luz del rotor y criba para obtener material molido uniforme con menos de 2% de polvo.</p>
             </div>
-            <div class="case-equip"><a href="../products/plastic-granulator.html" class="text-link">Ver Especificaciones de Molinos →</a></div>
+            <div class="case-equip"><a href="plastic-granulator-rotor-blade-selection.html" class="text-link">Leer Guía Completa →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUÍA 04</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-heating-power-calculation-guide.html">Cómo Calcular la Potencia de Calentamiento de un Termorregulador de Moldes (Fórmula kW y Ejemplos)</a></h2>
+              <p>Domine la fórmula de potencia de calentamiento para termorreguladores de moldes con tablas por peso de molde, factores de pérdida térmica, cálculo de flujo turbulento y ejemplos prácticos de agua y aceite.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-heating-power-calculation-guide.html" class="text-link">Leer Guía Completa →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUÍA 05</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-common-alarms-troubleshooting.html">Alarmas Comunes en Termorreguladores de Moldes y Lista de Verificación en Planta</a></h2>
+              <p>Resuelva las alarmas más frecuentes en termorreguladores de moldes —incluyendo fase invertida, baja presión de suministro, sobretemperatura de resistencias y oscilación— mediante verificaciones eléctricas e hidráulicas sistemáticas en campo.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-common-alarms-troubleshooting.html" class="text-link">Leer Guía Completa →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>CHILLERS INDUSTRIALES</span><span>GUÍA 06</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="air-cooled-vs-water-cooled-chiller-guide.html">Chiller Industrial Enfriado por Aire vs. Enfriado por Agua: Comparativa a 5 Años de Energía, Agua y TCO</a></h2>
+              <p>Compare chillers industriales enfriados por aire y enfriados por agua en consumo eléctrico a 5 años, evaporación de agua en torre, químicos de tratamiento y el punto de cruce TCO de 40–60 HP.</p>
+            </div>
+            <div class="case-equip"><a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Leer Guía Completa →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>CHILLERS INDUSTRIALES</span><span>GUÍA 07</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="chiller-high-pressure-alarm-troubleshooting.html">Alarmas de Alta Presión, Flujo y Congelamiento en Chillers Industriales: Causas Raíz y Soluciones en Campo</a></h2>
+              <p>Identifique y resuelva alarmas de alta presión, bajo flujo y anticongelamiento de evaporador en chillers industriales mediante presiones base de refrigerante, chequeos de aproximación de condensador y procedimientos seguros en campo.</p>
+            </div>
+            <div class="case-equip"><a href="chiller-high-pressure-alarm-troubleshooting.html" class="text-link">Leer Guía Completa →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>CHILLERS INDUSTRIALES</span><span>GUÍA 08</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="high-ambient-48c-chiller-guide.html">Dimensionamiento de Chillers Industriales para Plantas de 45°C–48°C: Guía para Medio Oriente, India y México</a></h2>
+              <p>Evite disparos vespertinos por alta presión en plantas de Medio Oriente, India y México con factores de derrateo a 45°C–48°C, especificaciones R134a T3 y pautas de instalación exterior.</p>
+            </div>
+            <div class="case-equip"><a href="high-ambient-48c-chiller-guide.html" class="text-link">Leer Guía Completa →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUÍA 09</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="die-casting-mold-temperature-control-guide.html">Precalentamiento de Moldes de Fundición a Presión de Aluminio y Zinc y Guía de Control con Aceite Térmico 350°C</a></h2>
+              <p>Optimice la calidad en fundición a presión de aluminio, zinc y magnesio mediante precalentamiento con aceite térmico de doble zona 300°C–350°C, extracción de calor en régimen estable y protocolos de seguridad con bomba magnética.</p>
+            </div>
+            <div class="case-equip"><a href="die-casting-mold-temperature-control-guide.html" class="text-link">Leer Guía Completa →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUÍA 10</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-vs-chiller-injection-molding-guide.html">Termorregulador de Moldes vs. Chiller Industrial: ¿Necesita Ambos Equipos?</a></h2>
+              <p>Aprenda cuándo las inyectoras requieren solo un chiller, solo un termorregulador o un circuito acoplado de termorregulador con agua helada para controlar ciclo y calidad de pieza.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">Leer Guía Completa →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUÍA 11</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="prevent-warping-sink-marks-mold-temperature.html">Cómo el Control Preciso de Temperatura de Moldes Elimina Alabeo, Marcas de Flujo y Defectos de Brillo</a></h2>
+              <p>Diagnostique cómo la temperatura inestable de pared de molde, el flujo laminar y el ΔT entre cavidad y macho provocan alabeo, rechupes y vetas de fibra de vidrio en inyección de precisión.</p>
+            </div>
+            <div class="case-equip"><a href="prevent-warping-sink-marks-mold-temperature.html" class="text-link">Leer Guía Completa →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUÍA 12</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="thermal-oil-selection-carbon-prevention.html">Elección de Aceite de Transferencia Térmica para Termorreguladores de 300°C–350°C y Prevención de Coquización</a></h2>
+              <p>Seleccione el fluido térmico mineral o sintético adecuado para termorreguladores de aceite de 200°C–350°C y aplique reglas probadas de enfriamiento, deshidratación y análisis para evitar acumulación de carbón.</p>
+            </div>
+            <div class="case-equip"><a href="thermal-oil-selection-carbon-prevention.html" class="text-link">Leer Guía Completa →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
+            <div>
+              <div class="case-top"><span>MOLINOS DE PLÁSTICO</span><span>GUÍA 13</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="granulator-blade-sharpening-gap-maintenance.html">Ajuste de Luz de Cuchillas, Programa de Afilado y Control de Polvo en Molinos de Plástico</a></h2>
+              <p>Calibre la luz exacta rotor-estator según espesor de resina, programe el afilado en húmedo antes de que suban los finos y controle el polvo del material molido para mantener la calidad en mezcla con virgen.</p>
+            </div>
+            <div class="case-equip"><a href="granulator-blade-sharpening-gap-maintenance.html" class="text-link">Leer Guía Completa →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>CHILLERS INDUSTRIALES</span><span>GUÍA 14</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="closed-loop-vs-open-loop-cooling-systems.html">Sistemas de Agua Helada en Circuito Cerrado vs. Torres de Enfriamiento Abiertas en Plantas de Plástico</a></h2>
+              <p>Compare el agua helada en circuito cerrado y las torres evaporativas abiertas en riesgo de incrustación, consumo de agua, costo eléctrico y la arquitectura óptima de doble circuito para plantas plásticas.</p>
+            </div>
+            <div class="case-equip"><a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">Leer Guía Completa →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>INGENIERÍA DE PLANTA</span><span>GUÍA 15</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="industrial-voltage-frequency-export-guide.html">Guía de Voltaje y Energía de Exportación: 380V/50Hz vs. 440V/60Hz vs. 415V/50Hz para Auxiliares de Plástico</a></h2>
+              <p>Comprenda cómo las leyes de afinidad de bombas de 50Hz a 60Hz, la potencia cuadrática de resistencias y las redes Delta sin neutro afectan a MTCs, chillers y molinos importados.</p>
+            </div>
+            <div class="case-equip"><a href="industrial-voltage-frequency-export-guide.html" class="text-link">Leer Guía Completa →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>INGENIERÍA DE PLANTA</span><span>GUÍA 16</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="central-auxiliary-plant-layout-guide.html">Diseño de un Sistema Central de Chiller, Termorreguladores y Molienda para 10–50 Inyectoras</a></h2>
+              <p>Proyecte un circuito central de agua helada N+1, tanque pulmón, cabezal en retorno invertido, estaciones MTC a pie de máquina y cuarto acústico de molienda para 10–50 máquinas de inyección.</p>
+            </div>
+            <div class="case-equip"><a href="central-auxiliary-plant-layout-guide.html" class="text-link">Leer Guía Completa →</a></div>
           </article>
         </div>
       </div>
@@ -185,6 +303,7 @@
         <span><a href="../index.html">Inicio</a> · <a href="../products/index.html">Equipos</a> · <a href="../contact.html">Contacto</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>Herramientas Gratuitas de Dimensionamiento de Ingeniería:</span> <a href="../tools/mtc-power-calculator.html">Calculadora de Potencia kW para Termorregulador</a> <a href="../tools/chiller-sizing-calculator.html">Calculadora de Dimensionamiento de Chiller</a> <span style="margin-left:8px;">Mercados Globales de Exportación:</span> <a href="../markets/mexico-latam.html">México y Latinoamérica</a> <a href="../markets/middle-east.html">Medio Oriente y MENA</a> <a href="../markets/southeast-asia.html">Sudeste Asiático</a> <a href="../markets/india.html">India</a> <a href="../markets/turkey.html">Turquía</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../resources/" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/resources/" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-common-alarms-troubleshooting.html">
+  <title>Guía de Campo de Alarmas en Termorreguladores MTC | KronTherm</title>
+  <meta name="description" content="Diagnostique rápido alarmas de fase invertida, baja presión, sobrecarga de bomba, sobretemperatura y calentamiento lento con la tabla de campo de KronTherm.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Guía de Campo de Alarmas en Termorreguladores MTC | KronTherm">
+  <meta property="og:description" content="Diagnostique rápido alarmas de fase invertida, baja presión, sobrecarga de bomba, sobretemperatura y calentamiento lento con la tabla de campo de KronTherm.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-common-alarms-troubleshooting.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Guía de Campo de Alarmas en Termorreguladores MTC | KronTherm">
+  <meta name="twitter:description" content="Diagnostique rápido alarmas de fase invertida, baja presión, sobrecarga de bomba, sobretemperatura y calentamiento lento con la tabla de campo de KronTherm.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://jw689132-ship-it.github.io/mowenji/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guías Técnicas",
+          "item": "https://jw689132-ship-it.github.io/mowenji/es/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Diagnóstico de Alarmas Comunes en Termorreguladores",
+          "item": "https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-common-alarms-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Alarmas Comunes en Termorreguladores de Moldes y Lista de Verificación en Planta",
+      "description": "Diagnostique rápido alarmas de fase invertida, baja presión, sobrecarga de bomba, sobretemperatura y calentamiento lento con la tabla de campo de KronTherm.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg"
+      ],
+      "inLanguage": "es",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-common-alarms-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Por qué mi termorregulador de agua sigue disparando la alarma de Sobretemperatura (OH) aunque la pantalla marca normal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generalmente indica ebullición estancada dentro del barril calefactor debido a aire atrapado o circuito de molde tapado, o un relevador de estado sólido (SSR) en cortocircuito que sigue energizando la resistencia aunque el PID se haya apagado. Mida el amperaje de fases de resistencia con la salida PID en OFF y confirme flujo vigoroso de retorno antes de restablecer el termostato manual de seguridad EGO."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mi termorregulador calienta rápido hasta 75°C y luego se estanca sin poder alcanzar la consigna de 95°C, ¿cuál es la falla?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Primero revise la tubería de drenaje de enfriamiento mientras calienta: una partícula de sarro que mantenga ligeramente abierto el diafragma de la solenoide fuga agua fría de forma continua y topa la temperatura máxima. Segundo, mida con amperímetro de gancho las tres fases de resistencia: perder un elemento baja un equipo de 12 kW a 8 kW, insuficiente para vencer las pérdidas térmicas del molde a mayor temperatura."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué mi termorregulador de aceite térmico golpetea fuerte y cae de presión justo alrededor de 105°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es cavitación clásica por vapor causada por humedad atrapada dentro del aceite térmico o agua residual dejada en los canales del molde tras una prueba hidrostática. Mantenga la unidad entre 105°C y 115°C con la válvula de venteo/purga ligeramente abierta hasta evaporar toda el agua y estabilizar la presión, y sopletee siempre los moldes con aire comprimido seco antes de conectar un termorregulador de aceite."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo usar agua potable normal de la red en un termorregulador de agua de 120°C o 180°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El agua dura sin tratar deposita sarro aislante de carbonato de calcio sobre fundas de resistencias e intercambiadores de placas en 3 a 6 meses —especialmente arriba de 90°C donde la incrustación se acelera exponencialmente. Utilice agua suavizada (<50–100 ppm CaCO₃) o agua tratada en circuito cerrado con inhibidor de corrosión para proteger tubería SUS 304 y válvulas solenoides."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Fabricante Directo Certificado ISO 9001:2015 y CE · Envío Global de Refacciones en 48 Horas</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Calculadoras</a>
+          <a href="../markets/mexico-latam.html">Mercados de Exportación</a>
+          <a href="../factory.html">Fábrica y Calidad</a>
+          <a href="../resources/index.html">Guías Técnicas</a>
+          <a data-wa-msg="Hola, me gustaría recibir precios de fábrica y asesoría de dimensionamiento de KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>SISTEMAS TÉRMICOS Y AUXILIARES</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Productos</a>
+            <a href="../applications.html">Aplicaciones</a>
+            <a href="../factory.html">Fábrica y Calidad</a>
+            <a href="../resources/index.html" class="active">Guías Técnicas</a>
+            <a href="../tools/mtc-power-calculator.html">Calculadoras</a>
+            <a href="../markets/mexico-latam.html">Mercados de Exportación</a>
+            <a href="../contact.html">Contacto</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Hola, me gustaría recibir precios de fábrica y asesoría de dimensionamiento de KronTherm." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Cotización Directa de Fábrica" class="btn btn-primary btn-sm">Solicitar Cotización</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Productos</a>
+          <a href="../applications.html">Aplicaciones</a>
+          <a href="../factory.html">Fábrica y Calidad</a>
+          <a href="../resources/index.html">Guías Técnicas</a>
+          <a href="../tools/mtc-power-calculator.html">Calculadoras</a>
+          <a href="../markets/mexico-latam.html">Mercados de Exportación</a>
+          <a href="../contact.html">Contacto</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Inicio</a> /
+      <a href="index.html">Guías Técnicas</a> /
+      <strong>Diagnóstico de Alarmas Comunes en Termorreguladores</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">GUÍA 05 · CONTROL DE TEMP. DE MOLDES</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Alarmas Comunes en Termorreguladores de Moldes y Lista de Verificación en Planta</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">Por el Equipo de Ingeniería Térmica de KronTherm · Actualizado 2026 · 7 min de lectura</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Alarmas Comunes en Termorreguladores de Moldes y Lista de Verificación en Planta" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Regla Rápida de Diagnóstico en Planta</div>
+          <p>Más del 75% de las alarmas en termorreguladores de moldes se originan en solo cuatro problemas de sitio: filtros tipo Y tapados o válvulas de molde cerradas que estrangulan el flujo, presión de suministro de agua menor a 2.0 bar, una solenoide de enfriamiento trabada ligeramente abierta o terminales trifásicas flojas en resistencias. Nunca puentee enclavamientos de seguridad ni restablezca repetidamente un disparo por sobretemperatura: aísle la causa raíz eléctrica o hidráulica en 5–10 minutos con amperímetro de gancho, manómetro y lectura de ΔT en retorno.</p>
+        </div>
+
+      <h2>1. Cómo Protege Su Planta el Sistema de Seguridad de 7 Puntos del Termorregulador</h2>
+      <p>Los termorreguladores industriales equipados con componentes eléctricos Schneider/Omron integran un circuito de enclavamiento de seguridad de 7 puntos que cubre secuencia de fases, presión de suministro o nivel de aceite, sobrecarga térmica de bomba, sobretemperatura mecánica (termostato capilar EGO), alarma PID de límite alto, sobrepresión por válvula de alivio y paro de emergencia. Cada disparo existe para prevenir calentamiento en seco catastrófico, quemado de sellos de bomba, vaporización súbita o ignición de aceite térmico.</p>
+      <p>Cuando un termorregulador se detiene a mitad de turno, los técnicos deben registrar el indicador exacto de alarma, revisar el manómetro frontal del sistema y leer tanto la temperatura de ida como la de retorno antes de bajar el interruptor principal. Reiniciar una falla activa a ciegas borra pistas de diagnóstico y puede fundir las resistencias en menos de 15 segundos si el barril tiene aire atrapado.</p>
+      <ul><li>Revise primero lo básico hidráulico: confirme que las válvulas de bola de alimentación y retorno del molde estén completamente abiertas y la presión del sistema esté en 2.0–4.5 bar (agua) o 1.5–3.5 bar (aceite).</li><li>Nunca puentee un presostato, interruptor de flotador ni termostato de límite alto EGO: encender en seco una resistencia tubular de 12 kW destruye la funda inoxidable en segundos.</li><li>Antes de abrir cualquier unión o filtro en sistemas de agua presurizada (&gt;95°C) o aceite térmico (&gt;80°C), ejecute siempre el ciclo automático de enfriamiento por debajo de 60°C y libere la presión de la línea.</li></ul>
+      <h2>2. Matriz Maestra de Diagnóstico y Corrección en Campo de Alarmas MTC</h2>
+      <p>Utilice esta tabla de diagnóstico en piso para rastrear las siete alarmas más frecuentes en termorreguladores de agua y aceite directo a sus causas raíz y acciones correctivas verificadas.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Alarma / Síntoma</th><th>Causas Raíz Principales</th><th>Verificación Rápida en Campo</th><th>Acción Correctiva</th></tr></thead><tbody>
+            <tr><td>Fase Invertida / Pérdida de Fase (REV)</td><td>Secuencia trifásica de entrada invertida al instalar; fusible principal fundido; zapata L1/L2/L3 floja</td><td>Medir voltajes L1-L2, L2-L3 y L1-L3 (deben balancearse dentro de ±5%)</td><td>Bloquear energía e intercambiar dos fases de entrada cualesquiera (nunca tocar tierra física PE); reapretar terminales</td></tr>
+            <tr><td>Baja Presión o Nivel de Agua / Aceite (LOW-P)</td><td>Agua de suministro &lt;1.5 bar; válvula de alimentación cerrada; filtro tipo Y tapado; fuga de aceite debajo del flotador</td><td>Revisar manómetro de entrada de agua (objetivo 2–4 bar) y mirilla del tanque de expansión de aceite</td><td>Abrir válvula de alimentación, limpiar filtro tipo Y malla 40, purgar aire atrapado o rellenar aceite térmico compatible</td></tr>
+            <tr><td>Sobrecarga de Bomba (PUMP-OL)</td><td>Circuito de molde obstruido (contrapresión &gt;6 bar); sello mecánico trabado por sarro; desajuste de relevador térmico</td><td>Medir amperaje real de bomba con amperímetro de gancho vs. FLA de placa del motor</td><td>Destapar canales restringidos del molde, revisar coples rápidos, inspeccionar impulsor y restablecer relevador al enfriar</td></tr>
+            <tr><td>Sobretemperatura / Límite EGO (OH)</td><td>Contactor pegado o SSR en cortocircuito soldado en cerrado; bolsa de aire en resistencia; flujo de enfriamiento nulo</td><td>Con el LED de calentamiento del PID APAGADO, medir amperaje en cables de resistencia: cualquier corriente prueba SSR/contactor en corto</td><td>Reemplazar SSR/contactor dañado, purgar aire, verificar flujo de agua de enfriamiento y restablecer manualmente el termostato EGO</td></tr>
+            <tr><td>Calentamiento Lento / No Alcanza la Consigna</td><td>Válvula solenoide de enfriamiento fugando agua caliente al drenaje; fase de resistencia quemada; falta aislamiento en platinas</td><td>Tocar o escanear con pirómetro IR la tubería de drenaje de enfriamiento al calentar: si está caliente, el asiento de la solenoide fuga abierto</td><td>Desarmar y desincrustar diafragma/asiento de la solenoide de enfriamiento; medir resistencia (ohms) de las 3 fases calefactoras</td></tr>
+            <tr><td>Oscilación de Temperatura (±2°C a ±5°C)</td><td>Intercambiador de placas con sarro; agua de enfriamiento &gt;35°C; presión de entrada excesiva (&gt;6 bar); PID desajustado</td><td>Registrar temperatura de entrada de agua de enfriamiento y ΔT ida-retorno durante el ciclo de moldeo</td><td>Desincrustar intercambiador de calor, instalar regulador de presión a 3 bar y ejecutar Auto-Tune (AT) del PID con carga</td></tr>
+            <tr><td>Fluctuación de Presión de Aceite / Ruido de Cavitación</td><td>Contaminación por agua/humedad hirviendo a 100°C dentro del aceite térmico; filtro de succión obstruido</td><td>Escuchar golpeteo tipo grava en la bomba entre 100°C y 120°C y observar rebote de la aguja del manómetro</td><td>Ejecutar ciclo controlado de deshidratación y venteo a 105°C–115°C hasta que salga todo el vapor; cambiar aceite degradado</td></tr>
+          </tbody></table></div>
+      <h2>3. Tres Pruebas de Diagnóstico de 5 Minutos que Resuelven la Mayoría de las Fallas</h2>
+      <p>Antes de pedir refacciones o sacar de línea una unidad, ejecute estas tres pruebas rápidas con instrumentos. Juntas separan fallas eléctricas de restricciones hidráulicas o del molde con casi 100% de certeza.</p>
+      <p>Primero, realice la Prueba de Amperímetro de Gancho Trifásica en Resistencias: para un calentador trifásico balanceado a 380V, la corriente de línea esperada es I = (P_kW × 1,000) ÷ (1.732 × 380) ≈ 1.52 A por kW (por ejemplo, una resistencia de 12 kW consume ~18.2 A por fase; a 480V multiplique los kW por 1.20 A). Cero amperes en una fase señala de inmediato un fusible quemado, contacto de contactor dañado o elemento calefactor abierto.</p>
+      <ul><li>Prueba Táctil / IR en Drenaje de Enfriamiento: mientras el termorregulador calienta activamente, la tubería de drenaje de enfriamiento debe permanecer a temperatura ambiente. Una línea de drenaje tibia o caliente demuestra que la válvula solenoide está dejando pasar agua fría al circuito caliente —causa de aproximadamente 30% de todos los reportes de calentamiento deficiente.</li><li>Verificación de ΔT Ida vs. Retorno: mida las tuberías de entrada y salida en el colector del molde con termómetro de contacto. Un circuito sano muestra un ΔT de 1°C–3°C; un ΔT superior a 6°C confirma restricción severa de flujo por mangueras dobladas, coples rápidos subdimensionados o sarro calcáreo dentro del molde.</li><li>Verificación de Cortocircuito en SSR: los relevadores de estado sólido fallan con más frecuencia en estado cerrado (conduciendo) que abierto. Si la temperatura sigue subiendo por encima de la consigna mientras la luz de salida del PID está apagada, mida de inmediato los amperes de resistencia y corte energía para evitar disparos de sobretemperatura.</li></ul>
+      <h2>4. Cómo Diferenciar Obstrucciones en el Molde vs. Fallas del Termorregulador</h2>
+      <p>Con frecuencia los operadores culpan al termorregulador de moldes cuando el taponamiento real está dentro del molde o las mangueras de conexión. Puede separar una falla del termorregulador de una restricción del molde en 60 segundos mediante la prueba de puenteo (bypass).</p>
+      <p>Enfríe el equipo por debajo de 50°C, desconecte las mangueras del molde y conecte una manguera puente corta y limpia de alta temperatura directamente entre los puertos de salida y retorno del termorregulador. Arranque de nuevo la bomba: si la presión del sistema se estabiliza limpiamente en 2.0–3.0 bar, el amperaje de la bomba vuelve al valor de placa y el calentamiento sigue la consigna con suavidad, el termorregulador está sano y la falla se encuentra en canales del molde con sarro, coples rápidos con válvula check trabada o mangueras colapsadas.</p>
+      <ul><li>Manómetro con presión alta (&gt;5.5 bar) + ΔT alto en retorno = canal de molde tapado o recubrimiento interno colapsado en una manguera de hule envejecida.</li><li>Manómetro con presión baja (&lt;1.0 bar) + sonido de burbujeo = entrada de aire por succión, sello mecánico de bomba gastado o bajo nivel en tanque de expansión.</li><li>Instale un filtro tipo Y permanente de acero inoxidable de 100 micras en el puerto de retorno antes del termorregulador para impedir que escamas de óxido del molde obstruyan solenoides e intercambiadores de placas.</li></ul>
+      <h2>5. Plan de Mantenimiento Preventivo para Reducir 80% los Paros de Termorreguladores</h2>
+      <p>El sarro cálcico del agua dura y las terminales eléctricas flojas causan la gran mayoría de las fallas no programadas en termorreguladores. Implementar una lista preventiva sencilla de 15 minutos con frecuencias semanal, mensual y semestral extiende la vida de resistencias, sellos de bomba y solenoides más allá de 5 a 8 años.</p>
+      <ul><li>Semanal: limpiar mallas de filtros tipo Y de entrada y retorno, verificar el nivel de aceite en frío del tanque de expansión (equipos de aceite) y revisar estabilidad del manómetro en régimen continuo.</li><li>Mensual: sopletear polvo de disipadores de SSR y filtros del ventilador de gabinete, inspeccionar mangueras en busca de ampollas o exudaciones y reapretar tornillos de contactores trifásicos de resistencias (el ciclado térmico afloja gradualmente las terminales de cobre).</li><li>Trimestral (MTC de Agua): lavar el intercambiador de placas y la válvula solenoide con desincrustante orgánico suave inhibido cuando la dureza del agua de reposición supere 100 ppm de CaCO₃.</li><li>Semestral (MTC de Aceite): tomar una muestra de 100 mL de aceite térmico para evaluar color, viscosidad y sedimento de carbón; comprobar que funcione correctamente el enclavamiento de enfriamiento automático al apagado.</li></ul>
+
+        <h2 style="margin-top:42px;">Preguntas Frecuentes</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>¿Por qué mi termorregulador de agua sigue disparando la alarma de Sobretemperatura (OH) aunque la pantalla marca normal?</span><span class="faq-plus">+</span></summary><p>Generalmente indica ebullición estancada dentro del barril calefactor debido a aire atrapado o circuito de molde tapado, o un relevador de estado sólido (SSR) en cortocircuito que sigue energizando la resistencia aunque el PID se haya apagado. Mida el amperaje de fases de resistencia con la salida PID en OFF y confirme flujo vigoroso de retorno antes de restablecer el termostato manual de seguridad EGO.</p></details>
+        <details class="faq-item"><summary><span>Mi termorregulador calienta rápido hasta 75°C y luego se estanca sin poder alcanzar la consigna de 95°C, ¿cuál es la falla?</span><span class="faq-plus">+</span></summary><p>Primero revise la tubería de drenaje de enfriamiento mientras calienta: una partícula de sarro que mantenga ligeramente abierto el diafragma de la solenoide fuga agua fría de forma continua y topa la temperatura máxima. Segundo, mida con amperímetro de gancho las tres fases de resistencia: perder un elemento baja un equipo de 12 kW a 8 kW, insuficiente para vencer las pérdidas térmicas del molde a mayor temperatura.</p></details>
+        <details class="faq-item"><summary><span>¿Por qué mi termorregulador de aceite térmico golpetea fuerte y cae de presión justo alrededor de 105°C?</span><span class="faq-plus">+</span></summary><p>Es cavitación clásica por vapor causada por humedad atrapada dentro del aceite térmico o agua residual dejada en los canales del molde tras una prueba hidrostática. Mantenga la unidad entre 105°C y 115°C con la válvula de venteo/purga ligeramente abierta hasta evaporar toda el agua y estabilizar la presión, y sopletee siempre los moldes con aire comprimido seco antes de conectar un termorregulador de aceite.</p></details>
+        <details class="faq-item"><summary><span>¿Puedo usar agua potable normal de la red en un termorregulador de agua de 120°C o 180°C?</span><span class="faq-plus">+</span></summary><p>El agua dura sin tratar deposita sarro aislante de carbonato de calcio sobre fundas de resistencias e intercambiadores de placas en 3 a 6 meses —especialmente arriba de 90°C donde la incrustación se acelera exponencialmente. Utilice agua suavizada (&lt;50–100 ppm CaCO₃) o agua tratada en circuito cerrado con inhibidor de corrosión para proteger tubería SUS 304 y válvulas solenoides.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">¿Atorado con una Falla de Termorregulador o Necesita Refacciones?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Envíe a nuestros ingenieros de servicio el código de alarma, la lectura de presión y foto de la placa de datos por WhatsApp para diagnóstico remoto rápido o envío en 48 horas de bombas, SSR y resistencias OEM.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Soporte Técnico y Refacciones de Termorregulador" class="btn btn-primary btn-sm">Solicitar Cotización de Fábrica →</button>
+            <a data-wa-msg="Hola KronTherm, leí su guía de solución de alarmas en termorreguladores y necesito ayuda de diagnóstico o refacciones para mi equipo." class="btn btn-wa btn-sm">WhatsApp con Ingeniero</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Productos</span>
+            <h2 class="h2">Equipo Recomendado para Este Proceso</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Todos los 20 Modelos →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Vista frontal del termorregulador de moldes de agua estándar 120°C KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERIE MT-W120 · TIPO AGUA ESTÁNDAR (HASTA 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">Termorregulador de Agua 120°C (MT-W120)</a></h3>
+              <p>Termorregulador de moldes de agua en circuito cerrado hasta 120°C con precisión PID de ±0.1°C y tubería SUS 304 para inyección de plástico y soplado de alta eficiencia.</p>
+              <div class="submodel-meta"><span class="submodel-chip">TEMP. MÁX.: 120°C</span><span class="submodel-chip">PRECISIÓN: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Desde $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">Ver Especificaciones Completas →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Gabinete del termorregulador de moldes de aceite térmico 200°C KronTherm MT-O200" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERIE MT-O200 · ACEITE TÉRMICO ESTÁNDAR (HASTA 200°C)</div>
+              <h3><a href="../products/oil-mold-temperature-controller-200c.html">Termorregulador de Aceite 200°C (MT-O200)</a></h3>
+              <p>Termorregulador de moldes de aceite térmico de baja presión hasta 200°C con enfriamiento indirecto de casco y tubos y tubería SUS 304 para moldes de hule, termofijos y plásticos de ingeniería.</p>
+              <div class="submodel-meta"><span class="submodel-chip">TEMP. MÁX.: 200°C</span><span class="submodel-chip">PRECISIÓN: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Desde $200 USD</span>
+                <a href="../products/oil-mold-temperature-controller-200c.html" class="text-link">Ver Especificaciones Completas →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Termorregulador de moldes de agua antifugas de presión negativa KronTherm MT-NP" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERIE MT-NP · TERMORREGULADOR DE AGUA ANTIFUGAS POR SUCCIÓN AL VACÍO</div>
+              <h3><a href="../products/negative-pressure-mold-temperature-controller.html">Termorregulador Presión Negativa (MT-NP)</a></h3>
+              <p>Termorregulador de moldes antifugas de modo dual y presión negativa que succiona agua al vacío a través de moldes fisurados o desgastados para evitar escurrimientos y paros.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MODO VACÍO: Hasta 95°C</span><span class="submodel-chip">MODO POSITIVO: Hasta 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Desde $200 USD</span>
+                <a href="../products/negative-pressure-mold-temperature-controller.html" class="text-link">Ver Especificaciones Completas →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Guías Técnicas</span>
+            <h2 class="h2">Guías de Ingeniería Relacionadas</h2>
+          </div>
+          <a href="index.html" class="text-link">Todas las 16 Guías →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">Termorregulador de Moldes de Agua vs. de Aceite: Cómo Elegir</a></h3>
+              <p>Compare la eficiencia de transferencia térmica, los límites de temperatura de operación (120°C / 180°C / 350°C), el costo de mantenimiento y las aplicaciones ideales por resina.</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">Leer Guía Completa →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUÍA 12</span></div>
+              <h3><a href="thermal-oil-selection-carbon-prevention.html">Elección de Aceite de Transferencia Térmica para Termorreguladores de 300°C–350°C y Prevención de Coquización</a></h3>
+              <p>Seleccione el fluido térmico mineral o sintético adecuado para termorreguladores de aceite de 200°C–350°C y aplique reglas probadas de enfriamiento, deshidratación y análisis para evitar acumulación de carbón.</p>
+            </div>
+            <a href="thermal-oil-selection-carbon-prevention.html" class="text-link">Leer Guía Completa →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUÍA 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">Cómo Calcular la Potencia de Calentamiento de un Termorregulador de Moldes (Fórmula kW y Ejemplos)</a></h3>
+              <p>Domine la fórmula de potencia de calentamiento para termorreguladores de moldes con tablas por peso de molde, factores de pérdida térmica, cálculo de flujo turbulento y ejemplos prácticos de agua y aceite.</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">Leer Guía Completa →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Inicio</a> ·
+          <a href="../products/index.html">Productos</a> ·
+          <a href="../resources/index.html">Guías Técnicas</a> ·
+          <a href="../applications.html">Aplicaciones</a> ·
+          <a href="../factory.html">Fábrica y Calidad</a> ·
+          <a href="../contact.html">Contacto</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Herramientas Gratuitas de Dimensionamiento de Ingeniería:</span>
+        <a href="../tools/mtc-power-calculator.html">Calculadora de Potencia kW para Termorregulador</a>
+        <a href="../tools/chiller-sizing-calculator.html">Calculadora de Dimensionamiento de Chiller</a>
+        <span style="margin-left:8px;">Mercados Globales de Exportación:</span>
+        <a href="../markets/mexico-latam.html">México y Latinoamérica</a>
+        <a href="../markets/middle-east.html">Medio Oriente y MENA</a>
+        <a href="../markets/southeast-asia.html">Sudeste Asiático</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Turquía</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-common-alarms-troubleshooting.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/mtc-common-alarms-troubleshooting.html" hreflang="es" data-footer-lang="es" class="active" aria-current="page">Español</a>
+        <a href="../../vi/resources/mtc-common-alarms-troubleshooting.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-common-alarms-troubleshooting.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/mtc-common-alarms-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-common-alarms-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-common-alarms-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-common-alarms-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-common-alarms-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Hola, quisiera hablar con un ingeniero de KronTherm sobre dimensionamiento y precios de equipo." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Consultar a un Ingeniero</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hola, quisiera hablar con un ingeniero de KronTherm sobre dimensionamiento y precios de equipo." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Cotización Directa de Fábrica" class="btn btn-primary">Cotizar Ahora</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Cotización Directa de Fábrica</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Solicitar Cotización Directa de Fábrica</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Nuestro ingeniero de aplicaciones responderá en menos de 1 hora hábil con especificaciones y precios de fábrica.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Su Nombre *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Teléfono (con código de país) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Correo Corporativo *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Indique modelo, capacidad kW/HP, voltaje local (p. ej., 380V 50Hz / 440V 60Hz) y cantidad..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Enviar Solicitud de Cotización de Fábrica →</button>
+        </form>
+        <div class="modal-divider">O Chatee Directo por WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/es.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

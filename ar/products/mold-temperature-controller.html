@@ -27,7 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="ar_SA">
@@ -130,6 +130,51 @@
           "value": "CE, ISO 9001:2015, RoHS"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "كيف أختار بين جهاز التحكم بدرجة حرارة القوالب بالماء (120°C–180°C) وبالزيت الحراري (200°C–350°C)؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "اختر جهاز التحكم بدرجة حرارة القوالب بالماء كلما كانت درجة حرارة سطح القالب المطلوبة 180°C أو أقل. يوفر الماء قرابة ضعف السعة الحرارية النوعية وكفاءة انتقال حرارة أعلى بكثير مقارنة بالزيت الحراري، كما يعمل بنظافة تامة دون روائح زيتية وبتكلفة تشغيل أقل. استخدم وحدة الماء المضغوط حتى 180°C عند العمل فوق 100°C لإبقاء الماء في حالته السائلة دون غليان. انتقل إلى جهاز التحكم بدرجة حرارة القوالب بالزيت الحراري للعمليات التي تتطلب 200°C–350°C، مثل صب المعادن بالضغط للألمنيوم والزنك، أو اللدائن الهندسية مثل PEEK/PPS/LCP، أو فلكنة المطاط، أو القوالب عالية الحرارة غير المضغوطة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف أحسب قدرة التسخين المطلوبة (kW) ومعدل تدفق المضخة لجهاز التحكم بدرجة حرارة القوالب لماكينة الحقن لدي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تعتمد قدرة التسخين على كتلة القالب، وفرق الحرارة المستهدف، وزمن التسخين المبدئي المسموح به وفق المعادلة: Q (kW) = [وزن القالب (kg) × 0.11 kcal/kg·°C × ΔT (°C) × معامل أمان 1.3] ÷ [860 × زمن التسخين المبدئي (h)]. وكدليل ميداني سريع، تحتاج ماكينات حقن البلاستيك بقدرة 100–250T عادةً إلى وحدات بقدرة 6–9 kW، وماكينات 300–650T إلى وحدات 12–18 kW، وماكينات 800–1600T إلى وحدات 24–36 kW. كما ينبغي أن يحافظ تدفق المضخة على جريان مضطرب (رقم رينولدز) داخل قنوات القالب بحيث يظل فرق الحرارة ΔT بين الإمداد والراجع في حدود 1°C–2°C عبر التجويف."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل تستطيع KronTherm تخصيص أجهزة التحكم بدرجة حرارة القوالب لتعمل على جهد 220V أو 415V أو 440V أو 480V بتردد 60Hz مع اتصال PLC للمصنع؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. تُصنَّع الوحدات القياسية لجهد 380V ثلاثي الطور 50Hz، بينما يقوم مصنعنا في نينغبو بتجهيز توصيلات مخصصة لجهود 208V/220V/240V أو 415V أو 440V أو 480V ثلاثي الطور 50/60Hz باستخدام قواطع ومكونات كهربائية متوافقة من Schneider أو Omron ومضخات ثنائية التردد. وتشمل واجهات الاتصال الاختيارية المثبتة في المصنع: RS485 Modbus RTU، وOPC-UA، والتكامل مع EUROMAP 66 / 82.1، وتغذية راجعة من مزدوج حراري خارجي للقالب، وخزائن موحدة متعددة المناطق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما هي أنظمة الحماية المتشابكة واختبارات ضمان الجودة التي تُجرى في المصنع قبل شحن جهاز التحكم بدرجة حرارة القوالب؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يتضمن كل جهاز تحكم بدرجة حرارة القوالب من KronTherm منظومة حماية متشابكة من 7 نقاط: حماية ضد انعكاس تتابع الأطوار، ومرحل حماية المضخة من الحمل الزائد، وفصل تلقائي عند انخفاض مستوى أو ضغط وسيط التسخين، وإيقاف مزدوج مستقل ضد ارتفاع الحرارة الزائد، وصمام تصريف الضغط الجانبي، وزر الإيقاف الطارئ، والتبريد التلقائي قبل الإيقاف (في وحدات الزيت عالي الحرارة والماء المضغوط). وقبل التعبئة في الصناديق الخشبية، تخضع كل ماكينة لاختبار الضغط الهيدروستاتيكي واختبار تشغيل حراري دوري بحمل كامل لمدة 24 ساعة مع تقارير فحص جودة موثقة وفق معياري ISO 9001:2015 وCE."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما هو الحد الأدنى للطلب (MOQ)، ومدة التصنيع، وتغطية الضمان، وشروط شحن قطع الغيار؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "الحد الأدنى للطلب (MOQ) هو وحدة واحدة للطلبات القياسية وطلبات الجهد الكهربائي المخصص، مع توفر خدمات التصنيع للغير والعلامة الخاصة (OEM/ODM) وألوان الخزائن المخصصة للموزعين ومصنعي الماكينات. تُشحن الموديلات القياسية بقدرة 6–24 kW خلال 7–12 يوم عمل، بينما تُشحن الأنظمة المخصصة عالية القدرة (36–72 kW) أو متعددة المناطق خلال 12–20 يوم عمل. وتأتي جميع الوحدات بضمان لمدة 12 شهرًا مدعومًا بشحن عالمي سريع خلال 48 ساعة عبر DHL/FedEx للمضخات، ومرحلات SSR، والسخانات، والحساسات، ووحدات التحكم المتوفرة في المخزون."
+          }
+        }
+      ]
     }
   ]
 }
@@ -148,6 +193,8 @@
           <span class="topbar-slogan">مصنع مباشر معتمد بشهادتي ISO 9001:2015 وCE · شحن عالمي لقطع الغيار خلال 48 ساعة</span>
         </div>
         <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">الحاسبات الهندسية</a>
+          <a href="../markets/mexico-latam.html">أسواق التصدير</a>
           <a href="../factory.html">المصنع وضمان الجودة</a>
           <a href="../resources/water-vs-oil-mtc-guide.html">دليل الماء مقابل الزيت</a>
           <a data-wa-msg="مرحبًا، يُرجى إرسال عرض سعر لجهاز التحكم بدرجة حرارة القوالب سلسلة MT." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
@@ -219,10 +266,7 @@
           <h1 class="h1" style="margin-top:8px;font-size:clamp(1.7rem,2.8vw,2.3rem);">جهاز التحكم بدرجة حرارة القوالب (6 kW – 48 kW)</h1>
           <p class="muted" style="margin-top:12px;">وحدات ماء مضغوط بدائرة مغلقة (حتى 180°C) وزيت حراري عالي الحرارة (حتى 350°C) للقضاء على علامات التدفق وتقليل الالتواء واختصار زمن دورة الحقن.</p>
 
-          <div class="pd-price-card">
-            <div class="pd-price-main"><span class="pd-price-label">السعر المرجعي من المصنع</span><span class="pd-price-val">يبدأ من <span class="price-num" dir="ltr" data-price-val="mtc">$200</span> USD</span></div>
-            <div class="pd-price-note">* يتغير السعر حسب المواصفات والتجهيزات</div>
-          </div>
+          <div class="pd-price-card"><div class="pd-price-main"><span class="pd-price-label">السعر المرجعي من المصنع</span><span class="pd-price-val">يبدأ من <span class="price-num" dir="ltr" data-price-val="mtc">$200</span> USD</span></div><div class="pd-price-note">* يتغير السعر حسب المواصفات والتجهيزات</div></div>
 
           <div class="pd-metrics">
             <div class="pd-metric"><span>أقصى حرارة</span><strong>180°C / 350°C</strong></div>
@@ -365,7 +409,196 @@
         </div>
       </div>
     </section>
-  </main>
+  
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">المنتجات</span>
+            <h2 class="h2">الموديلات الفرعية المتخصصة ضمن هذه السلسلة</h2>
+            <p class="muted" style="margin-top:8px;">استكشف موديلات مخصصة مصممة لدرجات حرارة محددة وبيئات تبريد متنوعة ومهام إعادة تدوير المواد البلاستيكية.</p>
+          </div>
+          <a href="index.html#submodels" class="text-link">جميع الموديلات الـ 20 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="منظر أمامي لجهاز التحكم بدرجة حرارة القوالب بالماء القياسي KronTherm MT-W120 حتى 120°C" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">سلسلة MT-W120 · نوع الماء القياسي (حتى 120°C)</div>
+              <h3><a href="water-mold-temperature-controller-120c.html">جهاز التحكم بدرجة حرارة القوالب بالماء 120°C (MT-W120)</a></h3>
+              <p>جهاز تحكم بدرجة حرارة القوالب بالماء بدائرة مغلقة حتى 120°C بدقة PID ±0.1°C ومواسير SUS 304 لحقن البلاستيك والنفخ عالي الكفاءة.</p>
+              <div class="submodel-meta"><span class="submodel-chip">أقصى حرارة: 120°C</span><span class="submodel-chip">دقة التحكم: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">يبدأ من $200 USD</span>
+                <a href="water-mold-temperature-controller-120c.html" class="text-link">عرض المواصفات الكاملة ←</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="جهاز التحكم بدرجة حرارة القوالب بالماء المضغوط عالي الحرارة KronTherm MT-W180 حتى 180°C" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">سلسلة MT-W180 · ماء مضغوط (حتى 180°C)</div>
+              <h3><a href="high-temp-water-mtc-180c.html">جهاز التحكم بدرجة حرارة القوالب بالماء عالي الحرارة 180°C (MT-W180)</a></h3>
+              <p>جهاز تحكم بدرجة حرارة القوالب بالماء المضغوط بدائرة مغلقة حتى 180°C مع مضخة مغناطيسية دون مانع تسرب وتبريد غير مباشر بمبادل لوحي للخامات الهندسية النظيفة عالية الحرارة.</p>
+              <div class="submodel-meta"><span class="submodel-chip">أقصى حرارة: 180°C</span><span class="submodel-chip">PRESSURE: حتى 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">يبدأ من $200 USD</span>
+                <a href="high-temp-water-mtc-180c.html" class="text-link">عرض المواصفات الكاملة ←</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="خزانة جهاز التحكم بدرجة حرارة القوالب بالزيت الحراري KronTherm MT-O200 حتى 200°C" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">سلسلة MT-O200 · زيت حراري قياسي (حتى 200°C)</div>
+              <h3><a href="oil-mold-temperature-controller-200c.html">جهاز التحكم بدرجة حرارة القوالب بالزيت الحراري 200°C (MT-O200)</a></h3>
+              <p>جهاز تحكم بدرجة حرارة القوالب بالزيت الحراري بضغط منخفض حتى 200°C مع تبريد غير مباشر بمبادل أنبوبي (Shell &amp; Tube) ومواسير SUS 304 لقوالب المطاط واللدائن المتصلدة حراريًا واللدائن الهندسية.</p>
+              <div class="submodel-meta"><span class="submodel-chip">أقصى حرارة: 200°C</span><span class="submodel-chip">دقة التحكم: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">يبدأ من $200 USD</span>
+                <a href="oil-mold-temperature-controller-200c.html" class="text-link">عرض المواصفات الكاملة ←</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-oil-mtc-300c-350c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="وحدة سخان الزيت الحراري فائق الحرارة KronTherm MT-O350 حتى 350°C" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">سلسلة MT-O350 · زيت فائق الحرارة (حتى 350°C)</div>
+              <h3><a href="high-temp-oil-mtc-300c-350c.html">سخان الزيت الحراري عالي الحرارة 300°C / 350°C</a></h3>
+              <p>سخان زيت حراري للخدمة الشاقة 300°C–350°C بعناصر فائقة الانخفاض في الكثافة الواطية وخزان تمدد مهيأ لغاز النيتروجين لخامات PEEK وألياف الكربون والمكابس الحرارية.</p>
+              <div class="submodel-meta"><span class="submodel-chip">أقصى حرارة: 300°C / 350°C</span><span class="submodel-chip">دقة التحكم: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">يبدأ من $200 USD</span>
+                <a href="high-temp-oil-mtc-300c-350c.html" class="text-link">عرض المواصفات الكاملة ←</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="اللوحة الأمامية لجهاز التحكم بدرجة حرارة القوالب ثنائي المناطق المستقل KronTherm MT-2Z" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">سلسلة MT-2Z · دائرتان مستقلتان</div>
+              <h3><a href="dual-zone-mold-temperature-controller.html">جهاز التحكم بدرجة حرارة القوالب ثنائي المناطق المستقل (MT-2Z)</a></h3>
+              <p>جهاز تحكم بدرجة حرارة القوالب ثنائي المناطق موفر للمساحة يوفر دائرتي PID مستقلتين بدقة ±0.1°C في خزانة واحدة للتحكم المنفصل في التجويف أو القلب أو القنوات الساخنة.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: دائرتان مستقلتان</span><span class="submodel-chip">دقة التحكم: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">يبدأ من $200 USD</span>
+                <a href="dual-zone-mold-temperature-controller.html" class="text-link">عرض المواصفات الكاملة ←</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="die-casting-mold-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-diecast.webp" type="image/webp"><img src="../../assets/images/app-diecast.jpg" alt="جهاز التحكم بالزيت الحراري KronTherm MT-DC بقدرة 320°C بجانب خلية صب الألمنيوم بالضغط العالي" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">سلسلة MT-DC · صب الألمنيوم والزنك بالضغط (حتى 320°C)</div>
+              <h3><a href="die-casting-mold-temperature-controller.html">جهاز التحكم بحرارة قوالب صب المعادن بالضغط (MT-DC)</a></h3>
+              <p>جهاز تحكم بحرارة قوالب صب المعادن بالضغط بالزيت الحراري 320°C للخدمة الشاقة مع مبادل تبريد أنبوبي عالي القدرة وتفريغ تلقائي للزيت لتقليل هدر الانجماد المبكر والإجهاد الحراري.</p>
+              <div class="submodel-meta"><span class="submodel-chip">أقصى حرارة: 320°C Oil</span><span class="submodel-chip">قدرة التسخين: 18–48 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">يبدأ من $200 USD</span>
+                <a href="die-casting-mold-temperature-controller.html" class="text-link">عرض المواصفات الكاملة ←</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="extrusion-roller-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-extrusion.webp" type="image/webp"><img src="../../assets/images/app-extrusion.jpg" alt="وحدة التحكم عالية التدفق KronTherm MT-ER متصلة بمجموعة الأسطوانات الثلاثية لبثق الألواح البلاستيكية" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">سلسلة MT-ER · وحدة تحكم عالية التدفق للأسطوانات (ماء / زيت)</div>
+              <h3><a href="extrusion-roller-temperature-controller.html">وحدة التحكم بحرارة أسطوانات البثق (MT-ER)</a></h3>
+              <p>وحدة تحكم بحرارة أسطوانات البثق والكالندر عالية التدفق بقدرة تدوير تصل إلى 350 L/min وتبريد تناسبي للحفاظ على فرق الحرارة عرضيًا عبر الأسطوانة ΔT ضمن ±0.5°C.</p>
+              <div class="submodel-meta"><span class="submodel-chip">أقصى تدفق: 110–350 L/min</span><span class="submodel-chip">فرق حرارة الأسطوانة ΔT: &lt; 1.0°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">يبدأ من $200 USD</span>
+                <a href="extrusion-roller-temperature-controller.html" class="text-link">عرض المواصفات الكاملة ←</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="جهاز التحكم بدرجة حرارة القوالب بالماء بالضغط السالب لوقف التسرب KronTherm MT-NP" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">سلسلة MT-NP · جهاز تحكم بالماء بالشفط التفريغي لوقف التسرب</div>
+              <h3><a href="negative-pressure-mold-temperature-controller.html">جهاز التحكم بحرارة القوالب بالضغط السالب (MT-NP)</a></h3>
+              <p>جهاز تحكم بحرارة القوالب ثنائي الوضع بالضغط السالب لوقف التسرب يسحب الماء عبر القوالب المتشققة أو المتآكلة تحت التفريغ لمنع التسرب وتوقف الإنتاج.</p>
+              <div class="submodel-meta"><span class="submodel-chip">وضع التفريغ: حتى 95°C</span><span class="submodel-chip">الوضع الموجب: حتى 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">يبدأ من $200 USD</span>
+                <a href="negative-pressure-mold-temperature-controller.html" class="text-link">عرض المواصفات الكاملة ←</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+<section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">الأسئلة الشائعة</span>
+            <h2 class="h2">الأسئلة الشائعة للمشترين والمهندسين</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary><span>كيف أختار بين جهاز التحكم بدرجة حرارة القوالب بالماء (120°C–180°C) وبالزيت الحراري (200°C–350°C)؟</span><span class="faq-plus">+</span></summary><p>اختر جهاز التحكم بدرجة حرارة القوالب بالماء كلما كانت درجة حرارة سطح القالب المطلوبة 180°C أو أقل. يوفر الماء قرابة ضعف السعة الحرارية النوعية وكفاءة انتقال حرارة أعلى بكثير مقارنة بالزيت الحراري، كما يعمل بنظافة تامة دون روائح زيتية وبتكلفة تشغيل أقل. استخدم وحدة الماء المضغوط حتى 180°C عند العمل فوق 100°C لإبقاء الماء في حالته السائلة دون غليان. انتقل إلى جهاز التحكم بدرجة حرارة القوالب بالزيت الحراري للعمليات التي تتطلب 200°C–350°C، مثل صب المعادن بالضغط للألمنيوم والزنك، أو اللدائن الهندسية مثل PEEK/PPS/LCP، أو فلكنة المطاط، أو القوالب عالية الحرارة غير المضغوطة.</p></details>
+          <details class="faq-item"><summary><span>كيف أحسب قدرة التسخين المطلوبة (kW) ومعدل تدفق المضخة لجهاز التحكم بدرجة حرارة القوالب لماكينة الحقن لدي؟</span><span class="faq-plus">+</span></summary><p>تعتمد قدرة التسخين على كتلة القالب، وفرق الحرارة المستهدف، وزمن التسخين المبدئي المسموح به وفق المعادلة: Q (kW) = [وزن القالب (kg) × 0.11 kcal/kg·°C × ΔT (°C) × معامل أمان 1.3] ÷ [860 × زمن التسخين المبدئي (h)]. وكدليل ميداني سريع، تحتاج ماكينات حقن البلاستيك بقدرة 100–250T عادةً إلى وحدات بقدرة 6–9 kW، وماكينات 300–650T إلى وحدات 12–18 kW، وماكينات 800–1600T إلى وحدات 24–36 kW. كما ينبغي أن يحافظ تدفق المضخة على جريان مضطرب (رقم رينولدز) داخل قنوات القالب بحيث يظل فرق الحرارة ΔT بين الإمداد والراجع في حدود 1°C–2°C عبر التجويف.</p></details>
+          <details class="faq-item"><summary><span>هل تستطيع KronTherm تخصيص أجهزة التحكم بدرجة حرارة القوالب لتعمل على جهد 220V أو 415V أو 440V أو 480V بتردد 60Hz مع اتصال PLC للمصنع؟</span><span class="faq-plus">+</span></summary><p>نعم. تُصنَّع الوحدات القياسية لجهد 380V ثلاثي الطور 50Hz، بينما يقوم مصنعنا في نينغبو بتجهيز توصيلات مخصصة لجهود 208V/220V/240V أو 415V أو 440V أو 480V ثلاثي الطور 50/60Hz باستخدام قواطع ومكونات كهربائية متوافقة من Schneider أو Omron ومضخات ثنائية التردد. وتشمل واجهات الاتصال الاختيارية المثبتة في المصنع: RS485 Modbus RTU، وOPC-UA، والتكامل مع EUROMAP 66 / 82.1، وتغذية راجعة من مزدوج حراري خارجي للقالب، وخزائن موحدة متعددة المناطق.</p></details>
+          <details class="faq-item"><summary><span>ما هي أنظمة الحماية المتشابكة واختبارات ضمان الجودة التي تُجرى في المصنع قبل شحن جهاز التحكم بدرجة حرارة القوالب؟</span><span class="faq-plus">+</span></summary><p>يتضمن كل جهاز تحكم بدرجة حرارة القوالب من KronTherm منظومة حماية متشابكة من 7 نقاط: حماية ضد انعكاس تتابع الأطوار، ومرحل حماية المضخة من الحمل الزائد، وفصل تلقائي عند انخفاض مستوى أو ضغط وسيط التسخين، وإيقاف مزدوج مستقل ضد ارتفاع الحرارة الزائد، وصمام تصريف الضغط الجانبي، وزر الإيقاف الطارئ، والتبريد التلقائي قبل الإيقاف (في وحدات الزيت عالي الحرارة والماء المضغوط). وقبل التعبئة في الصناديق الخشبية، تخضع كل ماكينة لاختبار الضغط الهيدروستاتيكي واختبار تشغيل حراري دوري بحمل كامل لمدة 24 ساعة مع تقارير فحص جودة موثقة وفق معياري ISO 9001:2015 وCE.</p></details>
+          <details class="faq-item"><summary><span>ما هو الحد الأدنى للطلب (MOQ)، ومدة التصنيع، وتغطية الضمان، وشروط شحن قطع الغيار؟</span><span class="faq-plus">+</span></summary><p>الحد الأدنى للطلب (MOQ) هو وحدة واحدة للطلبات القياسية وطلبات الجهد الكهربائي المخصص، مع توفر خدمات التصنيع للغير والعلامة الخاصة (OEM/ODM) وألوان الخزائن المخصصة للموزعين ومصنعي الماكينات. تُشحن الموديلات القياسية بقدرة 6–24 kW خلال 7–12 يوم عمل، بينما تُشحن الأنظمة المخصصة عالية القدرة (36–72 kW) أو متعددة المناطق خلال 12–20 يوم عمل. وتأتي جميع الوحدات بضمان لمدة 12 شهرًا مدعومًا بشحن عالمي سريع خلال 48 ساعة عبر DHL/FedEx للمضخات، ومرحلات SSR، والسخانات، والحساسات، ووحدات التحكم المتوفرة في المخزون.</p></details>
+        </div>
+      </div>
+    </section>
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">الأدلة التقنية</span>
+            <h2 class="h2">الأدلة الهندسية ذات الصلة</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">جميع الأدلة الـ 16 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>التحكم بدرجة حرارة القوالب</span><span>GUIDE 01</span></div>
+              <h3><a href="../resources/water-vs-oil-mtc-guide.html">جهاز التحكم بدرجة حرارة القوالب بالماء مقابل الزيت الحراري: كيف تختار؟</a></h3>
+              <p>قارن بين كفاءة انتقال الحرارة، وحدود درجات حرارة التشغيل (120°C / 180°C / 350°C)، وتكاليف الصيانة، وتطبيقات الخامات البلاستيكية المثالية.</p>
+            </div>
+            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">قراءة الدليل الكامل ←</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>التحكم بدرجة حرارة القوالب</span><span>دليل 04</span></div>
+              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">كيف تحسب قدرة التسخين لجهاز التحكم بدرجة حرارة القوالب (معادلة kW وأمثلة تطبيقية)</a></h3>
+              <p>أتقن معادلة قدرة التسخين لجهاز التحكم بدرجة حرارة القوالب مع جداول وزن القالب ومعاملات الفاقد الحراري وحساب تدفق المضخة المضطرب وأمثلة محلولة للماء والزيت.</p>
+            </div>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">قراءة الدليل الكامل ←</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>التحكم بدرجة حرارة القوالب</span><span>دليل 05</span></div>
+              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">الإنذارات الشائعة لجهاز التحكم بدرجة حرارة القوالب وقائمة الفحص الميداني</a></h3>
+              <p>شخّص وعالج الإنذارات الشائعة لجهاز التحكم بدرجة حرارة القوالب—بما في ذلك انعكاس الطور وانخفاض ضغط الإمداد وارتفاع حرارة السخان وتذبذب الحرارة—عبر فحوصات كهربائية وهيدروليكية منهجية.</p>
+            </div>
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">قراءة الدليل الكامل ←</a>
+          </article>
+        </div>
+      </div>
+    </section>
+</main>
 
   <footer class="site-footer">
     <div class="container">
@@ -374,6 +607,7 @@
         <span><a href="../index.html">الرئيسية</a> · <a href="index.html">المنتجات</a> · <a href="../contact.html">اتصل بنا</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>أدوات هندسية مجانية لحساب القدرات:</span> <a href="../tools/mtc-power-calculator.html">حاسبة قدرة التسخين (kW) لجهاز التحكم بحرارة القوالب</a> <a href="../tools/chiller-sizing-calculator.html">حاسبة تحديد حجم مبرد المياه الصناعي (تشيلر)</a> <span style="margin-left:8px;">أسواق التصدير العالمية:</span> <a href="../markets/mexico-latam.html">المكسيك وأمريكا اللاتينية</a> <a href="../markets/middle-east.html">الشرق الأوسط وشمال أفريقيا</a> <a href="../markets/southeast-asia.html">جنوب شرق آسيا</a> <a href="../markets/india.html">الهند</a> <a href="../markets/turkey.html">تركيا</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../products/mold-temperature-controller.html" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/products/mold-temperature-controller.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

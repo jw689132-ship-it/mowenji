@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../../assets/images/chiller-air.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="zh_CN">
@@ -129,6 +129,51 @@
           "value": "CE, ISO 9001:2015, RoHS"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "工厂应该安装风冷式还是水冷式工业冷水机？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "若希望实现即插即用安装、无需配建冷却水塔、省去补水管路及繁琐的水处理维护，应选择风冷式冷水机（3–60 HP），非常适合通风排风良好的中小型注塑车间。若厂区环境温度较高、室内占地紧张、对噪音要求严格，或总制冷负荷超过 30–40 HP，则应选用水冷箱式或螺杆式冷水机（10–200 HP），其综合能效比（COP）高出 15%–25%，长期运行电费更低。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何为注塑成型、中空吹塑或挤出生产线核算工业冷水机匹数（HP / kW）？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "注塑成型可根据每小时塑料加工量核算热负荷：Q (kW) = 每小时树脂耗量 (kg/h) × 比热及潜热负荷（视 PP、PE、ABS、PET 等材质通常取 0.14–0.22 kWh/kg）× 1.25 安全裕量；也可按锁模力粗略估算，视制品壁厚与成型周期，约每 35–45 吨锁模力配置 1 HP（约 2.9 kW 制冷量）。若液压油冷却器接入同一冷冻水回路，务必计入油冷散热负荷。将您的树脂种类、小时产量（kg/h）及机台锁模力发给我们，即可获取专业核验选型表。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "KronTherm 工业冷水机能否在 45°C–48°C 高温气候下连续运行而不触发高压报警？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。常规冷水机按 38°C 环境温度设计，而我们的 48°C 热带高温冷水机系列加大了 30%–40% 的亲水铝箔 V 型冷凝器换热面积，配备高静压轴流风机、R134a 高温工况冷媒充注及施耐德耐高温电气元件，可在中东、印度、东南亚及墨西哥北部夏季高温峰值负荷下持续稳定运行，杜绝高压跳机报警。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "KronTherm 可提供哪些品牌的压缩机、制冷剂及出口电压规格？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "箱式冷水机（3–40 HP）采用原装艾默生谷轮（Emerson Copeland）或丹佛斯（Danfoss）涡旋压缩机；中央螺杆式冷水机（40–200 HP）采用汉钟（Hanbell）或比泽尔（Bitzer）半封闭双螺杆压缩机，支持无级或四段能量调节。冷媒涵盖 R407C、R410A 及 R134a，符合各出口国环保法规。电源支持 380V/50Hz、220V/60Hz、415V/50Hz、440V/60Hz 及 480V/60Hz 定制，全面满足 CE 及 ISO 9001:2015 标准。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "冷水机提供哪些调试支持、质保服务及 OEM/整厂交钥匙方案？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "每台冷水机出厂前均经过保压检漏、真空脱水、冷媒预充注及 24 小时带载试机，到厂接通电源与冷冻水管即可快速投入运行。KronTherm 提供中央冷却管路 P&ID 工艺布局图、远程视频开机调试指导、12 个月整机质保，传感器、膨胀阀、水泵及接触器等易损件 48 小时航空发运，并支持区域经销商 OEM 贴牌合作。"
+          }
+        }
+      ]
     }
   ]
 }
@@ -147,6 +192,8 @@
           <span class="topbar-slogan">ISO 9001:2015 &amp; CE 认证源头工厂 · 可选 48°C 热带高温冷凝器定制</span>
         </div>
         <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+          <a href="../markets/mexico-latam.html">出口市场</a>
           <a href="../factory.html">工厂与品控</a>
           <a data-wa-msg="您好，请报价 KronTherm 工业冷水机。" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
         </div>
@@ -216,10 +263,7 @@
           <h1 class="h1" style="margin-top:8px;font-size:clamp(1.7rem,2.8vw,2.3rem);">工业工艺冷水机（3 HP – 200 HP）</h1>
           <p class="muted" style="margin-top:12px;">为注塑模具、液压系统、吹塑模头及挤出定型水槽提供稳定闭式冷冻水——提供即插即用风冷式与高能效水冷/螺杆式完整规格。</p>
 
-          <div class="pd-price-card">
-            <div class="pd-price-main"><span class="pd-price-label">出厂参考价</span><span class="pd-price-val"><span class="price-num" dir="ltr" data-price-val="chiller">$180</span> 美元起</span></div>
-            <div class="pd-price-note">* 价格会因配置不同调整</div>
-          </div>
+          <div class="pd-price-card"><div class="pd-price-main"><span class="pd-price-label">出厂参考价</span><span class="pd-price-val"><span class="price-num" dir="ltr" data-price-val="chiller">$180</span> 美元起</span></div><div class="pd-price-note">* 价格会因配置不同调整</div></div>
 
           <div class="pd-metrics">
             <div class="pd-metric"><span>制冷匹数</span><strong>3–200 HP</strong></div>
@@ -327,7 +371,166 @@
         </div>
       </div>
     </section>
-  </main>
+  
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">产品中心</span>
+            <h2 class="h2">本系列专业细分机型</h2>
+            <p class="muted" style="margin-top:8px;">探索针对特定温区、冷却环境及塑胶回收工艺专门打造的细分机型。</p>
+          </div>
+          <a href="index.html#submodels" class="text-link">全部 20 款机型 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="KronTherm AC 系列风冷箱式工业冷水机正面实景图" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC 系列 · 免水塔即插即用工艺冷却</div>
+              <h3><a href="air-cooled-box-chiller.html">风冷箱式冷水机 (AC 系列)</a></h3>
+              <p>即插即用型 3–60 HP 风冷箱式冷水机，采用谷轮涡旋压缩机及内置不锈钢保温水箱，无需安装外部冷却水塔。</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 3–60 HP</span><span class="submodel-chip">出水温度: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 美元起</span>
+                <a href="air-cooled-box-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="water-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="KronTherm WC 系列水冷箱式工业冷水机外观实拍" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WC 系列 · 高 COP 可拆洗壳管冷凝器</div>
+              <h3><a href="water-cooled-box-chiller.html">水冷箱式冷水机 (WC 系列)</a></h3>
+              <p>高效节能 5–80 HP 水冷箱式工业冷水机，搭载可拆洗壳管式冷凝器，专为安静室内注塑大厅与无尘洁净室制冷设计。</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 5–80 HP</span><span class="submodel-chip">出水温度: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 美元起</span>
+                <a href="water-cooled-box-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="water-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="KronTherm WCS 系列中央水冷双螺杆式冷水机整机实景" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WCS 系列 · 重型中央冷冻站</div>
+              <h3><a href="water-cooled-screw-chiller.html">水冷螺杆式冷水机 (WCS 系列)</a></h3>
+              <p>40–200 HP 中央水冷双螺杆式冷水机，搭载汉钟或比泽尔螺杆压缩机与西门子 PLC 智控系统，满足全厂 24/7 连续集中制冷需求。</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 40–200 HP</span><span class="submodel-chip">COOLING LOAD: 135–675 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 美元起</span>
+                <a href="water-cooled-screw-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="air-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="KronTherm ACS 系列户外风冷双螺杆工业冷水机实拍" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">ACS 系列 · 户外免水塔中央冷冻机组</div>
+              <h3><a href="air-cooled-screw-chiller.html">风冷螺杆式冷水机 (ACS 系列)</a></h3>
+              <p>全天候户外防雨型 30–160 HP 风冷双螺杆冷水机，专为塑料加工及工业厂房免冷却水塔中央冷冻水系统打造。</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 30–160 HP</span><span class="submodel-chip">COOLING LOAD: 90–475 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 美元起</span>
+                <a href="air-cooled-screw-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="KronTherm AC-T48 48°C 热带高温风冷工业冷水机实拍" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC-T48 系列 · 纯正 T3 热带高温工况设计</div>
+              <h3><a href="tropical-48c-industrial-chiller.html">48°C 热带高温冷水机 (AC-T48 系列)</a></h3>
+              <p>纯正 T3 热带工况工业冷水机，适应高达 48°C 酷热环境，搭载 R134a 压缩机与加大环氧防腐冷凝器，彻底消除夏季高压跳机烦恼。</p>
+              <div class="submodel-meta"><span class="submodel-chip">最高环温: 高达 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: 低压型 R134a</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 美元起</span>
+                <a href="tropical-48c-industrial-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="low-temp-glycol-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="KronTherm LT 系列低温乙二醇工艺冷水机实拍" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">LT 系列 · 零下乙二醇与盐水低温制冷</div>
+              <h3><a href="low-temp-glycol-chiller.html">低温乙二醇冷水机 (LT 系列)</a></h3>
+              <p>零下低温乙二醇工艺冷水机，稳定输出 -15°C 至 5°C 低温载冷剂，配备耐腐蚀不锈钢蒸发器，专攻薄壁成型、化工反应釜及橡胶压延辊。</p>
+              <div class="submodel-meta"><span class="submodel-chip">出水温度: -15°C 至 +5°C</span><span class="submodel-chip">MEDIUM: 乙二醇 / 载冷盐水</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 美元起</span>
+                <a href="low-temp-glycol-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+<section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">常见问题解答</span>
+            <h2 class="h2">采购与工程技术问答</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary><span>工厂应该安装风冷式还是水冷式工业冷水机？</span><span class="faq-plus">+</span></summary><p>若希望实现即插即用安装、无需配建冷却水塔、省去补水管路及繁琐的水处理维护，应选择风冷式冷水机（3–60 HP），非常适合通风排风良好的中小型注塑车间。若厂区环境温度较高、室内占地紧张、对噪音要求严格，或总制冷负荷超过 30–40 HP，则应选用水冷箱式或螺杆式冷水机（10–200 HP），其综合能效比（COP）高出 15%–25%，长期运行电费更低。</p></details>
+          <details class="faq-item"><summary><span>如何为注塑成型、中空吹塑或挤出生产线核算工业冷水机匹数（HP / kW）？</span><span class="faq-plus">+</span></summary><p>注塑成型可根据每小时塑料加工量核算热负荷：Q (kW) = 每小时树脂耗量 (kg/h) × 比热及潜热负荷（视 PP、PE、ABS、PET 等材质通常取 0.14–0.22 kWh/kg）× 1.25 安全裕量；也可按锁模力粗略估算，视制品壁厚与成型周期，约每 35–45 吨锁模力配置 1 HP（约 2.9 kW 制冷量）。若液压油冷却器接入同一冷冻水回路，务必计入油冷散热负荷。将您的树脂种类、小时产量（kg/h）及机台锁模力发给我们，即可获取专业核验选型表。</p></details>
+          <details class="faq-item"><summary><span>KronTherm 工业冷水机能否在 45°C–48°C 高温气候下连续运行而不触发高压报警？</span><span class="faq-plus">+</span></summary><p>可以。常规冷水机按 38°C 环境温度设计，而我们的 48°C 热带高温冷水机系列加大了 30%–40% 的亲水铝箔 V 型冷凝器换热面积，配备高静压轴流风机、R134a 高温工况冷媒充注及施耐德耐高温电气元件，可在中东、印度、东南亚及墨西哥北部夏季高温峰值负荷下持续稳定运行，杜绝高压跳机报警。</p></details>
+          <details class="faq-item"><summary><span>KronTherm 可提供哪些品牌的压缩机、制冷剂及出口电压规格？</span><span class="faq-plus">+</span></summary><p>箱式冷水机（3–40 HP）采用原装艾默生谷轮（Emerson Copeland）或丹佛斯（Danfoss）涡旋压缩机；中央螺杆式冷水机（40–200 HP）采用汉钟（Hanbell）或比泽尔（Bitzer）半封闭双螺杆压缩机，支持无级或四段能量调节。冷媒涵盖 R407C、R410A 及 R134a，符合各出口国环保法规。电源支持 380V/50Hz、220V/60Hz、415V/50Hz、440V/60Hz 及 480V/60Hz 定制，全面满足 CE 及 ISO 9001:2015 标准。</p></details>
+          <details class="faq-item"><summary><span>冷水机提供哪些调试支持、质保服务及 OEM/整厂交钥匙方案？</span><span class="faq-plus">+</span></summary><p>每台冷水机出厂前均经过保压检漏、真空脱水、冷媒预充注及 24 小时带载试机，到厂接通电源与冷冻水管即可快速投入运行。KronTherm 提供中央冷却管路 P&amp;ID 工艺布局图、远程视频开机调试指导、12 个月整机质保，传感器、膨胀阀、水泵及接触器等易损件 48 小时航空发运，并支持区域经销商 OEM 贴牌合作。</p></details>
+        </div>
+      </div>
+    </section>
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">技术指南</span>
+            <h2 class="h2">相关工程技术指南</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">全部 16 篇指南 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 02</span></div>
+              <h3><a href="../resources/injection-molding-chiller-sizing-formula.html">注塑成型工业冷水机冷吨与匹数（HP）精准选型公式（附 100T–1000T 对照表）</a></h3>
+              <p>借助树脂焓变传热公式、高温环境衰减修正系数及经实战验证的 100T–1000T 注塑机配机对照表，精准核算注塑冷水机冷吨、kW 与 HP 匹数。</p>
+            </div>
+            <a href="../resources/injection-molding-chiller-sizing-formula.html" class="text-link">阅读完整指南 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 06</span></div>
+              <h3><a href="../resources/air-cooled-vs-water-cooled-chiller-guide.html">风冷式与水冷式工业冷水机深度对比：5 年电费、水耗与总拥有成本 (TCO) 核算</a></h3>
+              <p>从 5 年运行电费、冷却水塔蒸发补水、药剂清洗维护成本及 40–60 HP 成本分水岭出发，全面量化对比风冷与水冷工业冷水机。</p>
+            </div>
+            <a href="../resources/air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">阅读完整指南 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 08</span></div>
+              <h3><a href="../resources/high-ambient-48c-chiller-guide.html">45°C–48°C 高温车间工业冷水机选型指南：中东、印度与墨西哥实战规范</a></h3>
+              <p>借助 45°C–48°C 高温冷量衰减系数、R134a T3 热带技术规格及户外安装最佳实践，彻底消除中东、印度及墨西哥工厂午后高压跳机难题。</p>
+            </div>
+            <a href="../resources/high-ambient-48c-chiller-guide.html" class="text-link">阅读完整指南 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+</main>
 
   <footer class="site-footer">
     <div class="container">
@@ -336,6 +539,7 @@
         <span><a href="../index.html">首页</a> · <a href="index.html">产品中心</a> · <a href="../contact.html">联系我们</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>免费工程选型计算工具:</span> <a href="../tools/mtc-power-calculator.html">模温机加热功率 (kW) 计算器</a> <a href="../tools/chiller-sizing-calculator.html">冷水机冷量选型计算器</a> <span style="margin-left:8px;">全球出口服务市场:</span> <a href="../markets/mexico-latam.html">墨西哥与拉美市场</a> <a href="../markets/middle-east.html">中东与北非 (MENA)</a> <a href="../markets/southeast-asia.html">东南亚市场</a> <a href="../markets/india.html">印度市场</a> <a href="../markets/turkey.html">土耳其市场</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../products/industrial-chiller.html" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/products/industrial-chiller.html" hreflang="zh-CN" data-footer-lang="zh" class="active" aria-current="page">简体中文</a>

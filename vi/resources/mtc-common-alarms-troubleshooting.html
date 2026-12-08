@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-common-alarms-troubleshooting.html">
+  <title>Cẩm nang xử lý sự cố cảnh báo Máy điều khiển nhiệt độ khuôn | KronTherm</title>
+  <meta name="description" content="Chẩn đoán nhanh các lỗi ngược pha, áp suất thấp, quá tải bơm, quá nhiệt và gia nhiệt chậm trên MTC bằng bảng xử lý sự cố thực chiến của KronTherm.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Cẩm nang xử lý sự cố cảnh báo Máy điều khiển nhiệt độ khuôn | KronTherm">
+  <meta property="og:description" content="Chẩn đoán nhanh các lỗi ngược pha, áp suất thấp, quá tải bơm, quá nhiệt và gia nhiệt chậm trên MTC bằng bảng xử lý sự cố thực chiến của KronTherm.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-common-alarms-troubleshooting.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cẩm nang xử lý sự cố cảnh báo Máy điều khiển nhiệt độ khuôn | KronTherm">
+  <meta name="twitter:description" content="Chẩn đoán nhanh các lỗi ngược pha, áp suất thấp, quá tải bơm, quá nhiệt và gia nhiệt chậm trên MTC bằng bảng xử lý sự cố thực chiến của KronTherm.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Trang chủ",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hướng dẫn kỹ thuật",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Xử lý các cảnh báo thường gặp trên MTC",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-common-alarms-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Danh mục chẩn đoán & xử lý tại chỗ các cảnh báo thường gặp của Máy điều khiển nhiệt độ khuôn",
+      "description": "Chẩn đoán nhanh các lỗi ngược pha, áp suất thấp, quá tải bơm, quá nhiệt và gia nhiệt chậm trên MTC bằng bảng xử lý sự cố thực chiến của KronTherm.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg"
+      ],
+      "inLanguage": "vi",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-common-alarms-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Tại sao máy MTC dùng nước của tôi liên tục báo lỗi Quá nhiệt (OH) dù màn hình hiển thị nhiệt độ bình thường?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hiện tượng này thường báo hiệu nước bị sôi tù bên trong bầu gia nhiệt do kẹt túi khí hoặc tắc mạch khuôn, hoặc rơ-le bán dẫn (SSR) bị chập vẫn cấp điện cho thanh nhiệt sau khi PID đã ngắt. Hãy kẹp dòng pha thanh nhiệt khi ngõ ra PID đang TẮT và kiểm tra lưu lượng hồi mạnh trước khi nhấn reset thermostat an toàn EGO thủ công."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Máy MTC của tôi lên 75°C rất nhanh nhưng sau đó đứng yên không thể đạt điểm đặt 95°C—lỗi ở đâu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trước tiên kiểm tra ống xả làm mát lúc đang gia nhiệt: chỉ một hạt cặn bám làm kênh màng van điện từ làm mát sẽ xả rò nước lạnh liên tục và kìm nhiệt độ tối đa. Thứ hai, đo ampe kìm cả ba pha thanh nhiệt—đứt một thanh nhiệt làm máy 12 kW tụt xuống còn 8 kW, không đủ bù tổn thất nhiệt khuôn ở nhiệt độ cao."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tại sao máy MTC dùng dầu tải nhiệt kêu lạo xạo rất lớn và tụt áp ngay quanh mốc 105°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Đó là hiện tượng xâm thực hơi kinh điển do hơi ẩm lọt vào dầu tải nhiệt hoặc nước dư còn sót trong kênh khuôn sau khi thử áp bằng nước. Giữ máy chạy ở 105°C–115°C với van xả khí hé mở cho đến khi toàn bộ nước bay hơi hết và áp suất ổn định, đồng thời luôn thổi khô khuôn bằng khí nén trước khi nối vào máy dầu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tôi có thể dùng nước máy sinh hoạt thường cho máy MTC nước 120°C hoặc 180°C không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nước máy cứng chưa xử lý sẽ đóng lớp cặn canxi cacbonat cách nhiệt lên vỏ thanh nhiệt và bộ trao đổi nhiệt tấm chỉ sau 3–6 tháng—đặc biệt trên 90°C tốc độ đóng cặn tăng theo cấp số nhân. Hãy dùng nước mềm (<50–100 ppm CaCO₃) hoặc nước tuần hoàn kín có pha chất ức chế ăn mòn để bảo vệ ống SUS 304 và van điện từ."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Nhà sản xuất gốc đạt chuẩn ISO 9001:2015 &amp; CE · Giao phụ tùng toàn cầu trong 48 giờ</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+          <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+          <a href="../factory.html">Nhà máy &amp; QA</a>
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a>
+          <a data-wa-msg="Chào KronTherm, tôi muốn nhận báo giá gốc nhà máy và tư vấn tính chọn công suất thiết bị." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>HỆ THỐNG ĐIỀU NHIỆT &amp; PHỤ TRỢ</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Sản phẩm</a>
+            <a href="../applications.html">Ứng dụng</a>
+            <a href="../factory.html">Nhà máy &amp; QA</a>
+            <a href="../resources/index.html" class="active">Hướng dẫn kỹ thuật</a>
+            <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+            <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+            <a href="../contact.html">Liên hệ</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Chào KronTherm, tôi muốn nhận báo giá gốc nhà máy và tư vấn tính chọn công suất thiết bị." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Báo giá trực tiếp nhà máy" class="btn btn-primary btn-sm">Yêu cầu báo giá</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Sản phẩm</a>
+          <a href="../applications.html">Ứng dụng</a>
+          <a href="../factory.html">Nhà máy &amp; QA</a>
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a>
+          <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+          <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+          <a href="../contact.html">Liên hệ</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Trang chủ</a> /
+      <a href="index.html">Hướng dẫn kỹ thuật</a> /
+      <strong>Xử lý các cảnh báo thường gặp trên MTC</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">HƯỚNG DẪN 05 · ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Danh mục chẩn đoán &amp; xử lý tại chỗ các cảnh báo thường gặp của Máy điều khiển nhiệt độ khuôn</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">Bởi Đội ngũ Kỹ thuật Nhiệt KronTherm · Cập nhật 2026 · 7 phút đọc</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Danh mục chẩn đoán &amp; xử lý tại chỗ các cảnh báo thường gặp của Máy điều khiển nhiệt độ khuôn" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Quy tắc chẩn đoán nhanh tại hiện trường</div>
+          <p>Hơn 75% cảnh báo trên máy điều khiển nhiệt độ khuôn xuất phát từ đúng bốn sự cố hiện trường: tắc lọc chữ Y hoặc khóa van khuôn làm hụt dòng chảy, áp suất nước cấp dưới 2,0 bar, van điện từ làm mát bị kẹt hé mở, hoặc lỏng đầu cốt dây nguồn thanh nhiệt 3 pha. Tuyệt đối không đấu tắt khóa liên động an toàn hay nhấn reset liên tục lỗi quá nhiệt—hãy khoanh vùng nguyên nhân điện hay thủy lực chỉ trong 5–10 phút bằng ampe kìm, đồng hồ áp suất và kiểm tra ΔT đường hồi.</p>
+        </div>
+
+      <h2>1. Hệ thống khóa liên động an toàn 7 điểm của MTC bảo vệ nhà máy bạn như thế nào</h2>
+      <p>Máy điều khiển nhiệt độ khuôn công nghiệp lắp khí cụ điện Schneider/Omron tích hợp mạch khóa liên động an toàn 7 điểm gồm thứ tự pha, áp suất cấp/mức dầu, rơ-le nhiệt quá tải bơm, cảm biến quá nhiệt cơ học (thermostat mao dẫn EGO), cảnh báo giới hạn cao PID, van xả quá áp và nút dừng khẩn cấp. Mọi cơ chế ngắt đều nhằm ngăn cháy khô thanh nhiệt, cháy phớt bơm, bùng hơi nước hoặc bốc cháy dầu tải nhiệt.</p>
+      <p>Khi MTC dừng đột ngột giữa ca, kỹ thuật viên cần ghi lại chính xác đèn báo lỗi, đọc đồng hồ áp suất mặt trước và xem cả nhiệt độ cấp lẫn nhiệt độ hồi trước khi tắt mở aptomat tổng. Nhấn reset mù quáng khi lỗi vẫn còn sẽ xóa mất manh mối chẩn đoán và có thể đốt cháy thanh nhiệt trong chưa đầy 15 giây nếu bầu gia nhiệt bị e khí.</p>
+      <ul><li>Kiểm tra thủy lực cơ bản trước: xác nhận van bi cấp/hồi khuôn đã mở hết và áp suất hệ thống nằm ở 2,0–4,5 bar (nước) hoặc 1,5–3,5 bar (dầu).</li><li>Không bao giờ đấu tắt công tắc áp suất, công tắc phao mức hay thermostat giới hạn cao EGO—chạy khô thanh nhiệt ống 12 kW sẽ phá hủy lớp vỏ inox chỉ trong vài giây.</li><li>Trước khi mở bất kỳ rắc-co hoặc lọc chữ Y nào trên máy nước áp suất (&gt;95°C) hay dầu tải nhiệt (&gt;80°C), luôn chạy chu trình làm nguội tự động xuống dưới 60°C và xả hết áp suất đường ống.</li></ul>
+      <h2>2. Bảng tổng hợp Chẩn đoán &amp; Khắc phục tại chỗ các Cảnh báo MTC</h2>
+      <p>Dùng bảng chẩn đoán tại xưởng này để truy tìm trực tiếp bảy cảnh báo phổ biến nhất của MTC nước và dầu tới nguyên nhân gốc rễ và phương án xử lý đã kiểm chứng.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Cảnh báo / Triệu chứng</th><th>Nguyên nhân gốc chính</th><th>Kiểm tra nhanh tại chỗ</th><th>Biện pháp khắc phục</th></tr></thead><tbody>
+            <tr><td>Ngược pha / Mất pha (REV)</td><td>Đấu ngược thứ tự 3 pha lúc lắp đặt; đứt cầu chì tổng; lỏng đầu cốt L1/L2/L3</td><td>Đo điện áp dây L1-L2, L2-L3, L1-L3 (phải cân bằng trong ±5%)</td><td>Ngắt khóa nguồn và đảo hai dây pha bất kỳ (không đụng dây nối đất PE); siết chặt đầu cốt</td></tr>
+            <tr><td>Thiếu áp suất hoặc mức Nước / Dầu (LOW-P)</td><td>Nước cấp &lt;1,5 bar; đóng van cấp; tắc lọc chữ Y; rò dầu tụt dưới phao mức</td><td>Kiểm tra đồng hồ nước vào (mục tiêu 2–4 bar) và kính thăm mức bình giãn nở dầu</td><td>Mở van cấp, vệ sinh lọc chữ Y 40-mesh, xả e khí hoặc châm thêm đúng loại dầu tải nhiệt</td></tr>
+            <tr><td>Nhảy quá tải bơm (PUMP-OL)</td><td>Tắc mạch khuôn (đối áp &gt;6 bar); kẹt phớt trục do đóng cặn; trôi ngưỡng rơ-le nhiệt</td><td>Dùng ampe kìm đo dòng chạy của bơm so với dòng định mức FLA trên tem động cơ</td><td>Thông rửa kênh khuôn bị nghẹt, kiểm tra khớp nối nhanh, kiểm tra cánh bơm, reset rơ-le nhiệt sau khi nguội</td></tr>
+            <tr><td>Quá nhiệt / Giới hạn EGO (OH)</td><td>Kẹt dính khởi động từ hoặc chập thông mạch SSR; túi khí trong bầu gia nhiệt; mất nước làm mát</td><td>Khi đèn báo gia nhiệt PID đang TẮT, kẹp ampe kìm dây thanh nhiệt—có dòng là SSR/khởi động từ đã chập</td><td>Thay SSR/khởi động từ hỏng, xả khí, kiểm tra dòng nước làm mát rồi nhấn nút reset cơ trên công tắc EGO</td></tr>
+            <tr><td>Gia nhiệt chậm / Không lên được nhiệt độ cài đặt</td><td>Van điện từ làm mát rò nước nóng ra đường xả; cháy 1 nhánh thanh nhiệt; thiếu tấm cách nhiệt bàn kẹp</td><td>Sờ hoặc bắn nhiệt hồng ngoại ống xả làm mát khi máy đang gia nhiệt—nếu nóng là gioăng van điện từ bị hở</td><td>Tháo vệ sinh tẩy cặn màng/đế van điện từ làm mát; đo điện trở kiểm tra cả 3 nhánh thanh nhiệt</td></tr>
+            <tr><td>Nhiệt độ dao động mạnh (±2°C đến ±5°C)</td><td>Đóng cặn bộ trao đổi nhiệt tấm; nước làm mát vào &gt;35°C; áp nước cấp quá cao (&gt;6 bar); sai thông số PID</td><td>Ghi lại nhiệt độ nước làm mát đầu vào và chênh lệch ΔT cấp-hồi trong chu kỳ ép</td><td>Tẩy cặn bộ trao đổi nhiệt, lắp van giảm áp chỉnh về 3 bar, chạy tự dò PID Auto-Tune (AT) khi có tải</td></tr>
+            <tr><td>Kim áp suất dầu rung giật / Tiếng xâm thực</td><td>Lẫn nước/hơi ẩm sôi ở 100°C trong dầu tải nhiệt; tắc lọc đầu hút bơm</td><td>Lắng nghe tiếng lạo xạo như sỏi ở bơm trong dải 100°C–120°C và quan sát kim đồng hồ áp rung mạnh</td><td>Chạy chu trình tách ẩm xả hơi kiểm soát ở 105°C–115°C đến khi hết hơi nước; thay dầu đã xuống cấp</td></tr>
+          </tbody></table></div>
+      <h2>3. Ba phép kiểm tra 5 phút xử lý phần lớn sự cố tại xưởng</h2>
+      <p>Trước khi đặt mua phụ tùng hay rút máy khỏi dây chuyền, hãy thực hiện ba kiểm tra nhanh bằng dụng cụ đo sau. Chúng giúp tách bạch lỗi phần điện với nghẽn mạch thủy lực hoặc tắc bên phía khuôn với độ chính xác gần 100%.</p>
+      <p>Thứ nhất, thực hiện Phép đo Ampe kìm Thanh nhiệt 3 pha: với thanh nhiệt 3 pha 380V cân bằng, dòng dây định mức là I = (P_kW × 1.000) ÷ (1,732 × 380) ≈ 1,52 A cho mỗi kW (ví dụ: thanh nhiệt 12 kW ăn ~18,2 A mỗi pha; ở lưới 480V, nhân kW với 1,20 A). Một dây có dòng bằng 0 lập tức chỉ ra đứt cầu chì gia nhiệt, cháy tiếp điểm khởi động từ hoặc đứt ruột thanh nhiệt.</p>
+      <ul><li>Kiểm tra nhiệt độ đường xả làm mát (sờ tay / súng hồng ngoại): Khi MTC đang gia nhiệt tích cực, ống xả nước làm mát phải giữ ở nhiệt độ phòng. Ống xả bị nóng chứng tỏ van điện từ làm mát đang rò nước lạnh sang vòng nóng—đây là thủ phạm của khoảng 30% các phản ánh 'máy lên nhiệt yếu'.</li><li>Kiểm tra ΔT Cấp-Hồi: Đo ống góp cấp và hồi của khuôn bằng nhiệt kế tiếp xúc. Vòng tuần hoàn khỏe có ΔT từ 1°C–3°C; ΔT vượt quá 6°C xác nhận hụt lưu lượng nghiêm trọng do gập ống mềm, khớp nối nhanh nhỏ hoặc đóng cặn vôi trong khuôn.</li><li>Kiểm tra chập mạch SSR: Rơ-le bán dẫn thường hỏng ở trạng thái thông mạch (đóng dính) nhiều hơn là hở mạch. Nếu nhiệt độ tiếp tục leo quá điểm đặt trong khi đèn ngõ ra PID đã tắt, hãy đo ngay dòng điện nhánh thanh nhiệt và ngắt nguồn để tránh sự cố quá nhiệt.</li></ul>
+      <h2>4. Phân biệt tắc nghẽn phía khuôn với lỗi của máy MTC</h2>
+      <p>Công nhân vận hành thường đổ lỗi cho máy điều khiển nhiệt độ khuôn trong khi vị trí tắc nghẽn thực sự nằm bên trong khuôn hoặc ống mềm nối. Bạn có thể tách biệt lỗi MTC khỏi lỗi tắc khuôn chỉ trong 60 giây bằng phép thử vòng nối tắt (bypass).</p>
+      <p>Hạ nhiệt máy xuống dưới 50°C, tháo ống nối khuôn và gắn một đoạn ống mềm chịu nhiệt ngắn sạch nối thẳng giữa cổng cấp và cổng hồi của MTC. Khởi động lại bơm: nếu áp suất hệ thống đứng ổn định ở 2,0–3,0 bar, dòng bơm trở về đúng tem động cơ và gia nhiệt bám sát điểm đặt mượt mà, thì máy MTC hoàn toàn bình thường và lỗi nằm trong kênh khuôn đóng cặn, hỏng van bi khớp nối nhanh hoặc bẹp lớp lót trong ống mềm.</p>
+      <ul><li>Đồng hồ áp suất cao (&gt;5,5 bar) + ΔT đường hồi lớn = tắc kênh khuôn hoặc xẹp lớp cao su bên trong ống mềm lâu năm.</li><li>Đồng hồ áp suất thấp (&lt;1,0 bar) + tiếng sục bọt = hở khí phía đầu hút, mòn phớt cơ khí bơm hoặc cạn mức bình giãn nở.</li><li>Lắp cố định một lọc chữ Y inox 100-micron ở cổng hồi trước khi vào MTC để chặn vảy gỉ từ khuôn làm kẹt van điện từ và bộ trao đổi nhiệt dạng tấm.</li></ul>
+      <h2>5. Lịch bảo trì phòng ngừa cắt giảm 80% thời gian dừng máy MTC</h2>
+      <p>Cặn canxi từ nước cứng và lỏng vít cầu đấu điện là nguyên nhân của đại đa số hư hỏng MTC đột xuất. Duy trì bảng kiểm phòng ngừa 15 phút đơn giản theo chu kỳ tuần, tháng và nửa năm giúp kéo dài tuổi thọ thanh nhiệt, phớt bơm và van điện từ lên trên 5–8 năm.</p>
+      <ul><li>Hàng tuần: Vệ sinh lưới lọc chữ Y đường vào và đường hồi, kiểm tra mức dầu nguội trong bình giãn nở (máy dầu) và theo dõi độ ổn định kim đồng hồ áp suất khi máy chạy ổn định.</li><li>Hàng tháng: Xì bụi cánh tản nhiệt SSR và lưới lọc quạt làm mát tủ điện, kiểm tra ống mềm xem có phồng rộp hay rỉ thấm và siết lại vít khởi động từ thanh nhiệt 3 pha (chu kỳ nhiệt làm lỏng dần đầu cốt đồng).</li><li>Hàng quý (MTC dùng nước): Xúc rửa bộ trao đổi nhiệt tấm và van điện từ bằng dung dịch tẩy cặn hữu cơ nhẹ có chất ức chế ăn mòn khi độ cứng nước bù vượt 100 ppm CaCO₃.</li><li>Nửa năm/lần (MTC dùng dầu): Lấy mẫu 100 mL dầu tải nhiệt kiểm tra màu sắc, độ nhớt và cặn cacbon; kiểm tra đảm bảo khóa liên động làm nguội tự động trước khi tắt hoạt động chuẩn xác.</li></ul>
+
+        <h2 style="margin-top:42px;">Câu hỏi thường gặp</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Tại sao máy MTC dùng nước của tôi liên tục báo lỗi Quá nhiệt (OH) dù màn hình hiển thị nhiệt độ bình thường?</span><span class="faq-plus">+</span></summary><p>Hiện tượng này thường báo hiệu nước bị sôi tù bên trong bầu gia nhiệt do kẹt túi khí hoặc tắc mạch khuôn, hoặc rơ-le bán dẫn (SSR) bị chập vẫn cấp điện cho thanh nhiệt sau khi PID đã ngắt. Hãy kẹp dòng pha thanh nhiệt khi ngõ ra PID đang TẮT và kiểm tra lưu lượng hồi mạnh trước khi nhấn reset thermostat an toàn EGO thủ công.</p></details>
+        <details class="faq-item"><summary><span>Máy MTC của tôi lên 75°C rất nhanh nhưng sau đó đứng yên không thể đạt điểm đặt 95°C—lỗi ở đâu?</span><span class="faq-plus">+</span></summary><p>Trước tiên kiểm tra ống xả làm mát lúc đang gia nhiệt: chỉ một hạt cặn bám làm kênh màng van điện từ làm mát sẽ xả rò nước lạnh liên tục và kìm nhiệt độ tối đa. Thứ hai, đo ampe kìm cả ba pha thanh nhiệt—đứt một thanh nhiệt làm máy 12 kW tụt xuống còn 8 kW, không đủ bù tổn thất nhiệt khuôn ở nhiệt độ cao.</p></details>
+        <details class="faq-item"><summary><span>Tại sao máy MTC dùng dầu tải nhiệt kêu lạo xạo rất lớn và tụt áp ngay quanh mốc 105°C?</span><span class="faq-plus">+</span></summary><p>Đó là hiện tượng xâm thực hơi kinh điển do hơi ẩm lọt vào dầu tải nhiệt hoặc nước dư còn sót trong kênh khuôn sau khi thử áp bằng nước. Giữ máy chạy ở 105°C–115°C với van xả khí hé mở cho đến khi toàn bộ nước bay hơi hết và áp suất ổn định, đồng thời luôn thổi khô khuôn bằng khí nén trước khi nối vào máy dầu.</p></details>
+        <details class="faq-item"><summary><span>Tôi có thể dùng nước máy sinh hoạt thường cho máy MTC nước 120°C hoặc 180°C không?</span><span class="faq-plus">+</span></summary><p>Nước máy cứng chưa xử lý sẽ đóng lớp cặn canxi cacbonat cách nhiệt lên vỏ thanh nhiệt và bộ trao đổi nhiệt tấm chỉ sau 3–6 tháng—đặc biệt trên 90°C tốc độ đóng cặn tăng theo cấp số nhân. Hãy dùng nước mềm (&lt;50–100 ppm CaCO₃) hoặc nước tuần hoàn kín có pha chất ức chế ăn mòn để bảo vệ ống SUS 304 và van điện từ.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Gặp sự cố MTC khó xử lý hoặc cần phụ tùng thay thế?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Gửi cho kỹ sư bảo hành mã lỗi, chỉ số áp suất và ảnh tem máy qua WhatsApp để được chẩn đoán từ xa ngay lập tức hoặc giao nhanh bơm, SSR và thanh nhiệt chính hãng trong 48 giờ.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Hỗ trợ kỹ thuật &amp; Phụ tùng thay thế MTC" class="btn btn-primary btn-sm">Yêu cầu báo giá gốc nhà máy →</button>
+            <a data-wa-msg="Chào KronTherm, tôi đã đọc hướng dẫn xử lý cảnh báo MTC của bạn và cần hỗ trợ chẩn đoán hoặc đặt phụ tùng thay thế cho máy điều khiển nhiệt độ khuôn." class="btn btn-wa btn-sm">Kỹ sư WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Sản phẩm</span>
+            <h2 class="h2">Thiết bị khuyên dùng cho quy trình này</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Tất cả 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Góc nhìn chính diện máy điều khiển nhiệt độ khuôn dùng nước 120°C tiêu chuẩn KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-W120 · DÙNG NƯỚC TIÊU CHUẨN (LÊN ĐẾN 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">Máy điều khiển nhiệt độ khuôn dùng nước 120°C (MT-W120)</a></h3>
+              <p>Máy điều khiển nhiệt độ khuôn dùng nước 120°C mạch kín độ chính xác PID ±0,1°C và hệ thống ống SUS 304 cho ép phun nhựa và ép thổi hiệu suất cao.</p>
+              <div class="submodel-meta"><span class="submodel-chip">NHIỆT ĐỘ TỐI ĐA: 120°C</span><span class="submodel-chip">ĐỘ CHÍNH XÁC: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Tủ máy điều khiển nhiệt độ khuôn dùng dầu tải nhiệt 200°C KronTherm MT-O200" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-O200 · DẦU TẢI NHIỆT TIÊU CHUẨN (LÊN ĐẾN 200°C)</div>
+              <h3><a href="../products/oil-mold-temperature-controller-200c.html">Máy điều khiển nhiệt độ khuôn dùng dầu 200°C (MT-O200)</a></h3>
+              <p>Máy điều khiển nhiệt độ khuôn dùng dầu tải nhiệt 200°C áp suất thấp với bộ làm mát gián tiếp ống chùm và đường ống SUS 304 cho khuôn cao su, nhựa nhiệt rắn và nhựa kỹ thuật.</p>
+              <div class="submodel-meta"><span class="submodel-chip">NHIỆT ĐỘ TỐI ĐA: 200°C</span><span class="submodel-chip">ĐỘ CHÍNH XÁC: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="../products/oil-mold-temperature-controller-200c.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Máy điều khiển nhiệt độ khuôn dùng nước áp suất âm chống rò rỉ KronTherm MT-NP" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-NP · DÙNG NƯỚC ÁP SUẤT ÂM HÚT CHÂN KHÔNG CHỐNG RÒ RỈ</div>
+              <h3><a href="../products/negative-pressure-mold-temperature-controller.html">Máy điều khiển nhiệt độ khuôn áp suất âm (MT-NP)</a></h3>
+              <p>Máy điều khiển nhiệt độ khuôn áp suất âm hai chế độ hút nước qua các bộ khuôn bị nứt hoặc mòn phớt dưới áp suất chân không để ngăn rò rỉ và dừng máy.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CHẾ ĐỘ CHÂN KHÔNG: Lên đến 95°C</span><span class="submodel-chip">CHẾ ĐỘ ÁP DƯƠNG: Lên đến 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="../products/negative-pressure-mold-temperature-controller.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Hướng dẫn kỹ thuật</span>
+            <h2 class="h2">Tài liệu hướng dẫn kỹ thuật liên quan</h2>
+          </div>
+          <a href="index.html" class="text-link">Tất cả 16 hướng dẫn →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">Máy điều khiển nhiệt độ khuôn dùng nước và dùng dầu: Cách lựa chọn</a></h3>
+              <p>So sánh hiệu suất truyền nhiệt, giới hạn nhiệt độ vận hành (120°C / 180°C / 350°C), chi phí bảo trì và các loại nhựa ứng dụng lý tưởng.</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>HƯỚNG DẪN 12</span></div>
+              <h3><a href="thermal-oil-selection-carbon-prevention.html">Lựa chọn Dầu tải nhiệt cho MTC 300°C–350°C &amp; Phòng chống Đóng cặn Cacbon</a></h3>
+              <p>Chọn đúng dầu tải nhiệt gốc khoáng hay tổng hợp cho MTC dầu 200°C–350°C và áp dụng quy tắc làm nguội, tách ẩm và xét nghiệm dầu đã kiểm chứng để ngăn đóng cặn than.</p>
+            </div>
+            <a href="thermal-oil-selection-carbon-prevention.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>HƯỚNG DẪN 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">Cách tính công suất gia nhiệt Máy điều khiển nhiệt độ khuôn (Công thức kW &amp; Ví dụ)</a></h3>
+              <p>Nắm vững công thức tính công suất gia nhiệt máy điều khiển nhiệt độ khuôn kèm bảng tra khối lượng khuôn, hệ số tổn thất nhiệt, tính lưu lượng bơm chảy rối và ví dụ máy nước &amp; dầu.</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Trang chủ</a> ·
+          <a href="../products/index.html">Sản phẩm</a> ·
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a> ·
+          <a href="../applications.html">Ứng dụng</a> ·
+          <a href="../factory.html">Nhà máy &amp; QA</a> ·
+          <a href="../contact.html">Liên hệ</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Công cụ tính chọn kỹ thuật miễn phí:</span>
+        <a href="../tools/mtc-power-calculator.html">Công cụ tính công suất kW máy điều khiển nhiệt độ khuôn</a>
+        <a href="../tools/chiller-sizing-calculator.html">Công cụ tính chọn công suất Chiller</a>
+        <span style="margin-left:8px;">Thị trường xuất khẩu toàn cầu:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; Mỹ Latinh</a>
+        <a href="../markets/middle-east.html">Trung Đông &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Đông Nam Á</a>
+        <a href="../markets/india.html">Ấn Độ</a>
+        <a href="../markets/turkey.html">Thổ Nhĩ Kỳ</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-common-alarms-troubleshooting.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/mtc-common-alarms-troubleshooting.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-common-alarms-troubleshooting.html" hreflang="vi" data-footer-lang="vi" class="active" aria-current="page">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-common-alarms-troubleshooting.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/mtc-common-alarms-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-common-alarms-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-common-alarms-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-common-alarms-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-common-alarms-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Chào KronTherm, tôi muốn trao đổi với kỹ sư về tính chọn công suất và báo giá thiết bị." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Hỏi kỹ sư tư vấn</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Chào KronTherm, tôi muốn trao đổi với kỹ sư về tính chọn công suất và báo giá thiết bị." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Báo giá trực tiếp nhà máy" class="btn btn-primary">Nhận báo giá</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Báo giá trực tiếp nhà máy</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Yêu cầu báo giá trực tiếp từ nhà máy</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Kỹ sư ứng dụng của chúng tôi sẽ phản hồi trong vòng 1 giờ làm việc kèm thông số kỹ thuật và giá xuất xưởng.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Họ và tên *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Số điện thoại (kèm mã quốc gia) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Email công việc *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Nêu rõ model, công suất kW/HP, điện áp địa phương (ví dụ: 380V 50Hz / 440V 60Hz) và số lượng..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Gửi yêu cầu nhận báo giá nhà máy →</button>
+        </form>
+        <div class="modal-divider">Hoặc trao đổi trực tiếp qua WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/vi.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

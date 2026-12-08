@@ -27,7 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../../assets/images/chiller-air.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="th_TH">
@@ -130,6 +130,51 @@
           "value": "CE, ISO 9001:2015, RoHS"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "โรงงานของเราควรติดตั้งเครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์) แบบระบายความร้อนด้วยอากาศ หรือแบบระบายความร้อนด้วยน้ำ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "เลือกใช้ชิลเลอร์แบบระบายความร้อนด้วยอากาศ (3–60 HP) เมื่อต้องการการติดตั้งแบบเสียบปลั๊กพร้อมใช้งาน ไม่ต้องมีคูลลิ่งทาวเวอร์ ไม่ต้องเดินท่อน้ำเติม และดูแลรักษาระบบบำบัดน้ำน้อยที่สุด เหมาะกับห้องฉีดพลาสติกขนาดเล็กถึงกลางที่มีการระบายอากาศดี ส่วนชิลเลอร์แบบระบายความร้อนด้วยน้ำชนิดกล่องหรือสกรู (10–200 HP) เหมาะเมื่ออุณหภูมิแวดล้อมสูง พื้นที่ติดตั้งในอาคารจำกัด ต้องการเสียงรบกวนต่ำ หรือภาระทำความเย็นรวมเกิน 30–40 HP เนื่องจากชิลเลอร์ระบายความร้อนด้วยน้ำให้ค่า COP สูงกว่า 15%–25% และประหยัดค่าไฟฟ้าตลอดอายุการใช้งานได้มากกว่า"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "จะคำนวณขนาดเครื่องทำน้ำเย็นอุตสาหกรรม (HP / kW) สำหรับการฉีดพลาสติก การเป่าพลาสติก หรือการรีดเส้นพลาสติกได้อย่างไร?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "สำหรับการฉีดพลาสติก ให้คำนวณภาระความร้อนจากปริมาณการผลิตพลาสติกต่อชั่วโมง: Q (kW) = ปริมาณเม็ดพลาสติกต่อชั่วโมง (kg/h) × ความร้อนจำเพาะและภาระความร้อนแฝง (โดยทั่วไป 0.14–0.22 kWh/kg ขึ้นอยู่กับ PP, PE, ABS หรือ PET) × ค่าเผื่อความปลอดภัย 1.25 หรือประเมินเบื้องต้นประมาณ 1 HP (ความสามารถทำความเย็น ≈2.9 kW) ต่อแรงปิดแม่พิมพ์ 35–45 ตัน ขึ้นอยู่กับความหนาชิ้นงานและความเร็วรอบการผลิต อย่าลืมรวมภาระหล่อเย็นน้ำมันไฮดรอลิกหากต่อใช้วงจรเดียวกัน ส่งข้อมูลชนิดเม็ดพลาสติก กำลังการผลิต (kg/h) และขนาดตันเครื่องฉีดให้เราเพื่อจัดทำใบคำนวณขนาดที่แม่นยำ"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์) ของ KronTherm สามารถเดินเครื่องต่อเนื่องโดยไม่ตัดแจ้งเตือนแรงดันสูง (HP Trip) ในสภาพอากาศ 45°C–48°C ได้หรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ได้ ชิลเลอร์รุ่นมาตรฐานรองรับอุณหภูมิแวดล้อม 38°C ส่วนรุ่น Tropicalized 48°C Series สำหรับเขตร้อนของเราติดตั้งคอนเดนเซอร์รูปตัว V ครีบอะลูมิเนียมไฮโดรฟิลิกที่มีขนาดใหญ่กว่าปกติ 30%–40% พัดลมแกนไหลแรงดันสถิตสูง สารทำความเย็น R134a สำหรับอุณหภูมิแวดล้อมสูง และอุปกรณ์ไฟฟ้า Schneider ทนความร้อนสูง ทำให้เดินเครื่องต่อเนื่องได้โดยไม่เกิดสัญญาณเตือนแรงดันสูงท่ามกลางภาระสูงสุดช่วงฤดูร้อนในตะวันออกกลาง อินเดีย เอเชียตะวันออกเฉียงใต้ และตอนเหนือของเม็กซิโก"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "KronTherm รองรับคอมเพรสเซอร์ยี่ห้อใด สารทำความเย็นชนิดใด และแรงดันไฟฟ้าส่งออกใดบ้าง?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ชิลเลอร์แบบกล่อง (3–40 HP) ใช้คอมเพรสเซอร์สโครลแท้จาก Emerson Copeland หรือ Danfoss ส่วนชิลเลอร์สกรูระบบรวมศูนย์ (40–200 HP) ใช้คอมเพรสเซอร์สกรูคู่แบบกึ่งปิด (Semi-Hermetic Twin-Screw) ของ Hanbell หรือ Bitzer พร้อมระบบควบคุมกำลังอัดแบบไร้ขั้นหรือ 4 ระดับ รองรับสารทำความเย็น R407C, R410A และ R134a ตามข้อกำหนดแต่ละภูมิภาค ผลิตได้ทั้งระบบไฟ 380V/50Hz, 220V/60Hz, 415V/50Hz, 440V/60Hz และ 480V/60Hz ภายใต้มาตรฐาน CE และ ISO 9001:2015"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "มีบริการสนับสนุนการติดตั้งเดินเครื่อง การรับประกัน และทางเลือก OEM หรือระบบโรงงานแบบครบวงจร (Turnkey) อะไรบ้าง?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ชิลเลอร์ทุกเครื่องผ่านการทดสอบแรงดัน ทำสุญญากาศไล่ความชื้น อัดสารทำความเย็นจากโรงงาน และทดสอบเดินเครื่องเต็มโหลดนาน 24 ชั่วโมงก่อนจัดส่ง จึงพร้อมต่อไฟและต่อท่อน้ำเย็นใช้งานได้ทันที KronTherm ให้บริการออกแบบผังท่อ P&ID สำหรับระบบน้ำเย็นรวมศูนย์ แนะนำการเดินเครื่องผ่านวิดีโอทางไกล รับประกันเต็ม 12 เดือน จัดส่งอะไหล่ทางอากาศภายใน 48 ชั่วโมงสำหรับเซ็นเซอร์ วาล์วขยายตัว ปั๊ม และคอนแทกเตอร์ พร้อมบริการผลิตแบรนด์ OEM สำหรับตัวแทนจำหน่ายประจำภูมิภาค"
+          }
+        }
+      ]
     }
   ]
 }
@@ -148,6 +193,8 @@
           <span class="topbar-slogan">โรงงานผู้ผลิตโดยตรงมาตรฐาน ISO 9001:2015 &amp; CE · ตัวเลือกคอยล์ร้อนทนอากาศร้อนจัด (รองรับอุณหภูมิแวดล้อมสูงสุด 48°C)</span>
         </div>
         <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
           <a href="../factory.html">โรงงานและการควบคุมคุณภาพ (QA)</a>
           <a data-wa-msg="สวัสดีครับ/ค่ะ กรุณาเสนอราคาเครื่องทำน้ำเย็นอุตสาหกรรม KronTherm ครับ/ค่ะ" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
         </div>
@@ -217,10 +264,7 @@
           <h1 class="h1" style="margin-top:8px;font-size:clamp(1.7rem,2.8vw,2.3rem);">เครื่องทำน้ำเย็นอุตสาหกรรม (3 HP – 200 HP)</h1>
           <p class="muted" style="margin-top:12px;">ระบบหล่อเย็นกระบวนการผลิตแบบวงจรปิดที่เชื่อถือได้สำหรับแม่พิมพ์ฉีด น้ำมันไฮดรอลิก แม่พิมพ์เป่า และอ่างหล่อเย็นไลน์อัดรีด — มีทั้งแบบระบายความร้อนด้วยอากาศพร้อมใช้งานทันทีและแบบระบายความร้อนด้วยน้ำประสิทธิภาพสูง</p>
 
-          <div class="pd-price-card">
-            <div class="pd-price-main"><span class="pd-price-label">ราคาอ้างอิงจากโรงงาน</span><span class="pd-price-val">เริ่มต้น <span class="price-num" dir="ltr" data-price-val="chiller">$180</span> USD</span></div>
-            <div class="pd-price-note">* ราคาอาจปรับเปลี่ยนตามสเปกและการตั้งค่า</div>
-          </div>
+          <div class="pd-price-card"><div class="pd-price-main"><span class="pd-price-label">ราคาอ้างอิงจากโรงงาน</span><span class="pd-price-val">เริ่มต้น <span class="price-num" dir="ltr" data-price-val="chiller">$180</span> USD</span></div><div class="pd-price-note">* ราคาอาจปรับเปลี่ยนตามสเปกและการตั้งค่า</div></div>
 
           <div class="pd-metrics">
             <div class="pd-metric"><span>กำลังการทำความเย็น</span><strong>3–200 HP</strong></div>
@@ -328,7 +372,166 @@
         </div>
       </div>
     </section>
-  </main>
+  
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">ผลิตภัณฑ์</span>
+            <h2 class="h2">รุ่นย่อยเฉพาะทางในซีรีส์นี้</h2>
+            <p class="muted" style="margin-top:8px;">สำรวจรุ่นเฉพาะทางที่ออกแบบมาเพื่อช่วงอุณหภูมิ สภาพแวดล้อมการหล่อเย็น และงานรีไซเคิลวัสดุแต่ละประเภทโดยเฉพาะ</p>
+          </div>
+          <a href="index.html#submodels" class="text-link">ทั้งหมด 20 รุ่น →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="ภาพด้านหน้าเครื่องทำน้ำเย็นอุตสาหกรรมแบบกล่องระบายความร้อนด้วยอากาศ KronTherm AC Series" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC Series · ระบบหล่อเย็นพร้อมเสียบปลั๊กใช้งานทันที</div>
+              <h3><a href="air-cooled-box-chiller.html">ชิลเลอร์แบบกล่องระบายความร้อนด้วยอากาศ (AC Series)</a></h3>
+              <p>ชิลเลอร์แบบกล่องระบายความร้อนด้วยอากาศพร้อมใช้งานขนาด 3 ถึง 60 HP ใช้คอมเพรสเซอร์สโครล Copeland และถังสเตนเลสในตัวโดยไม่ต้องใช้คูลลิ่งทาวเวอร์</p>
+              <div class="submodel-meta"><span class="submodel-chip">กำลังการทำความเย็น: 3–60 HP</span><span class="submodel-chip">อุณหภูมิน้ำออก: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">เริ่มต้น $180 USD</span>
+                <a href="air-cooled-box-chiller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="water-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="เครื่องทำน้ำเย็นอุตสาหกรรมแบบกล่องระบายความร้อนด้วยน้ำ KronTherm WC Series" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WC Series · ค่า COP สูง คอนเดนเซอร์ถอดล้างได้</div>
+              <h3><a href="water-cooled-box-chiller.html">ชิลเลอร์แบบกล่องระบายความร้อนด้วยน้ำ (WC Series)</a></h3>
+              <p>ชิลเลอร์แบบกล่องระบายความร้อนด้วยน้ำประสิทธิภาพสูงขนาด 5 ถึง 80 HP พร้อมคอนเดนเซอร์แบบเปลือกและท่อถอดล้างได้ สำหรับห้องฉีดในอาคารที่ต้องการความเงียบและห้องคลีนรูม</p>
+              <div class="submodel-meta"><span class="submodel-chip">กำลังการทำความเย็น: 5–80 HP</span><span class="submodel-chip">อุณหภูมิน้ำออก: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">เริ่มต้น $180 USD</span>
+                <a href="water-cooled-box-chiller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="water-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="เครื่องทำน้ำเย็นอุตสาหกรรมแบบสกรูคู่ระบายความร้อนด้วยน้ำระบบรวมศูนย์ KronTherm WCS Series" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WCS Series · ระบบรวมศูนย์โรงงานงานหนัก</div>
+              <h3><a href="water-cooled-screw-chiller.html">ชิลเลอร์สกรูระบายความร้อนด้วยน้ำ (WCS Series)</a></h3>
+              <p>ชิลเลอร์สกรูคู่ระบายความร้อนด้วยน้ำระบบรวมศูนย์ขนาด 40 ถึง 200 HP ใช้คอมเพรสเซอร์ Hanbell หรือ Bitzer พร้อมระบบควบคุม Siemens PLC สำหรับการหล่อเย็นทั้งโรงงานตลอด 24/7</p>
+              <div class="submodel-meta"><span class="submodel-chip">กำลังการทำความเย็น: 40–200 HP</span><span class="submodel-chip">ภาระการทำความเย็น: 135–675 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">เริ่มต้น $180 USD</span>
+                <a href="water-cooled-screw-chiller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="air-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="เครื่องทำน้ำเย็นอุตสาหกรรมแบบสกรูคู่ระบายความร้อนด้วยอากาศกลางแจ้ง KronTherm ACS Series" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">ACS Series · ระบบรวมศูนย์กลางแจ้งไร้คูลลิ่งทาวเวอร์</div>
+              <h3><a href="air-cooled-screw-chiller.html">ชิลเลอร์สกรูระบายความร้อนด้วยอากาศ (ACS Series)</a></h3>
+              <p>ชิลเลอร์สกรูคู่ระบายความร้อนด้วยอากาศกลางแจ้งกันแดดกันฝนขนาด 30 ถึง 160 HP ออกแบบสำหรับวงจรน้ำเย็นรวมศูนย์ไร้คูลลิ่งทาวเวอร์ในโรงงานพลาสติกและโรงงานอุตสาหกรรม</p>
+              <div class="submodel-meta"><span class="submodel-chip">กำลังการทำความเย็น: 30–160 HP</span><span class="submodel-chip">ภาระการทำความเย็น: 90–475 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">เริ่มต้น $180 USD</span>
+                <a href="air-cooled-screw-chiller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="เครื่องทำน้ำเย็นอุตสาหกรรมระบายความร้อนด้วยอากาศเขตร้อน 48°C KronTherm AC-T48" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC-T48 Series · พิกัดอุณหภูมิแวดล้อมสูงระดับ T3 แท้</div>
+              <h3><a href="tropical-48c-industrial-chiller.html">ชิลเลอร์เขตร้อน 48°C (AC-T48 Series)</a></h3>
+              <p>ชิลเลอร์อุตสาหกรรมเขตร้อนระดับ T3 แท้ รองรับอุณหภูมิแวดล้อมสูงถึง 48°C ด้วยคอมเพรสเซอร์ R134a และคอนเดนเซอร์เคลือบอีพ็อกซีขนาดใหญ่พิเศษ ขจัดปัญหาตัดแรงดันสูงช่วงฤดูร้อน</p>
+              <div class="submodel-meta"><span class="submodel-chip">อุณหภูมิแวดล้อมสูงสุด: สูงสุด 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: R134a แรงดันต่ำ</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">เริ่มต้น $180 USD</span>
+                <a href="tropical-48c-industrial-chiller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="low-temp-glycol-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="เครื่องทำน้ำเย็นอุตสาหกรรมไกลคอลอุณหภูมิต่ำ KronTherm LT Series" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">LT Series · ระบบหล่อเย็นไกลคอลและน้ำเกลืออุณหภูมิติดลบ</div>
+              <h3><a href="low-temp-glycol-chiller.html">ชิลเลอร์ไกลคอลอุณหภูมิต่ำ (LT Series)</a></h3>
+              <p>ชิลเลอร์ไกลคอลอุณหภูมิติดลบจ่ายสารหล่อเย็น -15°C ถึง 5°C พร้อมอีวาโปเรเตอร์สเตนเลสทนกัดกร่อน สำหรับการฉีดผนังบาง ถังปฏิกรณ์ และลูกกลิ้งยาง</p>
+              <div class="submodel-meta"><span class="submodel-chip">อุณหภูมิน้ำออก: -15°C ถึง +5°C</span><span class="submodel-chip">MEDIUM: ไกลคอล / น้ำเกลือ</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">เริ่มต้น $180 USD</span>
+                <a href="low-temp-glycol-chiller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+<section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">คำถามที่พบบ่อย</span>
+            <h2 class="h2">คำถามที่พบบ่อยสำหรับฝ่ายจัดซื้อและวิศวกร</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary><span>โรงงานของเราควรติดตั้งเครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์) แบบระบายความร้อนด้วยอากาศ หรือแบบระบายความร้อนด้วยน้ำ?</span><span class="faq-plus">+</span></summary><p>เลือกใช้ชิลเลอร์แบบระบายความร้อนด้วยอากาศ (3–60 HP) เมื่อต้องการการติดตั้งแบบเสียบปลั๊กพร้อมใช้งาน ไม่ต้องมีคูลลิ่งทาวเวอร์ ไม่ต้องเดินท่อน้ำเติม และดูแลรักษาระบบบำบัดน้ำน้อยที่สุด เหมาะกับห้องฉีดพลาสติกขนาดเล็กถึงกลางที่มีการระบายอากาศดี ส่วนชิลเลอร์แบบระบายความร้อนด้วยน้ำชนิดกล่องหรือสกรู (10–200 HP) เหมาะเมื่ออุณหภูมิแวดล้อมสูง พื้นที่ติดตั้งในอาคารจำกัด ต้องการเสียงรบกวนต่ำ หรือภาระทำความเย็นรวมเกิน 30–40 HP เนื่องจากชิลเลอร์ระบายความร้อนด้วยน้ำให้ค่า COP สูงกว่า 15%–25% และประหยัดค่าไฟฟ้าตลอดอายุการใช้งานได้มากกว่า</p></details>
+          <details class="faq-item"><summary><span>จะคำนวณขนาดเครื่องทำน้ำเย็นอุตสาหกรรม (HP / kW) สำหรับการฉีดพลาสติก การเป่าพลาสติก หรือการรีดเส้นพลาสติกได้อย่างไร?</span><span class="faq-plus">+</span></summary><p>สำหรับการฉีดพลาสติก ให้คำนวณภาระความร้อนจากปริมาณการผลิตพลาสติกต่อชั่วโมง: Q (kW) = ปริมาณเม็ดพลาสติกต่อชั่วโมง (kg/h) × ความร้อนจำเพาะและภาระความร้อนแฝง (โดยทั่วไป 0.14–0.22 kWh/kg ขึ้นอยู่กับ PP, PE, ABS หรือ PET) × ค่าเผื่อความปลอดภัย 1.25 หรือประเมินเบื้องต้นประมาณ 1 HP (ความสามารถทำความเย็น ≈2.9 kW) ต่อแรงปิดแม่พิมพ์ 35–45 ตัน ขึ้นอยู่กับความหนาชิ้นงานและความเร็วรอบการผลิต อย่าลืมรวมภาระหล่อเย็นน้ำมันไฮดรอลิกหากต่อใช้วงจรเดียวกัน ส่งข้อมูลชนิดเม็ดพลาสติก กำลังการผลิต (kg/h) และขนาดตันเครื่องฉีดให้เราเพื่อจัดทำใบคำนวณขนาดที่แม่นยำ</p></details>
+          <details class="faq-item"><summary><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์) ของ KronTherm สามารถเดินเครื่องต่อเนื่องโดยไม่ตัดแจ้งเตือนแรงดันสูง (HP Trip) ในสภาพอากาศ 45°C–48°C ได้หรือไม่?</span><span class="faq-plus">+</span></summary><p>ได้ ชิลเลอร์รุ่นมาตรฐานรองรับอุณหภูมิแวดล้อม 38°C ส่วนรุ่น Tropicalized 48°C Series สำหรับเขตร้อนของเราติดตั้งคอนเดนเซอร์รูปตัว V ครีบอะลูมิเนียมไฮโดรฟิลิกที่มีขนาดใหญ่กว่าปกติ 30%–40% พัดลมแกนไหลแรงดันสถิตสูง สารทำความเย็น R134a สำหรับอุณหภูมิแวดล้อมสูง และอุปกรณ์ไฟฟ้า Schneider ทนความร้อนสูง ทำให้เดินเครื่องต่อเนื่องได้โดยไม่เกิดสัญญาณเตือนแรงดันสูงท่ามกลางภาระสูงสุดช่วงฤดูร้อนในตะวันออกกลาง อินเดีย เอเชียตะวันออกเฉียงใต้ และตอนเหนือของเม็กซิโก</p></details>
+          <details class="faq-item"><summary><span>KronTherm รองรับคอมเพรสเซอร์ยี่ห้อใด สารทำความเย็นชนิดใด และแรงดันไฟฟ้าส่งออกใดบ้าง?</span><span class="faq-plus">+</span></summary><p>ชิลเลอร์แบบกล่อง (3–40 HP) ใช้คอมเพรสเซอร์สโครลแท้จาก Emerson Copeland หรือ Danfoss ส่วนชิลเลอร์สกรูระบบรวมศูนย์ (40–200 HP) ใช้คอมเพรสเซอร์สกรูคู่แบบกึ่งปิด (Semi-Hermetic Twin-Screw) ของ Hanbell หรือ Bitzer พร้อมระบบควบคุมกำลังอัดแบบไร้ขั้นหรือ 4 ระดับ รองรับสารทำความเย็น R407C, R410A และ R134a ตามข้อกำหนดแต่ละภูมิภาค ผลิตได้ทั้งระบบไฟ 380V/50Hz, 220V/60Hz, 415V/50Hz, 440V/60Hz และ 480V/60Hz ภายใต้มาตรฐาน CE และ ISO 9001:2015</p></details>
+          <details class="faq-item"><summary><span>มีบริการสนับสนุนการติดตั้งเดินเครื่อง การรับประกัน และทางเลือก OEM หรือระบบโรงงานแบบครบวงจร (Turnkey) อะไรบ้าง?</span><span class="faq-plus">+</span></summary><p>ชิลเลอร์ทุกเครื่องผ่านการทดสอบแรงดัน ทำสุญญากาศไล่ความชื้น อัดสารทำความเย็นจากโรงงาน และทดสอบเดินเครื่องเต็มโหลดนาน 24 ชั่วโมงก่อนจัดส่ง จึงพร้อมต่อไฟและต่อท่อน้ำเย็นใช้งานได้ทันที KronTherm ให้บริการออกแบบผังท่อ P&amp;ID สำหรับระบบน้ำเย็นรวมศูนย์ แนะนำการเดินเครื่องผ่านวิดีโอทางไกล รับประกันเต็ม 12 เดือน จัดส่งอะไหล่ทางอากาศภายใน 48 ชั่วโมงสำหรับเซ็นเซอร์ วาล์วขยายตัว ปั๊ม และคอนแทกเตอร์ พร้อมบริการผลิตแบรนด์ OEM สำหรับตัวแทนจำหน่ายประจำภูมิภาค</p></details>
+        </div>
+      </div>
+    </section>
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">คู่มือทางเทคนิค</span>
+            <h2 class="h2">คู่มือวิศวกรรมที่เกี่ยวข้อง</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">คู่มือทั้งหมด 16 บทความ →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 02</span></div>
+              <h3><a href="../resources/injection-molding-chiller-sizing-formula.html">สูตรคำนวณตันความเย็นและแรงม้า (HP) ชิลเลอร์สำหรับงานฉีดพลาสติก (พร้อมตาราง 100T–1000T)</a></h3>
+              <p>คำนวณขนาดตันความเย็น kW และ HP ที่แม่นยำสำหรับชิลเลอร์งานฉีดพลาสติกด้วยสูตรเอนทาลปีเม็ดพลาสติก ค่าลดทอนตามอุณหภูมิแวดล้อม และตารางเทียบเครื่องฉีด 100T–1000T ที่ผ่านการตรวจสอบแล้ว</p>
+            </div>
+            <a href="../resources/injection-molding-chiller-sizing-formula.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 06</span></div>
+              <h3><a href="../resources/air-cooled-vs-water-cooled-chiller-guide.html">ชิลเลอร์อุตสาหกรรมระบายความร้อนด้วยอากาศ เทียบกับ ระบายความร้อนด้วยน้ำ: เปรียบเทียบค่าไฟ ค่าน้ำ และ TCO 5 ปี</a></h3>
+              <p>เปรียบเทียบเครื่องทำน้ำเย็นอุตสาหกรรมแบบระบายความร้อนด้วยอากาศและระบายความร้อนด้วยน้ำตลอด 5 ปี ทั้งการใช้ไฟฟ้า การระเหยน้ำคูลลิ่งทาวเวอร์ ต้นทุนเคมีบำบัดน้ำ และจุดตัดความคุ้มค่า TCO ที่ 40–60 HP</p>
+            </div>
+            <a href="../resources/air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 08</span></div>
+              <h3><a href="../resources/high-ambient-48c-chiller-guide.html">การคำนวณขนาดชิลเลอร์อุตสาหกรรมสำหรับโรงงาน 45°C–48°C: คู่มือตะวันออกกลาง อินเดีย และเม็กซิโก</a></h3>
+              <p>ป้องกันปัญหาตัดแรงดันสูงช่วงบ่ายในโรงงานตะวันออกกลาง อินเดีย และเม็กซิโก ด้วยค่าลดทอนกำลังชิลเลอร์ที่ 45°C–48°C สเปก T3 R134a และแนวทางติดตั้งกลางแจ้ง</p>
+            </div>
+            <a href="../resources/high-ambient-48c-chiller-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+</main>
 
   <footer class="site-footer">
     <div class="container">
@@ -337,6 +540,7 @@
         <span><a href="../index.html">หน้าแรก</a> · <a href="index.html">ผลิตภัณฑ์</a> · <a href="../contact.html">ติดต่อเรา</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>เครื่องมือคำนวณขนาดเครื่องจักรทางวิศวกรรมฟรี:</span> <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณกำลังไฟ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์</a> <a href="../tools/chiller-sizing-calculator.html">เครื่องมือคำนวณขนาดชิลเลอร์</a> <span style="margin-left:8px;">ตลาดส่งออกทั่วโลก:</span> <a href="../markets/mexico-latam.html">เม็กซิโกและลาตินอเมริกา</a> <a href="../markets/middle-east.html">ตะวันออกกลางและแอฟริกาเหนือ (MENA)</a> <a href="../markets/southeast-asia.html">เอเชียตะวันออกเฉียงใต้</a> <a href="../markets/india.html">อินเดีย</a> <a href="../markets/turkey.html">ตุรกี</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../products/industrial-chiller.html" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/products/industrial-chiller.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

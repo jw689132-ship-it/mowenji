@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="tools/mtc-power-calculator.html">
+  <title>Kalkulator kW Pengawal Suhu Acuan (MTC) | KronTherm</title>
+  <meta name="description" content="Kira kuasa pemanasan (kW) pengawal suhu acuan, aliran pam bergelora (L/min), dan penentuan saiz MTC air lwn. minyak bagi pengacuan suntikan serta tuangan mati.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/ms/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/tools/mtc-power-calculator.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="ms_MY">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Kalkulator kW Pengawal Suhu Acuan (MTC) | KronTherm">
+  <meta property="og:description" content="Kira kuasa pemanasan (kW) pengawal suhu acuan, aliran pam bergelora (L/min), dan penentuan saiz MTC air lwn. minyak bagi pengacuan suntikan serta tuangan mati.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/ms/tools/mtc-power-calculator.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kalkulator kW Pengawal Suhu Acuan (MTC) | KronTherm">
+  <meta name="twitter:description" content="Kira kuasa pemanasan (kW) pengawal suhu acuan, aliran pam bergelora (L/min), dan penentuan saiz MTC air lwn. minyak bagi pengacuan suntikan serta tuangan mati.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Laman Utama",
+          "item": "https://jw689132-ship-it.github.io/mowenji/ms/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Kalkulator",
+          "item": "https://jw689132-ship-it.github.io/mowenji/ms/tools/mtc-power-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Kalkulator Kuasa Pemanasan (kW) Pengawal Suhu Acuan (MTC)",
+      "description": "Kira kuasa pemanasan (kW) pengawal suhu acuan, aliran pam bergelora (L/min), dan penentuan saiz MTC air lwn. minyak bagi pengacuan suntikan serta tuangan mati.",
+      "url": "https://jw689132-ship-it.github.io/mowenji/ms/tools/mtc-power-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "ms",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Patutkah saya memilih MTC air bertekanan 180°C atau MTC minyak terma 200°C–350°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apabila suhu acuan sasaran anda ialah 180°C atau ke bawah, air bertekanan (MT-W120 atau MT-W180) hampir selalu menjadi pilihan utama kerana air membawa kira-kira dua kali ganda muatan haba tentu dan kekonduksian terma lebih tinggi berbanding minyak pemindahan haba, menghasilkan kitaran lebih pantas serta sifar kos penggantian minyak. Pilih minyak terma (MT-O200 atau MT-O350) apabila beroperasi melebihi 180°C—seperti tuangan mati aluminium/zink, polimer kejuruteraan PEEK/PPS/PEI, atau penggelek penyemperitan suhu tinggi—di mana air bertekanan akan memerlukan bekas tekanan tinggi yang berat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mengapakah kalkulator ini menyertakan faktor keselamatan kehilangan haba 1.25× atau 1.35×?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Walaupun plat penebat terma gentian kaca dipasang antara acuan dan platen mesin, 15%–25% tenaga pemanasan input terlepas ke udara sekeliling, hos pancarongga, dan keluli pengapit semasa pemanasan. Mesin platen terbuka dan acuan tuangan mati yang beroperasi melebihi 200°C kehilangan sehingga 35% melalui sinaran. Menyertakan faktor keselamatan memastikan acuan anda mencapai titik tetapan operasi mengikut jadual tanpa menjalankan pemanas pada kitaran tugas 100% secara berterusan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mengapakah kadar aliran pam (L/min) sama kritikalnya dengan kuasa pemanasan (kW)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kilowatt pemanas menentukan sepantas mana acuan mencapai suhu, manakala kadar aliran pam dan tekanan turus mengawal keseragaman suhu merentasi rongga semasa pengeluaran. Jika bendalir bergerak dalam aliran laminar (Re < 2,300), lapisan sempadan terhenti menebat dinding saluran dan mencipta titik panas, lengkungan, serta kesan lekukan. Mengekalkan aliran bergelora (Re > 4,000) dan ΔT bekalan-ke-pulangan ≤2°C–3°C menstabilkan dimensi produk serta memendekkan masa kitaran."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bilakah saya memerlukan MTC dwi-zon berbanding satu unit satu-zon yang lebih besar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gunakan MTC dwi-zon (siri MT-2Z) apabila bahagian acuan tetap (rongga) dan bergerak (teras) memerlukan titik tetapan suhu berbeza untuk mengawal pengecutan produk, kilat, atau pelepasan penolakan—lazim dalam kemasan automotif, bekas tarikan dalam, dan kanta optik. Membahagikan acuan berbilang rongga besar merentasi dua zon bebas juga mengurangkan kejatuhan tekanan pancarongga dan memberikan kawalan PID ±0.1°C lebih ketat bagi setiap bahagian."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../tools/mtc-power-calculator.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/tools/mtc-power-calculator.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Pengilang Sumber Diperakui ISO 9001:2015 &amp; CE · Penghantaran Alat Ganti Global 48 Jam</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasaran Eksport</a>
+          <a href="../factory.html">Kilang &amp; QA</a>
+          <a href="../resources/index.html">Panduan Teknikal</a>
+          <a data-wa-msg="Helo, saya ingin mendapatkan harga kilang dan nasihat penentuan saiz daripada KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>SISTEM TERMA &amp; SOKONGAN</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Produk</a>
+            <a href="../applications.html">Aplikasi</a>
+            <a href="../factory.html">Kilang &amp; QA</a>
+            <a href="../resources/index.html">Panduan Teknikal</a>
+            <a href="../tools/mtc-power-calculator.html" class="active">Kalkulator</a>
+            <a href="../markets/mexico-latam.html">Pasaran Eksport</a>
+            <a href="../contact.html">Hubungi</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Helo, saya ingin mendapatkan harga kilang dan nasihat penentuan saiz daripada KronTherm." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Sebut Harga Terus Kilang" class="btn btn-primary btn-sm">Mohon Sebut Harga</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Produk</a>
+          <a href="../applications.html">Aplikasi</a>
+          <a href="../factory.html">Kilang &amp; QA</a>
+          <a href="../resources/index.html">Panduan Teknikal</a>
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasaran Eksport</a>
+          <a href="../contact.html">Hubungi</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Laman Utama</a> /
+      <strong>Kalkulator Kuasa kW MTC</strong>
+    </div>
+  </div>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="kicker kicker--light">ALAT KEJURUTERAAN PERCUMA · PENENTUAN SAIZ TERMA</span>
+      <h1 class="h1">Kalkulator Kuasa Pemanasan (kW) Pengawal Suhu Acuan (MTC)</h1>
+      <p>Kira kapasiti pemanasan tepat (kW) dan kadar aliran pam bergelora minimum (L/min) yang diperlukan untuk memanaskan acuan suntikan atau tuangan mati anda ke titik tetapan dalam tempoh permulaan sasaran. Pilih jisim acuan, aloi keluli, perbezaan suhu, dan keadaan penebatan untuk mendapatkan syor siri MTC air atau minyak terma serta-merta.</p>
+      <div class="market-links-strip" style="margin-top:18px;">
+        <a href="mtc-power-calculator.html" class="market-link-chip active">Kalkulator Kuasa kW MTC</a>
+        <a href="chiller-sizing-calculator.html" class="market-link-chip">Kalkulator Penentuan Saiz Chiller</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section section--surface">
+      <div class="container">
+        <div class="calc-layout">
+          <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
+            <h2 class="h3" style="margin-bottom:20px;">Masukkan Parameter Acuan &amp; Proses Anda</h2>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcWeight">Berat Acuan (kg)</label>
+                <input id="mtcWeight" type="number" min="20" max="20000" step="10" value="500">
+              </div>
+              <div class="calc-field">
+                <label for="mtcMaterial">Bahan Keluli / Aloi Acuan</label>
+                <select id="mtcMaterial">
+                  <option value="steel">Keluli Alat P20 / H13 (c = 0.46 kJ/kg·°C)</option>
+                  <option value="aluminum">Aloi Aluminium (c = 0.90 kJ/kg·°C)</option>
+                  <option value="copper">Tembaga Berilium (c = 0.42 kJ/kg·°C)</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcStartTemp">Suhu Ambien Permulaan (°C)</label>
+                <input id="mtcStartTemp" type="number" min="5" max="70" step="1" value="25">
+              </div>
+              <div class="calc-field">
+                <label for="mtcTargetTemp">Suhu Acuan Sasaran (°C)</label>
+                <input id="mtcTargetTemp" type="number" min="40" max="350" step="5" value="95">
+              </div>
+            </div>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcHeatTime">Masa Pemanasan Diingini (min)</label>
+                <input id="mtcHeatTime" type="number" min="10" max="180" step="5" value="30">
+              </div>
+              <div class="calc-field">
+                <label for="mtcLossFactor">Penebatan Mesin / Faktor Kehilangan Haba</label>
+                <select id="mtcLossFactor">
+                  <option value="1.25">1.25× Acuan Suntikan Tertutup Standard</option>
+                  <option value="1.35">1.35× Platen Terbuka / Acuan Tuangan Mati</option>
+                </select>
+              </div>
+            </div>
+          </form>
+
+          <div class="calc-result-card">
+            <span class="kicker kicker--light">OUTPUT PENENTUAN SAIZ DISYORKAN</span>
+            <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
+            <div class="calc-kpi-grid">
+              <div class="calc-kpi"><span>Saiz Pemanas Disyorkan</span><strong id="resMtcKw">12 kW</strong></div>
+              <div class="calc-kpi"><span>Beban Terma Dikira</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
+              <div class="calc-kpi"><span>Aliran Pam Minimum</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>Media Peredaran</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
+              <button id="resMtcQuote" type="button" data-quote="MTC Custom Sizing" class="btn btn-primary">Mohon Sebut Harga Tepat →</button>
+              <a id="resMtcWa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa">Hantar Saiz melalui WhatsApp</a>
+              <a id="resMtcLink" href="../products/water-mold-temperature-controller-120c.html" class="btn btn-ghost-dark">Lihat Siri Disyorkan →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container article-wrap article-body">
+        <h2 style="margin-top:0;">Formula Kejuruteraan di Sebalik Kalkulator Ini</h2>
+        <p>Haba deria garis dasar yang diperlukan untuk menaikkan acuan daripada suhu ambien (T₁) ke titik tetapan operasi (T₂) dikira menggunakan Q = m × c × ΔT, di mana m ialah jumlah jisim acuan dalam kg, c ialah muatan haba tentu aloi acuan (0.46 kJ/kg·°C bagi keluli alat P20/H13, 0.90 kJ/kg·°C bagi aluminium, atau 0.42 kJ/kg·°C bagi tembaga berilium), dan ΔT = T₂ − T₁. Menukar jumlah tenaga Q (kJ) merentasi masa pemanasan diingini t (saat) menghasilkan kuasa pemanasan mentah dalam kilowatt: P_raw (kW) = (m × c × ΔT) / (t × 60).</p>
+        <p>Oleh kerana mesin pengacuan sebenar sentiasa kehilangan haba melalui sinaran, perolakan, dan konduksi ke dalam platen mesin, enjin penentuan saiz kami mendarab P_raw dengan faktor keselamatan 1.25× bagi acuan suntikan berpenebat standard atau 1.35× bagi platen terbuka dan acuan tuangan mati suhu tinggi, kemudian membundarkan ke atas kepada peringkat pemanas KronTherm standard seterusnya (6 kW hingga 72 kW). Aliran pam (L/min) ditentukan saiznya serentak bagi mengekalkan ΔT masuk-ke-keluar dalam 2°C–3°C dan mengekalkan aliran bergelora (nombor Reynolds Re &gt; 4,000) merentasi litar penyejukan acuan supaya dinding rongga memanas serta menyejuk secara sekata.</p>
+        <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">Kalkulator Penentuan Saiz Chiller →</a></p>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Soalan Lazim</span>
+            <h2 class="h2">Soalan Lazim Pembeli &amp; Kejuruteraan</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span>Patutkah saya memilih MTC air bertekanan 180°C atau MTC minyak terma 200°C–350°C?</span><span class="faq-plus">+</span></summary>
+            <p>Apabila suhu acuan sasaran anda ialah 180°C atau ke bawah, air bertekanan (MT-W120 atau MT-W180) hampir selalu menjadi pilihan utama kerana air membawa kira-kira dua kali ganda muatan haba tentu dan kekonduksian terma lebih tinggi berbanding minyak pemindahan haba, menghasilkan kitaran lebih pantas serta sifar kos penggantian minyak. Pilih minyak terma (MT-O200 atau MT-O350) apabila beroperasi melebihi 180°C—seperti tuangan mati aluminium/zink, polimer kejuruteraan PEEK/PPS/PEI, atau penggelek penyemperitan suhu tinggi—di mana air bertekanan akan memerlukan bekas tekanan tinggi yang berat.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>Mengapakah kalkulator ini menyertakan faktor keselamatan kehilangan haba 1.25× atau 1.35×?</span><span class="faq-plus">+</span></summary>
+            <p>Walaupun plat penebat terma gentian kaca dipasang antara acuan dan platen mesin, 15%–25% tenaga pemanasan input terlepas ke udara sekeliling, hos pancarongga, dan keluli pengapit semasa pemanasan. Mesin platen terbuka dan acuan tuangan mati yang beroperasi melebihi 200°C kehilangan sehingga 35% melalui sinaran. Menyertakan faktor keselamatan memastikan acuan anda mencapai titik tetapan operasi mengikut jadual tanpa menjalankan pemanas pada kitaran tugas 100% secara berterusan.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>Mengapakah kadar aliran pam (L/min) sama kritikalnya dengan kuasa pemanasan (kW)?</span><span class="faq-plus">+</span></summary>
+            <p>Kilowatt pemanas menentukan sepantas mana acuan mencapai suhu, manakala kadar aliran pam dan tekanan turus mengawal keseragaman suhu merentasi rongga semasa pengeluaran. Jika bendalir bergerak dalam aliran laminar (Re &lt; 2,300), lapisan sempadan terhenti menebat dinding saluran dan mencipta titik panas, lengkungan, serta kesan lekukan. Mengekalkan aliran bergelora (Re &gt; 4,000) dan ΔT bekalan-ke-pulangan ≤2°C–3°C menstabilkan dimensi produk serta memendekkan masa kitaran.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>Bilakah saya memerlukan MTC dwi-zon berbanding satu unit satu-zon yang lebih besar?</span><span class="faq-plus">+</span></summary>
+            <p>Gunakan MTC dwi-zon (siri MT-2Z) apabila bahagian acuan tetap (rongga) dan bergerak (teras) memerlukan titik tetapan suhu berbeza untuk mengawal pengecutan produk, kilat, atau pelepasan penolakan—lazim dalam kemasan automotif, bekas tarikan dalam, dan kanta optik. Membahagikan acuan berbilang rongga besar merentasi dua zon bebas juga mengurangkan kejatuhan tekanan pancarongga dan memberikan kawalan PID ±0.1°C lebih ketat bagi setiap bahagian.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Produk</span>
+            <h2 class="h2">Peralatan Disyorkan untuk Proses Ini</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Semua 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Pandangan hadapan Pengawal Suhu Acuan air 120°C standard KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-W120 · JENIS AIR STANDARD (SEHINGGA 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">MTC Jenis Air 120°C (MT-W120)</a></h3>
+              <p>Pengawal suhu acuan air 120°C gelung tertutup dengan ketepatan PID ±0.1°C dan paip SUS 304 untuk pengacuan suntikan dan pengacuan tiupan berkecekapan tinggi.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 120°C</span><span class="submodel-chip">KETEPATAN: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Pengawal Suhu Acuan air suhu tinggi bertekanan 180°C KronTherm MT-W180" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-W180 · AIR BERTEKANAN (SEHINGGA 180°C)</div>
+              <h3><a href="../products/high-temp-water-mtc-180c.html">MTC Air Suhu Tinggi 180°C (MT-W180)</a></h3>
+              <p>MTC air gelung tertutup bertekanan 180°C dengan pam pacuan magnet tanpa pengedap dan penyejukan plat terpatri tidak terus untuk plastik kejuruteraan suhu tinggi yang bersih.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 180°C</span><span class="submodel-chip">PRESSURE: Sehingga 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-oil-mtc-300c-350c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Unit pemanas minyak terma suhu ultra tinggi 350°C KronTherm MT-O350" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-O350 · MINYAK SUHU ULTRA TINGGI (SEHINGGA 350°C)</div>
+              <h3><a href="../products/high-temp-oil-mtc-300c-350c.html">Pemanas Minyak Suhu Tinggi 300°C / 350°C</a></h3>
+              <p>Pemanas minyak terma tugas berat 300°C–350°C dengan elemen berketumpatan watt ultra rendah dan tangki pengembangan sedia nitrogen untuk PEEK, gentian karbon, dan peralatan tekan panas.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 300°C / 350°C</span><span class="submodel-chip">KETEPATAN: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="../products/high-temp-oil-mtc-300c-350c.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Panduan Teknikal</span>
+            <h2 class="h2">Panduan Kejuruteraan Berkaitan</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">Semua 16 Panduan →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 04</span></div>
+              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">Cara Mengira Kuasa Pemanasan Pengawal Suhu Acuan (MTC) (Formula kW &amp; Contoh)</a></h3>
+              <p>Kuasai formula kuasa pemanasan pengawal suhu acuan dengan carta berat acuan, faktor kehilangan terma, pengiraan aliran pam bergelora, serta contoh kiraan air dan minyak.</p>
+            </div>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">Baca Panduan Penuh →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>GUIDE 01</span></div>
+              <h3><a href="../resources/water-vs-oil-mtc-guide.html">Pengawal Suhu Acuan (MTC) Jenis Air lwn. Jenis Minyak: Cara Memilih</a></h3>
+              <p>Bandingkan kecekapan pemindahan haba, had suhu operasi (120°C / 180°C / 350°C), kos penyelenggaraan, dan aplikasi resin yang ideal.</p>
+            </div>
+            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">Baca Panduan Penuh →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 05</span></div>
+              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">Penggera Lazim Pengawal Suhu Acuan (MTC) &amp; Senarai Semak Penyelesaian Masalah Lapangan</a></h3>
+              <p>Selesaikan masalah penggera lazim pengawal suhu acuan—termasuk fasa songsang, tekanan bekalan rendah, suhu lampau pemanas, dan ayunan suhu—menggunakan semakan elektrik dan hidraulik lapangan yang sistematik.</p>
+            </div>
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">Baca Panduan Penuh →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — acuan {weight}kg, {t1}°C hingga {t2}°C dalam {mins} min", "waTpl": "Helo, saya telah mengira saiz MTC saya di KronTherm: {quote}. Sila hantar spesifikasi teknikal dan harga kilang.", "series": {"w120": {"name": "Siri MT-W120 (MTC Air 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Air (≤120°C)"}, "w180": {"name": "Siri MT-W180 (MTC Air Bertekanan 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Air Bertekanan (≤180°C)"}, "o200": {"name": "Siri MT-O200 (MTC Minyak Terma 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Minyak Terma (≤200°C)"}, "o350": {"name": "Siri MT-O350 (Pemanas Minyak 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "Minyak Suhu Tinggi (≤350°C)"}}}</script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Laman Utama</a> ·
+          <a href="../products/index.html">Produk</a> ·
+          <a href="../resources/index.html">Panduan Teknikal</a> ·
+          <a href="../applications.html">Aplikasi</a> ·
+          <a href="../factory.html">Kilang &amp; QA</a> ·
+          <a href="../contact.html">Hubungi</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Alat Penentuan Saiz Kejuruteraan Percuma:</span>
+        <a href="../tools/mtc-power-calculator.html">Kalkulator Kuasa kW MTC</a>
+        <a href="../tools/chiller-sizing-calculator.html">Kalkulator Penentuan Saiz Chiller</a>
+        <span style="margin-left:8px;">Pasaran Eksport Global:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; Amerika Latin</a>
+        <a href="../markets/middle-east.html">Timur Tengah &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Asia Tenggara</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Türkiye</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../tools/mtc-power-calculator.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/tools/mtc-power-calculator.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/tools/mtc-power-calculator.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/tools/mtc-power-calculator.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/tools/mtc-power-calculator.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/tools/mtc-power-calculator.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/tools/mtc-power-calculator.html" hreflang="ms" data-footer-lang="ms" class="active" aria-current="page">Bahasa Melayu</a>
+        <a href="../../hi/tools/mtc-power-calculator.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/tools/mtc-power-calculator.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/tools/mtc-power-calculator.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Helo, saya ingin bercakap dengan jurutera KronTherm mengenai penentuan saiz peralatan dan harga." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Tanya Jurutera</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Helo, saya ingin bercakap dengan jurutera KronTherm mengenai penentuan saiz peralatan dan harga." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Sebut Harga Terus Kilang" class="btn btn-primary">Mohon Sebut Harga</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Sebut Harga Terus Kilang</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Mohon Sebut Harga Terus Kilang</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Jurutera aplikasi kami akan membalas dalam masa 1 jam bekerja beserta spesifikasi dan harga kilang.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Nama Anda *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Telefon (berserta kod negara) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="E-mel Kerja *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Nyatakan model, kapasiti kW/HP, voltan tempatan (cth. 380V 50Hz / 440V 60Hz), dan kuantiti..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Hantar Pertanyaan untuk Sebut Harga Kilang →</button>
+        </form>
+        <div class="modal-divider">Atau Berbual Terus di WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/ms.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+  <script src="../../assets/js/calculators.js" defer></script>
+</body>
+</html>

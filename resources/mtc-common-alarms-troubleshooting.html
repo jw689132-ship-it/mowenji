@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../">
+  <meta name="kt-page" content="resources/mtc-common-alarms-troubleshooting.html">
+  <title>Mold Temperature Controller Alarm Field Guide | KronTherm</title>
+  <meta name="description" content="Diagnose reverse-phase, low-pressure, pump overload, over-temperature, and slow-heating MTC alarms fast with KronTherm&#x27;s field troubleshooting table.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Mold Temperature Controller Alarm Field Guide | KronTherm">
+  <meta property="og:description" content="Diagnose reverse-phase, low-pressure, pump overload, over-temperature, and slow-heating MTC alarms fast with KronTherm&#x27;s field troubleshooting table.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mold Temperature Controller Alarm Field Guide | KronTherm">
+  <meta name="twitter:description" content="Diagnose reverse-phase, low-pressure, pump overload, over-temperature, and slow-heating MTC alarms fast with KronTherm&#x27;s field troubleshooting table.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://jw689132-ship-it.github.io/mowenji/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Technical Guides",
+          "item": "https://jw689132-ship-it.github.io/mowenji/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MTC Common Alarms Troubleshooting",
+          "item": "https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Mold Temperature Controller Common Alarms & Field Troubleshooting Checklist",
+      "description": "Diagnose reverse-phase, low-pressure, pump overload, over-temperature, and slow-heating MTC alarms fast with KronTherm's field troubleshooting table.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg"
+      ],
+      "inLanguage": "en",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does my water MTC keep tripping the High-Temperature (OH) alarm even though the display reads normal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This usually indicates stagnant boiling inside the heater barrel due to trapped air or a plugged mold loop, or a shorted solid-state relay (SSR) continuing to energize the heater after the PID shuts off. Check heater phase amps with the PID output OFF and confirm vigorous return flow before resetting the manual EGO safety thermostat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My MTC heats to 75°C quickly, then stalls and refuses to reach the 95°C setpoint—what is wrong?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "First check the cooling drain pipe while heating: a speck of scale holding the cooling solenoid diaphragm slightly open leaks cold water continuously and caps maximum temperature. Second, clamp-check all three heater phases—losing one heating element cuts a 12 kW unit down to 8 kW, which cannot overcome high-temperature mold losses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my thermal oil MTC rattle loudly and drop pressure right around 105°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That is classic steam cavitation caused by moisture trapped inside the thermal oil or residual water left inside mold channels after a water-pressure test. Hold the unit at 105°C–115°C with the air-vent / exhaust valve cracked open until all water boils off and pressure stabilizes, and always blow molds dry with compressed air before hooking up an oil MTC."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use regular tap water in a 120°C or 180°C water MTC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unconditioned hard tap water deposits insulating calcium carbonate scale on heater sheaths and plate heat exchangers within 3–6 months—especially above 90°C where scaling accelerates exponentially. Use softened water (<50–100 ppm CaCO₃) or treated closed-loop water with corrosion inhibitor to protect SUS 304 piping and solenoids."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn active" aria-current="page" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../zh/resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 &amp; CE Certified Source Manufacturer · 48-Hour Global Spare Parts Dispatch</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Calculators</a>
+          <a href="../markets/mexico-latam.html">Export Markets</a>
+          <a href="../factory.html">Factory &amp; QA</a>
+          <a href="../resources/index.html">Technical Guides</a>
+          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>THERMAL &amp; AUXILIARY SYSTEMS</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Products</a>
+            <a href="../applications.html">Applications</a>
+            <a href="../factory.html">Factory &amp; QA</a>
+            <a href="../resources/index.html" class="active">Technical Guides</a>
+            <a href="../tools/mtc-power-calculator.html">Calculators</a>
+            <a href="../markets/mexico-latam.html">Export Markets</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from KronTherm." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary btn-sm">Request a Quote</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Products</a>
+          <a href="../applications.html">Applications</a>
+          <a href="../factory.html">Factory &amp; QA</a>
+          <a href="../resources/index.html">Technical Guides</a>
+          <a href="../tools/mtc-power-calculator.html">Calculators</a>
+          <a href="../markets/mexico-latam.html">Export Markets</a>
+          <a href="../contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Home</a> /
+      <a href="index.html">Technical Guides</a> /
+      <strong>MTC Common Alarms Troubleshooting</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">GUIDE 05 · MOLD TEMP CONTROL</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Mold Temperature Controller Common Alarms &amp; Field Troubleshooting Checklist</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">By KronTherm Thermal Engineering Team · Updated 2026 · 7 min read</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../assets/images/mtc-water.webp" type="image/webp"><img src="../assets/images/mtc-water.jpg" alt="Mold Temperature Controller Common Alarms &amp; Field Troubleshooting Checklist" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Quick Field Troubleshooting Rule</div>
+          <p>Over 75% of mold temperature controller alarms stem from just four site issues: clogged Y-strainers or closed mold valves starving flow, supply water pressure below 2.0 bar, a cooling solenoid stuck slightly open, or loose 3-phase heater terminals. Never bypass safety interlocks or repeatedly reset an over-temperature trip—isolate the electrical or hydraulic root cause in 5–10 minutes using a clamp meter, pressure gauge, and return-line ΔT check.</p>
+        </div>
+
+      <h2>1. How the 7-Point MTC Safety Interlock System Protects Your Plant</h2>
+      <p>Industrial mold temperature controllers built with Schneider/Omron switchgear integrate a 7-point safety interlock circuit covering phase sequence, supply pressure/oil level, pump thermal overload, mechanical over-temperature (EGO capillary thermostat), PID high-limit alarm, relief valve overpressure, and emergency stop. Every trip exists to prevent catastrophic heater dry-firing, pump seal burnout, steam flash-over, or thermal oil ignition.</p>
+      <p>When an MTC stops mid-shift, technicians should log the exact alarm indicator, check the front-panel system pressure gauge, and read both supply and return temperatures before cycling main power. Resetting an active fault blindly erases diagnostic clues and can weld heater elements in under 15 seconds if the barrel is airlocked.</p>
+      <ul><li>Check hydraulic fundamentals first: confirm mold supply/return ball valves are fully open and system pressure sits at 2.0–4.5 bar (water) or 1.5–3.5 bar (oil).</li><li>Never jumper a pressure switch, float switch, or EGO high-limit thermostat—dry-firing a 12 kW tube heater destroys the stainless sheath in seconds.</li><li>Before opening any pressurized water (&gt;95°C) or thermal oil (&gt;80°C) union or strainer, always run the automatic cool-down cycle below 60°C and relieve line pressure.</li></ul>
+      <h2>2. Master MTC Alarm Diagnostic &amp; Field Fix Matrix</h2>
+      <p>Use this shop-floor diagnostic table to trace the seven most common water and oil MTC alarms directly to their primary root causes and verified corrective actions.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Alarm / Symptom</th><th>Primary Root Causes</th><th>Fast Field Verification</th><th>Corrective Action</th></tr></thead><tbody>
+            <tr><td>Reverse Phase / Phase Loss (REV)</td><td>Swapped incoming 3-phase sequence on install; blown main fuse; loose L1/L2/L3 lug</td><td>Measure L1-L2, L2-L3, L1-L3 voltages (must balance within ±5%)</td><td>Lock out power and swap any two incoming phase leads (never touch PE ground); tighten lugs</td></tr>
+            <tr><td>Low Water / Oil Pressure or Level (LOW-P)</td><td>Supply water &lt;1.5 bar; closed feed valve; clogged Y-strainer; oil leak below float switch</td><td>Check inlet water gauge (target 2–4 bar) and oil expansion tank sight glass</td><td>Open supply valve, clean 40-mesh Y-strainer, bleed trapped air, or top up matching thermal oil</td></tr>
+            <tr><td>Pump Overload Trip (PUMP-OL)</td><td>Blocked mold circuit (&gt;6 bar backpressure); scale-seized shaft seal; thermal relay drift</td><td>Check pump running amps with clamp meter vs. motor nameplate FLA</td><td>Flush restricted mold channels, check quick-couplers, inspect impeller, reset overload after cooling</td></tr>
+            <tr><td>Over-Temperature / EGO Limit (OH)</td><td>Stuck contactor or shorted SSR welded closed; air pocket in heater; dead cooling flow</td><td>With PID heating LED OFF, clamp-check heater wires—any current proves shorted SSR/contactor</td><td>Replace failed SSR/contactor, purge air, verify cooling water flow, then manually reset EGO switch</td></tr>
+            <tr><td>Slow Heating / Cannot Reach Setpoint</td><td>Cooling solenoid valve leaking hot water to drain; burnt heater leg; missing platen insulation</td><td>Touch or IR-scan cooling drain pipe while heating—if hot, solenoid seat is leaking open</td><td>Disassemble and descale cooling solenoid diaphragm/seat; ohm-test all 3 heater legs</td></tr>
+            <tr><td>Temperature Hunting (±2°C to ±5°C)</td><td>Scaled plate heat exchanger; cooling inlet &gt;35°C; oversized feed pressure (&gt;6 bar); bad PID</td><td>Log cooling water inlet temp and supply-to-return ΔT during molding cycle</td><td>Descale heat exchanger, install pressure regulator at 3 bar, run PID Auto-Tune (AT) under load</td></tr>
+            <tr><td>Oil Pressure Flutter / Cavitation Noise</td><td>Water/moisture contamination boiling at 100°C in thermal oil; clogged suction strainer</td><td>Listen for gravel-like pump rattling between 100°C–120°C and watch gauge needle bounce</td><td>Run controlled 105°C–115°C de-watering vent cycle until steam clears; replace degraded oil</td></tr>
+          </tbody></table></div>
+      <h2>3. Three 5-Minute Diagnostic Tests That Solve Most Calls</h2>
+      <p>Before ordering spare parts or pulling a unit offline, run these three fast instrument checks. Together they isolate electrical faults from hydraulic or mold-side restrictions with near-100% accuracy.</p>
+      <p>First, perform the Three-Phase Heater Clamp Test: for a balanced 380V 3-phase heater, expected line current is I = (P_kW × 1,000) ÷ (1.732 × 380) ≈ 1.52 A per kW (for example, a 12 kW heater draws ~18.2 A per phase; at 480V, multiply kW by 1.20 A). Zero amps on one leg immediately points to a blown heater fuse, burned contactor contact, or open heating element.</p>
+      <ul><li>Cooling Drain Touch / IR Test: While the MTC is actively heating, the cooling drain line must remain at room temperature. A warm drain line proves the cooling solenoid valve is bypassing cold water into the hot loop—responsible for roughly 30% of all 'weak heating' complaints.</li><li>Supply-vs-Return ΔT Check: Measure mold manifold inlet and outlet pipes with a contact thermometer. A healthy loop shows ΔT of 1°C–3°C; ΔT above 6°C confirms severe flow starvation caused by kinked hoses, undersized quick-couplers, or lime scale inside the mold.</li><li>SSR Short-Circuit Check: Solid-state relays fail closed (conducting) more often than open. If temperature keeps climbing past setpoint while the PID output light is dark, measure heater leg amps immediately and isolate power to prevent over-temperature trips.</li></ul>
+      <h2>4. Troubleshooting Mold-Side Restrictions vs. MTC Faults</h2>
+      <p>Plant operators frequently blame the mold temperature controller when the actual blockage sits inside the mold or connecting hoses. You can separate an MTC fault from a mold restriction in 60 seconds using the bypass loop test.</p>
+      <p>Cool the unit below 50°C, disconnect the mold hoses, and connect a clean short high-temp jumper hose directly between the MTC supply and return ports. Restart the pump: if system pressure settles cleanly at 2.0–3.0 bar, pump amps return to nameplate rating, and heating tracks setpoint smoothly, the MTC is healthy and the fault lies inside scaled mold passages, failed check-valve quick-couplers, or crushed hoses.</p>
+      <ul><li>High-pressure gauge (&gt;5.5 bar) + high return ΔT = blocked mold channel or collapsed inner liner inside an aged rubber hose.</li><li>Low-pressure gauge (&lt;1.0 bar) + bubbling sound = suction-side air leak, worn pump mechanical seal, or low expansion tank level.</li><li>Install a permanent 100-micron stainless Y-strainer on the return port before the MTC to stop mold rust flakes from fouling solenoids and plate heat exchangers.</li></ul>
+      <h2>5. Preventive Maintenance Schedule to Cut MTC Downtime by 80%</h2>
+      <p>Hard water calcium scale and loosened electrical terminals cause the vast majority of unscheduled MTC failures. Implementing a simple 15-minute preventive checklist across weekly, monthly, and semi-annual intervals extends heater, pump seal, and solenoid life past 5–8 years.</p>
+      <ul><li>Weekly: Clean inlet and return Y-strainer screens, verify cold expansion tank oil level (oil units), and check pressure gauge stability during steady-state operation.</li><li>Monthly: Blow dust off SSR heatsink fins and cabinet cooling fan filters, inspect hoses for blistering or weeping, and re-torque 3-phase heater contactor screws (thermal load cycling gradually loosens copper lugs).</li><li>Quarterly (Water MTCs): Flush plate heat exchanger and solenoid valve with mild inhibited organic descaler whenever make-up water hardness exceeds 100 ppm CaCO₃.</li><li>Semi-Annual (Oil MTCs): Pull a 100 mL thermal oil sample to inspect color, viscosity, and carbon sediment; verify automatic cool-down shutdown interlock functions correctly.</li></ul>
+
+        <h2 style="margin-top:42px;">Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Why does my water MTC keep tripping the High-Temperature (OH) alarm even though the display reads normal?</span><span class="faq-plus">+</span></summary><p>This usually indicates stagnant boiling inside the heater barrel due to trapped air or a plugged mold loop, or a shorted solid-state relay (SSR) continuing to energize the heater after the PID shuts off. Check heater phase amps with the PID output OFF and confirm vigorous return flow before resetting the manual EGO safety thermostat.</p></details>
+        <details class="faq-item"><summary><span>My MTC heats to 75°C quickly, then stalls and refuses to reach the 95°C setpoint—what is wrong?</span><span class="faq-plus">+</span></summary><p>First check the cooling drain pipe while heating: a speck of scale holding the cooling solenoid diaphragm slightly open leaks cold water continuously and caps maximum temperature. Second, clamp-check all three heater phases—losing one heating element cuts a 12 kW unit down to 8 kW, which cannot overcome high-temperature mold losses.</p></details>
+        <details class="faq-item"><summary><span>Why does my thermal oil MTC rattle loudly and drop pressure right around 105°C?</span><span class="faq-plus">+</span></summary><p>That is classic steam cavitation caused by moisture trapped inside the thermal oil or residual water left inside mold channels after a water-pressure test. Hold the unit at 105°C–115°C with the air-vent / exhaust valve cracked open until all water boils off and pressure stabilizes, and always blow molds dry with compressed air before hooking up an oil MTC.</p></details>
+        <details class="faq-item"><summary><span>Can I use regular tap water in a 120°C or 180°C water MTC?</span><span class="faq-plus">+</span></summary><p>Unconditioned hard tap water deposits insulating calcium carbonate scale on heater sheaths and plate heat exchangers within 3–6 months—especially above 90°C where scaling accelerates exponentially. Use softened water (&lt;50–100 ppm CaCO₃) or treated closed-loop water with corrosion inhibitor to protect SUS 304 piping and solenoids.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Stuck on an MTC Fault or Need Spare Parts?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Send our service engineers your alarm code, pressure reading, and nameplate photo on WhatsApp for rapid remote diagnostics or 48-hour dispatch of OEM pumps, SSRs, and heaters.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="MTC Technical Support &amp; Spare Parts" class="btn btn-primary btn-sm">Request Factory Quote →</button>
+            <a data-wa-msg="Hi KronTherm, I read your MTC alarm troubleshooting guide and need diagnostic help or replacement parts for my mold temperature controller." class="btn btn-wa btn-sm">WhatsApp Engineer</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Products</span>
+            <h2 class="h2">Recommended Equipment for This Process</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">All 20 Models →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../assets/images/mtc-water.webp" type="image/webp"><img src="../assets/images/mtc-water.jpg" alt="KronTherm MT-W120 standard 120°C water mold temperature controller front view" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 SERIES · STANDARD WATER TYPE (UP TO 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C Water Type MTC (MT-W120)</a></h3>
+              <p>Closed-loop 120°C water mold temperature controller with ±0.1°C PID accuracy and SUS 304 piping for high-efficiency injection and blow molding.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAX TEMP: 120°C</span><span class="submodel-chip">ACCURACY: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">From $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../assets/images/mtc-studio.webp" type="image/webp"><img src="../assets/images/mtc-studio.jpg" alt="KronTherm MT-O200 200°C thermal oil mold temperature controller cabinet" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-O200 SERIES · STANDARD THERMAL OIL (UP TO 200°C)</div>
+              <h3><a href="../products/oil-mold-temperature-controller-200c.html">200°C Thermal Oil MTC (MT-O200)</a></h3>
+              <p>Low-pressure 200°C thermal oil mold temperature controller with indirect shell-and-tube cooling and SUS 304 piping for rubber, thermoset, and engineering plastic molds.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAX TEMP: 200°C</span><span class="submodel-chip">ACCURACY: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">From $200 USD</span>
+                <a href="../products/oil-mold-temperature-controller-200c.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../assets/images/mtc-water.webp" type="image/webp"><img src="../assets/images/mtc-water.jpg" alt="KronTherm MT-NP negative pressure leak-stop water mold temperature controller" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-NP SERIES · VACUUM SUCTION LEAK-STOP WATER MTC</div>
+              <h3><a href="../products/negative-pressure-mold-temperature-controller.html">Negative Pressure MTC (MT-NP)</a></h3>
+              <p>Dual-mode negative pressure leak-stop mold temperature controller that draws water through cracked or worn molds under vacuum to prevent leakage and downtime.</p>
+              <div class="submodel-meta"><span class="submodel-chip">VACUUM MODE: Up to 95°C</span><span class="submodel-chip">POS MODE: Up to 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">From $200 USD</span>
+                <a href="../products/negative-pressure-mold-temperature-controller.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Technical Guides</span>
+            <h2 class="h2">Related Engineering Guides</h2>
+          </div>
+          <a href="index.html" class="text-link">All 16 Guides →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>MOLD TEMP CONTROL</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">Water Type vs. Oil Type Mold Temperature Controller: How to Choose</a></h3>
+              <p>Compare heat transfer efficiency, operating temperature limits (120°C / 180°C / 350°C), maintenance cost, and ideal resin applications.</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">Read Full Guide →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>MOLD TEMP CONTROL</span><span>GUIDE 12</span></div>
+              <h3><a href="thermal-oil-selection-carbon-prevention.html">Choosing Heat Transfer Oil for 300°C–350°C MTCs &amp; Preventing Carbon Buildup</a></h3>
+              <p>Choose the right mineral or synthetic thermal fluid for 200°C–350°C oil MTCs and apply proven cool-down, dehydration, and oil-testing rules to prevent carbon coking.</p>
+            </div>
+            <a href="thermal-oil-selection-carbon-prevention.html" class="text-link">Read Full Guide →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>MOLD TEMP CONTROL</span><span>GUIDE 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">How to Calculate Mold Temperature Controller Heating Power (kW Formula &amp; Examples)</a></h3>
+              <p>Master the mold temperature controller heating power formula with mold weight charts, thermal loss factors, turbulent pump flow math, and worked water and oil examples.</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">Read Full Guide →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Home</a> ·
+          <a href="../products/index.html">Products</a> ·
+          <a href="../resources/index.html">Technical Guides</a> ·
+          <a href="../applications.html">Applications</a> ·
+          <a href="../factory.html">Factory &amp; QA</a> ·
+          <a href="../contact.html">Contact</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Free Engineering Sizing Tools:</span>
+        <a href="../tools/mtc-power-calculator.html">MTC kW Power Calculator</a>
+        <a href="../tools/chiller-sizing-calculator.html">Chiller Sizing Calculator</a>
+        <span style="margin-left:8px;">Global Export Markets:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; LatAm</a>
+        <a href="../markets/middle-east.html">Middle East &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Southeast Asia</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Türkiye</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../resources/mtc-common-alarms-troubleshooting.html" hreflang="en" data-footer-lang="en" class="active" aria-current="page">English</a>
+        <a href="../zh/resources/mtc-common-alarms-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../es/resources/mtc-common-alarms-troubleshooting.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../vi/resources/mtc-common-alarms-troubleshooting.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../th/resources/mtc-common-alarms-troubleshooting.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../id/resources/mtc-common-alarms-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../ms/resources/mtc-common-alarms-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../hi/resources/mtc-common-alarms-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../ar/resources/mtc-common-alarms-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../tr/resources/mtc-common-alarms-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Hi, I would like to talk to a KronTherm engineer about equipment sizing and pricing." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Ask an Engineer</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hi, I would like to talk to a KronTherm engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary">Request Quote</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Factory Direct Quote</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Request Factory Direct Quote</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Our applications engineer will respond within 1 business hour with specs and factory pricing.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Your Name *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Phone (with country code) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Work Email *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Specify model, kW/HP capacity, local voltage (e.g. 380V 50Hz / 440V 60Hz), and quantity..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Submit Inquiry for Factory Quote →</button>
+        </form>
+        <div class="modal-divider">Or Chat Directly on WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/js/site-config.js" defer></script>
+  <script src="../assets/js/i18n.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/injection-molding-chiller-sizing-formula.html">
+  <title>注塑机冷水机冷量与匹数选型计算公式与对照表 | KronTherm</title>
+  <meta name="description" content="通过 KronTherm 树脂焓变公式、实战算例及 100T–1000T 注塑机对照表，精准计算工业冷水机冷吨与匹数（HP）。">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/chiller-air.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="注塑机冷水机冷量与匹数选型计算公式与对照表 | KronTherm">
+  <meta property="og:description" content="通过 KronTherm 树脂焓变公式、实战算例及 100T–1000T 注塑机对照表，精准计算工业冷水机冷吨与匹数（HP）。">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/zh/resources/injection-molding-chiller-sizing-formula.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="注塑机冷水机冷量与匹数选型计算公式与对照表 | KronTherm">
+  <meta name="twitter:description" content="通过 KronTherm 树脂焓变公式、实战算例及 100T–1000T 注塑机对照表，精准计算工业冷水机冷吨与匹数（HP）。">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://jw689132-ship-it.github.io/mowenji/zh/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "技术指南",
+          "item": "https://jw689132-ship-it.github.io/mowenji/zh/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "冷水机冷吨与匹数选型公式",
+          "item": "https://jw689132-ship-it.github.io/mowenji/zh/resources/injection-molding-chiller-sizing-formula.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "注塑成型工业冷水机冷吨与匹数（HP）精准选型公式（附 100T–1000T 对照表）",
+      "description": "通过 KronTherm 树脂焓变公式、实战算例及 100T–1000T 注塑机对照表，精准计算工业冷水机冷吨与匹数（HP）。",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg"
+      ],
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/zh/resources/injection-molding-chiller-sizing-formula.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm 科隆热工机械有限公司",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "一台 500 吨注塑机需要配多大冷吨/匹数的冷水机？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "对于生产常规 PP 或 ABS 的 500T 注塑机（小时产量 80–130 kg/h），模具冷却通常需要 11–17.5 kW（3.1–5.0 RT）冷量，在 35°C 环温下对应 8–10 HP 风冷冷水机。若该机台用于 180+ kg/h 高速薄壁包装成型或处于 45°C 高温车间，应升级至 12–15 HP。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "注塑机冷水机应该同时冷却主机液压油吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "绝大多数工厂都不建议这样做。液压油仅需 28°C–32°C 冷却水即可满足散热，用低成本冷却水塔处理最为经济。若用 10°C 冷冻水去冷却液压油，会多占用 25%–35% 的冷水机冷量且单位散热电费翻倍；仅在缺水闭式工厂或 1–2 台机台的紧凑小车间才考虑共用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "注塑模具冷冻水进出水温差 ΔT 控制在多少最为理想？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "精密塑件建议将模具进出水口温差（ΔT）控制在 2°C–3°C，任何工况下均不应超过 5°C。一旦 ΔT 大于 5°C，即说明水路流速不足，极易在厚胶位或浇口附近产生局部热点，引发不均匀收缩与翘曲。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "工业冷水机 1 HP（匹）如何换算为 kW 和冷吨（RT）？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在塑料工业冷水机标准工况（出水 7°C–10°C、环温 35°C）下，风冷式机型每 1 名义匹约提供 2.9–3.0 kW（0.83–0.85 RT）制冷量，水冷式机型约提供 3.3–3.5 kW（0.94–1.00 RT）。选型务必核对额定 kW 制冷量，切忌只看压缩机电机匹数。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn active" aria-current="page" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 与 CE 认证源头制造商 · 48 小时全球备件速发</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+          <a href="../markets/mexico-latam.html">出口市场</a>
+          <a href="../factory.html">工厂与品控</a>
+          <a href="../resources/index.html">技术指南</a>
+          <a data-wa-msg="您好，我想咨询 KronTherm 设备的厂家报价与选型。" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>工业温控与塑机辅机系统</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">产品中心</a>
+            <a href="../applications.html">行业应用</a>
+            <a href="../factory.html">工厂与品控</a>
+            <a href="../resources/index.html" class="active">技术指南</a>
+            <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+            <a href="../markets/mexico-latam.html">出口市场</a>
+            <a href="../contact.html">联系我们</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="您好，我想咨询 KronTherm 设备的厂家报价与选型。" class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="工厂直供报价" class="btn btn-primary btn-sm">获取报价</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">产品中心</a>
+          <a href="../applications.html">行业应用</a>
+          <a href="../factory.html">工厂与品控</a>
+          <a href="../resources/index.html">技术指南</a>
+          <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+          <a href="../markets/mexico-latam.html">出口市场</a>
+          <a href="../contact.html">联系我们</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">首页</a> /
+      <a href="index.html">技术指南</a> /
+      <strong>冷水机冷吨与匹数选型公式</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">技术指南 02 · 工业冷水机</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">注塑成型工业冷水机冷吨与匹数（HP）精准选型公式（附 100T–1000T 对照表）</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">KronTherm 热控工程团队编撰 · 2026 年更新 · 阅读约 8 分钟</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="注塑成型工业冷水机冷吨与匹数（HP）精准选型公式（附 100T–1000T 对照表）" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">快速工程经验法则</div>
+          <p>初步快速估算时，高速半结晶树脂（PP、HDPE、PA）可按每 50–60 吨锁模力配 1 冷吨（3.52 kW）估算，非结晶树脂（ABS、PS、PC）可按每 70–85 吨锁模力配 1 冷吨。最终采购定型前，务必依据小时树脂吞吐量（kg/h × ΔH ÷ 3,600）核算净模具散热量，乘以 1.20–1.30 安全系数，并在车间环温高于 35°C 时计入环境温升衰减修正。</p>
+        </div>
+
+      <h2>1. 基于小时树脂吞吐量的核心冷水机选型公式</h2>
+      <p>单纯按注塑机锁模力吨位配冷水机，往往会导致高速薄壁包装线选小 30%，而厚壁工程件机台又选大 40%。真正传入模腔的热负荷，取决于每小时注入模具的熔融塑料质量以及塑料从注射熔融温度冷却到脱模顶出温度过程中释放的总焓变（显热 + 结晶潜热）。</p>
+      <p>核心模具冷负荷公式：Q_mold (kW) = [M (kg/h) × ΔH (kJ/kg)] ÷ 3,600。将 kW 除以 3.517 即可换算为冷吨（1 RT = 3.517 kW = 3,024 kcal/h = 12,000 BTU/h）。在标准 35°C 环温、7°C–10°C 出水工况下，将设计制冷负荷（kW）除以 2.9–3.0 kW/HP 即得风冷冷水机名义匹数（水冷冷水机除以 3.3–3.5 kW/HP）。</p>
+      <ul><li>每小时树脂耗量 M (kg/h) = [含冷水口总射出重量 (g) ÷ 1,000] × [3,600 ÷ 成型周期 (s)]。</li><li>半结晶聚合物（PP、HDPE、LDPE、POM、PA）在冷却固化时会释放大量结晶潜热，单位千克所需制冷量比非结晶树脂（ABS、PS、PMMA）高出 55%–85%。</li><li>建议乘以 1.20–1.25 设计安全系数，以覆盖热流道分流板辐射热、冷冻水管路冷损及后期优化缩短周期的余量。</li><li>条件允许时务必将注塑机液压油冷却器独立接入 28°C–32°C 冷却水塔回路；用 10°C 冷冻水去冷却液压油会白白浪费 25%–35% 的高品位冷水机冷量。</li></ul>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>塑料树脂种类</th><th>聚合物分子结构</th><th>熔融温度 → 顶出温度</th><th>单位放热量 ΔH (kJ/kg)</th><th>每 1 冷吨 (3.52 kW) 对应产能</th></tr></thead><tbody>
+            <tr><td>HDPE</td><td>半结晶型</td><td>220°C → 65°C</td><td>550 kJ/kg</td><td>23.0 kg/h</td></tr>
+            <tr><td>PA6 / PA66（尼龙）</td><td>半结晶型</td><td>275°C → 95°C</td><td>510 kJ/kg</td><td>24.8 kg/h</td></tr>
+            <tr><td>PP（聚丙烯）</td><td>半结晶型</td><td>220°C → 70°C</td><td>460 kJ/kg</td><td>27.5 kg/h</td></tr>
+            <tr><td>LDPE</td><td>半结晶型</td><td>200°C → 60°C</td><td>470 kJ/kg</td><td>26.9 kg/h</td></tr>
+            <tr><td>PET（瓶胚料）</td><td>急冷非晶态</td><td>275°C → 75°C</td><td>400 kJ/kg</td><td>31.6 kg/h</td></tr>
+            <tr><td>PC（聚碳酸酯）</td><td>非结晶型</td><td>290°C → 110°C</td><td>330 kJ/kg</td><td>38.4 kg/h</td></tr>
+            <tr><td>ABS</td><td>非结晶型</td><td>230°C → 75°C</td><td>300 kJ/kg</td><td>42.2 kg/h</td></tr>
+            <tr><td>PS / GPPS（聚苯乙烯）</td><td>非结晶型</td><td>210°C → 70°C</td><td>250 kJ/kg</td><td>50.6 kg/h</td></tr>
+            <tr><td>硬质 PVC</td><td>非结晶型</td><td>185°C → 65°C</td><td>195 kJ/kg</td><td>64.9 kg/h</td></tr>
+          </tbody></table></div>
+      <h2>2. 分步实战选型算例（350T PP 汽车饰件注塑机）</h2>
+      <p>以一台生产聚丙烯（PP）汽车卡扣的 350 吨伺服液压注塑机为例：4 腔冷水口模具总射重 420 g（0.42 kg），成型周期 24 秒，夏季车间环温高达 40°C。主机液压油冷却器已独立接入现有冷却水塔，因此冷水机仅承担模具冷却负荷。</p>
+      <p>第 1 步——计算小时产能：3,600 ÷ 24 s = 150 模/小时；M = 0.42 kg × 150 = 63 kg/h。第 2 步——核算净模具热负荷：Q_mold = (63 × 460) ÷ 3,600 = 8.05 kW（2.29 RT）。第 3 步——乘以 1.25 安全系数涵盖管路冷损与提速裕量：Q_design = 8.05 × 1.25 = 10.06 kW（2.86 RT）。第 4 步——计入 40°C 高环温衰减修正（常规风冷冷水机在 40°C 较 35°C 样本工况衰减约 12%）：Q_nominal = 10.06 ÷ 0.88 = 11.43 kW（3.25 RT）。第 5 步——折算风冷匹数：11.43 ÷ 2.9 = 3.94 HP，因此最终应选配 5 HP 风冷工业冷水机（35°C 名义冷量约 14.5 kW）。</p>
+      <ul><li>冷冻水流量校验：流量 (L/min) = (Q_design kW × 14.33) ÷ ΔT。对于 10.06 kW 冷负荷且要求模具进出水温差严格控制在 3°C 时，所需流量 = (10.06 × 14.33) ÷ 3 = 48.1 L/min（2.88 m³/h）。</li><li>水泵扬程校验：带快换接头的标准多腔模具需要 2.5–3.5 bar（25–35 m 扬程）压差，方能在各并联水路中建立充分湍流（雷诺数 Re &gt; 4,000）。</li><li>倘若该机台还把 6.0 kW 液压油散热量一并接入冷水机，总设计冷负荷将飙升至 17.5 kW，迫使设备从 5 HP 升级至 8 HP。</li></ul>
+      <h2>3. 100T–1000T 注塑机冷水机选型速查对照表</h2>
+      <p>在规划新注塑车间或尚未最终敲定模具射重而需先做中央冷冻站预算时，可参考下表按锁模力吨位快速估算。表中数值基于 10°C–12°C 专供模具冷冻水、35°C 环温及常规冷水口 PP/ABS 混合生产工况。</p>
+      <p>若生产高速薄壁包装件（如 5–8 秒周期的 IML 模内贴食品盒）或 PET 瓶胚产线，由于小时塑料吞吐量几乎为通用注塑的两倍，应在标准推荐栏基础上上浮一至两档冷水机匹数。</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>注塑机锁模力</th><th>典型小时产量 (kg/h)</th><th>模具净冷负荷 (kW / RT)</th><th>推荐风冷冷水机匹数</th><th>目标流量 (L/min @ ΔT 3°C)</th></tr></thead><tbody>
+            <tr><td>100T</td><td>15–25 kg/h</td><td>2.0–3.2 kW (0.6–0.9 RT)</td><td>2–3 HP</td><td>10–16 L/min</td></tr>
+            <tr><td>160T</td><td>25–40 kg/h</td><td>3.5–5.5 kW (1.0–1.6 RT)</td><td>3 HP</td><td>17–26 L/min</td></tr>
+            <tr><td>250T</td><td>40–65 kg/h</td><td>5.5–8.5 kW (1.6–2.4 RT)</td><td>5 HP</td><td>26–41 L/min</td></tr>
+            <tr><td>350T</td><td>55–90 kg/h</td><td>7.5–12.0 kW (2.1–3.4 RT)</td><td>5–8 HP</td><td>36–57 L/min</td></tr>
+            <tr><td>500T</td><td>80–130 kg/h</td><td>11.0–17.5 kW (3.1–5.0 RT)</td><td>8–10 HP</td><td>53–84 L/min</td></tr>
+            <tr><td>650T</td><td>110–175 kg/h</td><td>15.0–23.0 kW (4.3–6.5 RT)</td><td>10–12 HP</td><td>72–110 L/min</td></tr>
+            <tr><td>800T</td><td>140–220 kg/h</td><td>19.0–29.0 kW (5.4–8.2 RT)</td><td>12–15 HP</td><td>91–139 L/min</td></tr>
+            <tr><td>1,000T</td><td>180–280 kg/h</td><td>24.0–37.0 kW (6.8–10.5 RT)</td><td>15–20 HP</td><td>115–177 L/min</td></tr>
+          </tbody></table></div>
+      <h2>4. 多机台工厂中央冷水机同时使用系数（分散系数）</h2>
+      <p>为 6 至 30 台注塑机规划中央冷冻水系统时，若不考虑同时使用系数而将每台机台峰值冷量简单相加，不仅会造成主机严重超配，还会导致低负荷夜班频繁启停。反之，系数压得过低又会在夏季午后全厂满产 PP 容器时导致全线缺冷。</p>
+      <p>在多机台混合排产工厂中，推荐采用以下同时使用系数：4–8 台机取 0.85，9–15 台机取 0.80，16 台及以上取 0.75；但若全厂机台 24/7 同步满产同款高速包装模具，则应取 0.95–1.00。中央系统建议配置双回路涡旋或汉钟螺杆式冷水机（25%–50%–75%–100% 分级调节），并按每 kW 冷量配 10–15 升容积加装保温缓冲水箱，使供水温度稳定在 ±0.5°C 以内。</p>
+      <ul><li>缓冲水箱经验法则：一台 100 kW 中央冷水机需配套 1,000–1,500 L 不锈钢保温缓冲水箱，防止换模间隙压缩机频繁启停。</li><li>建议加装二次侧变频（VFD）工艺供水泵循环回路，无论车间开启 4 台还是 20 台注塑机，总管供水压力始终恒定在 3.5–4.0 bar。</li><li>总冷量超过 60 HP 的工厂建议采用双机独立冗余配置（N+1 或 2×50% 备份），确保定期清洗冷凝器时产线绝不停机。</li></ul>
+      <h2>5. 导致注塑周期拉长的四大冷水机选型陷阱</h2>
+      <p>即便纸面核算的 kW 冷量看似匹配塑料热负荷，实际注塑车间仍常因出水温度错配、环境高温及水力管路设计不当而损失有效制冷能力。在设备选型阶段规避以下四大陷阱，即可杜绝夏季周期被动拉长。</p>
+      <p>切勿认为不同品牌或不同工况下的名义 HP 对应相同的制冷量。冷冻水出水温度从 12°C 降至 6°C 时，因冷媒吸气密度下降，压缩机实际制冷输出会骤减约 15%–18%。采购时务必索取对应目标出水温度（LWT）及夏季峰值环温下的真实冷量曲线。</p>
+      <ul><li>忽视出水温度（LWT）影响：一台在 12°C 出水时输出 30 kW 的 10 HP 冷水机，降至 6°C 出水时可能仅剩 25 kW。</li><li>模具水路软管与快换接头通径偏小：软管内径从 12 mm 缩至 8 mm 会使沿程压降暴增至四倍，迫使水流退化为层流（Re &lt; 2,300），换热效率腰斩 50%。</li><li>高湿车间模具表面结露：在相对湿度超过 75% 的地区（东南亚、印度沿海、华南），低于 12°C–14°C 的冷冻水会导致模具表面凝水生锈——应先核对露点温度或加配模具除湿机，切忌盲目设定 7°C。</li><li>室内无排风风管摆放风冷冷水机：每 10 HP 风冷冷水机向室内排放约 38 kW 废热，会迅速将车间环温推高至 42°C 以上并诱发高压报警跳机。</li></ul>
+
+        <h2 style="margin-top:42px;">常见问题解答</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>一台 500 吨注塑机需要配多大冷吨/匹数的冷水机？</span><span class="faq-plus">+</span></summary><p>对于生产常规 PP 或 ABS 的 500T 注塑机（小时产量 80–130 kg/h），模具冷却通常需要 11–17.5 kW（3.1–5.0 RT）冷量，在 35°C 环温下对应 8–10 HP 风冷冷水机。若该机台用于 180+ kg/h 高速薄壁包装成型或处于 45°C 高温车间，应升级至 12–15 HP。</p></details>
+        <details class="faq-item"><summary><span>注塑机冷水机应该同时冷却主机液压油吗？</span><span class="faq-plus">+</span></summary><p>绝大多数工厂都不建议这样做。液压油仅需 28°C–32°C 冷却水即可满足散热，用低成本冷却水塔处理最为经济。若用 10°C 冷冻水去冷却液压油，会多占用 25%–35% 的冷水机冷量且单位散热电费翻倍；仅在缺水闭式工厂或 1–2 台机台的紧凑小车间才考虑共用。</p></details>
+        <details class="faq-item"><summary><span>注塑模具冷冻水进出水温差 ΔT 控制在多少最为理想？</span><span class="faq-plus">+</span></summary><p>精密塑件建议将模具进出水口温差（ΔT）控制在 2°C–3°C，任何工况下均不应超过 5°C。一旦 ΔT 大于 5°C，即说明水路流速不足，极易在厚胶位或浇口附近产生局部热点，引发不均匀收缩与翘曲。</p></details>
+        <details class="faq-item"><summary><span>工业冷水机 1 HP（匹）如何换算为 kW 和冷吨（RT）？</span><span class="faq-plus">+</span></summary><p>在塑料工业冷水机标准工况（出水 7°C–10°C、环温 35°C）下，风冷式机型每 1 名义匹约提供 2.9–3.0 kW（0.83–0.85 RT）制冷量，水冷式机型约提供 3.3–3.5 kW（0.94–1.00 RT）。选型务必核对额定 kW 制冷量，切忌只看压缩机电机匹数。</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">需要为您的注塑机免费核算冷水机冷量？</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">告诉我们您的注塑机锁模力、树脂类型、小时产能（kg/h）及夏季最高环温，KronTherm 工程师将在 1 小时内为您出具精确的 kW/HP 选型核算表。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="注塑冷水机冷量核算与报价" class="btn btn-primary btn-sm">获取工厂直供报价 →</button>
+            <a data-wa-msg="您好 KronTherm，我阅读了贵司的注塑冷水机选型指南，希望协助核算我们注塑机所需的精准冷水机匹数。" class="btn btn-wa btn-sm">WhatsApp 联系工程师</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">产品中心</span>
+            <h2 class="h2">本工艺推荐配套设备</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">全部 20 款机型 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="KronTherm AC 系列风冷箱式工业冷水机正面实景图" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC 系列 · 免水塔即插即用工艺冷却</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">风冷箱式冷水机 (AC 系列)</a></h3>
+              <p>即插即用型 3–60 HP 风冷箱式冷水机，采用谷轮涡旋压缩机及内置不锈钢保温水箱，无需安装外部冷却水塔。</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 3–60 HP</span><span class="submodel-chip">出水温度: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 美元起</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="KronTherm WCS 系列中央水冷双螺杆式冷水机整机实景" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WCS 系列 · 重型中央冷冻站</div>
+              <h3><a href="../products/water-cooled-screw-chiller.html">水冷螺杆式冷水机 (WCS 系列)</a></h3>
+              <p>40–200 HP 中央水冷双螺杆式冷水机，搭载汉钟或比泽尔螺杆压缩机与西门子 PLC 智控系统，满足全厂 24/7 连续集中制冷需求。</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 40–200 HP</span><span class="submodel-chip">COOLING LOAD: 135–675 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 美元起</span>
+                <a href="../products/water-cooled-screw-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="KronTherm AC-T48 48°C 热带高温风冷工业冷水机实拍" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC-T48 系列 · 纯正 T3 热带高温工况设计</div>
+              <h3><a href="../products/tropical-48c-industrial-chiller.html">48°C 热带高温冷水机 (AC-T48 系列)</a></h3>
+              <p>纯正 T3 热带工况工业冷水机，适应高达 48°C 酷热环境，搭载 R134a 压缩机与加大环氧防腐冷凝器，彻底消除夏季高压跳机烦恼。</p>
+              <div class="submodel-meta"><span class="submodel-chip">最高环温: 高达 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: 低压型 R134a</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 美元起</span>
+                <a href="../products/tropical-48c-industrial-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">技术指南</span>
+            <h2 class="h2">相关工程技术指南</h2>
+          </div>
+          <a href="index.html" class="text-link">全部 16 篇指南 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">风冷式与水冷式工业冷水机深度对比：5 年电费、水耗与总拥有成本 (TCO) 核算</a></h3>
+              <p>从 5 年运行电费、冷却水塔蒸发补水、药剂清洗维护成本及 40–60 HP 成本分水岭出发，全面量化对比风冷与水冷工业冷水机。</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">阅读完整指南 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">45°C–48°C 高温车间工业冷水机选型指南：中东、印度与墨西哥实战规范</a></h3>
+              <p>借助 45°C–48°C 高温冷量衰减系数、R134a T3 热带技术规格及户外安装最佳实践，彻底消除中东、印度及墨西哥工厂午后高压跳机难题。</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">阅读完整指南 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>模具温控技术</span><span>技术指南 10</span></div>
+              <h3><a href="mtc-vs-chiller-injection-molding-guide.html">模温机 vs. 工业冷水机：注塑成型需要两者同时配备吗？</a></h3>
+              <p>一文看懂注塑机何时只需单独配冷水机、何时单配模温机，以及何时需要冷水机+模温机联动回路以兼顾周期与外观品质。</p>
+            </div>
+            <a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">阅读完整指南 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">首页</a> ·
+          <a href="../products/index.html">产品中心</a> ·
+          <a href="../resources/index.html">技术指南</a> ·
+          <a href="../applications.html">行业应用</a> ·
+          <a href="../factory.html">工厂与品控</a> ·
+          <a href="../contact.html">联系我们</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>免费工程选型计算工具:</span>
+        <a href="../tools/mtc-power-calculator.html">模温机加热功率 (kW) 计算器</a>
+        <a href="../tools/chiller-sizing-calculator.html">冷水机冷量选型计算器</a>
+        <span style="margin-left:8px;">全球出口服务市场:</span>
+        <a href="../markets/mexico-latam.html">墨西哥与拉美市场</a>
+        <a href="../markets/middle-east.html">中东与北非 (MENA)</a>
+        <a href="../markets/southeast-asia.html">东南亚市场</a>
+        <a href="../markets/india.html">印度市场</a>
+        <a href="../markets/turkey.html">土耳其市场</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/injection-molding-chiller-sizing-formula.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/injection-molding-chiller-sizing-formula.html" hreflang="zh-CN" data-footer-lang="zh" class="active" aria-current="page">简体中文</a>
+        <a href="../../es/resources/injection-molding-chiller-sizing-formula.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/injection-molding-chiller-sizing-formula.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/injection-molding-chiller-sizing-formula.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/injection-molding-chiller-sizing-formula.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/injection-molding-chiller-sizing-formula.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/injection-molding-chiller-sizing-formula.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/injection-molding-chiller-sizing-formula.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/injection-molding-chiller-sizing-formula.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="您好，我想咨询 KronTherm 工程师关于设备选型与报价。" class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>咨询工程师</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="您好，我想咨询 KronTherm 工程师关于设备选型与报价。" class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="工厂直供报价" class="btn btn-primary">获取报价</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">工厂直供报价</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">申请厂家直供报价</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">我们的应用工程师将在 1 个工作小时内回复您的选型与报价。</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="您的姓名 *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / 电话（含区号）*"></div>
+          <div class="field"><input type="email" name="email" placeholder="企业邮箱 *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="请注明设备型号、功率/匹数、当地电压（如 380V 50Hz / 440V 60Hz）及数量..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">提交询盘获取出厂报价 →</button>
+        </form>
+        <div class="modal-divider">或直接 WhatsApp 联系工程师</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

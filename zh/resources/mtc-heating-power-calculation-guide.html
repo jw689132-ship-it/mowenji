@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-heating-power-calculation-guide.html">
+  <title>模温机加热功率 (kW) 计算公式与实战算例 | KronTherm</title>
+  <meta name="description" content="结合模钢重量公式、散热损失系数及水式/导热油模温机实战算例，精准计算模温机所需加热功率 kW 与循环泵流量。">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-studio.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="模温机加热功率 (kW) 计算公式与实战算例 | KronTherm">
+  <meta property="og:description" content="结合模钢重量公式、散热损失系数及水式/导热油模温机实战算例，精准计算模温机所需加热功率 kW 与循环泵流量。">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-heating-power-calculation-guide.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-studio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="模温机加热功率 (kW) 计算公式与实战算例 | KronTherm">
+  <meta name="twitter:description" content="结合模钢重量公式、散热损失系数及水式/导热油模温机实战算例，精准计算模温机所需加热功率 kW 与循环泵流量。">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-studio.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://jw689132-ship-it.github.io/mowenji/zh/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "技术指南",
+          "item": "https://jw689132-ship-it.github.io/mowenji/zh/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "模温机加热功率 kW 计算公式",
+          "item": "https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-heating-power-calculation-guide.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "如何精准计算模温机加热功率（kW 公式与工程算例）",
+      "description": "结合模钢重量公式、散热损失系数及水式/导热油模温机实战算例，精准计算模温机所需加热功率 kW 与循环泵流量。",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-studio.jpg"
+      ],
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-heating-power-calculation-guide.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm 科隆热工机械有限公司",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "能否仅凭注塑机锁模力吨位来选配模温机？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "锁模力吨位仅能用于极粗略估算（例如 80°C 水模：100T–200T 配 6 kW，250T–450T 配 9–12 kW，500T–800T 配 18–24 kW）。正式选型务必核实实际模具重量与目标模温——例如一台 450T 注塑机装上 1,500 kg 重模生产 140°C PA66，实际需要 36–48 kW，是单纯按吨位估算值的三倍。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么我这台 18 kW 模温机实际升温耗时是理论计算值的两倍？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "最常见的三大原因：未装模具模板隔热板（高达 40% 的加热功率被冷模板直接导走）、冷却电磁阀内漏持续向热回路渗入冷水，或者三相加热管缺相烧断一根导致 18 kW 实际只剩 12 kW 输出。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "一台 36 kW 模温机会一整天持续满负荷消耗 36 kW 电吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。全额 36 kW 功耗仅出现在早班 30–60 分钟的冷模预热阶段。模具升至目标温度后，PID 固态继电器（SSR）会自动按 15%–30% 占空比脉冲保温（在熔体热量充足时甚至降至 0% 加热），整班平均电耗极低。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "什么情况下应选用双机一体双回路模温机，而不是一台大功率单回路机型？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "凡动模与定模需执行不同温度以调控脱模或翘曲、模具总重超过 1,200 kg，或模具总水路数超过 8–10 路（单台水泵压降过大）时，均应优先选用双机一体双回路模温机。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-heating-power-calculation-guide.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/mtc-heating-power-calculation-guide.html" class="lang-switch-btn active" aria-current="page" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 与 CE 认证源头制造商 · 48 小时全球备件速发</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+          <a href="../markets/mexico-latam.html">出口市场</a>
+          <a href="../factory.html">工厂与品控</a>
+          <a href="../resources/index.html">技术指南</a>
+          <a data-wa-msg="您好，我想咨询 KronTherm 设备的厂家报价与选型。" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>工业温控与塑机辅机系统</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">产品中心</a>
+            <a href="../applications.html">行业应用</a>
+            <a href="../factory.html">工厂与品控</a>
+            <a href="../resources/index.html" class="active">技术指南</a>
+            <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+            <a href="../markets/mexico-latam.html">出口市场</a>
+            <a href="../contact.html">联系我们</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="您好，我想咨询 KronTherm 设备的厂家报价与选型。" class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="工厂直供报价" class="btn btn-primary btn-sm">获取报价</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">产品中心</a>
+          <a href="../applications.html">行业应用</a>
+          <a href="../factory.html">工厂与品控</a>
+          <a href="../resources/index.html">技术指南</a>
+          <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+          <a href="../markets/mexico-latam.html">出口市场</a>
+          <a href="../contact.html">联系我们</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">首页</a> /
+      <a href="index.html">技术指南</a> /
+      <strong>模温机加热功率 kW 计算公式</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">技术指南 04 · 模具温控技术</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">如何精准计算模温机加热功率（kW 公式与工程算例）</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">KronTherm 热控工程团队编撰 · 2026 年更新 · 阅读约 7 分钟</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="如何精准计算模温机加热功率（kW 公式与工程算例）" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">快速工程经验法则</div>
+          <p>模温机加热功率（kW）主要由冷态开机预热时间决定，公式为：P (kW) = [模具重量 (kg) × 0.46 × (目标温度 − 环境温度) × 安全系数] ÷ (3,600 × 预热小时数)。100°C 以下带隔热板水模安全系数取 1.35，180°C 高温水模取 1.45，200°C–300°C 油模取 1.60–1.75；同时必须校验水泵流量能建立湍流（Re &gt; 4,000）且进出温差 ΔT ≤ 3°C。</p>
+        </div>
+
+      <h2>1. 模具加热功率计算公式深度解析</h2>
+      <p>模温机选小了，早班冷模预热时间会从 30 分钟拖长到 2 小时以上，在产出首件合格品前白白浪费人工与注塑机台开机时间；反之，若盲目选大而未配多段 SSR 固态继电器调功，不仅推高全厂峰值配电负荷，还容易在小模具上引发温度严重过冲。</p>
+      <p>核心加热功率公式：P (kW) = [W × Cp × (T2 − T1) × S] ÷ (3,600 × t)。式中：W 为模具钢材总质量（kg）；Cp 为 P20/H13 模具钢比热容（0.46 kJ/kg·°C，即 0.11 kcal/kg·°C）；T1 为冷模初始环境温度（°C）；T2 为目标工作模温（°C）；t 为期望升温时间（小时，如 30 分钟 = 0.5 h，45 分钟 = 0.75 h）；S 为综合热损失与传热介质显热安全系数。</p>
+      <ul><li>公制千卡等效验算公式：P (kW) = [W (kg) × 0.11 × (T2 − T1) × S] ÷ (860 × t)，两者计算误差小于 0.1%。</li><li>100°C 以下模具且在模具底板与注塑机模板之间加装 10–15 mm 隔热板时，安全系数 S 取 1.30–1.35。</li><li>100°C–180°C 承压高温水式模具因辐射与对流散热及管路升温耗热加大，S 取 1.45–1.50。</li><li>200°C–320°C 导热油高温模具表面辐射与模板导热损失随温度急剧攀升，S 取 1.60–1.75。</li></ul>
+      <h2>2. 工程实战算例对比：水式模温机 vs. 高温导热油模温机</h2>
+      <p>算例 A——汽车 PC 车灯透镜模具 120°C 水式模温机：一套 1,200 kg H13 钢模从初始温度 T1 = 25°C 加热至目标模温 T2 = 95°C（ΔT = 70°C），要求在 t = 0.5 小时（30 分钟）内完成预热，且已装隔热板（S = 1.35）。计算：P = (1,200 × 0.46 × 70 × 1.35) ÷ (3,600 × 0.5) = 52,164 ÷ 1,800 = 28.98 kW。选型结果：应选 30 kW 或 36 kW 水式模温机——更佳方案是选用 18 kW + 18 kW 双机一体双回路模温机独立控制动定模。若工厂允许 45 分钟预热（t = 0.75 h），所需功率降至 19.3 kW，选用 24 kW 机型即可。</p>
+      <p>算例 B——PEEK 工程塑料/压铸模具 300°C 导热油模温机：一套 800 kg H13 模具从 T1 = 25°C 升温至 T2 = 220°C（ΔT = 195°C）。为防止 H13 模钢热冲击开裂，升温时间限定为 t = 1.0 小时（约 3.25°C/min），取 S = 1.60。计算：P = (800 × 0.46 × 195 × 1.60) ÷ (3,600 × 1.0) = 114,816 ÷ 3,600 = 31.89 kW。选型结果：配置 36 kW 300°C 导热油模温机，配合 PID + SSR 固态继电器比例调功，进入稳态保温后自动降功至 6–9 kW 运行。</p>
+      <ul><li>切忌强行在 45–60 分钟以内把常温 H13 模具拉升至 200°C 以上；超过 5°C/min 的升温速率会大幅加速模面微裂纹萌生。</li><li>务必在模具动定模底板两侧均加装 10–15 mm 厚隔热板（玻纤环氧板或酚醛层压板），可削减 35%–50% 向注塑机冷模板传导的稳态热损。</li><li>若动模与定模工艺温差大于 10°C（如深筋位或光学镜片模具），应将总功率拆分为双机一体双回路独立控温，切勿拿一台大功率单回路靠球阀节流凑合。</li></ul>
+      <h2>3. 模具总重量与推荐模温机加热功率速查表</h2>
+      <p>下表将加热功率公式直接对应至 KronTherm 标准功率档位（6、9、12、18、24、36、48 及 72 kW），均以 25°C 初始环温为基准。水式两列按 45 分钟预热核算；240°C 油温机列按 60 分钟受控升温核算（2,500 kg 大型模具按 90 分钟保护性升温）。</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>模具总重量</th><th>80°C 水式模温机 (45 分钟)</th><th>140°C 高温水式 (45 分钟)</th><th>240°C 导热油模温机 (60 分钟)</th><th>推荐机型配置</th></tr></thead><tbody>
+            <tr><td>300 kg</td><td>6 kW（计算值 3.8 kW）</td><td>9–12 kW（计算值 8.5 kW）</td><td>18 kW（计算值 13.6 kW）</td><td>紧凑型单回路模温机</td></tr>
+            <tr><td>600 kg</td><td>9 kW（计算值 7.6 kW）</td><td>18 kW（计算值 17.0 kW）</td><td>30–36 kW（计算值 27.2 kW）</td><td>单回路或 2×9 kW 双机一体</td></tr>
+            <tr><td>1,000 kg</td><td>12–18 kW（计算值 12.7 kW）</td><td>30–36 kW（计算值 28.4 kW）</td><td>48 kW（计算值 45.3 kW）</td><td>单回路或 2×18 kW 双机一体</td></tr>
+            <tr><td>1,500 kg</td><td>24 kW（计算值 19.0 kW）</td><td>48 kW（计算值 42.6 kW）</td><td>72 kW（计算值 68.0 kW）</td><td>双机一体 2×24 kW / 2×36 kW</td></tr>
+            <tr><td>2,500 kg</td><td>36 kW（计算值 31.6 kW）</td><td>72 kW（或 2×36 kW）</td><td>2×48 kW（90 分钟缓升）</td><td>双回路大流量模温机</td></tr>
+          </tbody></table></div>
+      <h2>4. 循环泵流量选型：为什么光看加热 kW 只算对了一半</h2>
+      <p>36 kW 加热管若只配一台小流量弱泵，热量根本无法有效送入模钢——热能滞留在加热筒内触发超温报警停机，而模具远端温度却偏低 8°C。循环泵流量必须足以在模具水路内维持充分湍流（雷诺数 Re &gt; 4,000），并将进出水口温差 ΔT 锁在 1°C–3°C 内。</p>
+      <p>所需流量公式：Flow (L/min) = (Q_kW × 60) ÷ (Cp_介质 × ρ × ΔT)。对于水（Cp = 4.186 kJ/kg·K，ρ = 1.0 kg/L），可简化为 14.33 × Q_kW ÷ ΔT；而对于 200°C 导热油（Cp ≈ 2.2 kJ/kg·K，ρ ≈ 0.80 kg/L），其体积比热容不到水的一半——这意味着在相同功率与相同 ΔT 下，油温机所需的循环泵流量（L/min）约为水式模温机的 2.4 倍。</p>
+      <ul><li>水路流速目标：在 Ø8–12 mm 钻孔水路内维持 0.8–1.2 m/s 流速，确保雷诺数 Re &gt; 4,000 实现高效湍流换热。</li><li>导热油流速目标：维持 1.5–2.5 m/s 高流速，克服导热油较高黏度并防止管壁边界层油膜过热结焦。</li><li>务必查阅工作扬程点（通常 3.0–5.0 bar）下的水泵实际流量曲线，切勿轻信零扬程开敞最大流量：一台标称最大 60 L/min 的水泵接上高阻力 10 回路随形水路模具后，实际流量可能只剩 25 L/min。</li></ul>
+      <h2>5. 切勿忽视稳态生产阶段的冷却换热能力</h2>
+      <p>在注塑与压铸生产中，模温机在开机阶段负责把模具加热到位；一旦进入连续周期生产，高温熔体带入模具的热量往往超过模具自然散热。此时模温机 PID 自动切入以冷却为主的工作状态，通过脉冲开启冷却水（120°C 直冷式水机）或借助不锈钢钎焊板式/壳管换热器（180°C 间冷高温水机与 350°C 油温机）持续排出余热。</p>
+      <p>选型时须核验模温机冷却换热器的散热能力超过熔体带入模具的净放热量（间接冷却机型冷却能力通常为额定加热功率的 1.5–2.5 倍），并保证进机冷却水洁净且处于 20°C–30°C、2–4 bar，方可使模腔逐模保持 ±0.1°C 至 ±0.5°C 极高稳定性。</p>
+      <ul><li>直接冷却（标准 120°C 水式模温机）降温响应最快，因厂区冷水直接注入承压循环回路——但需使用软化水（CaCO₃ &lt;100 ppm）防止结垢。</li><li>间接冷却（板式或壳管式换热器）令模具内部闭式循环水保持纯净隔离，杜绝复杂随形冷却水路内部水垢堵塞。</li><li>若车间高产运行热流道 PET 或厚壁 PA66，询价时请务必告知每小时塑料耗量（kg/h），以便我们同步加大模温机冷却换热器面积。</li></ul>
+
+        <h2 style="margin-top:42px;">常见问题解答</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>能否仅凭注塑机锁模力吨位来选配模温机？</span><span class="faq-plus">+</span></summary><p>锁模力吨位仅能用于极粗略估算（例如 80°C 水模：100T–200T 配 6 kW，250T–450T 配 9–12 kW，500T–800T 配 18–24 kW）。正式选型务必核实实际模具重量与目标模温——例如一台 450T 注塑机装上 1,500 kg 重模生产 140°C PA66，实际需要 36–48 kW，是单纯按吨位估算值的三倍。</p></details>
+        <details class="faq-item"><summary><span>为什么我这台 18 kW 模温机实际升温耗时是理论计算值的两倍？</span><span class="faq-plus">+</span></summary><p>最常见的三大原因：未装模具模板隔热板（高达 40% 的加热功率被冷模板直接导走）、冷却电磁阀内漏持续向热回路渗入冷水，或者三相加热管缺相烧断一根导致 18 kW 实际只剩 12 kW 输出。</p></details>
+        <details class="faq-item"><summary><span>一台 36 kW 模温机会一整天持续满负荷消耗 36 kW 电吗？</span><span class="faq-plus">+</span></summary><p>不会。全额 36 kW 功耗仅出现在早班 30–60 分钟的冷模预热阶段。模具升至目标温度后，PID 固态继电器（SSR）会自动按 15%–30% 占空比脉冲保温（在熔体热量充足时甚至降至 0% 加热），整班平均电耗极低。</p></details>
+        <details class="faq-item"><summary><span>什么情况下应选用双机一体双回路模温机，而不是一台大功率单回路机型？</span><span class="faq-plus">+</span></summary><p>凡动模与定模需执行不同温度以调控脱模或翘曲、模具总重超过 1,200 kg，或模具总水路数超过 8–10 路（单台水泵压降过大）时，均应优先选用双机一体双回路模温机。</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">需要精准核算模温机 kW 与水泵流量？</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">提供您的模具重量、塑料材质、目标模温及期望升温时间，KronTherm 工程师免费为您完成水式或油式模温机选型计算。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="模温机加热功率选型与报价" class="btn btn-primary btn-sm">获取工厂直供报价 →</button>
+            <a data-wa-msg="您好 KronTherm，我阅读了贵司的模温机加热功率计算指南，希望协助核算我们模具所需的精准 kW 与循环泵流量。" class="btn btn-wa btn-sm">WhatsApp 联系工程师</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">产品中心</span>
+            <h2 class="h2">本工艺推荐配套设备</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">全部 20 款机型 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-W120 标准 120°C 水式模温机正面实景图" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 系列 · 标准水式模温机（最高 120°C）</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C 水式模温机 (MT-W120)</a></h3>
+              <p>闭式循环 120°C 水式模温机，具备 ±0.1°C PID 控温精度与 SUS 304 不锈钢管路，助力高效注塑与中空吹塑成型。</p>
+              <div class="submodel-meta"><span class="submodel-chip">最高控温: 120°C</span><span class="submodel-chip">ACCURACY: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 美元起</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-W180 180°C 承压高温水式模温机外观图" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W180 系列 · 承压高温水式（最高 180°C）</div>
+              <h3><a href="../products/high-temp-water-mtc-180c.html">180°C 高温水式模温机 (MT-W180)</a></h3>
+              <p>承压 180°C 闭式循环高温水式模温机，配备无轴封磁力驱动泵与间接钎焊板式换热冷却，满足洁净高温工程塑料控温需求。</p>
+              <div class="submodel-meta"><span class="submodel-chip">最高控温: 180°C</span><span class="submodel-chip">PRESSURE: 最高 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 美元起</span>
+                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-2Z 双机一体独立双回路模温机正面面板" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-2Z 系列 · 双机一体独立双回路</div>
+              <h3><a href="../products/dual-zone-mold-temperature-controller.html">双机一体模温机 (MT-2Z)</a></h3>
+              <p>节省空间的紧凑型双机一体模温机，单机柜内集成两套独立 ±0.1°C PID 温控回路，专为定模、动模或热流道分区分温控制打造。</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 双回路独立</span><span class="submodel-chip">ACCURACY: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 美元起</span>
+                <a href="../products/dual-zone-mold-temperature-controller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">技术指南</span>
+            <h2 class="h2">相关工程技术指南</h2>
+          </div>
+          <a href="index.html" class="text-link">全部 16 篇指南 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>模具温控技术</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">水式模温机与导热油模温机（油温机）对比：如何科学选型</a></h3>
+              <p>全面对比传热效率、控温上限（120°C / 180°C / 350°C）、运维成本及各类塑料树脂的理想适用范围。</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">阅读完整指南 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>模具温控技术</span><span>技术指南 09</span></div>
+              <h3><a href="die-casting-mold-temperature-control-guide.html">铝合金与锌合金压铸模具预热及 350°C 导热油精准控温指南</a></h3>
+              <p>运用 300°C–350°C 双机一体双回路导热油预热、稳态强力散热及无轴封磁力泵安全规范，全面提升铝、锌、镁合金压铸品质。</p>
+            </div>
+            <a href="die-casting-mold-temperature-control-guide.html" class="text-link">阅读完整指南 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>模具温控技术</span><span>技术指南 11</span></div>
+              <h3><a href="prevent-warping-sink-marks-mold-temperature.html">精密模温控制如何彻底消除注塑件翘曲、流痕与光泽不均缺陷</a></h3>
+              <p>深度剖析模面温度波动、层流冷却及动定模温差 ΔT 如何在精密注塑中诱发翘曲变形、缩痕与浮纤白纹，并给出针对性热控对策。</p>
+            </div>
+            <a href="prevent-warping-sink-marks-mold-temperature.html" class="text-link">阅读完整指南 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">首页</a> ·
+          <a href="../products/index.html">产品中心</a> ·
+          <a href="../resources/index.html">技术指南</a> ·
+          <a href="../applications.html">行业应用</a> ·
+          <a href="../factory.html">工厂与品控</a> ·
+          <a href="../contact.html">联系我们</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>免费工程选型计算工具:</span>
+        <a href="../tools/mtc-power-calculator.html">模温机加热功率 (kW) 计算器</a>
+        <a href="../tools/chiller-sizing-calculator.html">冷水机冷量选型计算器</a>
+        <span style="margin-left:8px;">全球出口服务市场:</span>
+        <a href="../markets/mexico-latam.html">墨西哥与拉美市场</a>
+        <a href="../markets/middle-east.html">中东与北非 (MENA)</a>
+        <a href="../markets/southeast-asia.html">东南亚市场</a>
+        <a href="../markets/india.html">印度市场</a>
+        <a href="../markets/turkey.html">土耳其市场</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-heating-power-calculation-guide.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/mtc-heating-power-calculation-guide.html" hreflang="zh-CN" data-footer-lang="zh" class="active" aria-current="page">简体中文</a>
+        <a href="../../es/resources/mtc-heating-power-calculation-guide.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-heating-power-calculation-guide.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-heating-power-calculation-guide.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/mtc-heating-power-calculation-guide.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-heating-power-calculation-guide.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-heating-power-calculation-guide.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-heating-power-calculation-guide.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-heating-power-calculation-guide.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="您好，我想咨询 KronTherm 工程师关于设备选型与报价。" class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>咨询工程师</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="您好，我想咨询 KronTherm 工程师关于设备选型与报价。" class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="工厂直供报价" class="btn btn-primary">获取报价</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">工厂直供报价</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">申请厂家直供报价</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">我们的应用工程师将在 1 个工作小时内回复您的选型与报价。</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="您的姓名 *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / 电话（含区号）*"></div>
+          <div class="field"><input type="email" name="email" placeholder="企业邮箱 *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="请注明设备型号、功率/匹数、当地电压（如 380V 50Hz / 440V 60Hz）及数量..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">提交询盘获取出厂报价 →</button>
+        </form>
+        <div class="modal-divider">或直接 WhatsApp 联系工程师</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

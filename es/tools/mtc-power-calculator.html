@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="tools/mtc-power-calculator.html">
+  <title>Calculadora kW de Termorregulador de Moldes | KronTherm</title>
+  <meta name="description" content="Calcule la potencia de calentamiento (kW), caudal turbulento de bomba (L/min) y selección de termorregulador de agua vs. aceite para inyección de plástico y fundición a presión.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/es/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/tools/mtc-power-calculator.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Calculadora kW de Termorregulador de Moldes | KronTherm">
+  <meta property="og:description" content="Calcule la potencia de calentamiento (kW), caudal turbulento de bomba (L/min) y selección de termorregulador de agua vs. aceite para inyección de plástico y fundición a presión.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/es/tools/mtc-power-calculator.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculadora kW de Termorregulador de Moldes | KronTherm">
+  <meta name="twitter:description" content="Calcule la potencia de calentamiento (kW), caudal turbulento de bomba (L/min) y selección de termorregulador de agua vs. aceite para inyección de plástico y fundición a presión.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://jw689132-ship-it.github.io/mowenji/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculadoras",
+          "item": "https://jw689132-ship-it.github.io/mowenji/es/tools/mtc-power-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Calculadora de Potencia de Calentamiento (kW) para Termorregulador de Moldes",
+      "description": "Calcule la potencia de calentamiento (kW), caudal turbulento de bomba (L/min) y selección de termorregulador de agua vs. aceite para inyección de plástico y fundición a presión.",
+      "url": "https://jw689132-ship-it.github.io/mowenji/es/tools/mtc-power-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Debo seleccionar un termorregulador de agua presurizada de 180°C o uno de aceite térmico de 200°C–350°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Siempre que su temperatura objetivo de molde sea de 180°C o menor, el agua presurizada (MT-W120 o MT-W180) es casi siempre preferible porque el agua posee cerca del doble de calor específico y mayor conductividad térmica que el aceite térmico, ofreciendo ciclos más rápidos y cero gasto en reposición de aceite. Elija aceite térmico (MT-O200 o MT-O350) al operar arriba de 180°C —como fundición a presión de aluminio/zinc, polímeros de ingeniería PEEK/PPS/PEI o rodillos de extrusión de alta temperatura— donde el agua presurizada exigiría recipientes pesados de muy alta presión."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué la calculadora incluye un factor de seguridad por pérdida térmica de 1.25× o 1.35×?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Incluso con placas aislantes térmicas de fibra de vidrio instaladas entre el molde y las platinas de la prensa, entre 15% y 25% de la energía calefactora se disipa al aire circundante, mangueras de colectores y acero de sujeción durante el calentamiento. Las prensas de platina abierta y los moldes de fundición a presión arriba de 200°C pierden hasta 35% por radiación. Incluir el factor de seguridad garantiza alcanzar la consigna en tiempo sin forzar la resistencia al 100% de ciclo de trabajo de forma continua."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué el caudal de la bomba (L/min) es tan crítico como la potencia de calentamiento (kW)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los kilowatts de resistencia definen qué tan rápido llega el molde a temperatura, mientras que el caudal y la carga manométrica de bomba rigen la uniformidad térmica en toda la cavidad durante la producción. Si el fluido circula en régimen laminar (Re < 2,300), una capa límite estancada aísla las paredes del canal creando puntos calientes, alabeo y rechupes. Mantener flujo turbulento (Re > 4,000) y un ΔT ida-retorno ≤2°C–3°C estabiliza las dimensiones de las piezas y acorta tiempos de ciclo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuándo necesito un termorregulador de doble zona en lugar de una sola unidad más grande?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Utilice un termorregulador de doble zona (Serie MT-2Z) cuando la mitad fija (cavidad) y la mitad móvil (macho) de su molde requieran consignas distintas para controlar contracción, brillo o desmoldeo —algo habitual en molduras automotrices, envases profundos y lentes ópticos. Dividir un molde multicavidad grande en dos zonas independientes también reduce la caída de presión del colector y entrega control PID más estrecho de ±0.1°C por mitad."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../tools/mtc-power-calculator.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/tools/mtc-power-calculator.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Fabricante Directo Certificado ISO 9001:2015 y CE · Envío Global de Refacciones en 48 Horas</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Calculadoras</a>
+          <a href="../markets/mexico-latam.html">Mercados de Exportación</a>
+          <a href="../factory.html">Fábrica y Calidad</a>
+          <a href="../resources/index.html">Guías Técnicas</a>
+          <a data-wa-msg="Hola, me gustaría recibir precios de fábrica y asesoría de dimensionamiento de KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>SISTEMAS TÉRMICOS Y AUXILIARES</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Productos</a>
+            <a href="../applications.html">Aplicaciones</a>
+            <a href="../factory.html">Fábrica y Calidad</a>
+            <a href="../resources/index.html">Guías Técnicas</a>
+            <a href="../tools/mtc-power-calculator.html" class="active">Calculadoras</a>
+            <a href="../markets/mexico-latam.html">Mercados de Exportación</a>
+            <a href="../contact.html">Contacto</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Hola, me gustaría recibir precios de fábrica y asesoría de dimensionamiento de KronTherm." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Cotización Directa de Fábrica" class="btn btn-primary btn-sm">Solicitar Cotización</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Productos</a>
+          <a href="../applications.html">Aplicaciones</a>
+          <a href="../factory.html">Fábrica y Calidad</a>
+          <a href="../resources/index.html">Guías Técnicas</a>
+          <a href="../tools/mtc-power-calculator.html">Calculadoras</a>
+          <a href="../markets/mexico-latam.html">Mercados de Exportación</a>
+          <a href="../contact.html">Contacto</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Inicio</a> /
+      <strong>Calculadora de Potencia kW para Termorregulador</strong>
+    </div>
+  </div>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="kicker kicker--light">HERRAMIENTA DE INGENIERÍA GRATUITA · DIMENSIONAMIENTO TÉRMICO</span>
+      <h1 class="h1">Calculadora de Potencia de Calentamiento (kW) para Termorregulador de Moldes</h1>
+      <p>Calcule la capacidad exacta de calentamiento (kW) y el caudal turbulento mínimo de bomba (L/min) necesarios para llevar su molde de inyección o fundición a presión a la consigna dentro de su ventana objetivo de arranque. Seleccione masa del molde, aleación de acero, diferencial de temperatura y aislamiento para recibir de inmediato una recomendación de serie de termorregulador de agua o aceite térmico.</p>
+      <div class="market-links-strip" style="margin-top:18px;">
+        <a href="mtc-power-calculator.html" class="market-link-chip active">Calculadora de Potencia kW para Termorregulador</a>
+        <a href="chiller-sizing-calculator.html" class="market-link-chip">Calculadora de Dimensionamiento de Chiller</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section section--surface">
+      <div class="container">
+        <div class="calc-layout">
+          <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
+            <h2 class="h3" style="margin-bottom:20px;">Ingrese los Parámetros de Su Molde y Proceso</h2>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcWeight">Peso del Molde (kg)</label>
+                <input id="mtcWeight" type="number" min="20" max="20000" step="10" value="500">
+              </div>
+              <div class="calc-field">
+                <label for="mtcMaterial">Acero / Aleación del Molde</label>
+                <select id="mtcMaterial">
+                  <option value="steel">Acero Herramienta P20 / H13 (c = 0.46 kJ/kg·°C)</option>
+                  <option value="aluminum">Aleación de Aluminio (c = 0.90 kJ/kg·°C)</option>
+                  <option value="copper">Cobre-Berilio (c = 0.42 kJ/kg·°C)</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcStartTemp">Temperatura Ambiente Inicial (°C)</label>
+                <input id="mtcStartTemp" type="number" min="5" max="70" step="1" value="25">
+              </div>
+              <div class="calc-field">
+                <label for="mtcTargetTemp">Temperatura Objetivo del Molde (°C)</label>
+                <input id="mtcTargetTemp" type="number" min="40" max="350" step="5" value="95">
+              </div>
+            </div>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcHeatTime">Tiempo de Precalentamiento Deseado (min)</label>
+                <input id="mtcHeatTime" type="number" min="10" max="180" step="5" value="30">
+              </div>
+              <div class="calc-field">
+                <label for="mtcLossFactor">Factor de Aislamiento / Pérdida Térmica de Prensa</label>
+                <select id="mtcLossFactor">
+                  <option value="1.25">1.25× Molde de Inyección Cerrado Estándar</option>
+                  <option value="1.35">1.35× Platina Abierta / Molde de Fundición a Presión</option>
+                </select>
+              </div>
+            </div>
+          </form>
+
+          <div class="calc-result-card">
+            <span class="kicker kicker--light">RESULTADO DE DIMENSIONAMIENTO RECOMENDADO</span>
+            <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
+            <div class="calc-kpi-grid">
+              <div class="calc-kpi"><span>Potencia de Calentamiento Recomendada</span><strong id="resMtcKw">12 kW</strong></div>
+              <div class="calc-kpi"><span>Carga Térmica Calculada</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
+              <div class="calc-kpi"><span>Caudal Mínimo de Bomba</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>Fluido Circulante</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
+              <button id="resMtcQuote" type="button" data-quote="MTC Custom Sizing" class="btn btn-primary">Solicitar Cotización Exacta →</button>
+              <a id="resMtcWa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa">Enviar Cálculo por WhatsApp</a>
+              <a id="resMtcLink" href="../products/water-mold-temperature-controller-120c.html" class="btn btn-ghost-dark">Ver Serie Recomendada →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container article-wrap article-body">
+        <h2 style="margin-top:0;">Fórmula de Ingeniería Detrás de Esta Calculadora</h2>
+        <p>El calor sensible base necesario para elevar un molde desde la temperatura ambiente (T₁) hasta la consigna de operación (T₂) se calcula con Q = m × c × ΔT, donde m es la masa total del molde en kg, c es el calor específico de la aleación del molde (0.46 kJ/kg·°C para acero grado herramienta P20/H13, 0.90 kJ/kg·°C para aluminio o 0.42 kJ/kg·°C para cobre-berilio) y ΔT = T₂ − T₁. Dividir la energía total Q (kJ) entre el tiempo deseado de calentamiento t (segundos) arroja la potencia bruta en kilowatts: P_raw (kW) = (m × c × ΔT) / (t × 60).</p>
+        <p>Debido a que las máquinas reales pierden calor continuamente por radiación, convección y conducción hacia las platinas, nuestro motor de cálculo multiplica P_raw por un factor de seguridad de 1.25× para moldes de inyección aislados estándar o 1.35× para platinas abiertas y moldes de fundición a presión de alta temperatura, y luego redondea al siguiente escalón estándar KronTherm (6 kW a 72 kW). Simultáneamente se dimensiona el caudal de bomba (L/min) para conservar el ΔT entrada-salida en 2°C–3°C y sostener flujo turbulento (número de Reynolds Re &gt; 4,000) en los circuitos del molde para un calentamiento y enfriamiento parejos.</p>
+        <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">Calculadora de Dimensionamiento de Chiller →</a></p>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Preguntas Frecuentes</span>
+            <h2 class="h2">Preguntas Frecuentes para Compradores e Ingeniería</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span>¿Debo seleccionar un termorregulador de agua presurizada de 180°C o uno de aceite térmico de 200°C–350°C?</span><span class="faq-plus">+</span></summary>
+            <p>Siempre que su temperatura objetivo de molde sea de 180°C o menor, el agua presurizada (MT-W120 o MT-W180) es casi siempre preferible porque el agua posee cerca del doble de calor específico y mayor conductividad térmica que el aceite térmico, ofreciendo ciclos más rápidos y cero gasto en reposición de aceite. Elija aceite térmico (MT-O200 o MT-O350) al operar arriba de 180°C —como fundición a presión de aluminio/zinc, polímeros de ingeniería PEEK/PPS/PEI o rodillos de extrusión de alta temperatura— donde el agua presurizada exigiría recipientes pesados de muy alta presión.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>¿Por qué la calculadora incluye un factor de seguridad por pérdida térmica de 1.25× o 1.35×?</span><span class="faq-plus">+</span></summary>
+            <p>Incluso con placas aislantes térmicas de fibra de vidrio instaladas entre el molde y las platinas de la prensa, entre 15% y 25% de la energía calefactora se disipa al aire circundante, mangueras de colectores y acero de sujeción durante el calentamiento. Las prensas de platina abierta y los moldes de fundición a presión arriba de 200°C pierden hasta 35% por radiación. Incluir el factor de seguridad garantiza alcanzar la consigna en tiempo sin forzar la resistencia al 100% de ciclo de trabajo de forma continua.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>¿Por qué el caudal de la bomba (L/min) es tan crítico como la potencia de calentamiento (kW)?</span><span class="faq-plus">+</span></summary>
+            <p>Los kilowatts de resistencia definen qué tan rápido llega el molde a temperatura, mientras que el caudal y la carga manométrica de bomba rigen la uniformidad térmica en toda la cavidad durante la producción. Si el fluido circula en régimen laminar (Re &lt; 2,300), una capa límite estancada aísla las paredes del canal creando puntos calientes, alabeo y rechupes. Mantener flujo turbulento (Re &gt; 4,000) y un ΔT ida-retorno ≤2°C–3°C estabiliza las dimensiones de las piezas y acorta tiempos de ciclo.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>¿Cuándo necesito un termorregulador de doble zona en lugar de una sola unidad más grande?</span><span class="faq-plus">+</span></summary>
+            <p>Utilice un termorregulador de doble zona (Serie MT-2Z) cuando la mitad fija (cavidad) y la mitad móvil (macho) de su molde requieran consignas distintas para controlar contracción, brillo o desmoldeo —algo habitual en molduras automotrices, envases profundos y lentes ópticos. Dividir un molde multicavidad grande en dos zonas independientes también reduce la caída de presión del colector y entrega control PID más estrecho de ±0.1°C por mitad.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Productos</span>
+            <h2 class="h2">Equipo Recomendado para Este Proceso</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Todos los 20 Modelos →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Vista frontal del termorregulador de moldes de agua estándar 120°C KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERIE MT-W120 · TIPO AGUA ESTÁNDAR (HASTA 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">Termorregulador de Agua 120°C (MT-W120)</a></h3>
+              <p>Termorregulador de moldes de agua en circuito cerrado hasta 120°C con precisión PID de ±0.1°C y tubería SUS 304 para inyección de plástico y soplado de alta eficiencia.</p>
+              <div class="submodel-meta"><span class="submodel-chip">TEMP. MÁX.: 120°C</span><span class="submodel-chip">PRECISIÓN: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Desde $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">Ver Especificaciones Completas →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Termorregulador de moldes de agua presurizada de alta temperatura 180°C KronTherm MT-W180" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERIE MT-W180 · AGUA PRESURIZADA (HASTA 180°C)</div>
+              <h3><a href="../products/high-temp-water-mtc-180c.html">Termorregulador de Agua 180°C (MT-W180)</a></h3>
+              <p>Termorregulador de agua en circuito cerrado presurizado a 180°C con bomba sin sello de acoplamiento magnético y enfriamiento indirecto de placas soldadas para plásticos de ingeniería de alta temperatura.</p>
+              <div class="submodel-meta"><span class="submodel-chip">TEMP. MÁX.: 180°C</span><span class="submodel-chip">PRESSURE: Hasta 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Desde $200 USD</span>
+                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">Ver Especificaciones Completas →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-oil-mtc-300c-350c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Unidad calentadora de aceite térmico de ultra alta temperatura 350°C KronTherm MT-O350" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERIE MT-O350 · ACEITE DE ULTRA ALTA TEMPERATURA (HASTA 350°C)</div>
+              <h3><a href="../products/high-temp-oil-mtc-300c-350c.html">Calentador de Aceite 300°C / 350°C</a></h3>
+              <p>Calentador de aceite térmico de uso rudo de 300°C–350°C con resistencias de ultra baja densidad de carga y tanque de expansión listo para nitrógeno para PEEK, fibra de carbono y prensas calientes.</p>
+              <div class="submodel-meta"><span class="submodel-chip">TEMP. MÁX.: 300°C / 350°C</span><span class="submodel-chip">PRECISIÓN: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Desde $200 USD</span>
+                <a href="../products/high-temp-oil-mtc-300c-350c.html" class="text-link">Ver Especificaciones Completas →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Guías Técnicas</span>
+            <h2 class="h2">Guías de Ingeniería Relacionadas</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">Todas las 16 Guías →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUÍA 04</span></div>
+              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">Cómo Calcular la Potencia de Calentamiento de un Termorregulador de Moldes (Fórmula kW y Ejemplos)</a></h3>
+              <p>Domine la fórmula de potencia de calentamiento para termorreguladores de moldes con tablas por peso de molde, factores de pérdida térmica, cálculo de flujo turbulento y ejemplos prácticos de agua y aceite.</p>
+            </div>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">Leer Guía Completa →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUIDE 01</span></div>
+              <h3><a href="../resources/water-vs-oil-mtc-guide.html">Termorregulador de Moldes de Agua vs. de Aceite: Cómo Elegir</a></h3>
+              <p>Compare la eficiencia de transferencia térmica, los límites de temperatura de operación (120°C / 180°C / 350°C), el costo de mantenimiento y las aplicaciones ideales por resina.</p>
+            </div>
+            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">Leer Guía Completa →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CONTROL DE TEMP. DE MOLDES</span><span>GUÍA 05</span></div>
+              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">Alarmas Comunes en Termorreguladores de Moldes y Lista de Verificación en Planta</a></h3>
+              <p>Resuelva las alarmas más frecuentes en termorreguladores de moldes —incluyendo fase invertida, baja presión de suministro, sobretemperatura de resistencias y oscilación— mediante verificaciones eléctricas e hidráulicas sistemáticas en campo.</p>
+            </div>
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">Leer Guía Completa →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — molde de {weight}kg, {t1}°C a {t2}°C en {mins} min", "waTpl": "Hola, calculé el dimensionamiento de mi termorregulador en KronTherm: {quote}. Por favor envíen ficha técnica y precio de fábrica.", "series": {"w120": {"name": "Serie MT-W120 (Termorregulador de Agua 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Agua (≤120°C)"}, "w180": {"name": "Serie MT-W180 (Termorregulador de Agua Presurizada 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Agua Presurizada (≤180°C)"}, "o200": {"name": "Serie MT-O200 (Termorregulador de Aceite Térmico 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Aceite Térmico (≤200°C)"}, "o350": {"name": "Serie MT-O350 (Calentador de Aceite 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "Aceite Alta Temp. (≤350°C)"}}}</script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Inicio</a> ·
+          <a href="../products/index.html">Productos</a> ·
+          <a href="../resources/index.html">Guías Técnicas</a> ·
+          <a href="../applications.html">Aplicaciones</a> ·
+          <a href="../factory.html">Fábrica y Calidad</a> ·
+          <a href="../contact.html">Contacto</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Herramientas Gratuitas de Dimensionamiento de Ingeniería:</span>
+        <a href="../tools/mtc-power-calculator.html">Calculadora de Potencia kW para Termorregulador</a>
+        <a href="../tools/chiller-sizing-calculator.html">Calculadora de Dimensionamiento de Chiller</a>
+        <span style="margin-left:8px;">Mercados Globales de Exportación:</span>
+        <a href="../markets/mexico-latam.html">México y Latinoamérica</a>
+        <a href="../markets/middle-east.html">Medio Oriente y MENA</a>
+        <a href="../markets/southeast-asia.html">Sudeste Asiático</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Turquía</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../tools/mtc-power-calculator.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/tools/mtc-power-calculator.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/tools/mtc-power-calculator.html" hreflang="es" data-footer-lang="es" class="active" aria-current="page">Español</a>
+        <a href="../../vi/tools/mtc-power-calculator.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/tools/mtc-power-calculator.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/tools/mtc-power-calculator.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/tools/mtc-power-calculator.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/tools/mtc-power-calculator.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/tools/mtc-power-calculator.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/tools/mtc-power-calculator.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Hola, quisiera hablar con un ingeniero de KronTherm sobre dimensionamiento y precios de equipo." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Consultar a un Ingeniero</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hola, quisiera hablar con un ingeniero de KronTherm sobre dimensionamiento y precios de equipo." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Cotización Directa de Fábrica" class="btn btn-primary">Cotizar Ahora</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Cotización Directa de Fábrica</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Solicitar Cotización Directa de Fábrica</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Nuestro ingeniero de aplicaciones responderá en menos de 1 hora hábil con especificaciones y precios de fábrica.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Su Nombre *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Teléfono (con código de país) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Correo Corporativo *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Indique modelo, capacidad kW/HP, voltaje local (p. ej., 380V 50Hz / 440V 60Hz) y cantidad..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Enviar Solicitud de Cotización de Fábrica →</button>
+        </form>
+        <div class="modal-divider">O Chatee Directo por WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/es.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+  <script src="../../assets/js/calculators.js" defer></script>
+</body>
+</html>

@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="th_TH">
@@ -93,7 +93,9 @@
           </div>
           <span class="topbar-slogan">คลังความรู้ทางเทคนิค KronTherm · คู่มือวิศวกรรมเชิงปฏิบัติสำหรับผู้แปรรูปพลาสติก</span>
         </div>
-        <div class="topbar-links"><a data-wa-msg="สวัสดีครับ/ค่ะ มีคำถามทางเทคนิคเกี่ยวกับการเลือกขนาดอุปกรณ์เสริมงานพลาสติกครับ/ค่ะ" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a><a data-wa-msg="สวัสดีครับ/ค่ะ มีคำถามทางเทคนิคเกี่ยวกับการเลือกขนาดอุปกรณ์เสริมงานพลาสติกครับ/ค่ะ" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
       </div>
     </div>
 
@@ -147,32 +149,148 @@
   <main>
     <section class="section">
       <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">คู่มือทางเทคนิค</span>
+            <h2 class="h2">คลังความรู้วิศวกรรม (16 คู่มือทางเทคนิค)</h2>
+            <p class="muted" style="margin-top:8px;">สูตรคำนวณทางวิศวกรรมที่ใช้ได้จริง การเปรียบเทียบรุ่นเครื่องจักร และรายการตรวจสอบการแก้ไขสัญญาณแจ้งเตือน สำหรับผู้จัดการโรงงานและฝ่ายจัดซื้อเครื่องจักร</p>
+          </div>
+        </div>
+        <div class="filter-bar" data-filter-group="guides">
+          <button type="button" class="filter-pill active" data-filter="all">คู่มือทั้งหมด 16 บทความ</button>
+          <button type="button" class="filter-pill" data-filter="mtc">การควบคุมอุณหภูมิแม่พิมพ์</button>
+          <button type="button" class="filter-pill" data-filter="chiller">เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</button>
+          <button type="button" class="filter-pill" data-filter="granulator">เครื่องบดพลาสติก</button>
+          <button type="button" class="filter-pill" data-filter="plant">วิศวกรรมโรงงาน</button>
+        </div>
         <div class="cases-grid" style="margin-top:0;">
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
             <div>
-              <div class="case-top"><span>ควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 01</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ vs. แบบน้ำมัน: วิธีเลือกใช้งานให้เหมาะกับงาน</a></h2>
-              <p>เปรียบเทียบประสิทธิภาพการถ่ายเทความร้อน ขีดจำกัดอุณหภูมิใช้งาน (120°C / 180°C / 350°C) ค่าบำรุงรักษา และประเภทเม็ดพลาสติกที่เหมาะสม</p>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>GUIDE 01</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ เทียบกับ แบบน้ำมัน: วิธีเลือกให้เหมาะสม</a></h2>
+              <p>เปรียบเทียบประสิทธิภาพการถ่ายเทความร้อน ขีดจำกัดอุณหภูมิใช้งาน (120°C / 180°C / 350°C) ต้นทุนบำรุงรักษา และประเภทเม็ดพลาสติกที่เหมาะสม</p>
             </div>
             <div class="case-equip"><a href="water-vs-oil-mtc-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
             <div>
-              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม</span><span>คู่มือ 02</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/industrial-chiller.html#sizer">สูตรคำนวณขนาดตันความเย็นชิลเลอร์สำหรับงานฉีดพลาสติก</a></h2>
-              <p>แรงปิดแม่พิมพ์ น้ำหนักต่อช็อต ความร้อนหลอมเหลวของเม็ดพลาสติก และอุณหภูมิโรงงานฤดูร้อน 45°C กำหนดแรงม้าชิลเลอร์ที่แท้จริงได้อย่างไร</p>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 02</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="injection-molding-chiller-sizing-formula.html">สูตรคำนวณตันความเย็นและแรงม้า (HP) ชิลเลอร์สำหรับงานฉีดพลาสติก (พร้อมตาราง 100T–1000T)</a></h2>
+              <p>คำนวณขนาดตันความเย็น kW และ HP ที่แม่นยำสำหรับชิลเลอร์งานฉีดพลาสติกด้วยสูตรเอนทาลปีเม็ดพลาสติก ค่าลดทอนตามอุณหภูมิแวดล้อม และตารางเทียบเครื่องฉีด 100T–1000T ที่ผ่านการตรวจสอบแล้ว</p>
             </div>
-            <div class="case-equip"><a href="../products/industrial-chiller.html#sizer" class="text-link">เปิดเครื่องมือคำนวณขนาดชิลเลอร์แบบโต้ตอบ →</a></div>
+            <div class="case-equip"><a href="injection-molding-chiller-sizing-formula.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
             <div>
               <div class="case-top"><span>เครื่องบดพลาสติก</span><span>คู่มือ 03</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/plastic-granulator.html">การเลือกรูปทรงโรเตอร์และใบมีด SKD-11 เพื่อเม็ดบดฝุ่นน้อย</a></h2>
-              <p>เมื่อใดควรเลือกโรเตอร์กรงเล็บแบบสลับ vs. ใบมีดเรียบทรงตัว V สำหรับก้านฉีดแข็ง ขวดเป่าพลาสติก และก้อนพลาสติกตกค้างจากไลน์อัดรีด</p>
+              <h2 class="h3" style="margin-top:14px;"><a href="plastic-granulator-rotor-blade-selection.html">การเลือกรูปทรงโรเตอร์เครื่องบดพลาสติกและใบมีด SKD-11 เพื่อเม็ดบดฝุ่นต่ำ</a></h2>
+              <p>เลือกรูปทรงโรเตอร์เครื่องบดพลาสติก เกรดเหล็กใบมีด SKD-11 หรือคาร์ไบด์ ระยะห่างโรเตอร์ และขนาดรูตะแกรงที่เหมาะสมที่สุดเพื่อให้ได้เม็ดบดสม่ำเสมอที่มีฝุ่นต่ำกว่า 2%</p>
             </div>
-            <div class="case-equip"><a href="../products/plastic-granulator.html" class="text-link">ดูสเปกเครื่องบดพลาสติก →</a></div>
+            <div class="case-equip"><a href="plastic-granulator-rotor-blade-selection.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 04</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-heating-power-calculation-guide.html">วิธีคำนวณกำลังฮีตเตอร์เครื่องควบคุมอุณหภูมิแม่พิมพ์ (สูตร kW และตัวอย่างจริง)</a></h2>
+              <p>เจาะลึกสูตรคำนวณกำลังฮีตเตอร์เครื่องควบคุมอุณหภูมิแม่พิมพ์ พร้อมตารางน้ำหนักแม่พิมพ์ ค่าแฟกเตอร์การสูญเสียความร้อน สมการอัตราไหลปั๊มแบบปั่นป่วน และตัวอย่างแบบน้ำและแบบน้ำมัน</p>
+            </div>
+            <div class="case-equip"><a href="mtc-heating-power-calculation-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 05</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-common-alarms-troubleshooting.html">รายการตรวจสอบสัญญาณแจ้งเตือนที่พบบ่อยและการแก้ปัญหาหน้างานเครื่องควบคุมอุณหภูมิแม่พิมพ์</a></h2>
+              <p>แก้ไขสัญญาณแจ้งเตือนเครื่องควบคุมอุณหภูมิแม่พิมพ์ที่พบบ่อย ได้แก่ เฟสสลับ แรงดันขาเข้าต่ำ ฮีตเตอร์ร้อนเกิน และอุณหภูมิแกว่ง ด้วยขั้นตอนตรวจเช็กระบบไฟฟ้าและไฮดรอลิกอย่างเป็นระบบ</p>
+            </div>
+            <div class="case-equip"><a href="mtc-common-alarms-troubleshooting.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 06</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="air-cooled-vs-water-cooled-chiller-guide.html">ชิลเลอร์อุตสาหกรรมระบายความร้อนด้วยอากาศ เทียบกับ ระบายความร้อนด้วยน้ำ: เปรียบเทียบค่าไฟ ค่าน้ำ และ TCO 5 ปี</a></h2>
+              <p>เปรียบเทียบเครื่องทำน้ำเย็นอุตสาหกรรมแบบระบายความร้อนด้วยอากาศและระบายความร้อนด้วยน้ำตลอด 5 ปี ทั้งการใช้ไฟฟ้า การระเหยน้ำคูลลิ่งทาวเวอร์ ต้นทุนเคมีบำบัดน้ำ และจุดตัดความคุ้มค่า TCO ที่ 40–60 HP</p>
+            </div>
+            <div class="case-equip"><a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 07</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="chiller-high-pressure-alarm-troubleshooting.html">สัญญาณแจ้งเตือนแรงดันสูง อัตราไหล และกันน้ำแข็งเกาะของชิลเลอร์อุตสาหกรรม: สาเหตุหลักและวิธีแก้หน้างาน</a></h2>
+              <p>เจาะจงสาเหตุและแก้ไขสัญญาณแจ้งเตือนแรงดันสูง อัตราไหลต่ำ และกันน้ำแข็งเกาะอีวาโปเรเตอร์ของชิลเลอร์อุตสาหกรรม ด้วยเกณฑ์แรงดันสารทำความเย็น การตรวจเช็กคอนเดนเซอร์ และขั้นตอนซ่อมที่ปลอดภัย</p>
+            </div>
+            <div class="case-equip"><a href="chiller-high-pressure-alarm-troubleshooting.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 08</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="high-ambient-48c-chiller-guide.html">การคำนวณขนาดชิลเลอร์อุตสาหกรรมสำหรับโรงงาน 45°C–48°C: คู่มือตะวันออกกลาง อินเดีย และเม็กซิโก</a></h2>
+              <p>ป้องกันปัญหาตัดแรงดันสูงช่วงบ่ายในโรงงานตะวันออกกลาง อินเดีย และเม็กซิโก ด้วยค่าลดทอนกำลังชิลเลอร์ที่ 45°C–48°C สเปก T3 R134a และแนวทางติดตั้งกลางแจ้ง</p>
+            </div>
+            <div class="case-equip"><a href="high-ambient-48c-chiller-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 09</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="die-casting-mold-temperature-control-guide.html">คู่มือการอุ่นแม่พิมพ์หล่อฉีดโลหะอะลูมิเนียมและสังกะสีและการควบคุมน้ำมันร้อน 350°C</a></h2>
+              <p>ยกระดับคุณภาพงานหล่อฉีดโลหะอะลูมิเนียม สังกะสี และแมกนีเซียม ด้วยการอุ่นแม่พิมพ์แบบสองโซนด้วยน้ำมันร้อน 300°C–350°C การดึงความร้อนในสภาวะคงตัว และมาตรการความปลอดภัยของปั๊มขับเคลื่อนด้วยแม่เหล็ก</p>
+            </div>
+            <div class="case-equip"><a href="die-casting-mold-temperature-control-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 10</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-vs-chiller-injection-molding-guide.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์ เทียบกับ เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์): คุณต้องใช้ทั้งสองอย่างหรือไม่?</a></h2>
+              <p>เรียนรู้ว่าเมื่อใดเครื่องฉีดพลาสติกต้องใช้ชิลเลอร์อย่างเดียว เครื่องควบคุมอุณหภูมิแม่พิมพ์อย่างเดียว หรือวงจรร่วมระหว่างน้ำเย็นชิลเลอร์กับเครื่องควบคุมอุณหภูมิแม่พิมพ์เพื่อคุมรอบเวลาและคุณภาพชิ้นงาน</p>
+            </div>
+            <div class="case-equip"><a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 11</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="prevent-warping-sink-marks-mold-temperature.html">การควบคุมอุณหภูมิแม่พิมพ์ความแม่นยำสูงช่วยขจัดการบิดงอ รอยการไหล และปัญหาความเงาผิวได้อย่างไร</a></h2>
+              <p>วิเคราะห์ว่าอุณหภูมิผนังแม่พิมพ์ที่ไม่เสถียร การไหลของน้ำหล่อเย็นแบบราบเรียบ และ ΔT ระหว่างโพรงกับแกนแม่พิมพ์ทำให้เกิดการบิดงอ รอยยุบ และลายใยแก้วในงานฉีดความแม่นยำสูงได้อย่างไร</p>
+            </div>
+            <div class="case-equip"><a href="prevent-warping-sink-marks-mold-temperature.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 12</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="thermal-oil-selection-carbon-prevention.html">การเลือกน้ำมันถ่ายเทความร้อนสำหรับเครื่องควบคุมอุณหภูมิแม่พิมพ์ 300°C–350°C และวิธีป้องกันคราบคาร์บอนสะสม</a></h2>
+              <p>เลือกของเหลวถ่ายเทความร้อนชนิดแร่หรือสังเคราะห์ที่ถูกต้องสำหรับเครื่องแบบน้ำมัน 200°C–350°C พร้อมใช้กฎลดอุณหภูมิ ไล่ความชื้น และตรวจน้ำมันที่พิสูจน์แล้วเพื่อป้องกันคราบคาร์บอน</p>
+            </div>
+            <div class="case-equip"><a href="thermal-oil-selection-carbon-prevention.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
+            <div>
+              <div class="case-top"><span>เครื่องบดพลาสติก</span><span>คู่มือ 13</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="granulator-blade-sharpening-gap-maintenance.html">การปรับตั้งระยะห่างใบมีด ตารางการลับคม และการควบคุมฝุ่นของเครื่องบดพลาสติก</a></h2>
+              <p>ตั้งระยะห่างใบมีดหมุน-ใบมีดประจำที่ให้แม่นยำตามความหนาพลาสติก วางรอบลับคมแบบหล่อเย็นเปียกก่อนฝุ่นพุ่ง และคุมฝุ่นเม็ดบดเพื่อคุณภาพการผสมเม็ดใหม่ที่สม่ำเสมอ</p>
+            </div>
+            <div class="case-equip"><a href="granulator-blade-sharpening-gap-maintenance.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 14</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="closed-loop-vs-open-loop-cooling-systems.html">ระบบน้ำเย็นวงจรปิด เทียบกับ ระบบคูลลิ่งทาวเวอร์แบบเปิด สำหรับโรงงานพลาสติก</a></h2>
+              <p>เปรียบเทียบน้ำเย็นระบบปิดกับคูลลิ่งทาวเวอร์ระเหยแบบเปิดในด้านความเสี่ยงตะกรัน ปริมาณการใช้น้ำ ค่าไฟฟ้า และสถาปัตยกรรมโรงงานพลาสติกแบบสองวงจรที่ลงตัวที่สุด</p>
+            </div>
+            <div class="case-equip"><a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>วิศวกรรมโรงงาน</span><span>คู่มือ 15</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="industrial-voltage-frequency-export-guide.html">คู่มือแรงดันไฟฟ้าและกำลังไฟฟ้าส่งออก: 380V/50Hz เทียบกับ 440V/60Hz เทียบกับ 415V/50Hz สำหรับเครื่องจักรเสริมพลาสติก</a></h2>
+              <p>ทำความเข้าใจว่ากฎความคล้ายของปั๊ม (Affinity Laws) เมื่อเปลี่ยน 50Hz เป็น 60Hz กำลังฮีตเตอร์แปรผันตามแรงดันยกกำลังสอง และระบบไฟเดลตาไร้สายนิวทรัลส่งผลต่อเครื่อง MTC ชิลเลอร์ และเครื่องบดพลาสติกส่งออกอย่างไร</p>
+            </div>
+            <div class="case-equip"><a href="industrial-voltage-frequency-export-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>วิศวกรรมโรงงาน</span><span>คู่มือ 16</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="central-auxiliary-plant-layout-guide.html">การออกแบบระบบชิลเลอร์รวมศูนย์ เครื่องควบคุมอุณหภูมิแม่พิมพ์ และระบบบดรีไซเคิลสำหรับเครื่องฉีดพลาสติก 10–50 เครื่อง</a></h2>
+              <p>วางสถาปัตยกรรมวงจรน้ำเย็นรวมศูนย์แบบ N+1 ถังพักน้ำ ท่อเมนแบบจ่าย-คืนย้อนทาง สถานี MTC ข้างเครื่อง และห้องบดเก็บเสียงสำหรับเครื่องฉีด 10–50 เครื่อง</p>
+            </div>
+            <div class="case-equip"><a href="central-auxiliary-plant-layout-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a></div>
           </article>
         </div>
       </div>
@@ -186,6 +304,7 @@
         <span><a href="../index.html">หน้าแรก</a> · <a href="../products/index.html">ผลิตภัณฑ์</a> · <a href="../contact.html">ติดต่อเรา</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>เครื่องมือคำนวณขนาดเครื่องจักรทางวิศวกรรมฟรี:</span> <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณกำลังไฟ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์</a> <a href="../tools/chiller-sizing-calculator.html">เครื่องมือคำนวณขนาดชิลเลอร์</a> <span style="margin-left:8px;">ตลาดส่งออกทั่วโลก:</span> <a href="../markets/mexico-latam.html">เม็กซิโกและลาตินอเมริกา</a> <a href="../markets/middle-east.html">ตะวันออกกลางและแอฟริกาเหนือ (MENA)</a> <a href="../markets/southeast-asia.html">เอเชียตะวันออกเฉียงใต้</a> <a href="../markets/india.html">อินเดีย</a> <a href="../markets/turkey.html">ตุรกี</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../resources/" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/resources/" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

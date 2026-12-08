@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-common-alarms-troubleshooting.html">
+  <title>Panduan Lapangan Alarm Pengontrol Suhu Cetakan (MTC) | KronTherm</title>
+  <meta name="description" content="Diagnosis cepat alarm fase terbalik, tekanan rendah, beban berlebih pompa, suhu berlebih, dan pemanasan lambat pada MTC menggunakan tabel pemecahan masalah lapangan KronTherm.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Panduan Lapangan Alarm Pengontrol Suhu Cetakan (MTC) | KronTherm">
+  <meta property="og:description" content="Diagnosis cepat alarm fase terbalik, tekanan rendah, beban berlebih pompa, suhu berlebih, dan pemanasan lambat pada MTC menggunakan tabel pemecahan masalah lapangan KronTherm.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-common-alarms-troubleshooting.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Panduan Lapangan Alarm Pengontrol Suhu Cetakan (MTC) | KronTherm">
+  <meta name="twitter:description" content="Diagnosis cepat alarm fase terbalik, tekanan rendah, beban berlebih pompa, suhu berlebih, dan pemanasan lambat pada MTC menggunakan tabel pemecahan masalah lapangan KronTherm.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://jw689132-ship-it.github.io/mowenji/id/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Panduan Teknis",
+          "item": "https://jw689132-ship-it.github.io/mowenji/id/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pemecahan Masalah Alarm Umum MTC",
+          "item": "https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-common-alarms-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Daftar Periksa Pemecahan Masalah Lapangan & Alarm Umum Pengontrol Suhu Cetakan (MTC)",
+      "description": "Diagnosis cepat alarm fase terbalik, tekanan rendah, beban berlebih pompa, suhu berlebih, dan pemanasan lambat pada MTC menggunakan tabel pemecahan masalah lapangan KronTherm.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg"
+      ],
+      "inLanguage": "id",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-common-alarms-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Mengapa MTC air saya terus memicu alarm Suhu Berlebih (OH) padahal layar menunjukkan suhu normal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hal ini biasanya menandakan pendidihan lokal di dalam tabung pemanas akibat udara terjebak atau sirkuit cetakan tersumbat, atau relai solid-state (SSR) korslet yang terus menyalakan pemanas setelah PID berhenti. Periksa arus fase pemanas saat output PID MATI dan pastikan aliran balik deras sebelum mereset termostat pengaman EGO manual."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MTC saya cepat naik ke 75°C lalu tertahan dan gagal mencapai setpoint 95°C—apa penyebabnya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pertama periksa pipa buang pendingin saat memanaskan: sebutir kerak yang mengganjal membran solenoid pendingin sedikit terbuka akan terus membocorkan air dingin dan membatasi suhu maksimum. Kedua, cek tang ampere ketiga fase pemanas—putusnya satu elemen memangkas unit 12 kW menjadi 8 kW sehingga tidak sanggup melawan kehilangan panas cetakan suhu tinggi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mengapa MTC oli termal saya berbunyi gemeretak keras dan tekanannya turun tepat sekitar 105°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Itu merupakan kavitasi uap klasik akibat kelembapan terjebak di dalam oli termal atau sisa air tertinggal di saluran cetakan setelah uji tekanan air. Tahan unit pada 105°C–115°C dengan katup ventilasi/buang udara terbuka sedikit hingga seluruh air menguap habis dan tekanan stabil, serta selalu tiup cetakan hingga kering dengan udara kompresor sebelum menyambung MTC oli."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dapatkah saya menggunakan air keran biasa pada MTC air 120°C atau 180°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Air keran sadah tanpa pengolahan mengendapkan kerak kalsium karbonat pengisolasi pada selubung pemanas dan penukar panas pelat dalam 3–6 bulan—khususnya di atas 90°C saat pengerakan meningkat eksponensial. Gunakan air lunak (<50–100 ppm CaCO₃) atau air sirkuit tertutup terolah dengan inhibitor korosi untuk melindungi perpipaan SUS 304 dan solenoid."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Produsen Sumber Bersertifikasi ISO 9001:2015 &amp; CE · Pengiriman Suku Cadang Global 48 Jam</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasar Ekspor</a>
+          <a href="../factory.html">Pabrik &amp; QA</a>
+          <a href="../resources/index.html">Panduan Teknis</a>
+          <a data-wa-msg="Halo, saya ingin meminta harga pabrik dan saran perhitungan ukuran dari KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>SISTEM TERMAL &amp; PERALATAN BANTU</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Produk</a>
+            <a href="../applications.html">Aplikasi</a>
+            <a href="../factory.html">Pabrik &amp; QA</a>
+            <a href="../resources/index.html" class="active">Panduan Teknis</a>
+            <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+            <a href="../markets/mexico-latam.html">Pasar Ekspor</a>
+            <a href="../contact.html">Kontak</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Halo, saya ingin meminta harga pabrik dan saran perhitungan ukuran dari KronTherm." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Penawaran Langsung Pabrik" class="btn btn-primary btn-sm">Minta Penawaran</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Produk</a>
+          <a href="../applications.html">Aplikasi</a>
+          <a href="../factory.html">Pabrik &amp; QA</a>
+          <a href="../resources/index.html">Panduan Teknis</a>
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasar Ekspor</a>
+          <a href="../contact.html">Kontak</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Beranda</a> /
+      <a href="index.html">Panduan Teknis</a> /
+      <strong>Pemecahan Masalah Alarm Umum MTC</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">PANDUAN 05 · KONTROL SUHU CETAKAN</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Daftar Periksa Pemecahan Masalah Lapangan &amp; Alarm Umum Pengontrol Suhu Cetakan (MTC)</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">Oleh Tim Teknik Termal KronTherm · Diperbarui 2026 · 7 menit baca</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Daftar Periksa Pemecahan Masalah Lapangan &amp; Alarm Umum Pengontrol Suhu Cetakan (MTC)" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Aturan Cepat Pemecahan Masalah Lapangan</div>
+          <p>Lebih dari 75% alarm pengontrol suhu cetakan bersumber dari empat masalah lokasi saja: saringan Y-strainer tersumbat atau katup cetakan tertutup yang menghambat aliran, tekanan air pasokan di bawah 2,0 bar, solenoid pendingin macet sedikit terbuka, atau terminal pemanas 3-fase longgar. Jangan pernah mem-bypass interlock keselamatan atau mereset berulang trip suhu berlebih—isolasi akar penyebab kelistrikan atau hidrolik dalam 5–10 menit dengan tang ampere, pengukur tekanan, dan pengecekan ΔT saluran balik.</p>
+        </div>
+
+      <h2>1. Bagaimana Sistem Interlock Keselamatan 7 Titik MTC Melindungi Pabrik Anda</h2>
+      <p>Pengontrol suhu cetakan industri yang dibangun dengan switchgear Schneider/Omron mengintegrasikan sirkuit interlock keselamatan 7 titik meliputi urutan fase, tekanan pasokan/level oli, beban berlebih termal pompa, suhu berlebih mekanis (termostat kapiler EGO), alarm batas tinggi PID, tekanan berlebih katup pelepas, dan berhenti darurat. Setiap trip dirancang mencegah pemanasan kering fatal, terbakarnya segel pompa, ledakan uap, atau penyalaan oli termal.</p>
+      <p>Ketika MTC berhenti di tengah shift, teknisi harus mencatat indikator alarm secara tepat, memeriksa pengukur tekanan sistem panel depan, dan membaca suhu pasokan serta balik sebelum memutus daya utama. Mereset gangguan aktif secara membabi buta menghapus petunjuk diagnosis dan dapat melelehkan elemen pemanas dalam waktu kurang dari 15 detik bila tabung terjebak udara.</p>
+      <ul><li>Periksa dasar hidrolik terlebih dahulu: pastikan katup bola pasokan/balik cetakan terbuka penuh dan tekanan sistem berada di 2,0–4,5 bar (air) atau 1,5–3,5 bar (oli).</li><li>Jangan pernah menjumper sakelar tekanan, sakelar pelampung, atau termostat batas tinggi EGO—pemanasan kering pada pemanas tabung 12 kW menghancurkan selubung baja tahan karat dalam hitungan detik.</li><li>Sebelum membuka sambungan atau saringan air bertekanan (&gt;95°C) atau oli termal (&gt;80°C), selalu jalankan siklus pendinginan otomatis hingga di bawah 60°C dan buang tekanan saluran.</li></ul>
+      <h2>2. Matriks Utama Diagnosis Alarm &amp; Perbaikan Lapangan MTC</h2>
+      <p>Gunakan tabel diagnostik lantai produksi ini untuk melacak tujuh alarm MTC air dan oli paling umum langsung ke akar penyebab utama dan tindakan perbaikan terverifikasi.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Alarm / Gejala</th><th>Akar Penyebab Utama</th><th>Verifikasi Cepat di Lapangan</th><th>Tindakan Perbaikan</th></tr></thead><tbody>
+            <tr><td>Fase Terbalik / Kehilangan Fase (REV)</td><td>Urutan 3-fase masuk tertukar saat instalasi; sekering utama putus; skun kabel L1/L2/L3 longgar</td><td>Ukur tegangan L1-L2, L2-L3, L1-L3 (harus seimbang dalam ±5%)</td><td>Matikan dan kunci daya lalu tukar dua kabel fase masuk mana saja (jangan sentuh arde PE); kencangkan skun</td></tr>
+            <tr><td>Tekanan atau Level Air / Oli Rendah (LOW-P)</td><td>Air pasokan &lt;1,5 bar; katup umpan tertutup; Y-strainer tersumbat; kebocoran oli di bawah sakelar pelampung</td><td>Periksa pengukur air masuk (target 2–4 bar) dan kaca intip tangki ekspansi oli</td><td>Buka katup pasokan, bersihkan Y-strainer 40-mesh, buang udara terjebak, atau tambah oli termal yang sesuai</td></tr>
+            <tr><td>Trip Beban Berlebih Pompa (PUMP-OL)</td><td>Sirkuit cetakan tersumbat (tekanan balik &gt;6 bar); segel poros macet kerak; pergeseran relai termal</td><td>Periksa arus kerja pompa dengan tang ampere dibanding FLA nameplate motor</td><td>Bilas saluran cetakan tersumbat, periksa quick-coupler, cek impeller, reset overload setelah dingin</td></tr>
+            <tr><td>Suhu Berlebih / Batas EGO (OH)</td><td>Kontaktor macet menempel atau SSR hubung singkat tertutup; kantong udara di pemanas; aliran pendingin mati</td><td>Saat LED pemanas PID MATI, ukur kabel pemanas dengan tang ampere—arus sekecil apa pun membuktikan SSR/kontaktor korslet</td><td>Ganti SSR/kontaktor rusak, buang udara, pastikan aliran air pendingin, lalu reset sakelar EGO secara manual</td></tr>
+            <tr><td>Pemanasan Lambat / Tidak Mencapai Setpoint</td><td>Katup solenoid pendingin membocorkan air panas ke saluran buang; satu fase pemanas putus; tanpa isolasi platen</td><td>Sentuh atau pindai IR pipa buang pendingin saat memanaskan—jika panas, dudukan solenoid bocor terbuka</td><td>Bongkar dan bersihkan kerak membran/dudukan solenoid pendingin; ukur resistansi ohm ketiga fase pemanas</td></tr>
+            <tr><td>Osilasi Suhu / Hunting (±2°C hingga ±5°C)</td><td>Penukar panas pelat berkerak; air pendingin masuk &gt;35°C; tekanan umpan berlebih (&gt;6 bar); PID kurang tepat</td><td>Catat suhu masuk air pendingin dan ΔT pasokan-ke-balik selama siklus cetak</td><td>Bersihkan kerak penukar panas, pasang regulator tekanan pada 3 bar, jalankan PID Auto-Tune (AT) saat berbeban</td></tr>
+            <tr><td>Getaran Tekanan Oli / Suara Kavitasi</td><td>Kontaminasi air/kelembapan mendidih pada 100°C dalam oli termal; saringan hisap tersumbat</td><td>Dengarkan bunyi gemeretak seperti kerikil pada pompa di 100°C–120°C dan amati jarum pengukur bergetar</td><td>Jalankan siklus ventilasi pengeringan terkontrol 105°C–115°C hingga uap habis; ganti oli yang terdegradasi</td></tr>
+          </tbody></table></div>
+      <h2>3. Tiga Uji Diagnostik 5 Menit yang Menyelesaikan Sebagian Besar Panggilan Servis</h2>
+      <p>Sebelum memesan suku cadang atau menurunkan unit dari lini, jalankan tiga pemeriksaan instrumen cepat ini. Secara bersamaan, ketiganya memisahkan gangguan kelistrikan dari hambatan hidrolik atau sisi cetakan dengan akurasi mendekati 100%.</p>
+      <p>Pertama, lakukan Uji Tang Ampere Pemanas Tiga Fase: untuk pemanas 3-fase 380V seimbang, arus saluran yang diharapkan adalah I = (P_kW × 1.000) ÷ (1,732 × 380) ≈ 1,52 A per kW (misalnya, pemanas 12 kW menarik ~18,2 A per fase; pada 480V, kalikan kW dengan 1,20 A). Arus nol pada satu fase langsung menunjukkan sekering pemanas putus, kontak kontaktor terbakar, atau elemen pemanas terbuka.</p>
+      <ul><li>Uji Sentuh / IR Saluran Buang Pendingin: Saat MTC aktif memanaskan, pipa buang pendingin harus tetap bersuhu ruang. Pipa buang yang hangat membuktikan katup solenoid pendingin membocorkan air dingin ke sirkuit panas—penyebab sekitar 30% dari seluruh keluhan 'pemanasan lemah'.</li><li>Pemeriksaan ΔT Pasokan vs. Balik: Ukur pipa masuk dan keluar manifold cetakan dengan termometer kontak. Sirkuit sehat menunjukkan ΔT 1°C–3°C; ΔT di atas 6°C memastikan kekurangan aliran berat akibat selang tertekuk, quick-coupler terlalu kecil, atau kerak kapur di dalam cetakan.</li><li>Pemeriksaan Hubung Singkat SSR: Relai solid-state lebih sering gagal dalam keadaan tertutup (menghantarkan arus) daripada terbuka. Jika suhu terus menanjak melewati setpoint sementara lampu output PID padam, segera ukur ampere jalur pemanas dan putus daya guna mencegah trip suhu berlebih.</li></ul>
+      <h2>4. Membedakan Hambatan Sisi Cetakan vs. Kerusakan MTC</h2>
+      <p>Operator pabrik sering menyalahkan pengontrol suhu cetakan padahal penyumbatan sebenarnya berada di dalam cetakan atau selang penghubung. Anda dapat memisahkan gangguan MTC dari hambatan cetakan dalam 60 detik memakai uji sirkuit bypass.</p>
+      <p>Dinginkan unit di bawah 50°C, lepas selang cetakan, lalu sambungkan selang jumper suhu tinggi pendek yang bersih langsung antara port pasokan dan balik MTC. Nyalakan ulang pompa: bila tekanan sistem stabil rapi di 2,0–3,0 bar, arus pompa kembali sesuai rating nameplate, dan pemanasan mengikuti setpoint mulus, berarti MTC sehat dan gangguan ada pada saluran cetakan berkerak, quick-coupler katup searah rusak, atau selang terjepit.</p>
+      <ul><li>Pengukur tekanan tinggi (&gt;5,5 bar) + ΔT balik tinggi = saluran cetakan tersumbat atau lapisan dalam selang karet tua terkelupas menyumbat.</li><li>Pengukur tekanan rendah (&lt;1,0 bar) + suara gelembung = kebocoran udara sisi hisap, segel mekanis pompa aus, atau level tangki ekspansi rendah.</li><li>Pasang Y-strainer baja tahan karat 100-mikron permanen pada port balik sebelum MTC guna menahan serpihan karat cetakan agar tidak menyumbat solenoid dan penukar panas pelat.</li></ul>
+      <h2>5. Jadwal Perawatan Preventif untuk Memangkas Waktu Henti MTC hingga 80%</h2>
+      <p>Kerak kalsium air sadah dan terminal listrik yang mengendur menyebabkan mayoritas kerusakan MTC tak terjadwal. Menerapkan daftar periksa preventif sederhana 15 menit pada interval mingguan, bulanan, dan semesteran memperpanjang usia pemanas, segel pompa, dan solenoid melampaui 5–8 tahun.</p>
+      <ul><li>Mingguan: Bersihkan saringan Y-strainer masuk dan balik, periksa level oli tangki ekspansi dingin (unit oli), dan cek stabilitas pengukur tekanan pada kondisi tunak.</li><li>Bulanan: Tiup debu dari sirip heatsink SSR dan filter kipas pendingin kabinet, periksa selang dari lepuhan atau rembesan, dan kencangkan ulang baut kontaktor pemanas 3-fase (siklus beban termal perlahan melonggarkan skun tembaga).</li><li>Triwulanan (MTC Air): Bilas penukar panas pelat dan katup solenoid dengan pembersih kerak organik berinhibitor ringan kapan pun kesadahan air pengisian melebihi 100 ppm CaCO₃.</li><li>Semesteran (MTC Oli): Ambil sampel oli termal 100 mL untuk memeriksa warna, viskositas, dan endapan karbon; pastikan interlock pendinginan mati otomatis bekerja normal.</li></ul>
+
+        <h2 style="margin-top:42px;">Pertanyaan yang Sering Diajukan</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Mengapa MTC air saya terus memicu alarm Suhu Berlebih (OH) padahal layar menunjukkan suhu normal?</span><span class="faq-plus">+</span></summary><p>Hal ini biasanya menandakan pendidihan lokal di dalam tabung pemanas akibat udara terjebak atau sirkuit cetakan tersumbat, atau relai solid-state (SSR) korslet yang terus menyalakan pemanas setelah PID berhenti. Periksa arus fase pemanas saat output PID MATI dan pastikan aliran balik deras sebelum mereset termostat pengaman EGO manual.</p></details>
+        <details class="faq-item"><summary><span>MTC saya cepat naik ke 75°C lalu tertahan dan gagal mencapai setpoint 95°C—apa penyebabnya?</span><span class="faq-plus">+</span></summary><p>Pertama periksa pipa buang pendingin saat memanaskan: sebutir kerak yang mengganjal membran solenoid pendingin sedikit terbuka akan terus membocorkan air dingin dan membatasi suhu maksimum. Kedua, cek tang ampere ketiga fase pemanas—putusnya satu elemen memangkas unit 12 kW menjadi 8 kW sehingga tidak sanggup melawan kehilangan panas cetakan suhu tinggi.</p></details>
+        <details class="faq-item"><summary><span>Mengapa MTC oli termal saya berbunyi gemeretak keras dan tekanannya turun tepat sekitar 105°C?</span><span class="faq-plus">+</span></summary><p>Itu merupakan kavitasi uap klasik akibat kelembapan terjebak di dalam oli termal atau sisa air tertinggal di saluran cetakan setelah uji tekanan air. Tahan unit pada 105°C–115°C dengan katup ventilasi/buang udara terbuka sedikit hingga seluruh air menguap habis dan tekanan stabil, serta selalu tiup cetakan hingga kering dengan udara kompresor sebelum menyambung MTC oli.</p></details>
+        <details class="faq-item"><summary><span>Dapatkah saya menggunakan air keran biasa pada MTC air 120°C atau 180°C?</span><span class="faq-plus">+</span></summary><p>Air keran sadah tanpa pengolahan mengendapkan kerak kalsium karbonat pengisolasi pada selubung pemanas dan penukar panas pelat dalam 3–6 bulan—khususnya di atas 90°C saat pengerakan meningkat eksponensial. Gunakan air lunak (&lt;50–100 ppm CaCO₃) atau air sirkuit tertutup terolah dengan inhibitor korosi untuk melindungi perpipaan SUS 304 dan solenoid.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Terkendala Gangguan MTC atau Butuh Suku Cadang?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Kirimkan kode alarm, pembacaan tekanan, dan foto nameplate Anda kepada teknisi servis kami di WhatsApp untuk diagnosis jarak jauh cepat atau pengiriman 48 jam pompa, SSR, dan pemanas OEM.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Dukungan Teknis &amp; Suku Cadang MTC" class="btn btn-primary btn-sm">Minta Penawaran Pabrik →</button>
+            <a data-wa-msg="Halo KronTherm, saya membaca panduan pemecahan masalah alarm MTC Anda dan membutuhkan bantuan diagnosis atau suku cadang pengganti untuk pengontrol suhu cetakan saya." class="btn btn-wa btn-sm">WhatsApp Engineer</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Produk</span>
+            <h2 class="h2">Peralatan yang Direkomendasikan untuk Proses Ini</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Semua 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Tampak depan pengontrol suhu cetakan tipe air standar 120°C KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERI MT-W120 · TIPE AIR STANDAR (HINGGA 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">MTC Tipe Air 120°C (MT-W120)</a></h3>
+              <p>Pengontrol suhu cetakan air sirkuit tertutup 120°C dengan akurasi PID ±0,1°C dan perpipaan SUS 304 untuk injection molding dan blow molding berefisiensi tinggi.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 120°C</span><span class="submodel-chip">AKURASI: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Mulai $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Kabinet pengontrol suhu cetakan oli termal 200°C KronTherm MT-O200" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERI MT-O200 · OLI TERMAL STANDAR (HINGGA 200°C)</div>
+              <h3><a href="../products/oil-mold-temperature-controller-200c.html">MTC Oli Termal 200°C (MT-O200)</a></h3>
+              <p>Pengontrol suhu cetakan oli termal tekanan rendah 200°C dengan pendinginan tidak langsung shell-and-tube dan perpipaan SUS 304 untuk cetakan karet, termoset, dan plastik teknik.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 200°C</span><span class="submodel-chip">AKURASI: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Mulai $200 USD</span>
+                <a href="../products/oil-mold-temperature-controller-200c.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Pengontrol suhu cetakan air tekanan negatif anti-bocor KronTherm MT-NP" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERI MT-NP · MTC AIR HISAPAN VAKUM ANTI-BOCOR</div>
+              <h3><a href="../products/negative-pressure-mold-temperature-controller.html">MTC Tekanan Negatif (MT-NP)</a></h3>
+              <p>Pengontrol suhu cetakan tekanan negatif anti-bocor mode ganda yang menarik air melalui cetakan retak atau aus di bawah vakum untuk mencegah kebocoran dan henti produksi.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MODE VAKUM: Hingga 95°C</span><span class="submodel-chip">MODE POSITIF: Hingga 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Mulai $200 USD</span>
+                <a href="../products/negative-pressure-mold-temperature-controller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Panduan Teknis</span>
+            <h2 class="h2">Panduan Teknik Terkait</h2>
+          </div>
+          <a href="index.html" class="text-link">Semua 16 Panduan →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">Pengontrol Suhu Cetakan (MTC) Tipe Air vs. Tipe Oli: Cara Memilih</a></h3>
+              <p>Bandingkan efisiensi perpindahan panas, batas suhu operasi (120°C / 180°C / 350°C), biaya perawatan, dan aplikasi resin yang ideal.</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">Baca Panduan Lengkap →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>PANDUAN 12</span></div>
+              <h3><a href="thermal-oil-selection-carbon-prevention.html">Memilih Oli Perpindahan Panas untuk MTC 300°C–350°C &amp; Mencegah Penumpukan Karbon</a></h3>
+              <p>Pilih fluida termal mineral atau sintetis yang tepat bagi MTC oli 200°C–350°C dan terapkan aturan pendinginan, dehidrasi, serta pengujian oli teruji guna mencegah kerak karbon.</p>
+            </div>
+            <a href="thermal-oil-selection-carbon-prevention.html" class="text-link">Baca Panduan Lengkap →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>PANDUAN 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">Cara Menghitung Daya Pemanasan Pengontrol Suhu Cetakan / MTC (Rumus kW &amp; Contoh)</a></h3>
+              <p>Kuasai rumus daya pemanasan pengontrol suhu cetakan lengkap dengan tabel berat cetakan, faktor kerugian termal, hitungan aliran pompa turbulen, serta contoh MTC air dan oli.</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">Baca Panduan Lengkap →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Beranda</a> ·
+          <a href="../products/index.html">Produk</a> ·
+          <a href="../resources/index.html">Panduan Teknis</a> ·
+          <a href="../applications.html">Aplikasi</a> ·
+          <a href="../factory.html">Pabrik &amp; QA</a> ·
+          <a href="../contact.html">Kontak</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Alat Perhitungan Teknik Gratis:</span>
+        <a href="../tools/mtc-power-calculator.html">Kalkulator Daya kW MTC</a>
+        <a href="../tools/chiller-sizing-calculator.html">Kalkulator Kapasitas Chiller</a>
+        <span style="margin-left:8px;">Pasar Ekspor Global:</span>
+        <a href="../markets/mexico-latam.html">Meksiko &amp; Amerika Latin</a>
+        <a href="../markets/middle-east.html">Timur Tengah &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Asia Tenggara</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Turki</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-common-alarms-troubleshooting.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/mtc-common-alarms-troubleshooting.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-common-alarms-troubleshooting.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-common-alarms-troubleshooting.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/mtc-common-alarms-troubleshooting.html" hreflang="id" data-footer-lang="id" class="active" aria-current="page">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-common-alarms-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-common-alarms-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-common-alarms-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-common-alarms-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Halo, saya ingin berbicara dengan engineer KronTherm mengenai pemilihan kapasitas dan harga peralatan." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Tanya Engineer</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Halo, saya ingin berbicara dengan engineer KronTherm mengenai pemilihan kapasitas dan harga peralatan." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Penawaran Langsung Pabrik" class="btn btn-primary">Minta Penawaran</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Penawaran Langsung Pabrik</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Minta Penawaran Langsung Pabrik</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Engineer aplikasi kami akan merespons dalam 1 jam kerja beserta spesifikasi dan harga pabrik.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Nama Anda *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Telepon (dengan kode negara) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Email Kerja *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Cantumkan model, kapasitas kW/HP, tegangan lokal (misal 380V 50Hz / 440V 60Hz), dan jumlah..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Kirim Permintaan Penawaran Pabrik →</button>
+        </form>
+        <div class="modal-divider">Atau Chat Langsung di WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/id.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

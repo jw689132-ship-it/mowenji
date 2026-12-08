@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-common-alarms-troubleshooting.html">
+  <title>Panduan Lapangan Penggera Pengawal Suhu Acuan (MTC) | KronTherm</title>
+  <meta name="description" content="Diagnosis penggera MTC fasa songsang, tekanan rendah, beban lampau pam, suhu lampau, dan pemanasan perlahan dengan pantas menggunakan jadual penyelesaian masalah lapangan KronTherm.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="ms_MY">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Panduan Lapangan Penggera Pengawal Suhu Acuan (MTC) | KronTherm">
+  <meta property="og:description" content="Diagnosis penggera MTC fasa songsang, tekanan rendah, beban lampau pam, suhu lampau, dan pemanasan perlahan dengan pantas menggunakan jadual penyelesaian masalah lapangan KronTherm.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-common-alarms-troubleshooting.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Panduan Lapangan Penggera Pengawal Suhu Acuan (MTC) | KronTherm">
+  <meta name="twitter:description" content="Diagnosis penggera MTC fasa songsang, tekanan rendah, beban lampau pam, suhu lampau, dan pemanasan perlahan dengan pantas menggunakan jadual penyelesaian masalah lapangan KronTherm.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Laman Utama",
+          "item": "https://jw689132-ship-it.github.io/mowenji/ms/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Panduan Teknikal",
+          "item": "https://jw689132-ship-it.github.io/mowenji/ms/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Penyelesaian Masalah Penggera Lazim MTC",
+          "item": "https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-common-alarms-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Penggera Lazim Pengawal Suhu Acuan (MTC) & Senarai Semak Penyelesaian Masalah Lapangan",
+      "description": "Diagnosis penggera MTC fasa songsang, tekanan rendah, beban lampau pam, suhu lampau, dan pemanasan perlahan dengan pantas menggunakan jadual penyelesaian masalah lapangan KronTherm.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg"
+      ],
+      "inLanguage": "ms",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-common-alarms-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Mengapakah MTC air saya kerap mencetuskan penggera Suhu Tinggi (OH) walaupun paparan menunjukkan bacaan normal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ini lazimnya menandakan pendidihan terhenti di dalam tong pemanas akibat udara terperangkap atau gelung acuan tersumbat, atau geganti keadaan pepejal (SSR) litar pintas yang terus memberi tenaga kepada pemanas selepas PID dimatikan. Semak amp fasa pemanas dengan output PID PADAM dan sahkan aliran pulangan yang kuat sebelum menetapkan semula termostat keselamatan EGO manual."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MTC saya memanas pantas hingga 75°C, kemudian terhenti dan gagal mencapai titik tetapan 95°C—apakah puncanya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pertama, semak paip saliran penyejukan semasa memanas: sebutir kerak yang menahan diafragma solenoid penyejukan sedikit terbuka membocorkan air sejuk secara berterusan dan mengehadkan suhu maksimum. Kedua, kapit-semak kesemua tiga fasa pemanas—kehilangan satu elemen pemanasan mengurangkan unit 12 kW kepada 8 kW, yang tidak mampu mengatasi kehilangan haba acuan suhu tinggi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mengapakah MTC minyak terma saya berbunyi gemerincing kuat dan mengalami kejatuhan tekanan tepat sekitar 105°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Itu ialah peronggaan wap klasik yang disebabkan oleh lembapan terperangkap di dalam minyak terma atau baki air tertinggal di dalam saluran acuan selepas ujian tekanan air. Kekalkan unit pada 105°C–115°C dengan injap pelepas udara / ekzos dibuka sedikit sehingga semua air mendidih keluar dan tekanan stabil, serta sentiasa tiup kering acuan dengan udara termampat sebelum menyambungkan MTC minyak."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bolehkah saya menggunakan air paip biasa di dalam MTC air 120°C atau 180°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Air paip keras tanpa rawatan mendapkan kerak kalsium karbonat penebat pada sarung pemanas dan penukar haba plat dalam tempoh 3–6 bulan—terutamanya melebihi 90°C di mana pengkerakan meningkat secara eksponen. Gunakan air dilembutkan (<50–100 ppm CaCO₃) atau air gelung tertutup terawat dengan perencat kakisan untuk melindungi paip SUS 304 dan solenoid."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Pengilang Sumber Diperakui ISO 9001:2015 &amp; CE · Penghantaran Alat Ganti Global 48 Jam</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasaran Eksport</a>
+          <a href="../factory.html">Kilang &amp; QA</a>
+          <a href="../resources/index.html">Panduan Teknikal</a>
+          <a data-wa-msg="Helo, saya ingin mendapatkan harga kilang dan nasihat penentuan saiz daripada KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>SISTEM TERMA &amp; SOKONGAN</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Produk</a>
+            <a href="../applications.html">Aplikasi</a>
+            <a href="../factory.html">Kilang &amp; QA</a>
+            <a href="../resources/index.html" class="active">Panduan Teknikal</a>
+            <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+            <a href="../markets/mexico-latam.html">Pasaran Eksport</a>
+            <a href="../contact.html">Hubungi</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Helo, saya ingin mendapatkan harga kilang dan nasihat penentuan saiz daripada KronTherm." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Sebut Harga Terus Kilang" class="btn btn-primary btn-sm">Mohon Sebut Harga</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Produk</a>
+          <a href="../applications.html">Aplikasi</a>
+          <a href="../factory.html">Kilang &amp; QA</a>
+          <a href="../resources/index.html">Panduan Teknikal</a>
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasaran Eksport</a>
+          <a href="../contact.html">Hubungi</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Laman Utama</a> /
+      <a href="index.html">Panduan Teknikal</a> /
+      <strong>Penyelesaian Masalah Penggera Lazim MTC</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">PANDUAN 05 · KAWALAN SUHU ACUAN</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Penggera Lazim Pengawal Suhu Acuan (MTC) &amp; Senarai Semak Penyelesaian Masalah Lapangan</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">Oleh Pasukan Kejuruteraan Terma KronTherm · Dikemas kini 2026 · Bacaan 7 minit</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Penggera Lazim Pengawal Suhu Acuan (MTC) &amp; Senarai Semak Penyelesaian Masalah Lapangan" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Peraturan Pantas Penyelesaian Masalah Lapangan</div>
+          <p>Lebih 75% penggera pengawal suhu acuan berpunca daripada empat isu tapak sahaja: penyaring-Y tersumbat atau injap acuan tertutup yang menyekat aliran, tekanan air bekalan di bawah 2.0 bar, solenoid penyejukan tersangkut sedikit terbuka, atau terminal pemanas 3-fasa longgar. Jangan sekali-kali memintas saling kunci keselamatan atau menetapkan semula hentian suhu lampau berulang kali—asingkan punca elektrik atau hidraulik dalam 5–10 minit menggunakan meter kapit, tolok tekanan, dan semakan ΔT saluran pulangan.</p>
+        </div>
+
+      <h2>1. Bagaimana Sistem Saling Kunci Keselamatan 7-Titik MTC Melindungi Kilang Anda</h2>
+      <p>Pengawal suhu acuan industri yang dibina dengan peralatan suis Schneider/Omron menyepadukan litar saling kunci keselamatan 7-titik meliputi turutan fasa, tekanan bekalan/aras minyak, beban lampau terma pam, suhu lampau mekanikal (termostat kapilari EGO), penggera had tinggi PID, tekanan lampau injap pelega, dan hentian kecemasan. Setiap pemutusan wujud untuk mencegah pemanasan kering pemanas yang teruk, kerosakan pengedap pam, letusan wap, atau penyalaan minyak terma.</p>
+      <p>Apabila MTC berhenti di pertengahan syif, juruteknik hendaklah merekodkan penunjuk penggera tepat, memeriksa tolok tekanan sistem panel hadapan, dan membaca kedua-dua suhu bekalan serta pulangan sebelum mematikan dan menghidupkan kuasa utama. Menetapkan semula kerosakan aktif secara membuta tuli menghapuskan petunjuk diagnostik dan boleh meleburkan elemen pemanas dalam kurang 15 saat jika tong tersekat udara.</p>
+      <ul><li>Semak asas hidraulik dahulu: pastikan injap bebola bekalan/pulangan acuan dibuka sepenuhnya dan tekanan sistem berada pada 2.0–4.5 bar (air) atau 1.5–3.5 bar (minyak).</li><li>Jangan sekali-kali memintas suis tekanan, suis apungan, atau termostat had tinggi EGO—pemanasan kering pemanas tiub 12 kW memusnahkan sarung tahan karat dalam beberapa saat.</li><li>Sebelum membuka sebarang sambungan atau penyaring air bertekanan (&gt;95°C) atau minyak terma (&gt;80°C), sentiasa jalankan kitaran penyejukan automatik di bawah 60°C dan legakan tekanan saluran.</li></ul>
+      <h2>2. Matriks Induk Diagnostik &amp; Pembaikan Lapangan Penggera MTC</h2>
+      <p>Gunakan jadual diagnostik lantai bengkel ini untuk mengesan tujuh penggera MTC air dan minyak paling lazim terus kepada punca utama serta tindakan pembetulan yang disahkan.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Penggera / Simptom</th><th>Punca Utama</th><th>Pengesahan Lapangan Pantas</th><th>Tindakan Pembetulan</th></tr></thead><tbody>
+            <tr><td>Fasa Songsang / Kehilangan Fasa (REV)</td><td>Turutan 3-fasa masuk tertukar semasa pemasangan; fius utama putus; cuping L1/L2/L3 longgar</td><td>Ukur voltan L1-L2, L2-L3, L1-L3 (mesti seimbang dalam ±5%)</td><td>Kunci kuasa dan tukarkan mana-mana dua wayar fasa masuk (jangan sentuh bumi PE); ketatkan cuping</td></tr>
+            <tr><td>Tekanan atau Aras Air / Minyak Rendah (LOW-P)</td><td>Air bekalan &lt;1.5 bar; injap suapan tertutup; penyaring-Y tersumbat; kebocoran minyak di bawah suis apungan</td><td>Semak tolok air masuk (sasaran 2–4 bar) dan kaca penglihatan tangki pengembangan minyak</td><td>Buka injap bekalan, bersihkan penyaring-Y 40-mesh, buang udara terperangkap, atau tambah minyak terma yang sepadan</td></tr>
+            <tr><td>Hentian Beban Lampau Pam (PUMP-OL)</td><td>Litar acuan tersumbat (tekanan balik &gt;6 bar); pengedap aci melekat kerak; hanyutan geganti terma</td><td>Semak arus operasi pam dengan meter kapit berbanding FLA plat nama motor</td><td>Bilas saluran acuan yang tersekat, semak pengganding pantas, periksa pendesak, tetapkan semula beban lampau selepas sejuk</td></tr>
+            <tr><td>Suhu Lampau / Had EGO (OH)</td><td>Penyentuh melekat atau SSR litar pintas terkimpal tertutup; poket udara dalam pemanas; aliran penyejukan terhenti</td><td>Dengan LED pemanasan PID PADAM, kapit-semak wayar pemanas—sebarang arus membuktikan SSR/penyentuh litar pintas</td><td>Gantikan SSR/penyentuh rosak, buang udara, sahkan aliran air penyejuk, kemudian tetapkan semula suis EGO secara manual</td></tr>
+            <tr><td>Pemanasan Perlahan / Tidak Mencapai Titik Tetapan</td><td>Injap solenoid penyejukan membocorkan air panas ke saliran; kaki pemanas terbakar; tiada penebat platen</td><td>Sentuh atau imbas-IR paip saliran penyejukan semasa memanas—jika panas, dudukan solenoid bocor terbuka</td><td>Buka dan nyahkerak diafragma/dudukan solenoid penyejukan; uji ohm kesemua 3 kaki pemanas</td></tr>
+            <tr><td>Ayunan Suhu (±2°C hingga ±5°C)</td><td>Penukar haba plat berkerak; masuk penyejukan &gt;35°C; tekanan suapan terlalu tinggi (&gt;6 bar); PID tidak tepat</td><td>Rekodkan suhu masuk air penyejuk dan ΔT bekalan-ke-pulangan semasa kitaran pengacuan</td><td>Nyahkerak penukar haba, pasang pengatur tekanan pada 3 bar, jalankan Penalaan Auto PID (AT) di bawah beban</td></tr>
+            <tr><td>Getaran Tekanan Minyak / Bunyi Peronggaan</td><td>Pencemaran air/lembapan mendidih pada 100°C dalam minyak terma; penyaring sedutan tersumbat</td><td>Dengar bunyi gemerincing pam seperti batu kerikil antara 100°C–120°C dan perhatikan jarum tolok bergetar</td><td>Jalankan kitaran pelepasan penyahairan terkawal 105°C–115°C sehingga wap hilang; ganti minyak yang merosot</td></tr>
+          </tbody></table></div>
+      <h2>3. Tiga Ujian Diagnostik 5-Minit yang Menyelesaikan Kebanyakan Aduan</h2>
+      <p>Sebelum menempah alat ganti atau mengeluarkan unit daripada operasi, jalankan tiga semakan instrumen pantas ini. Gabungan ketiganya mengasingkan kerosakan elektrik daripada sekatan hidraulik atau bahagian acuan dengan ketepatan hampir 100%.</p>
+      <p>Pertama, lakukan Ujian Kapit Pemanas Tiga-Fasa: bagi pemanas 3-fasa 380V seimbang, arus talian dijangka ialah I = (P_kW × 1,000) ÷ (1.732 × 380) ≈ 1.52 A bagi setiap kW (contohnya, pemanas 12 kW menarik ~18.2 A setiap fasa; pada 480V, darab kW dengan 1.20 A). Sifar amp pada satu kaki serta-merta menunjukkan fius pemanas putus, sesentuh penyentuh terbakar, atau elemen pemanasan terbuka.</p>
+      <ul><li>Ujian Sentuh / IR Saliran Penyejukan: Semasa MTC sedang aktif memanas, talian saliran penyejukan mesti kekal pada suhu bilik. Talian saliran yang hangat membuktikan injap solenoid penyejukan memintas air sejuk ke dalam gelung panas—punca kira-kira 30% daripada semua aduan 'pemanasan lemah'.</li><li>Semakan ΔT Bekalan-lwn-Pulangan: Ukur paip masuk dan keluar pancarongga acuan dengan termometer sentuh. Gelung sihat menunjukkan ΔT 1°C–3°C; ΔT melebihi 6°C mengesahkan kekurangan aliran teruk akibat hos terlipat, pengganding pantas bersaiz kecil, atau kerak kapur di dalam acuan.</li><li>Semakan Litar Pintas SSR: Geganti keadaan pepejal lebih kerap gagal dalam keadaan tertutup (mengalirkan arus) berbanding terbuka. Jika suhu terus meningkat melepasi titik tetapan sedangkan lampu output PID padam, ukur amp kaki pemanas serta-merta dan asingkan kuasa untuk mencegah hentian suhu lampau.</li></ul>
+      <h2>4. Menyelesaikan Masalah Sekatan Bahagian Acuan lwn. Kerosakan MTC</h2>
+      <p>Pengendali kilang sering menyalahkan pengawal suhu acuan sedangkan sekatan sebenar berada di dalam acuan atau hos penyambung. Anda boleh memisahkan kerosakan MTC daripada sekatan acuan dalam 60 saat menggunakan ujian gelung pintasan.</p>
+      <p>Sejukkan unit di bawah 50°C, tanggalkan hos acuan, dan sambungkan hos pelompat suhu tinggi pendek yang bersih terus antara port bekalan dan pulangan MTC. Hidupkan semula pam: jika tekanan sistem stabil bersih pada 2.0–3.0 bar, amp pam kembali ke penarafan plat nama, dan pemanasan menjejaki titik tetapan dengan lancar, MTC adalah sihat dan kerosakan terletak di dalam saluran acuan berkerak, pengganding pantas injap sehala rosak, atau hos kemek.</p>
+      <ul><li>Tolok tekanan tinggi (&gt;5.5 bar) + ΔT pulangan tinggi = saluran acuan tersumbat atau pelapik dalam hos getah lama runtuh.</li><li>Tolok tekanan rendah (&lt;1.0 bar) + bunyi berbuih = kebocoran udara bahagian sedutan, pengedap mekanikal pam haus, atau aras tangki pengembangan rendah.</li><li>Pasang penyaring-Y keluli tahan karat 100-mikron kekal pada port pulangan sebelum MTC bagi menghalang kepingan karat acuan daripada mengotorkan solenoid dan penukar haba plat.</li></ul>
+      <h2>5. Jadual Penyelenggaraan Pencegahan untuk Mengurangkan Masa Henti MTC Sebanyak 80%</h2>
+      <p>Kerak kalsium air keras dan terminal elektrik longgar menyebabkan sebahagian besar kegagalan MTC tidak berjadual. Melaksanakan senarai semak pencegahan mudah 15 minit merentasi selang mingguan, bulanan, dan setiap enam bulan memanjangkan hayat pemanas, pengedap pam, serta solenoid melebihi 5–8 tahun.</p>
+      <ul><li>Mingguan: Bersihkan skrin penyaring-Y masuk dan pulangan, sahkan aras minyak tangki pengembangan sejuk (unit minyak), dan semak kestabilan tolok tekanan semasa operasi keadaan mantap.</li><li>Bulanan: Tiup habuk dari sirip sinki haba SSR dan penapis kipas penyejuk kabinet, periksa hos bagi lepuh atau resapan, dan ketatkan semula skru penyentuh pemanas 3-fasa (kitaran beban terma melonggarkan cuping tembaga secara beransur-ansur).</li><li>Suku Tahunan (MTC Air): Bilas penukar haba plat dan injap solenoid dengan penyahkerak organik berperencat ringan apabila kekerasan air tambahan melebihi 100 ppm CaCO₃.</li><li>Setiap Enam Bulan (MTC Minyak): Ambil sampel minyak terma 100 mL untuk memeriksa warna, kelikatan, dan mendapan karbon; sahkan saling kunci penutupan penyejukan automatik berfungsi dengan betul.</li></ul>
+
+        <h2 style="margin-top:42px;">Soalan Lazim</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Mengapakah MTC air saya kerap mencetuskan penggera Suhu Tinggi (OH) walaupun paparan menunjukkan bacaan normal?</span><span class="faq-plus">+</span></summary><p>Ini lazimnya menandakan pendidihan terhenti di dalam tong pemanas akibat udara terperangkap atau gelung acuan tersumbat, atau geganti keadaan pepejal (SSR) litar pintas yang terus memberi tenaga kepada pemanas selepas PID dimatikan. Semak amp fasa pemanas dengan output PID PADAM dan sahkan aliran pulangan yang kuat sebelum menetapkan semula termostat keselamatan EGO manual.</p></details>
+        <details class="faq-item"><summary><span>MTC saya memanas pantas hingga 75°C, kemudian terhenti dan gagal mencapai titik tetapan 95°C—apakah puncanya?</span><span class="faq-plus">+</span></summary><p>Pertama, semak paip saliran penyejukan semasa memanas: sebutir kerak yang menahan diafragma solenoid penyejukan sedikit terbuka membocorkan air sejuk secara berterusan dan mengehadkan suhu maksimum. Kedua, kapit-semak kesemua tiga fasa pemanas—kehilangan satu elemen pemanasan mengurangkan unit 12 kW kepada 8 kW, yang tidak mampu mengatasi kehilangan haba acuan suhu tinggi.</p></details>
+        <details class="faq-item"><summary><span>Mengapakah MTC minyak terma saya berbunyi gemerincing kuat dan mengalami kejatuhan tekanan tepat sekitar 105°C?</span><span class="faq-plus">+</span></summary><p>Itu ialah peronggaan wap klasik yang disebabkan oleh lembapan terperangkap di dalam minyak terma atau baki air tertinggal di dalam saluran acuan selepas ujian tekanan air. Kekalkan unit pada 105°C–115°C dengan injap pelepas udara / ekzos dibuka sedikit sehingga semua air mendidih keluar dan tekanan stabil, serta sentiasa tiup kering acuan dengan udara termampat sebelum menyambungkan MTC minyak.</p></details>
+        <details class="faq-item"><summary><span>Bolehkah saya menggunakan air paip biasa di dalam MTC air 120°C atau 180°C?</span><span class="faq-plus">+</span></summary><p>Air paip keras tanpa rawatan mendapkan kerak kalsium karbonat penebat pada sarung pemanas dan penukar haba plat dalam tempoh 3–6 bulan—terutamanya melebihi 90°C di mana pengkerakan meningkat secara eksponen. Gunakan air dilembutkan (&lt;50–100 ppm CaCO₃) atau air gelung tertutup terawat dengan perencat kakisan untuk melindungi paip SUS 304 dan solenoid.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Tersangkut dengan Kerosakan MTC atau Perlukan Alat Ganti?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Hantar kod penggera, bacaan tekanan, dan gambar plat nama kepada jurutera servis kami melalui WhatsApp untuk diagnostik jarak jauh pantas atau penghantaran 48 jam bagi pam, SSR, dan pemanas OEM.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Sokongan Teknikal &amp; Alat Ganti MTC" class="btn btn-primary btn-sm">Mohon Sebut Harga Kilang →</button>
+            <a data-wa-msg="Helo KronTherm, saya telah membaca panduan penyelesaian masalah penggera MTC anda dan memerlukan bantuan diagnostik atau alat ganti untuk pengawal suhu acuan saya." class="btn btn-wa btn-sm">WhatsApp Jurutera</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Produk</span>
+            <h2 class="h2">Peralatan Disyorkan untuk Proses Ini</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Semua 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Pandangan hadapan Pengawal Suhu Acuan air 120°C standard KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-W120 · JENIS AIR STANDARD (SEHINGGA 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">MTC Jenis Air 120°C (MT-W120)</a></h3>
+              <p>Pengawal suhu acuan air 120°C gelung tertutup dengan ketepatan PID ±0.1°C dan paip SUS 304 untuk pengacuan suntikan dan pengacuan tiupan berkecekapan tinggi.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 120°C</span><span class="submodel-chip">KETEPATAN: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Kabinet Pengawal Suhu Acuan minyak terma 200°C KronTherm MT-O200" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-O200 · MINYAK TERMA STANDARD (SEHINGGA 200°C)</div>
+              <h3><a href="../products/oil-mold-temperature-controller-200c.html">MTC Minyak Terma 200°C (MT-O200)</a></h3>
+              <p>Pengawal suhu acuan minyak terma 200°C bertekanan rendah dengan penyejukan kelongsong-dan-tiub tidak terus dan paip SUS 304 untuk acuan getah, termoset, dan plastik kejuruteraan.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 200°C</span><span class="submodel-chip">KETEPATAN: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="../products/oil-mold-temperature-controller-200c.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Pengawal Suhu Acuan air henti-bocor tekanan negatif KronTherm MT-NP" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-NP · MTC AIR HENTI-BOCOR SEDUTAN VAKUM</div>
+              <h3><a href="../products/negative-pressure-mold-temperature-controller.html">MTC Tekanan Negatif (MT-NP)</a></h3>
+              <p>Pengawal suhu acuan henti-bocor tekanan negatif dwi-mod yang menyedut air melalui acuan retak atau haus di bawah vakum bagi mencegah kebocoran dan masa henti.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MOD VAKUM: Sehingga 95°C</span><span class="submodel-chip">MOD POSITIF: Sehingga 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="../products/negative-pressure-mold-temperature-controller.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Panduan Teknikal</span>
+            <h2 class="h2">Panduan Kejuruteraan Berkaitan</h2>
+          </div>
+          <a href="index.html" class="text-link">Semua 16 Panduan →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">Pengawal Suhu Acuan (MTC) Jenis Air lwn. Jenis Minyak: Cara Memilih</a></h3>
+              <p>Bandingkan kecekapan pemindahan haba, had suhu operasi (120°C / 180°C / 350°C), kos penyelenggaraan, dan aplikasi resin yang ideal.</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">Baca Panduan Penuh →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 12</span></div>
+              <h3><a href="thermal-oil-selection-carbon-prevention.html">Memilih Minyak Pemindahan Haba untuk MTC 300°C–350°C &amp; Mencegah Pengumpulan Karbon</a></h3>
+              <p>Pilih bendalir terma mineral atau sintetik yang tepat bagi MTC minyak 200°C–350°C dan amalkan peraturan penyejukan, penyahairan, serta ujian minyak terbukti untuk mencegah pengkarbonan.</p>
+            </div>
+            <a href="thermal-oil-selection-carbon-prevention.html" class="text-link">Baca Panduan Penuh →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">Cara Mengira Kuasa Pemanasan Pengawal Suhu Acuan (MTC) (Formula kW &amp; Contoh)</a></h3>
+              <p>Kuasai formula kuasa pemanasan pengawal suhu acuan dengan carta berat acuan, faktor kehilangan terma, pengiraan aliran pam bergelora, serta contoh kiraan air dan minyak.</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">Baca Panduan Penuh →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Laman Utama</a> ·
+          <a href="../products/index.html">Produk</a> ·
+          <a href="../resources/index.html">Panduan Teknikal</a> ·
+          <a href="../applications.html">Aplikasi</a> ·
+          <a href="../factory.html">Kilang &amp; QA</a> ·
+          <a href="../contact.html">Hubungi</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Alat Penentuan Saiz Kejuruteraan Percuma:</span>
+        <a href="../tools/mtc-power-calculator.html">Kalkulator Kuasa kW MTC</a>
+        <a href="../tools/chiller-sizing-calculator.html">Kalkulator Penentuan Saiz Chiller</a>
+        <span style="margin-left:8px;">Pasaran Eksport Global:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; Amerika Latin</a>
+        <a href="../markets/middle-east.html">Timur Tengah &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Asia Tenggara</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Türkiye</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-common-alarms-troubleshooting.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/mtc-common-alarms-troubleshooting.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-common-alarms-troubleshooting.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-common-alarms-troubleshooting.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/mtc-common-alarms-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-common-alarms-troubleshooting.html" hreflang="ms" data-footer-lang="ms" class="active" aria-current="page">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-common-alarms-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-common-alarms-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-common-alarms-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Helo, saya ingin bercakap dengan jurutera KronTherm mengenai penentuan saiz peralatan dan harga." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Tanya Jurutera</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Helo, saya ingin bercakap dengan jurutera KronTherm mengenai penentuan saiz peralatan dan harga." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Sebut Harga Terus Kilang" class="btn btn-primary">Mohon Sebut Harga</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Sebut Harga Terus Kilang</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Mohon Sebut Harga Terus Kilang</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Jurutera aplikasi kami akan membalas dalam masa 1 jam bekerja beserta spesifikasi dan harga kilang.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Nama Anda *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Telefon (berserta kod negara) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="E-mel Kerja *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Nyatakan model, kapasiti kW/HP, voltan tempatan (cth. 380V 50Hz / 440V 60Hz), dan kuantiti..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Hantar Pertanyaan untuk Sebut Harga Kilang →</button>
+        </form>
+        <div class="modal-divider">Atau Berbual Terus di WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/ms.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

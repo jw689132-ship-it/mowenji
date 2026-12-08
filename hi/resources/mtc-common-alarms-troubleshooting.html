@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-common-alarms-troubleshooting.html">
+  <title>मोल्ड तापमान नियंत्रक अलार्म फ़ील्ड गाइड | KronTherm</title>
+  <meta name="description" content="KronTherm की फ़ील्ड ट्रबलशूटिंग तालिका के साथ रिवर्स-फ़ेज़, लो-प्रेशर, पंप ओवरलोड, ओवर-टेम्परेचर और धीमी हीटिंग वाले MTC अलार्म का त्वरित निदान करें।">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="hi_IN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="मोल्ड तापमान नियंत्रक अलार्म फ़ील्ड गाइड | KronTherm">
+  <meta property="og:description" content="KronTherm की फ़ील्ड ट्रबलशूटिंग तालिका के साथ रिवर्स-फ़ेज़, लो-प्रेशर, पंप ओवरलोड, ओवर-टेम्परेचर और धीमी हीटिंग वाले MTC अलार्म का त्वरित निदान करें।">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-common-alarms-troubleshooting.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="मोल्ड तापमान नियंत्रक अलार्म फ़ील्ड गाइड | KronTherm">
+  <meta name="twitter:description" content="KronTherm की फ़ील्ड ट्रबलशूटिंग तालिका के साथ रिवर्स-फ़ेज़, लो-प्रेशर, पंप ओवरलोड, ओवर-टेम्परेचर और धीमी हीटिंग वाले MTC अलार्म का त्वरित निदान करें।">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "होम",
+          "item": "https://jw689132-ship-it.github.io/mowenji/hi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "तकनीकी गाइड",
+          "item": "https://jw689132-ship-it.github.io/mowenji/hi/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MTC सामान्य अलार्म ट्रबलशूटिंग",
+          "item": "https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-common-alarms-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "मोल्ड तापमान नियंत्रक (MTC) के सामान्य अलार्म और फ़ील्ड ट्रबलशूटिंग चेकलिस्ट",
+      "description": "KronTherm की फ़ील्ड ट्रबलशूटिंग तालिका के साथ रिवर्स-फ़ेज़, लो-प्रेशर, पंप ओवरलोड, ओवर-टेम्परेचर और धीमी हीटिंग वाले MTC अलार्म का त्वरित निदान करें।",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg"
+      ],
+      "inLanguage": "hi",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-common-alarms-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "डिस्प्ले सामान्य रीडिंग दिखाने के बावजूद मेरा वॉटर MTC बार-बार हाई-टेम्परेचर (OH) अलार्म क्यों ट्रिप करता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "यह सामान्यतः फंसी हवा या जाम मोल्ड लूप के कारण हीटर बैरल के भीतर स्थिर उबाल, या PID बंद होने के बाद भी हीटर को पावर देते रहने वाले शॉर्ट सॉलिड-स्टेट रिले (SSR) को दर्शाता है। मैनुअल EGO सेफ़्टी थर्मोस्टेट रीसेट करने से पहले PID आउटपुट बंद रखकर हीटर फ़ेज़ एम्प्स जाँचें और तेज़ रिटर्न फ़्लो की पुष्टि करें।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "मेरा MTC तेज़ी से 75°C तक गर्म होता है, फिर अटक जाता है और 95°C सेटपॉइंट तक नहीं पहुँचता—क्या खराबी है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "सबसे पहले हीटिंग के दौरान कूलिंग ड्रेन पाइप जाँचें: कूलिंग सोलेनॉइड डायाफ़्राम को हल्का खुला रखने वाला स्केल का एक कण लगातार ठंडा पानी लीक करता है और अधिकतम तापमान को सीमित कर देता है। दूसरा, तीनों हीटर फ़ेज़ पर क्लैंप जाँच करें—एक हीटिंग एलिमेंट खराब होने से 12 kW यूनिट घटकर 8 kW रह जाती है, जो उच्च-तापमान मोल्ड हानि को पार नहीं कर पाती।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "मेरा थर्मल ऑयल MTC ठीक 105°C के आसपास ज़ोर से खड़खड़ाता है और प्रेशर क्यों गिराता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "यह थर्मल ऑयल में फंसी नमी या वॉटर-प्रेशर टेस्ट के बाद मोल्ड चैनलों में बचे पानी से होने वाला क्लासिक स्टीम कैविटेशन है। सारा पानी भाप बनकर निकलने और प्रेशर स्थिर होने तक एयर-वेंट / एग्ज़ॉस्ट वाल्व हल्का खोलकर यूनिट को 105°C–115°C पर रखें, और ऑयल MTC जोड़ने से पहले हमेशा मोल्ड को कंप्रेस्ड एयर से सुखाएँ।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या मैं 120°C या 180°C वॉटर MTC में सामान्य नल का पानी उपयोग कर सकता हूँ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "बिना उपचार वाला कठोर नल का पानी 3–6 महीनों में हीटर शीथ और प्लेट हीट एक्सचेंजर पर इंसुलेटिंग कैल्शियम कार्बोनेट स्केल जमा देता है—विशेषकर 90°C के ऊपर जहाँ स्केलिंग तेज़ी से बढ़ती है। SUS 304 पाइपिंग और सोलेनॉइड की सुरक्षा हेतु सॉफ्ट पानी (<50–100 ppm CaCO₃) या संक्षारण अवरोधक युक्त उपचारित क्लोज्ड-लूप पानी उपयोग करें।"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 और CE प्रमाणित मूल निर्माता · 48 घंटे में वैश्विक स्पेयर पार्ट्स डिस्पैच</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">कैलकुलेटर</a>
+          <a href="../markets/mexico-latam.html">निर्यात बाज़ार</a>
+          <a href="../factory.html">फ़ैक्टरी और गुणवत्ता आश्वासन (QA)</a>
+          <a href="../resources/index.html">तकनीकी गाइड</a>
+          <a data-wa-msg="नमस्ते, मुझे KronTherm से फ़ैक्टरी मूल्य और उपकरण साइज़िंग सलाह चाहिए।" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>थर्मल व ऑक्सिलरी सिस्टम</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">उत्पाद</a>
+            <a href="../applications.html">अनुप्रयोग</a>
+            <a href="../factory.html">फ़ैक्टरी और गुणवत्ता आश्वासन (QA)</a>
+            <a href="../resources/index.html" class="active">तकनीकी गाइड</a>
+            <a href="../tools/mtc-power-calculator.html">कैलकुलेटर</a>
+            <a href="../markets/mexico-latam.html">निर्यात बाज़ार</a>
+            <a href="../contact.html">संपर्क</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="नमस्ते, मुझे KronTherm से फ़ैक्टरी मूल्य और उपकरण साइज़िंग सलाह चाहिए।" class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="फ़ैक्टरी डायरेक्ट कोटेशन" class="btn btn-primary btn-sm">कोटेशन माँगें</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">उत्पाद</a>
+          <a href="../applications.html">अनुप्रयोग</a>
+          <a href="../factory.html">फ़ैक्टरी और गुणवत्ता आश्वासन (QA)</a>
+          <a href="../resources/index.html">तकनीकी गाइड</a>
+          <a href="../tools/mtc-power-calculator.html">कैलकुलेटर</a>
+          <a href="../markets/mexico-latam.html">निर्यात बाज़ार</a>
+          <a href="../contact.html">संपर्क</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">होम</a> /
+      <a href="index.html">तकनीकी गाइड</a> /
+      <strong>MTC सामान्य अलार्म ट्रबलशूटिंग</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">गाइड 05 · मोल्ड तापमान नियंत्रण</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">मोल्ड तापमान नियंत्रक (MTC) के सामान्य अलार्म और फ़ील्ड ट्रबलशूटिंग चेकलिस्ट</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">KronTherm थर्मल इंजीनियरिंग टीम द्वारा · अपडेट 2026 · 7 मिनट का पठन</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="मोल्ड तापमान नियंत्रक (MTC) के सामान्य अलार्म और फ़ील्ड ट्रबलशूटिंग चेकलिस्ट" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">त्वरित फ़ील्ड ट्रबलशूटिंग नियम</div>
+          <p>75% से अधिक मोल्ड तापमान नियंत्रक अलार्म केवल चार साइट समस्याओं से उत्पन्न होते हैं: प्रवाह रोकने वाले बंद Y-स्ट्रेनर या बंद मोल्ड वाल्व, 2.0 bar से कम सप्लाई वॉटर प्रेशर, हल्का खुला फँसा कूलिंग सोलेनॉइड, या ढीले 3-फ़ेज़ हीटर टर्मिनल। कभी भी सेफ़्टी इंटरलॉक को बाईपास न करें या ओवर-टेम्परेचर ट्रिप को बार-बार रीसेट न करें—क्लैंप मीटर, प्रेशर गेज और रिटर्न-लाइन ΔT जाँच से 5–10 मिनट में इलेक्ट्रिकल या हाइड्रोलिक मूल कारण खोजें।</p>
+        </div>
+
+      <h2>1. 7-पॉइंट MTC सेफ़्टी इंटरलॉक सिस्टम आपके प्लांट की सुरक्षा कैसे करता है</h2>
+      <p>Schneider/Omron स्विचगियर से निर्मित औद्योगिक मोल्ड तापमान नियंत्रकों में 7-पॉइंट सेफ़्टी इंटरलॉक सर्किट होता है जो फ़ेज़ सीक्वेंस, सप्लाई प्रेशर/ऑयल लेवल, पंप थर्मल ओवरलोड, मैकेनिकल ओवर-टेम्परेचर (EGO कैपिलरी थर्मोस्टेट), PID हाई-लिमिट अलार्म, रिलीफ़ वाल्व ओवरप्रेशर और इमरजेंसी स्टॉप को कवर करता है। प्रत्येक ट्रिप घातक हीटर ड्राई-फ़ायरिंग, पंप सील बर्नआउट, स्टीम फ़्लैश-ओवर या थर्मल ऑयल प्रज्वलन को रोकने के लिए होता है।</p>
+      <p>जब MTC शिफ़्ट के बीच में रुके, तो तकनीशियनों को मेन पावर बंद-चालू करने से पहले सटीक अलार्म इंडिकेटर नोट करना चाहिए, फ्रंट-पैनल सिस्टम प्रेशर गेज देखना चाहिए और सप्लाई व रिटर्न दोनों तापमान पढ़ने चाहिए। सक्रिय फ़ॉल्ट को बिना जाँचे रीसेट करने से डायग्नोस्टिक संकेत मिट जाते हैं और यदि बैरल में हवा फंसी हो तो 15 सेकंड से कम में हीटर एलिमेंट जल सकते हैं।</p>
+      <ul><li>पहले हाइड्रोलिक मूल बातें जाँचें: पुष्टि करें कि मोल्ड सप्लाई/रिटर्न बॉल वाल्व पूरी तरह खुले हैं और सिस्टम प्रेशर 2.0–4.5 bar (वॉटर) या 1.5–3.5 bar (ऑयल) पर है।</li><li>कभी भी प्रेशर स्विच, फ़्लोट स्विच या EGO हाई-लिमिट थर्मोस्टेट को जंपर न करें—12 kW ट्यूब हीटर की ड्राई-फ़ायरिंग सेकंडों में स्टेनलेस शीथ को नष्ट कर देती है।</li><li>किसी भी प्रेशराइज्ड वॉटर (&gt;95°C) या थर्मल ऑयल (&gt;80°C) यूनियन या स्ट्रेनर को खोलने से पहले हमेशा 60°C से नीचे तक ऑटोमैटिक कूल-डाउन साइकिल चलाएँ और लाइन प्रेशर रिलीज़ करें।</li></ul>
+      <h2>2. मास्टर MTC अलार्म डायग्नोस्टिक और फ़ील्ड समाधान मैट्रिक्स</h2>
+      <p>सात सबसे सामान्य वॉटर और ऑयल MTC अलार्म को सीधे उनके प्रमुख मूल कारणों और सत्यापित सुधारात्मक कार्रवाइयों से जोड़ने के लिए इस शॉप-फ़्लोर डायग्नोस्टिक तालिका का उपयोग करें।</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>अलार्म / लक्षण</th><th>प्रमुख मूल कारण</th><th>त्वरित फ़ील्ड सत्यापन</th><th>सुधारात्मक कार्रवाई</th></tr></thead><tbody>
+            <tr><td>रिवर्स फ़ेज़ / फ़ेज़ लॉस (REV)</td><td>इंस्टॉलेशन पर उल्टा 3-फ़ेज़ क्रम; उड़ा हुआ मेन फ़्यूज़; ढीला L1/L2/L3 लग</td><td>L1-L2, L2-L3, L1-L3 वोल्टेज मापें (±5% के भीतर संतुलित होना चाहिए)</td><td>पावर लॉक आउट करें और किन्हीं दो इनकमिंग फ़ेज़ तारों को आपस में बदलें (PE अर्थ को कभी न छेड़ें); लग कसें</td></tr>
+            <tr><td>कम पानी / तेल प्रेशर या स्तर (LOW-P)</td><td>सप्लाई पानी &lt;1.5 bar; बंद फ़ीड वाल्व; जाम Y-स्ट्रेनर; फ़्लोट स्विच से नीचे तेल रिसाव</td><td>इनलेट वॉटर गेज (लक्ष्य 2–4 bar) और ऑयल एक्सपेंशन टैंक साइट ग्लास जाँचें</td><td>सप्लाई वाल्व खोलें, 40-मेश Y-स्ट्रेनर साफ़ करें, फंसी हवा निकालें या उपयुक्त थर्मल ऑयल टॉप-अप करें</td></tr>
+            <tr><td>पंप ओवरलोड ट्रिप (PUMP-OL)</td><td>अवरुद्ध मोल्ड सर्किट (&gt;6 bar बैकप्रेशर); स्केल से जाम शाफ़्ट सील; थर्मल रिले ड्रिफ़्ट</td><td>क्लैंप मीटर से पंप के रनिंग एम्प्स की तुलना मोटर नेमप्लेट FLA से करें</td><td>अवरुद्ध मोल्ड चैनल फ़्लश करें, क्विक-कपलर जाँचें, इम्पेलर का निरीक्षण करें, ठंडा होने पर ओवरलोड रीसेट करें</td></tr>
+            <tr><td>ओवर-टेम्परेचर / EGO सीमा (OH)</td><td>चिपका कॉन्टैक्टर या शॉर्ट होकर बंद वेल्ड हुआ SSR; हीटर में एयर पॉकेट; बंद कूलिंग फ़्लो</td><td>PID हीटिंग LED बंद होने पर हीटर तारों पर क्लैंप जाँच करें—कोई भी करंट शॉर्ट SSR/कॉन्टैक्टर साबित करता है</td><td>खराब SSR/कॉन्टैक्टर बदलें, हवा निकालें, कूलिंग वॉटर फ़्लो सत्यापित करें, फिर मैनुअल EGO स्विच रीसेट करें</td></tr>
+            <tr><td>धीमी हीटिंग / सेटपॉइंट तक नहीं पहुँचना</td><td>कूलिंग सोलेनॉइड वाल्व से गर्म पानी ड्रेन में रिसना; जला हुआ हीटर लेग; प्लैटन इंसुलेशन न होना</td><td>हीटिंग के दौरान कूलिंग ड्रेन पाइप को छूकर या IR-स्कैन से जाँचें—यदि गर्म है, तो सोलेनॉइड सीट लीक है</td><td>कूलिंग सोलेनॉइड डायाफ़्राम/सीट खोलकर डीस्केल करें; तीनों हीटर लेग का ओम-टेस्ट करें</td></tr>
+            <tr><td>तापमान हंटिंग (±2°C से ±5°C)</td><td>स्केल जमा प्लेट हीट एक्सचेंजर; कूलिंग इनलेट &gt;35°C; अत्यधिक फ़ीड प्रेशर (&gt;6 bar); खराब PID</td><td>मोल्डिंग साइकिल के दौरान कूलिंग वॉटर इनलेट तापमान और सप्लाई-से-रिटर्न ΔT लॉग करें</td><td>हीट एक्सचेंजर डीस्केल करें, 3 bar पर प्रेशर रेगुलेटर लगाएँ, लोड के तहत PID ऑटो-ट्यून (AT) चलाएँ</td></tr>
+            <tr><td>ऑयल प्रेशर फ़्लटर / कैविटेशन शोर</td><td>थर्मल ऑयल में पानी/नमी संदूषण का 100°C पर उबलना; जाम सक्शन स्ट्रेनर</td><td>100°C–120°C के बीच पंप में कंकड़ जैसी खड़खड़ाहट सुनें और गेज सुई का काँपना देखें</td><td>भाप साफ़ होने तक नियंत्रित 105°C–115°C डी-वॉटरिंग वेंट साइकिल चलाएँ; खराब हो चुका तेल बदलें</td></tr>
+          </tbody></table></div>
+      <h2>3. तीन 5-मिनट के डायग्नोस्टिक परीक्षण जो अधिकांश समस्याएँ हल कर देते हैं</h2>
+      <p>स्पेयर पार्ट्स ऑर्डर करने या यूनिट को लाइन से हटाने से पहले ये तीन त्वरित उपकरण जाँच चलाएँ। ये मिलकर लगभग 100% सटीकता के साथ इलेक्ट्रिकल फ़ॉल्ट को हाइड्रोलिक या मोल्ड-साइड अवरोध से अलग कर देते हैं।</p>
+      <p>सबसे पहले, थ्री-फ़ेज़ हीटर क्लैंप टेस्ट करें: संतुलित 380V 3-फ़ेज़ हीटर के लिए अपेक्षित लाइन करंट I = (P_kW × 1,000) ÷ (1.732 × 380) ≈ 1.52 A प्रति kW होता है (उदाहरण के लिए, 12 kW हीटर प्रति फ़ेज़ ~18.2 A खींचता है; 480V पर kW को 1.20 A से गुणा करें)। किसी एक लेग पर शून्य एम्प्स तुरंत उड़े हुए हीटर फ़्यूज़, जले कॉन्टैक्टर कॉन्टैक्ट या ओपन हीटिंग एलिमेंट की ओर इशारा करता है।</p>
+      <ul><li>कूलिंग ड्रेन टच / IR टेस्ट: जब MTC सक्रिय रूप से हीटिंग कर रहा हो, तब कूलिंग ड्रेन लाइन कमरे के तापमान पर रहनी चाहिए। गर्म ड्रेन लाइन साबित करती है कि कूलिंग सोलेनॉइड वाल्व गर्म लूप में ठंडा पानी लीक कर रहा है—जो लगभग 30% 'कमज़ोर हीटिंग' शिकायतों का कारण होता है।</li><li>सप्लाई-बनाम-रिटर्न ΔT जाँच: कॉन्टैक्ट थर्मामीटर से मोल्ड मैनिफ़ोल्ड इनलेट और आउटलेट पाइप मापें। स्वस्थ लूप 1°C–3°C का ΔT दिखाता है; 6°C से ऊपर ΔT मुड़े हुए होज़, छोटे क्विक-कपलर या मोल्ड के भीतर चूने के स्केल के कारण गंभीर प्रवाह कमी की पुष्टि करता है।</li><li>SSR शॉर्ट-सर्किट जाँच: सॉलिड-स्टेट रिले ओपन होने के बजाय क्लोज्ड (कंडक्टिंग) अवस्था में अधिक फ़ेल होते हैं। यदि PID आउटपुट लाइट बंद होने पर भी तापमान सेटपॉइंट से ऊपर बढ़ता रहे, तो तुरंत हीटर लेग एम्प्स मापें और ओवर-टेम्परेचर ट्रिप रोकने हेतु पावर आइसोलेट करें।</li></ul>
+      <h2>4. मोल्ड-साइड अवरोध बनाम MTC फ़ॉल्ट की पहचान</h2>
+      <p>प्लांट ऑपरेटर अक्सर मोल्ड तापमान नियंत्रक को दोष देते हैं जबकि वास्तविक अवरोध मोल्ड या कनेक्टिंग होज़ के भीतर होता है। आप बाईपास लूप टेस्ट से 60 सेकंड में MTC फ़ॉल्ट को मोल्ड अवरोध से अलग कर सकते हैं।</p>
+      <p>यूनिट को 50°C से नीचे ठंडा करें, मोल्ड होज़ डिस्कनेक्ट करें और सीधे MTC सप्लाई और रिटर्न पोर्ट के बीच एक साफ़ छोटा हाई-टेम्प जंपर होज़ जोड़ें। पंप फिर से चलाएँ: यदि सिस्टम प्रेशर 2.0–3.0 bar पर स्थिर बैठता है, पंप एम्प्स नेमप्लेट रेटिंग पर लौट आते हैं और हीटिंग सेटपॉइंट को सुगमता से पकड़ती है, तो MTC स्वस्थ है और खराबी स्केल जमे मोल्ड चैनलों, खराब चेक-वाल्व क्विक-कपलर या दबे हुए होज़ के भीतर है।</p>
+      <ul><li>हाई-प्रेशर गेज (&gt;5.5 bar) + अधिक रिटर्न ΔT = अवरुद्ध मोल्ड चैनल या पुराने रबर होज़ के भीतर दब चुकी इनर लाइनर।</li><li>लो-प्रेशर गेज (&lt;1.0 bar) + बुलबुलों की आवाज़ = सक्शन-साइड एयर लीक, घिसी पंप मैकेनिकल सील या कम एक्सपेंशन टैंक स्तर।</li><li>मोल्ड की जंग के कणों को सोलेनॉइड और प्लेट हीट एक्सचेंजर जाम करने से रोकने के लिए MTC से पहले रिटर्न पोर्ट पर स्थायी 100-माइक्रोन स्टेनलेस Y-स्ट्रेनर लगाएँ।</li></ul>
+      <h2>5. MTC डाउनटाइम 80% घटाने के लिए निवारक रखरखाव (PM) शेड्यूल</h2>
+      <p>कठोर पानी का कैल्शियम स्केल और ढीले इलेक्ट्रिकल टर्मिनल अधिकांश अनियोजित MTC विफलताओं का कारण बनते हैं। साप्ताहिक, मासिक और अर्धवार्षिक अंतराल पर एक सरल 15-मिनट की निवारक चेकलिस्ट लागू करने से हीटर, पंप सील और सोलेनॉइड का जीवनकाल 5–8 वर्ष से अधिक बढ़ जाता है।</p>
+      <ul><li>साप्ताहिक: इनलेट और रिटर्न Y-स्ट्रेनर स्क्रीन साफ़ करें, ठंडे एक्सपेंशन टैंक का ऑयल लेवल (ऑयल यूनिट) सत्यापित करें और स्थिर-अवस्था संचालन के दौरान प्रेशर गेज स्थिरता जाँचें।</li><li>मासिक: SSR हीटसिंक फ़िन्स और कैबिनेट कूलिंग फ़ैन फ़िल्टर से धूल उड़ाएँ, होज़ में फफोले या रिसाव जाँचें, और 3-फ़ेज़ हीटर कॉन्टैक्टर स्क्रू री-टॉर्क करें (थर्मल लोड साइकलिंग धीरे-धीरे कॉपर लग ढीले कर देती है)।</li><li>त्रैमासिक (वॉटर MTC): जब भी मेक-अप पानी की कठोरता 100 ppm CaCO₃ से अधिक हो, प्लेट हीट एक्सचेंजर और सोलेनॉइड वाल्व को हल्के इनहिबिटेड ऑर्गेनिक डीस्केलर से फ़्लश करें।</li><li>अर्धवार्षिक (ऑयल MTC): रंग, विस्कोसिटी और कार्बन तलछट जाँचने के लिए 100 mL थर्मल ऑयल सैंपल निकालें; सत्यापित करें कि ऑटोमैटिक कूल-डाउन शटडाउन इंटरलॉक सही काम कर रहा है।</li></ul>
+
+        <h2 style="margin-top:42px;">अक्सर पूछे जाने वाले प्रश्न (FAQ)</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>डिस्प्ले सामान्य रीडिंग दिखाने के बावजूद मेरा वॉटर MTC बार-बार हाई-टेम्परेचर (OH) अलार्म क्यों ट्रिप करता है?</span><span class="faq-plus">+</span></summary><p>यह सामान्यतः फंसी हवा या जाम मोल्ड लूप के कारण हीटर बैरल के भीतर स्थिर उबाल, या PID बंद होने के बाद भी हीटर को पावर देते रहने वाले शॉर्ट सॉलिड-स्टेट रिले (SSR) को दर्शाता है। मैनुअल EGO सेफ़्टी थर्मोस्टेट रीसेट करने से पहले PID आउटपुट बंद रखकर हीटर फ़ेज़ एम्प्स जाँचें और तेज़ रिटर्न फ़्लो की पुष्टि करें।</p></details>
+        <details class="faq-item"><summary><span>मेरा MTC तेज़ी से 75°C तक गर्म होता है, फिर अटक जाता है और 95°C सेटपॉइंट तक नहीं पहुँचता—क्या खराबी है?</span><span class="faq-plus">+</span></summary><p>सबसे पहले हीटिंग के दौरान कूलिंग ड्रेन पाइप जाँचें: कूलिंग सोलेनॉइड डायाफ़्राम को हल्का खुला रखने वाला स्केल का एक कण लगातार ठंडा पानी लीक करता है और अधिकतम तापमान को सीमित कर देता है। दूसरा, तीनों हीटर फ़ेज़ पर क्लैंप जाँच करें—एक हीटिंग एलिमेंट खराब होने से 12 kW यूनिट घटकर 8 kW रह जाती है, जो उच्च-तापमान मोल्ड हानि को पार नहीं कर पाती।</p></details>
+        <details class="faq-item"><summary><span>मेरा थर्मल ऑयल MTC ठीक 105°C के आसपास ज़ोर से खड़खड़ाता है और प्रेशर क्यों गिराता है?</span><span class="faq-plus">+</span></summary><p>यह थर्मल ऑयल में फंसी नमी या वॉटर-प्रेशर टेस्ट के बाद मोल्ड चैनलों में बचे पानी से होने वाला क्लासिक स्टीम कैविटेशन है। सारा पानी भाप बनकर निकलने और प्रेशर स्थिर होने तक एयर-वेंट / एग्ज़ॉस्ट वाल्व हल्का खोलकर यूनिट को 105°C–115°C पर रखें, और ऑयल MTC जोड़ने से पहले हमेशा मोल्ड को कंप्रेस्ड एयर से सुखाएँ।</p></details>
+        <details class="faq-item"><summary><span>क्या मैं 120°C या 180°C वॉटर MTC में सामान्य नल का पानी उपयोग कर सकता हूँ?</span><span class="faq-plus">+</span></summary><p>बिना उपचार वाला कठोर नल का पानी 3–6 महीनों में हीटर शीथ और प्लेट हीट एक्सचेंजर पर इंसुलेटिंग कैल्शियम कार्बोनेट स्केल जमा देता है—विशेषकर 90°C के ऊपर जहाँ स्केलिंग तेज़ी से बढ़ती है। SUS 304 पाइपिंग और सोलेनॉइड की सुरक्षा हेतु सॉफ्ट पानी (&lt;50–100 ppm CaCO₃) या संक्षारण अवरोधक युक्त उपचारित क्लोज्ड-लूप पानी उपयोग करें।</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">क्या किसी MTC फ़ॉल्ट में अटके हैं या स्पेयर पार्ट्स चाहिए?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">तेज़ रिमोट डायग्नोस्टिक्स या OEM पंप, SSR और हीटर के 48 घंटे में डिस्पैच के लिए WhatsApp पर हमारे सर्विस इंजीनियरों को अपना अलार्म कोड, प्रेशर रीडिंग और नेमप्लेट फ़ोटो भेजें।</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="MTC तकनीकी सहायता और स्पेयर पार्ट्स" class="btn btn-primary btn-sm">फ़ैक्टरी कोटेशन माँगें →</button>
+            <a data-wa-msg="नमस्ते KronTherm, मैंने आपकी MTC अलार्म ट्रबलशूटिंग गाइड पढ़ी है और मुझे अपने मोल्ड तापमान नियंत्रक के लिए डायग्नोस्टिक सहायता या रिप्लेसमेंट पार्ट्स चाहिए।" class="btn btn-wa btn-sm">WhatsApp पर इंजीनियर से जुड़ें</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">उत्पाद</span>
+            <h2 class="h2">इस प्रक्रिया के लिए अनुशंसित उपकरण</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">सभी 20 मॉडल →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-W120 मानक 120°C वॉटर मोल्ड तापमान नियंत्रक का फ्रंट व्यू" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 सीरीज़ · मानक वॉटर टाइप (120°C तक)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C वॉटर टाइप MTC (MT-W120)</a></h3>
+              <p>उच्च-दक्षता इंजेक्शन और ब्लो मोल्डिंग के लिए ±0.1°C PID सटीकता और SUS 304 पाइपिंग वाला क्लोज्ड-लूप 120°C वॉटर मोल्ड तापमान नियंत्रक (MTC)।</p>
+              <div class="submodel-meta"><span class="submodel-chip">अधिकतम तापमान: 120°C</span><span class="submodel-chip">सटीकता: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-O200 200°C थर्मल ऑयल मोल्ड तापमान नियंत्रक कैबिनेट" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-O200 सीरीज़ · मानक थर्मल ऑयल (200°C तक)</div>
+              <h3><a href="../products/oil-mold-temperature-controller-200c.html">200°C थर्मल ऑयल MTC (MT-O200)</a></h3>
+              <p>रबर, थर्मोसेट और इंजीनियरिंग प्लास्टिक मोल्ड के लिए इनडायरेक्ट शेल-एंड-ट्यूब कूलिंग और SUS 304 पाइपिंग वाला लो-प्रेशर 200°C थर्मल ऑयल मोल्ड तापमान नियंत्रक (MTC)।</p>
+              <div class="submodel-meta"><span class="submodel-chip">अधिकतम तापमान: 200°C</span><span class="submodel-chip">सटीकता: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="../products/oil-mold-temperature-controller-200c.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-NP नेगेटिव प्रेशर लीक-स्टॉप वॉटर मोल्ड तापमान नियंत्रक" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-NP सीरीज़ · वैक्यूम सक्शन लीक-स्टॉप वॉटर MTC</div>
+              <h3><a href="../products/negative-pressure-mold-temperature-controller.html">नेगेटिव प्रेशर MTC (MT-NP)</a></h3>
+              <p>डुअल-मोड नेगेटिव प्रेशर लीक-स्टॉप मोल्ड तापमान नियंत्रक जो रिसाव और डाउनटाइम रोकने के लिए वैक्यूम के तहत दरार वाले या घिसे मोल्ड से पानी खींचता है।</p>
+              <div class="submodel-meta"><span class="submodel-chip">वैक्यूम मोड: 95°C तक</span><span class="submodel-chip">पॉज़िटिव मोड: 120°C तक</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="../products/negative-pressure-mold-temperature-controller.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">तकनीकी गाइड</span>
+            <h2 class="h2">संबंधित इंजीनियरिंग गाइड</h2>
+          </div>
+          <a href="index.html" class="text-link">सभी 16 गाइड →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">वॉटर टाइप बनाम ऑयल टाइप मोल्ड तापमान नियंत्रक (MTC): सही चयन कैसे करें</a></h3>
+              <p>ऊष्मा अंतरण दक्षता, ऑपरेटिंग तापमान सीमा (120°C / 180°C / 350°C), रखरखाव लागत और उपयुक्त रेज़िन अनुप्रयोगों की तुलना करें।</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">पूरी गाइड पढ़ें →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>गाइड 12</span></div>
+              <h3><a href="thermal-oil-selection-carbon-prevention.html">300°C–350°C MTC के लिए हीट ट्रांसफ़र ऑयल का चयन और कार्बन जमाव की रोकथाम</a></h3>
+              <p>200°C–350°C ऑयल MTC के लिए सही मिनरल या सिंथेटिक थर्मल फ़्लूइड चुनें और कार्बन कोकिंग रोकने हेतु प्रमाणित कूल-डाउन, डीहाइड्रेशन व ऑयल-टेस्टिंग नियम अपनाएँ।</p>
+            </div>
+            <a href="thermal-oil-selection-carbon-prevention.html" class="text-link">पूरी गाइड पढ़ें →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>गाइड 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">मोल्ड तापमान नियंत्रक (MTC) हीटिंग पावर की गणना कैसे करें (kW फ़ॉर्मूला और उदाहरण)</a></h3>
+              <p>मोल्ड भार चार्ट, थर्मल हानि कारक, टर्बुलेंट पंप फ़्लो गणित तथा हल किए गए वॉटर और ऑयल उदाहरणों के साथ मोल्ड तापमान नियंत्रक हीटिंग पावर फ़ॉर्मूला समझें।</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">पूरी गाइड पढ़ें →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">होम</a> ·
+          <a href="../products/index.html">उत्पाद</a> ·
+          <a href="../resources/index.html">तकनीकी गाइड</a> ·
+          <a href="../applications.html">अनुप्रयोग</a> ·
+          <a href="../factory.html">फ़ैक्टरी और गुणवत्ता आश्वासन (QA)</a> ·
+          <a href="../contact.html">संपर्क</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>निःशुल्क इंजीनियरिंग साइज़िंग टूल:</span>
+        <a href="../tools/mtc-power-calculator.html">MTC kW पावर कैलकुलेटर</a>
+        <a href="../tools/chiller-sizing-calculator.html">चिलर साइज़िंग कैलकुलेटर</a>
+        <span style="margin-left:8px;">वैश्विक निर्यात बाज़ार:</span>
+        <a href="../markets/mexico-latam.html">मेक्सिको और लैटिन अमेरिका</a>
+        <a href="../markets/middle-east.html">मध्य पूर्व और MENA</a>
+        <a href="../markets/southeast-asia.html">दक्षिण-पूर्व एशिया</a>
+        <a href="../markets/india.html">भारत</a>
+        <a href="../markets/turkey.html">तुर्किये</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-common-alarms-troubleshooting.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/mtc-common-alarms-troubleshooting.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-common-alarms-troubleshooting.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-common-alarms-troubleshooting.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/mtc-common-alarms-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-common-alarms-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-common-alarms-troubleshooting.html" hreflang="hi" data-footer-lang="hi" class="active" aria-current="page">हिन्दी</a>
+        <a href="../../ar/resources/mtc-common-alarms-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-common-alarms-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="नमस्ते, मैं उपकरण साइज़िंग और मूल्य के बारे में KronTherm इंजीनियर से बात करना चाहता हूँ।" class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>इंजीनियर से पूछें</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="नमस्ते, मैं उपकरण साइज़िंग और मूल्य के बारे में KronTherm इंजीनियर से बात करना चाहता हूँ।" class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="फ़ैक्टरी डायरेक्ट कोटेशन" class="btn btn-primary">कोटेशन लें</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">फ़ैक्टरी डायरेक्ट कोटेशन</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">फ़ैक्टरी डायरेक्ट कोटेशन माँगें</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">हमारे एप्लिकेशन इंजीनियर 1 कार्य-घंटे के भीतर तकनीकी विशिष्टताओं और फ़ैक्टरी मूल्य के साथ उत्तर देंगे।</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="आपका नाम *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / फ़ोन (कंट्री कोड सहित) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="कार्य ईमेल *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="मॉडल, kW/HP क्षमता, स्थानीय वोल्टेज (जैसे 380V 50Hz / 440V 60Hz) और मात्रा बताएँ..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">फ़ैक्टरी कोटेशन के लिए पूछताछ भेजें →</button>
+        </form>
+        <div class="modal-divider">या सीधे WhatsApp पर चैट करें</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/hi.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

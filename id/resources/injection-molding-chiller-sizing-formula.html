@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/injection-molding-chiller-sizing-formula.html">
+  <title>Rumus &amp; Tabel Perhitungan Chiller Injection Molding | KronTherm</title>
+  <meta name="description" content="Hitung tonase dan HP chiller injection molding yang akurat dengan rumus entalpi resin, contoh hitungan, dan tabel ukuran 100T–1000T dari KronTherm.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/id/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/chiller-air.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Rumus &amp; Tabel Perhitungan Chiller Injection Molding | KronTherm">
+  <meta property="og:description" content="Hitung tonase dan HP chiller injection molding yang akurat dengan rumus entalpi resin, contoh hitungan, dan tabel ukuran 100T–1000T dari KronTherm.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/id/resources/injection-molding-chiller-sizing-formula.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rumus &amp; Tabel Perhitungan Chiller Injection Molding | KronTherm">
+  <meta name="twitter:description" content="Hitung tonase dan HP chiller injection molding yang akurat dengan rumus entalpi resin, contoh hitungan, dan tabel ukuran 100T–1000T dari KronTherm.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://jw689132-ship-it.github.io/mowenji/id/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Panduan Teknis",
+          "item": "https://jw689132-ship-it.github.io/mowenji/id/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Rumus Perhitungan Tonase & HP Chiller",
+          "item": "https://jw689132-ship-it.github.io/mowenji/id/resources/injection-molding-chiller-sizing-formula.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Rumus Perhitungan Tonase & HP Chiller Injection Molding (Dengan Tabel 100T–1000T)",
+      "description": "Hitung tonase dan HP chiller injection molding yang akurat dengan rumus entalpi resin, contoh hitungan, dan tabel ukuran 100T–1000T dari KronTherm.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg"
+      ],
+      "inLanguage": "id",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/id/resources/injection-molding-chiller-sizing-formula.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Berapa ton kapasitas chiller yang saya butuhkan untuk mesin injection molding 500 ton?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Untuk pencetakan PP atau ABS umum pada mesin 500T (kapasitas 80–130 kg/h), pendinginan cetakan biasanya memerlukan 11–17,5 kW (3,1–5,0 RT), cocok dengan chiller berpendingin udara 8–10 HP pada ambien 35°C. Jika mesin mencetak kemasan dinding tipis berkecepatan tinggi di 180+ kg/h atau beroperasi di bengkel 45°C, naikkan ke 12–15 HP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Haruskah chiller injection molding saya juga mendinginkan oli hidrolik mesin cetak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Di sebagian besar pabrik, tidak. Oli hidrolik memerlukan air pendingin 28°C–32°C, yang ditangani secara efisien oleh cooling tower berbiaya rendah. Mengalirkan oli hidrolik ke chiller 10°C menyedot 25%–35% tonase chiller tambahan dan menggandakan biaya listrik per kW panas yang dibuang, jadi hanya gunakan chiller untuk oli di lokasi terbatas air sirkuit tertutup atau bengkel kecil berisi 1–2 mesin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapa ΔT air dingin yang ideal melintasi cetakan injeksi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Targetkan selisih suhu (ΔT) 2°C–3°C antara saluran masuk dan keluar cetakan untuk komponen presisi, dan jangan melebihi 5°C. ΔT di atas 5°C menandakan kecepatan aliran tidak memadai, menimbulkan penyusutan tidak merata, kelengkungan, dan titik panas dekat bos tebal atau gate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana konversi 1 HP chiller ke kW dan Ton Refrigerasi (RT)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pada chiller plastik industri di rating standar (air keluar 7°C–10°C, ambien 35°C), 1 HP nominal menghasilkan sekitar 2,9–3,0 kW (0,83–0,85 RT) untuk unit berpendingin udara dan 3,3–3,5 kW (0,94–1,00 RT) untuk unit berpendingin air. Selalu verifikasi kW pendinginan terukur ketimbang hanya mengandalkan HP motor."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Produsen Sumber Bersertifikasi ISO 9001:2015 &amp; CE · Pengiriman Suku Cadang Global 48 Jam</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasar Ekspor</a>
+          <a href="../factory.html">Pabrik &amp; QA</a>
+          <a href="../resources/index.html">Panduan Teknis</a>
+          <a data-wa-msg="Halo, saya ingin meminta harga pabrik dan saran perhitungan ukuran dari KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>SISTEM TERMAL &amp; PERALATAN BANTU</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Produk</a>
+            <a href="../applications.html">Aplikasi</a>
+            <a href="../factory.html">Pabrik &amp; QA</a>
+            <a href="../resources/index.html" class="active">Panduan Teknis</a>
+            <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+            <a href="../markets/mexico-latam.html">Pasar Ekspor</a>
+            <a href="../contact.html">Kontak</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Halo, saya ingin meminta harga pabrik dan saran perhitungan ukuran dari KronTherm." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Penawaran Langsung Pabrik" class="btn btn-primary btn-sm">Minta Penawaran</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Produk</a>
+          <a href="../applications.html">Aplikasi</a>
+          <a href="../factory.html">Pabrik &amp; QA</a>
+          <a href="../resources/index.html">Panduan Teknis</a>
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasar Ekspor</a>
+          <a href="../contact.html">Kontak</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Beranda</a> /
+      <a href="index.html">Panduan Teknis</a> /
+      <strong>Rumus Perhitungan Tonase &amp; HP Chiller</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">PANDUAN 02 · CHILLER INDUSTRI</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Rumus Perhitungan Tonase &amp; HP Chiller Injection Molding (Dengan Tabel 100T–1000T)</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">Oleh Tim Teknik Termal KronTherm · Diperbarui 2026 · 8 menit baca</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Rumus Perhitungan Tonase &amp; HP Chiller Injection Molding (Dengan Tabel 100T–1000T)" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Aturan Praktis Teknik Cepat</div>
+          <p>Untuk estimasi awal cepat, alokasikan 1 ton refrigerasi (3,52 kW) per 50–60 ton gaya cekam (clamping force) untuk resin semi-kristalin siklus cepat (PP, HDPE, PA) atau per 70–85 ton untuk polimer amorf (ABS, PS, PC). Untuk pengadaan akhir, selalu verifikasi ekstraksi panas cetakan bersih dari kapasitas resin per jam (kg/h × ΔH ÷ 3.600), kalikan faktor keamanan 1,20–1,30, dan terapkan derating ambien bila udara ruang kerja melampaui 35°C.</p>
+        </div>
+
+      <h2>1. Rumus Inti Perhitungan Chiller Berdasarkan Kapasitas Resin</h2>
+      <p>Menentukan ukuran chiller injection molding semata-mata dari tonase cekam mesin sering kali menghasilkan kapasitas kurang 30% pada lini kemasan dinding tipis dan kelebihan 40% pada mesin cetak teknis dinding tebal. Beban termal aktual yang masuk ke rongga cetakan berasal dari massa plastik cair yang diinjeksikan per jam serta total entalpi (panas sensibel ditambah panas laten kristalisasi) yang dibuang antara suhu injeksi lelehan dan suhu pelepasan produk.</p>
+      <p>Rumus Inti Pendinginan Cetakan: Q_mold (kW) = [M (kg/h) × ΔH (kJ/kg)] ÷ 3.600. Konversi kW ke Ton Refrigerasi (RT) dengan membagi 3,517 (1 RT = 3,517 kW = 3.024 kcal/h = 12.000 BTU/h). Untuk memperoleh daya kuda (HP) nominal chiller berpendingin udara pada standar ambien 35°C dan air keluar 7°C–10°C, bagi beban pendinginan desain (kW) dengan 2,9–3,0 kW/HP (atau 3,3–3,5 kW/HP untuk chiller berpendingin air).</p>
+      <ul><li>Kapasitas resin per jam M (kg/h) = [Berat Total Injeksi termasuk cold runner (g) ÷ 1.000] × [3.600 ÷ Waktu Siklus (detik)].</li><li>Polimer semi-kristalin (PP, HDPE, LDPE, POM, PA) melepaskan panas laten peleburan signifikan saat memadat sehingga memerlukan kapasitas pendinginan 55%–85% lebih tinggi per kg dibandingkan resin amorf (ABS, PS, PMMA).</li><li>Tambahkan faktor keamanan desain 1,20–1,25 untuk menutup radiasi manifold hot-runner, perolehan panas pipa air dingin, dan optimasi waktu siklus di masa depan.</li><li>Usahakan pendinginan oli hidrolik pada sirkuit cooling tower terpisah 28°C–32°C bila memungkinkan; mendinginkan oli hidrolik dengan air dingin 10°C memboroskan 25%–35% kapasitas chiller pada panas berderajat rendah.</li></ul>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Jenis Resin</th><th>Struktur Polimer</th><th>Suhu Leleh → Ejeksi</th><th>Pelepasan Panas ΔH (kJ/kg)</th><th>Kapasitas per 1 RT (3,52 kW)</th></tr></thead><tbody>
+            <tr><td>HDPE</td><td>Semi-kristalin</td><td>220°C → 65°C</td><td>550 kJ/kg</td><td>23.0 kg/h</td></tr>
+            <tr><td>PA6 / PA66 (Nilon)</td><td>Semi-kristalin</td><td>275°C → 95°C</td><td>510 kJ/kg</td><td>24.8 kg/h</td></tr>
+            <tr><td>PP (Polipropilena)</td><td>Semi-kristalin</td><td>220°C → 70°C</td><td>460 kJ/kg</td><td>27.5 kg/h</td></tr>
+            <tr><td>LDPE</td><td>Semi-kristalin</td><td>200°C → 60°C</td><td>470 kJ/kg</td><td>26.9 kg/h</td></tr>
+            <tr><td>PET (Preform)</td><td>Pendinginan cepat</td><td>275°C → 75°C</td><td>400 kJ/kg</td><td>31.6 kg/h</td></tr>
+            <tr><td>PC (Polikarbonat)</td><td>Amorf</td><td>290°C → 110°C</td><td>330 kJ/kg</td><td>38.4 kg/h</td></tr>
+            <tr><td>ABS</td><td>Amorf</td><td>230°C → 75°C</td><td>300 kJ/kg</td><td>42.2 kg/h</td></tr>
+            <tr><td>PS / GPPS</td><td>Amorf</td><td>210°C → 70°C</td><td>250 kJ/kg</td><td>50.6 kg/h</td></tr>
+            <tr><td>PVC Kaku</td><td>Amorf</td><td>185°C → 65°C</td><td>195 kJ/kg</td><td>64.9 kg/h</td></tr>
+          </tbody></table></div>
+      <h2>2. Contoh Perhitungan Langkah demi Langkah (Mesin Cetak PP 350T)</h2>
+      <p>Tinjau mesin injection molding servo-hidrolik 350 ton yang memproduksi klip trim otomotif polipropilena (PP). Cetakan cold-runner 4 rongga memiliki berat total shot 420 g (0,42 kg) dengan waktu siklus 24 detik di ruang kerja yang udara musim panasnya mencapai 40°C. Pendingin oli hidrolik berjalan di cooling tower yang ada, sehingga chiller menangani pendinginan cetakan secara khusus.</p>
+      <p>Langkah 1 — Hitung kapasitas per jam: 3.600 ÷ 24 detik = 150 shot/jam; M = 0,42 kg × 150 = 63 kg/h. Langkah 2 — Beban panas cetakan bersih: Q_mold = (63 × 460) ÷ 3.600 = 8,05 kW (2,29 RT). Langkah 3 — Terapkan faktor keamanan 1,25 untuk kerugian manifold dan cadangan siklus: Q_design = 8,05 × 1,25 = 10,06 kW (2,86 RT). Langkah 4 — Derating untuk udara ambien 40°C (chiller berpendingin udara standar kehilangan ~12% kapasitas di 40°C dibanding rating katalog 35°C): Q_nominal = 10,06 ÷ 0,88 = 11,43 kW (3,25 RT). Langkah 5 — Konversi ke HP berpendingin udara: 11,43 ÷ 2,9 = 3,94 HP, maka pilih chiller industri berpendingin udara 5 HP (~14,5 kW nominal pada 35°C).</p>
+      <ul><li>Pemeriksaan Aliran Air Dingin: Aliran (L/min) = (Q_design kW × 14,33) ÷ ΔT. Untuk 10,06 kW pada kenaikan suhu cetakan ketat 3°C, aliran yang dibutuhkan = (10,06 × 14,33) ÷ 3 = 48,1 L/min (2,88 m³/h).</li><li>Pemeriksaan Head Pompa: Cetakan multi-rongga standar dengan quick-coupler memerlukan tekanan diferensial 2,5–3,5 bar (head 25–35 m) untuk mempertahankan aliran turbulen (bilangan Reynolds Re &gt; 4.000) melintasi sirkuit paralel.</li><li>Jika mesin cetak ini juga membuang 6,0 kW panas oli hidrolik ke chiller, total beban desain melonjak menjadi 17,5 kW sehingga membutuhkan chiller 8 HP alih-alih 5 HP.</li></ul>
+      <h2>3. Tabel Pemilihan Chiller Injection Molding 100T–1000T</h2>
+      <p>Saat merancang tata letak ruang cetak baru atau menganggarkan instalasi pendingin sentral sebelum berat shot cetakan pasti ditetapkan, gunakan tabel referensi tonase mesin cetak di bawah ini. Nilai mengasumsikan pendinginan cetakan khusus pada pasokan air 10°C–12°C, udara ambien 35°C, dan produksi campuran PP/ABS dengan rasio cold-runner normal.</p>
+      <p>Untuk mesin cetak kemasan dinding tipis berkecepatan tinggi (misalnya siklus wadah makanan IML 5–8 detik) atau lini preform PET, naikkan satu hingga dua ukuran chiller di atas kolom standar karena kapasitas kg/h per jamnya kira-kira dua kali lipat pencetakan umum.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Gaya Cekam Mesin Cetak</th><th>Kapasitas Umum (kg/h)</th><th>Beban Cetakan Bersih (kW / RT)</th><th>HP Berpendingin Udara Disarankan</th><th>Target Aliran (L/min pada ΔT 3°C)</th></tr></thead><tbody>
+            <tr><td>100T</td><td>15–25 kg/h</td><td>2.0–3.2 kW (0.6–0.9 RT)</td><td>2–3 HP</td><td>10–16 L/min</td></tr>
+            <tr><td>160T</td><td>25–40 kg/h</td><td>3.5–5.5 kW (1.0–1.6 RT)</td><td>3 HP</td><td>17–26 L/min</td></tr>
+            <tr><td>250T</td><td>40–65 kg/h</td><td>5.5–8.5 kW (1.6–2.4 RT)</td><td>5 HP</td><td>26–41 L/min</td></tr>
+            <tr><td>350T</td><td>55–90 kg/h</td><td>7.5–12.0 kW (2.1–3.4 RT)</td><td>5–8 HP</td><td>36–57 L/min</td></tr>
+            <tr><td>500T</td><td>80–130 kg/h</td><td>11.0–17.5 kW (3.1–5.0 RT)</td><td>8–10 HP</td><td>53–84 L/min</td></tr>
+            <tr><td>650T</td><td>110–175 kg/h</td><td>15.0–23.0 kW (4.3–6.5 RT)</td><td>10–12 HP</td><td>72–110 L/min</td></tr>
+            <tr><td>800T</td><td>140–220 kg/h</td><td>19.0–29.0 kW (5.4–8.2 RT)</td><td>12–15 HP</td><td>91–139 L/min</td></tr>
+            <tr><td>1,000T</td><td>180–280 kg/h</td><td>24.0–37.0 kW (6.8–10.5 RT)</td><td>15–20 HP</td><td>115–177 L/min</td></tr>
+          </tbody></table></div>
+      <h2>4. Faktor Diversitas Chiller Sentral untuk Pabrik Multi-Mesin</h2>
+      <p>Saat menentukan ukuran sistem air dingin sentral yang melayani 6 hingga 30 mesin injection molding, menjumlahkan seluruh beban puncak nameplate setiap mesin tanpa faktor diversitas akan membuat instalasi terlalu besar dan memicu short-cycling pada shift beban rendah. Sebaliknya, memakai faktor diversitas terlalu rendah membuat cetakan kekurangan pendinginan di puncak siang musim panas saat semua mesin mencetak wadah PP serentak.</p>
+      <p>Di fasilitas multi-mesin, terapkan faktor diversitas 0,85 untuk 4–8 mesin, 0,80 untuk 9–15 mesin, dan 0,75 untuk 16+ mesin dengan jadwal produk campuran—kecuali semua mesin menjalankan cetakan kemasan kontinu 24/7 identik, dalam hal ini gunakan 0,95–1,00. Pasangkan sistem sentral dengan chiller scroll sirkuit ganda atau chiller screw Hanbell (pentahapan kapasitas 25%–50%–75%–100%) ditambah tangki penyangga berinsulasi berukuran 10–15 liter per kW pendinginan untuk menstabilkan suhu air dalam ±0,5°C.</p>
+      <ul><li>Aturan praktis tangki penyangga: Chiller sentral 100 kW memerlukan tangki penyangga baja tahan karat berinsulasi 1.000–1.500 L untuk mencegah kompresor sering hidup-mati selama pergantian cetakan.</li><li>Pasang sirkuit pompa proses penggerak frekuensi variabel (VFD) sekunder agar tekanan header tetap konstan di 3,5–4,0 bar baik saat 4 mesin maupun 20 mesin terbuka.</li><li>Gunakan dua chiller independen (redundansi N+1 atau 2×50%) pada pabrik di atas 60 HP agar pembersihan kondensor terjadwal tidak pernah menghentikan produksi.</li></ul>
+      <h2>5. Empat Jebakan Perhitungan yang Menyebabkan Pergeseran Waktu Siklus</h2>
+      <p>Sekalipun kW hasil hitungan cocok dengan beban resin di atas kertas, ruang cetak injeksi di lapangan sering kehilangan kapasitas pendinginan efektif akibat ketidaksesuaian suhu air dingin, panas ambien, dan desain hidrolik yang buruk. Memperbaiki keempat faktor ini sejak pemilihan peralatan mencegah pemanjangan siklus kronis saat musim panas.</p>
+      <p>Jangan pernah berasumsi bahwa HP nominal setara dengan pendinginan yang seragam di semua merek atau titik operasi. Menurunkan suhu pasokan air dingin dari 12°C ke 6°C mengurangi kapasitas pendinginan kompresor sekitar 15%–18% karena densitas gas hisap menurun. Selalu minta kurva kapasitas chiller pada suhu air keluar (LWT) pasti dan suhu ambien puncak musim panas Anda.</p>
+      <ul><li>Mengabaikan suhu air keluar (LWT): Chiller 10 HP yang menghasilkan 30 kW pada LWT 12°C mungkin hanya menghasilkan 25 kW pada LWT 6°C.</li><li>Selang cetakan dan quick-coupler terlalu kecil: Mengecilkan ID selang dari 12 mm ke 8 mm melipatgandakan penurunan tekanan empat kali lipat, memaksa aliran ke rezim laminar (Re &lt; 2.300) dan memangkas perpindahan panas hingga 50%.</li><li>Pengembunan cetakan di bengkel lembap: Di iklim kelembapan RH 75%+ (Asia Tenggara, pesisir India, Tiongkok selatan), air dingin di bawah 12°C–14°C mengembun di permukaan cetakan—gunakan pengecekan titik embun atau dehumidifier cetakan alih-alih menyetel 7°C secara membabi buta.</li><li>Menempatkan chiller berpendingin udara di dalam ruangan tanpa ducting buangan: Setiap chiller 10 HP membuang ~38 kW panas ke ruangan, mendorong suhu ambien melampaui 42°C dan memicu trip tekanan tinggi.</li></ul>
+
+        <h2 style="margin-top:42px;">Pertanyaan yang Sering Diajukan</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Berapa ton kapasitas chiller yang saya butuhkan untuk mesin injection molding 500 ton?</span><span class="faq-plus">+</span></summary><p>Untuk pencetakan PP atau ABS umum pada mesin 500T (kapasitas 80–130 kg/h), pendinginan cetakan biasanya memerlukan 11–17,5 kW (3,1–5,0 RT), cocok dengan chiller berpendingin udara 8–10 HP pada ambien 35°C. Jika mesin mencetak kemasan dinding tipis berkecepatan tinggi di 180+ kg/h atau beroperasi di bengkel 45°C, naikkan ke 12–15 HP.</p></details>
+        <details class="faq-item"><summary><span>Haruskah chiller injection molding saya juga mendinginkan oli hidrolik mesin cetak?</span><span class="faq-plus">+</span></summary><p>Di sebagian besar pabrik, tidak. Oli hidrolik memerlukan air pendingin 28°C–32°C, yang ditangani secara efisien oleh cooling tower berbiaya rendah. Mengalirkan oli hidrolik ke chiller 10°C menyedot 25%–35% tonase chiller tambahan dan menggandakan biaya listrik per kW panas yang dibuang, jadi hanya gunakan chiller untuk oli di lokasi terbatas air sirkuit tertutup atau bengkel kecil berisi 1–2 mesin.</p></details>
+        <details class="faq-item"><summary><span>Berapa ΔT air dingin yang ideal melintasi cetakan injeksi?</span><span class="faq-plus">+</span></summary><p>Targetkan selisih suhu (ΔT) 2°C–3°C antara saluran masuk dan keluar cetakan untuk komponen presisi, dan jangan melebihi 5°C. ΔT di atas 5°C menandakan kecepatan aliran tidak memadai, menimbulkan penyusutan tidak merata, kelengkungan, dan titik panas dekat bos tebal atau gate.</p></details>
+        <details class="faq-item"><summary><span>Bagaimana konversi 1 HP chiller ke kW dan Ton Refrigerasi (RT)?</span><span class="faq-plus">+</span></summary><p>Pada chiller plastik industri di rating standar (air keluar 7°C–10°C, ambien 35°C), 1 HP nominal menghasilkan sekitar 2,9–3,0 kW (0,83–0,85 RT) untuk unit berpendingin udara dan 3,3–3,5 kW (0,94–1,00 RT) untuk unit berpendingin air. Selalu verifikasi kW pendinginan terukur ketimbang hanya mengandalkan HP motor.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Butuh Perhitungan Chiller Gratis untuk Mesin Cetak Anda?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Bagikan tonase mesin cetak, jenis resin, kapasitas kg/h per jam, dan suhu ambien puncak musim panas Anda—engineer KronTherm akan mengirimkan lembar perhitungan kW/HP akurat dalam 1 jam.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Perhitungan &amp; Penawaran Chiller Injection Molding" class="btn btn-primary btn-sm">Minta Penawaran Pabrik →</button>
+            <a data-wa-msg="Halo KronTherm, saya telah membaca panduan perhitungan chiller injection molding Anda dan memerlukan bantuan menghitung HP chiller yang tepat untuk mesin cetak saya." class="btn btn-wa btn-sm">WhatsApp Engineer</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Produk</span>
+            <h2 class="h2">Peralatan yang Direkomendasikan untuk Proses Ini</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Semua 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Tampak depan chiller industri tipe box berpendingin udara KronTherm Seri AC" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Seri AC · Pendinginan Proses Plug-and-Play</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">Chiller Box Berpendingin Udara (Seri AC)</a></h3>
+              <p>Chiller box berpendingin udara plug-and-play dari 3 hingga 60 HP dengan kompresor scroll Copeland dan tangki baja tahan karat bawaan tanpa memerlukan cooling tower.</p>
+              <div class="submodel-meta"><span class="submodel-chip">KAPASITAS: 3–60 HP</span><span class="submodel-chip">SUHU KELUAR: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Mulai $180 USD</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="Chiller twin-screw sentral berpendingin air KronTherm Seri WCS" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Seri WCS · Pabrik Sentral Tugas Berat</div>
+              <h3><a href="../products/water-cooled-screw-chiller.html">Chiller Screw Berpendingin Air (Seri WCS)</a></h3>
+              <p>Chiller twin-screw sentral berpendingin air dari 40 hingga 200 HP dengan kompresor Hanbell atau Bitzer dan kontrol Siemens PLC untuk pendinginan pabrik 24/7.</p>
+              <div class="submodel-meta"><span class="submodel-chip">KAPASITAS: 40–200 HP</span><span class="submodel-chip">BEBAN PENDINGINAN: 135–675 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Mulai $180 USD</span>
+                <a href="../products/water-cooled-screw-chiller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Chiller industri berpendingin udara tropikalisasi suhu ambien tinggi 48°C KronTherm AC-T48" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Seri AC-T48 · Tugas Suhu Ambien Tinggi T3 Sejati</div>
+              <h3><a href="../products/tropical-48c-industrial-chiller.html">Chiller Tropis 48°C (Seri AC-T48)</a></h3>
+              <p>Chiller industri tropikalisasi T3 sejati berating suhu lingkungan hingga 48°C dengan kompresor R134a dan kondensor berlapis epoksi berukuran besar yang meniadakan trip tekanan tinggi musim panas.</p>
+              <div class="submodel-meta"><span class="submodel-chip">AMBIEN MAKS: Hingga 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: R134a Tekanan Rendah</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Mulai $180 USD</span>
+                <a href="../products/tropical-48c-industrial-chiller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Panduan Teknis</span>
+            <h2 class="h2">Panduan Teknik Terkait</h2>
+          </div>
+          <a href="index.html" class="text-link">Semua 16 Panduan →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLER INDUSTRI</span><span>PANDUAN 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">Chiller Industri Berpendingin Udara vs. Berpendingin Air: Perbandingan Listrik, Air &amp; TCO 5 Tahun</a></h3>
+              <p>Bandingkan chiller industri berpendingin udara dan berpendingin air mencakup konsumsi listrik 5 tahun, penguapan air cooling tower, biaya kimia pengolahan air, dan titik impas TCO 40–60 HP.</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Baca Panduan Lengkap →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLER INDUSTRI</span><span>PANDUAN 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">Menghitung Ukuran Chiller Industri untuk Bengkel 45°C–48°C: Panduan Timur Tengah, India &amp; Meksiko</a></h3>
+              <p>Cegah trip tekanan tinggi siang hari di pabrik Timur Tengah, India, dan Meksiko dengan faktor derating chiller 45°C–48°C, spesifikasi T3 R134a, dan pedoman instalasi outdoor.</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">Baca Panduan Lengkap →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>PANDUAN 10</span></div>
+              <h3><a href="mtc-vs-chiller-injection-molding-guide.html">Pengontrol Suhu Cetakan (MTC) vs. Chiller Industri: Apakah Anda Membutuhkan Keduanya?</a></h3>
+              <p>Pelajari kapan mesin injection molding membutuhkan chiller saja, MTC saja, atau sirkuit gabungan air dingin-MTC untuk mengendalikan waktu siklus dan kualitas produk.</p>
+            </div>
+            <a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">Baca Panduan Lengkap →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Beranda</a> ·
+          <a href="../products/index.html">Produk</a> ·
+          <a href="../resources/index.html">Panduan Teknis</a> ·
+          <a href="../applications.html">Aplikasi</a> ·
+          <a href="../factory.html">Pabrik &amp; QA</a> ·
+          <a href="../contact.html">Kontak</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Alat Perhitungan Teknik Gratis:</span>
+        <a href="../tools/mtc-power-calculator.html">Kalkulator Daya kW MTC</a>
+        <a href="../tools/chiller-sizing-calculator.html">Kalkulator Kapasitas Chiller</a>
+        <span style="margin-left:8px;">Pasar Ekspor Global:</span>
+        <a href="../markets/mexico-latam.html">Meksiko &amp; Amerika Latin</a>
+        <a href="../markets/middle-east.html">Timur Tengah &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Asia Tenggara</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Turki</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/injection-molding-chiller-sizing-formula.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/injection-molding-chiller-sizing-formula.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/injection-molding-chiller-sizing-formula.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/injection-molding-chiller-sizing-formula.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/injection-molding-chiller-sizing-formula.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/injection-molding-chiller-sizing-formula.html" hreflang="id" data-footer-lang="id" class="active" aria-current="page">Bahasa Indonesia</a>
+        <a href="../../ms/resources/injection-molding-chiller-sizing-formula.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/injection-molding-chiller-sizing-formula.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/injection-molding-chiller-sizing-formula.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/injection-molding-chiller-sizing-formula.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Halo, saya ingin berbicara dengan engineer KronTherm mengenai pemilihan kapasitas dan harga peralatan." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Tanya Engineer</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Halo, saya ingin berbicara dengan engineer KronTherm mengenai pemilihan kapasitas dan harga peralatan." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Penawaran Langsung Pabrik" class="btn btn-primary">Minta Penawaran</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Penawaran Langsung Pabrik</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Minta Penawaran Langsung Pabrik</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Engineer aplikasi kami akan merespons dalam 1 jam kerja beserta spesifikasi dan harga pabrik.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Nama Anda *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Telepon (dengan kode negara) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Email Kerja *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Cantumkan model, kapasitas kW/HP, tegangan lokal (misal 380V 50Hz / 440V 60Hz), dan jumlah..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Kirim Permintaan Penawaran Pabrik →</button>
+        </form>
+        <div class="modal-divider">Atau Chat Langsung di WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/id.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

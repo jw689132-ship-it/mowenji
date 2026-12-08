@@ -27,7 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="hi_IN">
@@ -130,6 +130,51 @@
           "value": "CE, ISO 9001:2015, RoHS"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "वॉटर-टाइप (120°C–180°C) और थर्मल ऑयल (200°C–350°C) मोल्ड तापमान नियंत्रक (MTC) के बीच चयन कैसे करें?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "जब भी आपकी आवश्यक मोल्ड सतह का तापमान 180°C या उससे कम हो, तो वॉटर-टाइप मोल्ड तापमान नियंत्रक (MTC) चुनें। थर्मल ऑयल की तुलना में पानी की विशिष्ट ऊष्मा क्षमता लगभग दोगुनी होती है और ऊष्मा अंतरण दक्षता बेहतर होती है; यह बिना तेल की गंध के स्वच्छ चलता है और इसकी परिचालन लागत कम होती है। 100°C से ऊपर के तापमान के लिए प्रेशराइज्ड 180°C वॉटर यूनिट का उपयोग करें ताकि पानी बिना उबले तरल अवस्था में बना रहे। 200°C–350°C की आवश्यकता वाली प्रक्रियाओं—जैसे एल्युमिनियम/ज़िंक डाई कास्टिंग, PEEK/PPS/LCP इंजीनियरिंग रेज़िन, रबर वल्केनाइज़ेशन या नॉन-प्रेशराइज्ड उच्च-तापमान मोल्ड—के लिए थर्मल ऑयल MTC का चयन करें।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "अपनी मोल्डिंग प्रेस के लिए आवश्यक MTC हीटिंग पावर (kW) और पंप फ़्लो रेट की गणना कैसे करें?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हीटिंग पावर मोल्ड के भार, लक्षित तापमान वृद्धि और अनुमत प्रीहीट समय पर निर्भर करती है: Q (kW) = [मोल्ड भार (kg) × 0.11 kcal/kg·°C × ΔT (°C) × 1.3 सुरक्षा गुणांक] ÷ [860 × प्रीहीट समय (h)]। त्वरित फ़ील्ड गाइड के रूप में, 100–250T इंजेक्शन मोल्डिंग प्रेस में सामान्यतः 6–9 kW यूनिट, 300–650T प्रेस में 12–18 kW और 800–1600T प्रेस में 24–36 kW यूनिट लगती है। पंप फ़्लो ऐसा होना चाहिए जो मोल्ड चैनलों के भीतर टर्बुलेंट रेनॉल्ड्स फ़्लो बनाए रखे, ताकि कैविटी में सप्लाई-से-रिटर्न ΔT 1°C–2°C के भीतर रहे।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या KronTherm 220V, 415V, 440V या 480V 60Hz बिजली और फ़ैक्टरी PLC कम्युनिकेशन के अनुसार MTC यूनिट कस्टमाइज़ कर सकता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। मानक यूनिट 380V 3-फ़ेज़ 50Hz के लिए बनाई जाती हैं, और हमारी निंगबो फ़ैक्टरी उपयुक्त Schneider या Omron स्विचगियर तथा डुअल-फ़्रीक्वेंसी पंपों के साथ 208V/220V/240V, 415V, 440V या 480V 3-फ़ेज़ 50/60Hz कॉन्फ़िगरेशन कस्टम-वायर करती है। वैकल्पिक फ़ैक्टरी-इंस्टॉल्ड इंटरफ़ेस में RS485 Modbus RTU, OPC-UA, EUROMAP 66 / 82.1 इंटीग्रेशन, बाहरी मोल्ड थर्मोकपल फ़ीडबैक और मल्टी-ज़ोन एकीकृत कैबिनेट शामिल हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MTC के शिपमेंट से पहले कौन-से सेफ़्टी इंटरलॉक और फ़ैक्टरी QA परीक्षण किए जाते हैं?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "प्रत्येक KronTherm MTC में 7-पॉइंट सेफ़्टी इंटरलॉक शामिल होता है: फ़ेज़-सीक्वेंस रिवर्सल प्रोटेक्शन, पंप ओवरलोड रिले, लो-मीडिया लेवल/प्रेशर कटआउट, डुअल इंडिपेंडेंट ओवर-टेम्परेचर शटडाउन, बाईपास प्रेशर रिलीफ़, इमरजेंसी स्टॉप और ऑटोमैटिक प्री-शटडाउन कूल-डाउन (हाई-टेम्प ऑयल और प्रेशराइज्ड वॉटर यूनिट में)। क्रेटिंग से पहले, प्रत्येक मशीन का ISO 9001:2015 और CE मानकों के तहत हाइड्रोस्टैटिक प्रेशर टेस्ट और लॉग की गई QA निरीक्षण रिपोर्ट के साथ 24 घंटे का फुल-लोड थर्मल साइकलिंग टेस्ट किया जाता है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MOQ, उत्पादन लीड टाइम, वारंटी कवरेज और स्पेयर पार्ट्स डिस्पैच की शर्तें क्या हैं?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "मानक और कस्टम-वोल्टेज ऑर्डर के लिए MOQ 1 यूनिट है, तथा डिस्ट्रीब्यूटर्स और मशीनरी निर्माताओं के लिए OEM/ODM प्राइवेट-लेबल ब्रांडिंग और कस्टम कैबिनेट रंग उपलब्ध हैं। मानक 6–24 kW मॉडल 7–12 कार्यदिवसों में और कस्टम हाई-पावर (36–72 kW) या मल्टी-ज़ोन सिस्टम 12–20 कार्यदिवसों में शिप होते हैं। सभी यूनिट 12 महीने की वारंटी और स्टॉक में उपलब्ध पंप, SSR, हीटर, सेंसर तथा नियंत्रकों के 48 घंटे में DHL/FedEx वैश्विक डिस्पैच के साथ आती हैं।"
+          }
+        }
+      ]
     }
   ]
 }
@@ -148,6 +193,8 @@
           <span class="topbar-slogan">ISO 9001:2015 व CE प्रमाणित प्रत्यक्ष निर्माता · 48 घंटे में वैश्विक स्पेयर पार्ट्स डिस्पैच</span>
         </div>
         <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">कैलकुलेटर</a>
+          <a href="../markets/mexico-latam.html">निर्यात बाज़ार</a>
           <a href="../factory.html">फैक्ट्री व QA</a>
           <a href="../resources/water-vs-oil-mtc-guide.html">वाटर बनाम ऑयल गाइड</a>
           <a data-wa-msg="नमस्ते, कृपया MT सीरीज़ मोल्ड तापमान नियंत्रक का कोटेशन भेजें।" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
@@ -219,10 +266,7 @@
           <h1 class="h1" style="margin-top:8px;font-size:clamp(1.7rem,2.8vw,2.3rem);">मोल्ड तापमान नियंत्रक (6 kW – 48 kW)</h1>
           <p class="muted" style="margin-top:12px;">क्लोज्ड-लूप प्रेशराइज़्ड वाटर (180°C तक) और उच्च-तापमान थर्मल ऑयल (350°C तक) यूनिट्स, जो फ्लो मार्क्स को समाप्त करने, वॉर्पिंग घटाने और इंजेक्शन साइकिल टाइम कम करने के लिए बनाई गई हैं।</p>
 
-          <div class="pd-price-card">
-            <div class="pd-price-main"><span class="pd-price-label">फ़ैक्टरी संदर्भ मूल्य</span><span class="pd-price-val"><span class="price-num" dir="ltr" data-price-val="mtc">$200</span> USD से शुरू</span></div>
-            <div class="pd-price-note">* कीमत कॉन्फ़िगरेशन के अनुसार बदल सकती है</div>
-          </div>
+          <div class="pd-price-card"><div class="pd-price-main"><span class="pd-price-label">फ़ैक्टरी संदर्भ मूल्य</span><span class="pd-price-val"><span class="price-num" dir="ltr" data-price-val="mtc">$200</span> USD से शुरू</span></div><div class="pd-price-note">* कीमत कॉन्फ़िगरेशन के अनुसार बदल सकती है</div></div>
 
           <div class="pd-metrics">
             <div class="pd-metric"><span>अधिकतम तापमान</span><strong>180°C / 350°C</strong></div>
@@ -365,7 +409,196 @@
         </div>
       </div>
     </section>
-  </main>
+  
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">उत्पाद</span>
+            <h2 class="h2">इस सीरीज़ के विशिष्ट सब-मॉडल</h2>
+            <p class="muted" style="margin-top:8px;">विशिष्ट तापमान, कूलिंग वातावरण और मटेरियल रीसाइक्लिंग कार्यों के लिए डिज़ाइन किए गए समर्पित मॉडल देखें।</p>
+          </div>
+          <a href="index.html#submodels" class="text-link">सभी 20 मॉडल →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-W120 मानक 120°C वॉटर मोल्ड तापमान नियंत्रक का फ्रंट व्यू" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 सीरीज़ · मानक वॉटर टाइप (120°C तक)</div>
+              <h3><a href="water-mold-temperature-controller-120c.html">120°C वॉटर टाइप MTC (MT-W120)</a></h3>
+              <p>उच्च-दक्षता इंजेक्शन और ब्लो मोल्डिंग के लिए ±0.1°C PID सटीकता और SUS 304 पाइपिंग वाला क्लोज्ड-लूप 120°C वॉटर मोल्ड तापमान नियंत्रक (MTC)।</p>
+              <div class="submodel-meta"><span class="submodel-chip">अधिकतम तापमान: 120°C</span><span class="submodel-chip">सटीकता: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="water-mold-temperature-controller-120c.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-W180 180°C प्रेशराइज्ड उच्च-तापमान वॉटर मोल्ड तापमान नियंत्रक" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W180 सीरीज़ · प्रेशराइज्ड वॉटर (180°C तक)</div>
+              <h3><a href="high-temp-water-mtc-180c.html">180°C हाई-टेम्प वॉटर MTC (MT-W180)</a></h3>
+              <p>स्वच्छ उच्च-तापमान इंजीनियरिंग प्लास्टिक के लिए मैग्नेटिक-ड्राइव सीललेस पंप और इनडायरेक्ट ब्रेज़्ड-प्लेट कूलिंग वाला प्रेशराइज्ड 180°C क्लोज्ड-लूप वॉटर MTC।</p>
+              <div class="submodel-meta"><span class="submodel-chip">अधिकतम तापमान: 180°C</span><span class="submodel-chip">PRESSURE: 12 bar तक</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="high-temp-water-mtc-180c.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-O200 200°C थर्मल ऑयल मोल्ड तापमान नियंत्रक कैबिनेट" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-O200 सीरीज़ · मानक थर्मल ऑयल (200°C तक)</div>
+              <h3><a href="oil-mold-temperature-controller-200c.html">200°C थर्मल ऑयल MTC (MT-O200)</a></h3>
+              <p>रबर, थर्मोसेट और इंजीनियरिंग प्लास्टिक मोल्ड के लिए इनडायरेक्ट शेल-एंड-ट्यूब कूलिंग और SUS 304 पाइपिंग वाला लो-प्रेशर 200°C थर्मल ऑयल मोल्ड तापमान नियंत्रक (MTC)।</p>
+              <div class="submodel-meta"><span class="submodel-chip">अधिकतम तापमान: 200°C</span><span class="submodel-chip">सटीकता: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="oil-mold-temperature-controller-200c.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-oil-mtc-300c-350c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-O350 350°C अल्ट्रा-हाई टेम्परेचर थर्मल ऑयल हीटर यूनिट" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-O350 सीरीज़ · अल्ट्रा-हाई टेम्प ऑयल (350°C तक)</div>
+              <h3><a href="high-temp-oil-mtc-300c-350c.html">300°C / 350°C हाई-टेम्प ऑयल हीटर</a></h3>
+              <p>PEEK, कार्बन फ़ाइबर और हॉट-प्रेस टूलिंग के लिए अल्ट्रा-लो-वॉट-डेंसिटी एलिमेंट और नाइट्रोजन-रेडी एक्सपेंशन टैंक वाला हेवी-ड्यूटी 300°C–350°C थर्मल ऑयल हीटर।</p>
+              <div class="submodel-meta"><span class="submodel-chip">अधिकतम तापमान: 300°C / 350°C</span><span class="submodel-chip">सटीकता: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="high-temp-oil-mtc-300c-350c.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-2Z डुअल-ज़ोन स्वतंत्र मोल्ड तापमान नियंत्रक का फ्रंट पैनल" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-2Z सीरीज़ · दो स्वतंत्र सर्किट</div>
+              <h3><a href="dual-zone-mold-temperature-controller.html">डुअल-ज़ोन स्वतंत्र MTC (MT-2Z)</a></h3>
+              <p>स्थान बचाने वाला डुअल-ज़ोन मोल्ड तापमान नियंत्रक (MTC) जो अलग-अलग कैविटी, कोर या हॉट-रनर नियंत्रण के लिए एक ही कैबिनेट में दो स्वतंत्र ±0.1°C PID सर्किट प्रदान करता है।</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2 स्वतंत्र ज़ोन</span><span class="submodel-chip">सटीकता: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="dual-zone-mold-temperature-controller.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="die-casting-mold-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-diecast.webp" type="image/webp"><img src="../../assets/images/app-diecast.jpg" alt="हाई-प्रेशर एल्युमिनियम डाई कास्टिंग सेल के बगल में KronTherm MT-DC 320°C थर्मल ऑयल MTC" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-DC सीरीज़ · एल्युमिनियम और ज़िंक डाई कास्टिंग (320°C तक)</div>
+              <h3><a href="die-casting-mold-temperature-controller.html">डाई कास्टिंग MTC (MT-DC)</a></h3>
+              <p>कोल्ड-शट स्क्रैप और थर्मल थकान को कम करने के लिए हाई-ड्यूटी शेल-एंड-ट्यूब कूलिंग और ऑटोमेटेड ऑयल ब्लो-बैक वाला हेवी-ड्यूटी 320°C थर्मल ऑयल डाई कास्टिंग MTC।</p>
+              <div class="submodel-meta"><span class="submodel-chip">अधिकतम तापमान: 320°C Oil</span><span class="submodel-chip">हीटिंग: 18–48 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="die-casting-mold-temperature-controller.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="extrusion-roller-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-extrusion.webp" type="image/webp"><img src="../../assets/images/app-extrusion.jpg" alt="प्लास्टिक शीट एक्सट्रूज़न थ्री-रोल स्टैक से जुड़ा KronTherm MT-ER हाई-फ़्लो TCU" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-ER सीरीज़ · हाई-फ़्लो रोलर TCU (वॉटर / ऑयल)</div>
+              <h3><a href="extrusion-roller-temperature-controller.html">एक्सट्रूज़न रोलर TCU (MT-ER)</a></h3>
+              <p>हाई-फ़्लो एक्सट्रूज़न और कैलेंडर रोलर TCU जो क्रॉस-वेब रोलर ΔT को ±0.5°C के भीतर रखने के लिए 350 L/min तक सर्कुलेशन और प्रोपोर्शनल कूलिंग देता है।</p>
+              <div class="submodel-meta"><span class="submodel-chip">अधिकतम फ़्लो: 110–350 L/min</span><span class="submodel-chip">रोल ΔT: &lt; 1.0°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="extrusion-roller-temperature-controller.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-NP नेगेटिव प्रेशर लीक-स्टॉप वॉटर मोल्ड तापमान नियंत्रक" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-NP सीरीज़ · वैक्यूम सक्शन लीक-स्टॉप वॉटर MTC</div>
+              <h3><a href="negative-pressure-mold-temperature-controller.html">नेगेटिव प्रेशर MTC (MT-NP)</a></h3>
+              <p>डुअल-मोड नेगेटिव प्रेशर लीक-स्टॉप मोल्ड तापमान नियंत्रक जो रिसाव और डाउनटाइम रोकने के लिए वैक्यूम के तहत दरार वाले या घिसे मोल्ड से पानी खींचता है।</p>
+              <div class="submodel-meta"><span class="submodel-chip">वैक्यूम मोड: 95°C तक</span><span class="submodel-chip">पॉज़िटिव मोड: 120°C तक</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD से शुरू</span>
+                <a href="negative-pressure-mold-temperature-controller.html" class="text-link">पूर्ण विशिष्टताएँ देखें →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+<section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">अक्सर पूछे जाने वाले प्रश्न (FAQ)</span>
+            <h2 class="h2">खरीदार और इंजीनियरिंग FAQ</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary><span>वॉटर-टाइप (120°C–180°C) और थर्मल ऑयल (200°C–350°C) मोल्ड तापमान नियंत्रक (MTC) के बीच चयन कैसे करें?</span><span class="faq-plus">+</span></summary><p>जब भी आपकी आवश्यक मोल्ड सतह का तापमान 180°C या उससे कम हो, तो वॉटर-टाइप मोल्ड तापमान नियंत्रक (MTC) चुनें। थर्मल ऑयल की तुलना में पानी की विशिष्ट ऊष्मा क्षमता लगभग दोगुनी होती है और ऊष्मा अंतरण दक्षता बेहतर होती है; यह बिना तेल की गंध के स्वच्छ चलता है और इसकी परिचालन लागत कम होती है। 100°C से ऊपर के तापमान के लिए प्रेशराइज्ड 180°C वॉटर यूनिट का उपयोग करें ताकि पानी बिना उबले तरल अवस्था में बना रहे। 200°C–350°C की आवश्यकता वाली प्रक्रियाओं—जैसे एल्युमिनियम/ज़िंक डाई कास्टिंग, PEEK/PPS/LCP इंजीनियरिंग रेज़िन, रबर वल्केनाइज़ेशन या नॉन-प्रेशराइज्ड उच्च-तापमान मोल्ड—के लिए थर्मल ऑयल MTC का चयन करें।</p></details>
+          <details class="faq-item"><summary><span>अपनी मोल्डिंग प्रेस के लिए आवश्यक MTC हीटिंग पावर (kW) और पंप फ़्लो रेट की गणना कैसे करें?</span><span class="faq-plus">+</span></summary><p>हीटिंग पावर मोल्ड के भार, लक्षित तापमान वृद्धि और अनुमत प्रीहीट समय पर निर्भर करती है: Q (kW) = [मोल्ड भार (kg) × 0.11 kcal/kg·°C × ΔT (°C) × 1.3 सुरक्षा गुणांक] ÷ [860 × प्रीहीट समय (h)]। त्वरित फ़ील्ड गाइड के रूप में, 100–250T इंजेक्शन मोल्डिंग प्रेस में सामान्यतः 6–9 kW यूनिट, 300–650T प्रेस में 12–18 kW और 800–1600T प्रेस में 24–36 kW यूनिट लगती है। पंप फ़्लो ऐसा होना चाहिए जो मोल्ड चैनलों के भीतर टर्बुलेंट रेनॉल्ड्स फ़्लो बनाए रखे, ताकि कैविटी में सप्लाई-से-रिटर्न ΔT 1°C–2°C के भीतर रहे।</p></details>
+          <details class="faq-item"><summary><span>क्या KronTherm 220V, 415V, 440V या 480V 60Hz बिजली और फ़ैक्टरी PLC कम्युनिकेशन के अनुसार MTC यूनिट कस्टमाइज़ कर सकता है?</span><span class="faq-plus">+</span></summary><p>हाँ। मानक यूनिट 380V 3-फ़ेज़ 50Hz के लिए बनाई जाती हैं, और हमारी निंगबो फ़ैक्टरी उपयुक्त Schneider या Omron स्विचगियर तथा डुअल-फ़्रीक्वेंसी पंपों के साथ 208V/220V/240V, 415V, 440V या 480V 3-फ़ेज़ 50/60Hz कॉन्फ़िगरेशन कस्टम-वायर करती है। वैकल्पिक फ़ैक्टरी-इंस्टॉल्ड इंटरफ़ेस में RS485 Modbus RTU, OPC-UA, EUROMAP 66 / 82.1 इंटीग्रेशन, बाहरी मोल्ड थर्मोकपल फ़ीडबैक और मल्टी-ज़ोन एकीकृत कैबिनेट शामिल हैं।</p></details>
+          <details class="faq-item"><summary><span>MTC के शिपमेंट से पहले कौन-से सेफ़्टी इंटरलॉक और फ़ैक्टरी QA परीक्षण किए जाते हैं?</span><span class="faq-plus">+</span></summary><p>प्रत्येक KronTherm MTC में 7-पॉइंट सेफ़्टी इंटरलॉक शामिल होता है: फ़ेज़-सीक्वेंस रिवर्सल प्रोटेक्शन, पंप ओवरलोड रिले, लो-मीडिया लेवल/प्रेशर कटआउट, डुअल इंडिपेंडेंट ओवर-टेम्परेचर शटडाउन, बाईपास प्रेशर रिलीफ़, इमरजेंसी स्टॉप और ऑटोमैटिक प्री-शटडाउन कूल-डाउन (हाई-टेम्प ऑयल और प्रेशराइज्ड वॉटर यूनिट में)। क्रेटिंग से पहले, प्रत्येक मशीन का ISO 9001:2015 और CE मानकों के तहत हाइड्रोस्टैटिक प्रेशर टेस्ट और लॉग की गई QA निरीक्षण रिपोर्ट के साथ 24 घंटे का फुल-लोड थर्मल साइकलिंग टेस्ट किया जाता है।</p></details>
+          <details class="faq-item"><summary><span>MOQ, उत्पादन लीड टाइम, वारंटी कवरेज और स्पेयर पार्ट्स डिस्पैच की शर्तें क्या हैं?</span><span class="faq-plus">+</span></summary><p>मानक और कस्टम-वोल्टेज ऑर्डर के लिए MOQ 1 यूनिट है, तथा डिस्ट्रीब्यूटर्स और मशीनरी निर्माताओं के लिए OEM/ODM प्राइवेट-लेबल ब्रांडिंग और कस्टम कैबिनेट रंग उपलब्ध हैं। मानक 6–24 kW मॉडल 7–12 कार्यदिवसों में और कस्टम हाई-पावर (36–72 kW) या मल्टी-ज़ोन सिस्टम 12–20 कार्यदिवसों में शिप होते हैं। सभी यूनिट 12 महीने की वारंटी और स्टॉक में उपलब्ध पंप, SSR, हीटर, सेंसर तथा नियंत्रकों के 48 घंटे में DHL/FedEx वैश्विक डिस्पैच के साथ आती हैं।</p></details>
+        </div>
+      </div>
+    </section>
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">तकनीकी गाइड</span>
+            <h2 class="h2">संबंधित इंजीनियरिंग गाइड</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">सभी 16 गाइड →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>GUIDE 01</span></div>
+              <h3><a href="../resources/water-vs-oil-mtc-guide.html">वॉटर टाइप बनाम ऑयल टाइप मोल्ड तापमान नियंत्रक (MTC): सही चयन कैसे करें</a></h3>
+              <p>ऊष्मा अंतरण दक्षता, ऑपरेटिंग तापमान सीमा (120°C / 180°C / 350°C), रखरखाव लागत और उपयुक्त रेज़िन अनुप्रयोगों की तुलना करें।</p>
+            </div>
+            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">पूरी गाइड पढ़ें →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>गाइड 04</span></div>
+              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">मोल्ड तापमान नियंत्रक (MTC) हीटिंग पावर की गणना कैसे करें (kW फ़ॉर्मूला और उदाहरण)</a></h3>
+              <p>मोल्ड भार चार्ट, थर्मल हानि कारक, टर्बुलेंट पंप फ़्लो गणित तथा हल किए गए वॉटर और ऑयल उदाहरणों के साथ मोल्ड तापमान नियंत्रक हीटिंग पावर फ़ॉर्मूला समझें।</p>
+            </div>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">पूरी गाइड पढ़ें →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>गाइड 05</span></div>
+              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">मोल्ड तापमान नियंत्रक (MTC) के सामान्य अलार्म और फ़ील्ड ट्रबलशूटिंग चेकलिस्ट</a></h3>
+              <p>व्यवस्थित इलेक्ट्रिकल और हाइड्रोलिक फ़ील्ड जाँच का उपयोग करके सामान्य मोल्ड तापमान नियंत्रक अलार्म—जैसे रिवर्स फ़ेज़, लो सप्लाई प्रेशर, हीटर ओवर-टेम्परेचर और टेम्परेचर हंटिंग—का निवारण करें।</p>
+            </div>
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">पूरी गाइड पढ़ें →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+</main>
 
   <footer class="site-footer">
     <div class="container">
@@ -374,6 +607,7 @@
         <span><a href="../index.html">होम</a> · <a href="index.html">उत्पाद</a> · <a href="../contact.html">संपर्क</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>निःशुल्क इंजीनियरिंग साइज़िंग टूल:</span> <a href="../tools/mtc-power-calculator.html">MTC kW पावर कैलकुलेटर</a> <a href="../tools/chiller-sizing-calculator.html">चिलर साइज़िंग कैलकुलेटर</a> <span style="margin-left:8px;">वैश्विक निर्यात बाज़ार:</span> <a href="../markets/mexico-latam.html">मेक्सिको और लैटिन अमेरिका</a> <a href="../markets/middle-east.html">मध्य पूर्व और MENA</a> <a href="../markets/southeast-asia.html">दक्षिण-पूर्व एशिया</a> <a href="../markets/india.html">भारत</a> <a href="../markets/turkey.html">तुर्किये</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../products/mold-temperature-controller.html" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/products/mold-temperature-controller.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

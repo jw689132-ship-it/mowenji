@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/prevent-warping-sink-marks-mold-temperature.html">
+  <title>Cegah Lengkungan &amp; Kesan Lekukan melalui Suhu Acuan | KronTherm</title>
+  <meta name="description" content="Hapuskan lengkungan pengacuan suntikan, kesan lekukan (sink mark), garis aliran, dan jalur gentian kaca menggunakan kawalan suhu acuan PID ±0.1°C, ΔT ≤ 2°C, serta aliran bergelora.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-studio.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="ms_MY">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Cegah Lengkungan &amp; Kesan Lekukan melalui Suhu Acuan | KronTherm">
+  <meta property="og:description" content="Hapuskan lengkungan pengacuan suntikan, kesan lekukan (sink mark), garis aliran, dan jalur gentian kaca menggunakan kawalan suhu acuan PID ±0.1°C, ΔT ≤ 2°C, serta aliran bergelora.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/ms/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-studio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cegah Lengkungan &amp; Kesan Lekukan melalui Suhu Acuan | KronTherm">
+  <meta name="twitter:description" content="Hapuskan lengkungan pengacuan suntikan, kesan lekukan (sink mark), garis aliran, dan jalur gentian kaca menggunakan kawalan suhu acuan PID ±0.1°C, ΔT ≤ 2°C, serta aliran bergelora.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-studio.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Laman Utama",
+          "item": "https://jw689132-ship-it.github.io/mowenji/ms/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Panduan Teknikal",
+          "item": "https://jw689132-ship-it.github.io/mowenji/ms/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cegah Lengkungan & Kecacatan Permukaan",
+          "item": "https://jw689132-ship-it.github.io/mowenji/ms/resources/prevent-warping-sink-marks-mold-temperature.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Bagaimana Suhu Acuan Berketepatan Tinggi Menghapuskan Lengkungan, Tanda Aliran & Kecacatan Kilat",
+      "description": "Hapuskan lengkungan pengacuan suntikan, kesan lekukan (sink mark), garis aliran, dan jalur gentian kaca menggunakan kawalan suhu acuan PID ±0.1°C, ΔT ≤ 2°C, serta aliran bergelora.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-studio.jpg"
+      ],
+      "inLanguage": "ms",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/ms/resources/prevent-warping-sink-marks-mold-temperature.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Mengapakah komponen PA66-GF30 saya menunjukkan jalur gentian kaca putih walaupun saya menaikkan suhu leburan tong?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Menaikkan suhu leburan tong merendahkan kelikatan nilon tanpa membaiki pembekuan kulit pantas di dinding acuan. Apabila keluli acuan berada di bawah 80°C, gentian kaca membeku pada permukaan sebelum matriks polimer dapat membentuk kulit kaya resin yang licin; menaikkan suhu dinding acuan kepada 95°C–115°C dengan MTC air bertekanan 180°C menghapuskan gentian timbul serta-merta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Patutkah saya menjadikan acuan lebih panas atau lebih sejuk untuk menghapuskan kesan lekukan (sink mark)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ia bergantung pada punca utama. Jika kesan lekukan muncul di atas rusuk atau bos tebal yang kekal cair selepas pintu suntikan tertutup, menyejukkan titik panas keluli setempat itu dengan sekatan, sisipan aloi tembaga, dan air bergelora aliran tinggi membantu. Sebaliknya, jika acuan terlalu sejuk membekukan pintu terlalu awal sebelum tekanan pemadatan dapat mengimbangi pengecutan, menaikkan suhu acuan 5°C–10°C memanjangkan tetingkap pemadatan dan menghilangkan lekukan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimanakah cara saya mengesahkan saluran penyejukan acuan benar-benar beroperasi dalam aliran bergelora?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ukur kadar aliran isi padu (L/min) melalui setiap litar cabang individu—bukan sekadar saluran kepala keseluruhan—menggunakan pancarongga meter aliran, kemudian bandingkannya dengan ambang diameter dan suhu air (cth., ≥ 2.4 L/min bagi Ø8 mm pada 60°C, atau ≥ 5.7 L/min pada 15°C). Sahkan juga ΔT bekalan-ke-pulangan kekal di bawah 2°C–3°C."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Berapakah perbezaan suhu antara rongga dengan teras yang menyebabkan lengkungan ketara?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pada panel rata atau komponen separa hablur bertoleransi ketat (PA, POM, PP, PBT), ketidakseimbangan suhu tidak disengajakan sebanyak 4°C–6°C antara bahagian tetap dan bergerak sudah cukup untuk mencetuskan lenturan boleh diukur. Menggunakan MTC Dwi-Zon dengan kawalan PID ±0.1°C membolehkan anda menyamakan kedua-dua bahagian dalam 1°C atau menetapkan imbangan lawan-lengkungan yang tepat."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/prevent-warping-sink-marks-mold-temperature.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/prevent-warping-sink-marks-mold-temperature.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Pengilang Sumber Diperakui ISO 9001:2015 &amp; CE · Penghantaran Alat Ganti Global 48 Jam</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasaran Eksport</a>
+          <a href="../factory.html">Kilang &amp; QA</a>
+          <a href="../resources/index.html">Panduan Teknikal</a>
+          <a data-wa-msg="Helo, saya ingin mendapatkan harga kilang dan nasihat penentuan saiz daripada KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>SISTEM TERMA &amp; SOKONGAN</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Produk</a>
+            <a href="../applications.html">Aplikasi</a>
+            <a href="../factory.html">Kilang &amp; QA</a>
+            <a href="../resources/index.html" class="active">Panduan Teknikal</a>
+            <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+            <a href="../markets/mexico-latam.html">Pasaran Eksport</a>
+            <a href="../contact.html">Hubungi</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Helo, saya ingin mendapatkan harga kilang dan nasihat penentuan saiz daripada KronTherm." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Sebut Harga Terus Kilang" class="btn btn-primary btn-sm">Mohon Sebut Harga</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Produk</a>
+          <a href="../applications.html">Aplikasi</a>
+          <a href="../factory.html">Kilang &amp; QA</a>
+          <a href="../resources/index.html">Panduan Teknikal</a>
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasaran Eksport</a>
+          <a href="../contact.html">Hubungi</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Laman Utama</a> /
+      <a href="index.html">Panduan Teknikal</a> /
+      <strong>Cegah Lengkungan &amp; Kecacatan Permukaan</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">PANDUAN 11 · KAWALAN SUHU ACUAN</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Bagaimana Suhu Acuan Berketepatan Tinggi Menghapuskan Lengkungan, Tanda Aliran &amp; Kecacatan Kilat</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">Oleh Pasukan Kejuruteraan Terma KronTherm · Dikemas kini 2026 · Bacaan 7 minit</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Bagaimana Suhu Acuan Berketepatan Tinggi Menghapuskan Lengkungan, Tanda Aliran &amp; Kecacatan Kilat" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Panduan Pantas Kejuruteraan</div>
+          <p>Kekalkan ΔT bekalan-ke-pulangan penyejuk pada atau bawah 2.0°C dan pastikan aliran bergelora (nombor Reynolds ≥ 4,000) merentasi setiap litar selari agar pengecutan lapisan beku seragam. Apabila mengacu nilon berisi gentian kaca, PBT, atau PC optik, gandingkan MTC air bertekanan PID ±0.1°C dengan pengimbangan rongga/teras dwi-zon.</p>
+        </div>
+
+      <h2>1. Fizik Suhu Dinding Acuan, Lapisan Beku &amp; Pengecutan</h2>
+      <p>Sebaik plastik cair memasuki rongga acuan, polimer yang menyentuh keluli lebih sejuk memejal menjadi 'lapisan beku' nipis sementara leburan panas terus mengalir melalui teras tengah. Apabila suhu dinding acuan terlalu rendah—atau berayun ±3°C hingga ±5°C akibat kawalan suhu hidup/mati yang kasar—ketebalan lapisan beku berubah dari satu suntikan ke suntikan lain. Kulit beku lebih tebal menyempitkan saluran aliran berkesan, melonjakkan tekanan pengisian rongga sebanyak 15–25%, dan mengunci tegasan ricih molekul tidak simetri ke dalam produk.</p>
+      <p>Kepekaan terma sangat bergantung pada morfologi polimer. Resin amorfus (ABS, PC, PMMA, PS) menunjukkan pengecutan rendah (0.4–0.7%) dan bertindak balas terhadap acuan terlalu sejuk dengan tegasan orientasi terbeku tinggi, replikasi permukaan kusam, serta keretakan pelarut. Resin separa hablur (PP, PE, PA6, PA66, POM, PBT) mengalami pengecutan tinggi (1.2–2.5%) kerana rantai polimer melipat menjadi hablur tumpat semasa menyejuk; titik panas 15°C pada satu sisi perumah PA66 menghasilkan penghabluran setempat lebih tinggi dan pengecutan lebih besar, membengkokkan seluruh produk daripada kerataan.</p>
+      <ul><li>Ukur suhu keluli rongga sebenar dengan termogandingan sentuh tertentukur—bacaan paparan MTC kerap berada 4°C–10°C lebih rendah daripada muka keluli titik panas.</li><li>Gantikan pengawal termostat mekanikal (histeresis ±3°C) dengan MTC PID ±0.1°C dipacu SSR pada mana-mana acuan kritikal toleransi atau kosmetik.</li><li>Benarkan 15–20 kitaran penstabilan selepas sebarang perubahan titik tetapan sebelum mengukur dimensi dengan CMM atau tolok lekapan.</li></ul>
+      <h2>2. Matriks Diagnostik Kecacatan-kepada-Punca Terma</h2>
+      <p>Sebelum menulis semula profil halaju suntikan atau meningkatkan tekanan pegangan hingga hampir meleleh (flashing), sahkan sama ada kecacatan berpunca daripada suhu dinding acuan atau ketidakseimbangan penyejuk. Lebih 60% penolakan lengkungan kronik, variasi kilat, dan pendedahan gentian kaca hilang sebaik suhu acuan dan ΔT saluran dibawa masuk ke dalam spesifikasi.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Kecacatan Pengacuan</th><th>Punca Utama Terma</th><th>Pelarasan Terma Sasaran</th><th>Pembaikan MTC / Aliran Disyorkan</th></tr></thead><tbody>
+            <tr><td>Lengkungan &amp; Lenturan (Warpage)</td><td>Ketidakpadanan suhu rongga-ke-teras &gt; 5°C atau penyejukan saluran tidak sekata mencipta pengecutan tidak simetri</td><td>Seimbangkan ΔT rongga/teras dalam 1–2°C, atau sengaja imbang balik 5–15°C untuk melawan geometri produk</td><td>MTC Dwi-Zon + pengimbangan aliran pancarongga selari</td></tr>
+            <tr><td>Kesan Lekukan (Sink Mark) &amp; Rongga Dalaman</td><td>Titik panas setempat pada rusuk/bos tebal melambatkan pemejalan teras, atau pintu sejuk membeku sebelum pemadatan tamat</td><td>Sejukkan titik panas rusuk dengan sekatan/pembuih; naikkan suhu zon pintu 5–10°C untuk memanjangkan tetingkap pemadatan</td><td>MTC Air berturus tinggi (4–6 bar) + sisipan konformal/sekatan</td></tr>
+            <tr><td>Tanda Aliran &amp; Jalur Harimau</td><td>Dinding rongga sejuk membekukan hadapan leburan yang mara secara berirama semasa pengisian</td><td>Naikkan suhu dinding acuan sebanyak 10°C–20°C (cth., ABS daripada 45°C kepada 65°C) agar hadapan aliran kekal cair</td><td>MTC Air 120°C dengan kawalan PID ±0.1°C</td></tr>
+            <tr><td>Jalur Gentian Kaca (PA66-GF / PBT-GF)</td><td>Acuan bawah 80°C membekukan gentian pada dinding sebelum kulit kaya resin membasahi keluli</td><td>Naikkan permukaan acuan kepada 90°C–115°C supaya polimer mengalir lancar mengelilingi gentian</td><td>MTC Air Bertekanan 180°C (penyejukan tidak terus)</td></tr>
+            <tr><td>Garis Kimpalan Ketara / Lemah</td><td>Dua hadapan leburan menyejuk di bawah suhu jalinan sebelum bertemu di belakang pin/lubang</td><td>Naikkan suhu acuan rongga 15°C–25°C untuk melambatkan pembekuan kulit pada zon sambungan</td><td>MTC Air suhu tinggi atau litar zon panas setempat</td></tr>
+            <tr><td>Variasi Kilat / Tompok Kusam</td><td>Titik sejuk setempat daripada saluran berkerak, poket udara, atau zon aliran laminar</td><td>Pulihkan suhu keluli seragam dalam ±2°C merentasi seluruh permukaan bertekstur/berkilat</td><td>Nyahkerak saluran + sahkan aliran bergelora (Re ≥ 4,000)</td></tr>
+          </tbody></table></div>
+      <h2>3. Mengapa ΔT Penyejuk Lebih Penting Berbanding Titik Tetapan Sahaja</h2>
+      <p>Menetapkan MTC kepada 80°C tidak menjamin apa-apa jika penyejuk memasuki acuan pada 80°C dan pulang pada 88°C (ΔT = 8°C). Kecerunan 8°C di sepanjang talian penyejukan itu bermakna rongga terakhir dalam litar bersiri—atau hujung jauh bingkai kemasan automotif 500 mm—menyejuk jauh lebih perlahan daripada zon masuk, membina tegasan dalaman tidak simetri pada setiap kitaran. Bagi komponen kejuruteraan berketepatan tinggi, perumah perubatan, dan kanta optik, hadkan ΔT bekalan-ke-pulangan kepada maksimum 2.0°C (dan maksimum 3.5°C bagi komponen industri am).</p>
+      <p>Kadar aliran isi padu diperlukan mengikut Q (L/min) = [P_heat (kW) × 60] / (ρ × Cp × ΔT), yang diringkaskan bagi air kepada Q (L/min) ≈ 14.3 × P_heat (kW) / ΔT (°C). Menyingkirkan 10 kW haba polimer pada ΔT ketat 2.0°C memerlukan 71.5 L/min peredaran air—dua kali ganda aliran diperlukan untuk ΔT longgar 4.0°C. Menggunakan pam MTC bersaiz kecil memaksa ΔT tinggi dan menjamin hanyutan dimensi merentasi acuan berbilang rongga.</p>
+      <ul><li>Pasang meter aliran digital sebaris dengan penderia suhu bekalan/pulangan pada setiap litar pancarongga untuk membaca L/min dan ΔT masa nyata.</li><li>Pecahkan gelung penyejukan bersiri yang panjang (yang mengumpul ΔT dari selekoh pertama hingga terakhir) kepada litar pancarongga selari yang sama panjang hidrauliknya.</li><li>Semak pengganding lepas-pantas: pengganding berinjap standard 6 mm (1/4") boleh merampas 1.5–2.5 bar turus pam—tukar kepada pemasangan tanpa injap lubang penuh 10 mm atau 13 mm.</li></ul>
+      <h2>4. Mencapai Aliran Bergelora (Re ≥ 4,000) di Dalam Saluran Penyejukan</h2>
+      <p>Kecekapan pemindahan haba di dalam talian penyejukan keluli melonjak 3× hingga 5× apabila bendalir beralih daripada aliran laminar licin (nombor Reynolds Re &lt; 2,300), di mana lapisan sempadan terma terhenti menebat dinding paip, kepada aliran bergelora kacau (Re ≥ 4,000), yang sentiasa menyental haba keluar dari keluli. Oleh kerana kelikatan air menurun mendadak apabila suhu meningkat (kelikatan kinematik ialah 1.14 mm²/s pada 15°C berbanding hanya 0.47 mm²/s pada 60°C), air panas mencapai pergolakan pada kurang separuh kadar aliran yang diperlukan untuk air sejuk—satu kelebihan tersembunyi utama MTC air bertekanan berbanding minyak terma (yang kelikatannya lebih tinggi sering kekal laminar di bawah 150°C).</p>
+      <p>Gunakan formula nombor Reynolds Re = (v × D) / ν—atau rujuk jadual aliran bergelora minimum setiap litar di bawah—apabila menentukan saiz pam MTC dan injap cabang pancarongga.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Diameter Saluran Acuan</th><th>Aliran Bergelora Min @ Air 15°C (Re=4,000)</th><th>Aliran Bergelora Min @ Air 60°C (Re=4,000)</th><th>Aliran Bergelora Min @ Air 90°C (Re=4,000)</th></tr></thead><tbody>
+            <tr><td>Ø 6 mm</td><td>4.3 L/min</td><td>1.8 L/min</td><td>1.3 L/min</td></tr>
+            <tr><td>Ø 8 mm</td><td>5.7 L/min</td><td>2.4 L/min</td><td>1.7 L/min</td></tr>
+            <tr><td>Ø 10 mm</td><td>7.2 L/min</td><td>3.0 L/min</td><td>2.1 L/min</td></tr>
+            <tr><td>Ø 12 mm</td><td>8.6 L/min</td><td>3.6 L/min</td><td>2.5 L/min</td></tr>
+            <tr><td>Ø 14 mm</td><td>10.0 L/min</td><td>4.2 L/min</td><td>2.9 L/min</td></tr>
+          </tbody></table></div>
+      <h2>5. Pemanasan Pembezaan Dwi-Zon &amp; Perlindungan Kebocoran Tekanan Negatif</h2>
+      <p>Suhu seragam ialah titik permulaan, tetapi geometri tertentu—seperti kotak dalam, pendakap berbentuk-U, atau penutup elektronik tebal-ke-tipis—secara semula jadi mengecut ke dalam di bahagian teras dalaman panas. Di sini, jurutera menggunakan MTC Dwi-Zon untuk sengaja menjalankan pembezaan tidak simetri (contohnya, rongga pada 85°C dan teras pada 70°C, atau sebaliknya) bagi melawan lenturan geometri sebanyak 0.3–1.2 mm tanpa memotong semula keluli. Menempatkan dua gelung PID bebas di dalam satu kabinet padat menjimatkan ruang lantai dan memudahkan dokumentasi tetapan.</p>
+      <p>Kitaran terma antara 20°C dan 120°C juga meletihkan gelang-O, sekatan penyejukan retak halus, serta pengedap sisipan haus. Jika acuan optik atau perubatan bernilai tinggi mengalami resapan penyejuk kecil di pertengahan pengeluaran, beralih kepada MTC Tekanan Negatif membalikkan tekanan gelung daripada tolakan positif (+3 bar) kepada sedutan vakum terkawal (-0.2 hingga -0.5 bar)—menarik air melalui acuan dengan bersih supaya pengeluaran siap mengikut jadual tanpa kesan karat garis pemisah atau penurunan acuan kecemasan.</p>
+      <ul><li>Dokumentasikan titik tetapan rongga dan teras tepat, L/min litar minimum, dan ΔT dibenarkan terus pada setiap helaian tetapan mesin.</li><li>Periksa dan nyahkerak saluran acuan dengan asid organik berperencat setiap 250,000–500,000 kitaran bagi memelihara pergolakan Reynolds.</li><li>Simpan sekurang-kurangnya satu MTC Tekanan Negatif mudah alih di bilik peralatan acuan untuk menyelamatkan acuan berbilang rongga retak atau meresap tanpa terlepas penghantaran pelanggan.</li></ul>
+
+        <h2 style="margin-top:42px;">Soalan Lazim</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Mengapakah komponen PA66-GF30 saya menunjukkan jalur gentian kaca putih walaupun saya menaikkan suhu leburan tong?</span><span class="faq-plus">+</span></summary><p>Menaikkan suhu leburan tong merendahkan kelikatan nilon tanpa membaiki pembekuan kulit pantas di dinding acuan. Apabila keluli acuan berada di bawah 80°C, gentian kaca membeku pada permukaan sebelum matriks polimer dapat membentuk kulit kaya resin yang licin; menaikkan suhu dinding acuan kepada 95°C–115°C dengan MTC air bertekanan 180°C menghapuskan gentian timbul serta-merta.</p></details>
+        <details class="faq-item"><summary><span>Patutkah saya menjadikan acuan lebih panas atau lebih sejuk untuk menghapuskan kesan lekukan (sink mark)?</span><span class="faq-plus">+</span></summary><p>Ia bergantung pada punca utama. Jika kesan lekukan muncul di atas rusuk atau bos tebal yang kekal cair selepas pintu suntikan tertutup, menyejukkan titik panas keluli setempat itu dengan sekatan, sisipan aloi tembaga, dan air bergelora aliran tinggi membantu. Sebaliknya, jika acuan terlalu sejuk membekukan pintu terlalu awal sebelum tekanan pemadatan dapat mengimbangi pengecutan, menaikkan suhu acuan 5°C–10°C memanjangkan tetingkap pemadatan dan menghilangkan lekukan.</p></details>
+        <details class="faq-item"><summary><span>Bagaimanakah cara saya mengesahkan saluran penyejukan acuan benar-benar beroperasi dalam aliran bergelora?</span><span class="faq-plus">+</span></summary><p>Ukur kadar aliran isi padu (L/min) melalui setiap litar cabang individu—bukan sekadar saluran kepala keseluruhan—menggunakan pancarongga meter aliran, kemudian bandingkannya dengan ambang diameter dan suhu air (cth., ≥ 2.4 L/min bagi Ø8 mm pada 60°C, atau ≥ 5.7 L/min pada 15°C). Sahkan juga ΔT bekalan-ke-pulangan kekal di bawah 2°C–3°C.</p></details>
+        <details class="faq-item"><summary><span>Berapakah perbezaan suhu antara rongga dengan teras yang menyebabkan lengkungan ketara?</span><span class="faq-plus">+</span></summary><p>Pada panel rata atau komponen separa hablur bertoleransi ketat (PA, POM, PP, PBT), ketidakseimbangan suhu tidak disengajakan sebanyak 4°C–6°C antara bahagian tetap dan bergerak sudah cukup untuk mencetuskan lenturan boleh diukur. Menggunakan MTC Dwi-Zon dengan kawalan PID ±0.1°C membolehkan anda menyamakan kedua-dua bahagian dalam 1°C atau menetapkan imbangan lawan-lengkungan yang tepat.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Berdepan Lengkungan atau Kecacatan Permukaan Berpanjangan?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Hantar gred resin, ketebalan dinding, suhu acuan semasa, dan perincian kecacatan anda kepada kami untuk semakan gelung terma percuma serta penentuan saiz MTC berketepatan tinggi.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Mohon Audit Kecacatan Terma" class="btn btn-primary btn-sm">Mohon Sebut Harga Kilang →</button>
+            <a data-wa-msg="Helo KronTherm, saya telah membaca Panduan 11 mengenai kecacatan suhu acuan dan memerlukan bantuan memilih MTC PID ±0.1C atau dwi-zon untuk menghapuskan lengkungan dan tanda permukaan." class="btn btn-wa btn-sm">WhatsApp Jurutera</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Produk</span>
+            <h2 class="h2">Peralatan Disyorkan untuk Proses Ini</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Semua 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Pengawal Suhu Acuan air suhu tinggi bertekanan 180°C KronTherm MT-W180" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-W180 · AIR BERTEKANAN (SEHINGGA 180°C)</div>
+              <h3><a href="../products/high-temp-water-mtc-180c.html">MTC Air Suhu Tinggi 180°C (MT-W180)</a></h3>
+              <p>MTC air gelung tertutup bertekanan 180°C dengan pam pacuan magnet tanpa pengedap dan penyejukan plat terpatri tidak terus untuk plastik kejuruteraan suhu tinggi yang bersih.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 180°C</span><span class="submodel-chip">PRESSURE: Sehingga 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Panel hadapan Pengawal Suhu Acuan bebas dwi-zon KronTherm MT-2Z" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-2Z · DUA LITAR BEBAS</div>
+              <h3><a href="../products/dual-zone-mold-temperature-controller.html">MTC Bebas Dwi-Zon (MT-2Z)</a></h3>
+              <p>Pengawal suhu acuan dwi-zon jimat ruang yang menyediakan dua litar PID ±0.1°C bebas dalam satu kabinet untuk kawalan berasingan rongga, teras, atau hot-runner.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2 Litar Bebas</span><span class="submodel-chip">KETEPATAN: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="../products/dual-zone-mold-temperature-controller.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Pengawal Suhu Acuan air henti-bocor tekanan negatif KronTherm MT-NP" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SIRI MT-NP · MTC AIR HENTI-BOCOR SEDUTAN VAKUM</div>
+              <h3><a href="../products/negative-pressure-mold-temperature-controller.html">MTC Tekanan Negatif (MT-NP)</a></h3>
+              <p>Pengawal suhu acuan henti-bocor tekanan negatif dwi-mod yang menyedut air melalui acuan retak atau haus di bawah vakum bagi mencegah kebocoran dan masa henti.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MOD VAKUM: Sehingga 95°C</span><span class="submodel-chip">MOD POSITIF: Sehingga 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Bermula $200 USD</span>
+                <a href="../products/negative-pressure-mold-temperature-controller.html" class="text-link">Lihat Spesifikasi Penuh →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Panduan Teknikal</span>
+            <h2 class="h2">Panduan Kejuruteraan Berkaitan</h2>
+          </div>
+          <a href="index.html" class="text-link">Semua 16 Panduan →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 10</span></div>
+              <h3><a href="mtc-vs-chiller-injection-molding-guide.html">Pengawal Suhu Acuan (MTC) lwn. Penyejuk Industri (Chiller): Adakah Anda Memerlukan Kedua-duanya?</a></h3>
+              <p>Ketahui bilakah mesin pengacuan suntikan memerlukan penyejuk sahaja, MTC sahaja, atau gelung MTC air sejuk berganding untuk mengawal masa kitaran dan kualiti produk.</p>
+            </div>
+            <a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">Baca Panduan Penuh →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">Cara Mengira Kuasa Pemanasan Pengawal Suhu Acuan (MTC) (Formula kW &amp; Contoh)</a></h3>
+              <p>Kuasai formula kuasa pemanasan pengawal suhu acuan dengan carta berat acuan, faktor kehilangan terma, pengiraan aliran pam bergelora, serta contoh kiraan air dan minyak.</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">Baca Panduan Penuh →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KAWALAN SUHU ACUAN</span><span>PANDUAN 05</span></div>
+              <h3><a href="mtc-common-alarms-troubleshooting.html">Penggera Lazim Pengawal Suhu Acuan (MTC) &amp; Senarai Semak Penyelesaian Masalah Lapangan</a></h3>
+              <p>Selesaikan masalah penggera lazim pengawal suhu acuan—termasuk fasa songsang, tekanan bekalan rendah, suhu lampau pemanas, dan ayunan suhu—menggunakan semakan elektrik dan hidraulik lapangan yang sistematik.</p>
+            </div>
+            <a href="mtc-common-alarms-troubleshooting.html" class="text-link">Baca Panduan Penuh →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Laman Utama</a> ·
+          <a href="../products/index.html">Produk</a> ·
+          <a href="../resources/index.html">Panduan Teknikal</a> ·
+          <a href="../applications.html">Aplikasi</a> ·
+          <a href="../factory.html">Kilang &amp; QA</a> ·
+          <a href="../contact.html">Hubungi</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Alat Penentuan Saiz Kejuruteraan Percuma:</span>
+        <a href="../tools/mtc-power-calculator.html">Kalkulator Kuasa kW MTC</a>
+        <a href="../tools/chiller-sizing-calculator.html">Kalkulator Penentuan Saiz Chiller</a>
+        <span style="margin-left:8px;">Pasaran Eksport Global:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; Amerika Latin</a>
+        <a href="../markets/middle-east.html">Timur Tengah &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Asia Tenggara</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Türkiye</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="ms" data-footer-lang="ms" class="active" aria-current="page">Bahasa Melayu</a>
+        <a href="../../hi/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Helo, saya ingin bercakap dengan jurutera KronTherm mengenai penentuan saiz peralatan dan harga." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Tanya Jurutera</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Helo, saya ingin bercakap dengan jurutera KronTherm mengenai penentuan saiz peralatan dan harga." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Sebut Harga Terus Kilang" class="btn btn-primary">Mohon Sebut Harga</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Sebut Harga Terus Kilang</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Mohon Sebut Harga Terus Kilang</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Jurutera aplikasi kami akan membalas dalam masa 1 jam bekerja beserta spesifikasi dan harga kilang.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Nama Anda *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Telefon (berserta kod negara) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="E-mel Kerja *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Nyatakan model, kapasiti kW/HP, voltan tempatan (cth. 380V 50Hz / 440V 60Hz), dan kuantiti..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Hantar Pertanyaan untuk Sebut Harga Kilang →</button>
+        </form>
+        <div class="modal-divider">Atau Berbual Terus di WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/ms.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

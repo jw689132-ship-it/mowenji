@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-common-alarms-troubleshooting.html">
+  <title>คู่มือแก้ปัญหาสัญญาณแจ้งเตือนเครื่องควบคุมอุณหภูมิแม่พิมพ์หน้างาน | KronTherm</title>
+  <meta name="description" content="วิเคราะห์อาการเฟสสลับ แรงดันต่ำ ปั๊มโอเวอร์โหลด อุณหภูมิเกิน และทำความร้อนช้าของเครื่องควบคุมอุณหภูมิแม่พิมพ์อย่างรวดเร็วด้วยตารางแก้ปัญหาหน้างานของ KronTherm">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="คู่มือแก้ปัญหาสัญญาณแจ้งเตือนเครื่องควบคุมอุณหภูมิแม่พิมพ์หน้างาน | KronTherm">
+  <meta property="og:description" content="วิเคราะห์อาการเฟสสลับ แรงดันต่ำ ปั๊มโอเวอร์โหลด อุณหภูมิเกิน และทำความร้อนช้าของเครื่องควบคุมอุณหภูมิแม่พิมพ์อย่างรวดเร็วด้วยตารางแก้ปัญหาหน้างานของ KronTherm">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-common-alarms-troubleshooting.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="คู่มือแก้ปัญหาสัญญาณแจ้งเตือนเครื่องควบคุมอุณหภูมิแม่พิมพ์หน้างาน | KronTherm">
+  <meta name="twitter:description" content="วิเคราะห์อาการเฟสสลับ แรงดันต่ำ ปั๊มโอเวอร์โหลด อุณหภูมิเกิน และทำความร้อนช้าของเครื่องควบคุมอุณหภูมิแม่พิมพ์อย่างรวดเร็วด้วยตารางแก้ปัญหาหน้างานของ KronTherm">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "หน้าแรก",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "คู่มือทางเทคนิค",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "การแก้ไขสัญญาณแจ้งเตือนที่พบบ่อยของเครื่องควบคุมอุณหภูมิแม่พิมพ์",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-common-alarms-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "รายการตรวจสอบสัญญาณแจ้งเตือนที่พบบ่อยและการแก้ปัญหาหน้างานเครื่องควบคุมอุณหภูมิแม่พิมพ์",
+      "description": "วิเคราะห์อาการเฟสสลับ แรงดันต่ำ ปั๊มโอเวอร์โหลด อุณหภูมิเกิน และทำความร้อนช้าของเครื่องควบคุมอุณหภูมิแม่พิมพ์อย่างรวดเร็วด้วยตารางแก้ปัญหาหน้างานของ KronTherm",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg"
+      ],
+      "inLanguage": "th",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-common-alarms-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "เหตุใดเครื่องควบคุมอุณหภูมิแบบน้ำจึงตัดแจ้งเตือนอุณหภูมิเกิน (OH) ซ้ำๆ ทั้งที่หน้าจอแสดงอุณหภูมิปกติ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "อาการนี้มักเกิดจากน้ำเดือดหยุดนิ่งภายในกระบอกฮีตเตอร์เนื่องจากฟองอากาศขังหรือวงจรแม่พิมพ์อุดตัน หรือโซลิดสเตตรีเลย์ (SSR) ช็อตค้างจ่ายไฟให้ฮีตเตอร์ต่อเนื่องหลัง PID สั่งตัดแล้ว ให้วัดกระแสเฟสฮีตเตอร์ขณะที่เอาต์พุต PID ปิดอยู่ และตรวจสอบว่ามีอัตราการไหลขาคืนแรงดีก่อนกดรีเซ็ตเทอร์โมสตัตนิรภัย EGO"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เครื่องทำความร้อนถึง 75°C ได้เร็ว แต่หลังจากนั้นค้างนิ่งไม่ยอมขึ้นถึงค่าตั้ง 95°C เกิดจากอะไร?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "อันดับแรกตรวจท่อน้ำทิ้งหล่อเย็นขณะกำลังให้ความร้อน: เศษตะกรันเพียงชิ้นเดียวที่ขัดแผ่นไดอะแฟรมโซลินอยด์หล่อเย็นให้แง้มอยู่จะปล่อยน้ำเย็นรั่วเข้าต่อเนื่องจนจำกัดอุณหภูมิสูงสุด อันดับสองใช้แคลมป์มิเตอร์วัดฮีตเตอร์ทั้ง 3 เฟส เพราะหากไส้ฮีตเตอร์ขาดไป 1 ชุด กำลังเครื่อง 12 kW จะลดเหลือ 8 kW ซึ่งไม่พอชดเชยการสูญเสียความร้อนที่อุณหภูมิสูง"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เหตุใดเครื่องควบคุมอุณหภูมิแบบน้ำมันจึงมีเสียงดังแกรกๆ และแรงดันตกช่วงอุณหภูมิราว 105°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "นั่นคืออาการโพรงอากาศจากไอน้ำ (Steam Cavitation) ซึ่งเกิดจากความชื้นที่ปนอยู่ในน้ำมันร้อนหรือน้ำที่ค้างในรูแม่พิมพ์หลังการทดสอบแรงดันน้ำ ให้คงอุณหภูมิเครื่องที่ 105°C–115°C พร้อมแง้มวาล์วระบายอากาศไว้จนน้ำระเหยออกหมดและแรงดันกลับมานิ่ง และควรเป่าแม่พิมพ์ด้วยลมอัดให้แห้งสนิททุกครั้งก่อนต่อใช้งานเครื่องแบบน้ำมัน"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "สามารถใช้น้ำประปาธรรมดากับเครื่องควบคุมอุณหภูมิแบบน้ำ 120°C หรือ 180°C ได้หรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "น้ำประปาที่มีความกระด้างไม่ได้ผ่านการบำบัดจะจับตัวเป็นคราบหินปูนแคลเซียมคาร์บอเนตเคลือบปลอกฮีตเตอร์และแผ่นแลกเปลี่ยนความร้อนภายใน 3–6 เดือน โดยเฉพาะเหนือ 90°C ที่ตะกรันก่อตัวเร็วแบบก้าวกระโดด ควรใช้น้ำอ่อน (<50–100 ppm CaCO₃) หรือน้ำระบบปิดที่เติมสารยับยั้งสนิมเพื่อปกป้องท่อ SUS 304 และโซลินอยด์"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ผู้ผลิตต้นทางมาตรฐาน ISO 9001:2015 และ CE · จัดส่งอะไหล่ทั่วโลกภายใน 48 ชั่วโมง</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a>
+          <a data-wa-msg="สวัสดี ฉันต้องการขอราคาโรงงานและคำแนะนำในการเลือกขนาดเครื่องจาก KronTherm" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>ระบบควบคุมอุณหภูมิและอุปกรณ์เสริมอุตสาหกรรม</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">ผลิตภัณฑ์</a>
+            <a href="../applications.html">การใช้งาน</a>
+            <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+            <a href="../resources/index.html" class="active">คู่มือทางเทคนิค</a>
+            <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+            <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+            <a href="../contact.html">ติดต่อเรา</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="สวัสดี ฉันต้องการขอราคาโรงงานและคำแนะนำในการเลือกขนาดเครื่องจาก KronTherm" class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="ใบเสนอราคาตรงจากโรงงาน" class="btn btn-primary btn-sm">ขอใบเสนอราคา</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">ผลิตภัณฑ์</a>
+          <a href="../applications.html">การใช้งาน</a>
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a>
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+          <a href="../contact.html">ติดต่อเรา</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">หน้าแรก</a> /
+      <a href="index.html">คู่มือทางเทคนิค</a> /
+      <strong>การแก้ไขสัญญาณแจ้งเตือนที่พบบ่อยของเครื่องควบคุมอุณหภูมิแม่พิมพ์</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">คู่มือ 05 · การควบคุมอุณหภูมิแม่พิมพ์</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">รายการตรวจสอบสัญญาณแจ้งเตือนที่พบบ่อยและการแก้ปัญหาหน้างานเครื่องควบคุมอุณหภูมิแม่พิมพ์</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">โดยทีมวิศวกรรมความร้อน KronTherm · อัปเดตปี 2026 · ใช้เวลาอ่าน 7 นาที</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="รายการตรวจสอบสัญญาณแจ้งเตือนที่พบบ่อยและการแก้ปัญหาหน้างานเครื่องควบคุมอุณหภูมิแม่พิมพ์" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">หลักการแก้ปัญหาหน้างานฉบับย่อ</div>
+          <p>กว่า 75% ของสัญญาณแจ้งเตือนเครื่องควบคุมอุณหภูมิแม่พิมพ์เกิดจากปัญหาหน้างานเพียง 4 ข้อ ได้แก่ ตัวกรอง Y-Strainer อุดตันหรือวาล์วแม่พิมพ์ปิดทำให้น้ำไม่ไหล แรงดันน้ำขาเข้าต่ำกว่า 2.0 bar โซลินอยด์หล่อเย็นค้างเปิดเล็กน้อย หรือขั้วต่อไฟฮีตเตอร์ 3 เฟสหลวม ห้ามลัดวงจรระบบนิรภัยหรือกดรีเซ็ตอาการอุณหภูมิเกินซ้ำๆ ให้แยกหาสาเหตุหลักทางไฟฟ้าหรือไฮดรอลิกภายใน 5–10 นาทีด้วยแคลมป์มิเตอร์ เกจวัดแรงดัน และการวัด ΔT ขาคืน</p>
+        </div>
+
+      <h2>1. ระบบนิรภัยอินเตอร์ล็อก 7 จุดปกป้องโรงงานของคุณอย่างไร</h2>
+      <p>เครื่องควบคุมอุณหภูมิแม่พิมพ์อุตสาหกรรมที่สร้างด้วยสวิตช์เกียร์ Schneider/Omron ผสานวงจรนิรภัยอินเตอร์ล็อก 7 จุด ครอบคลุมลำดับเฟส แรงดันน้ำเข้า/ระดับน้ำมัน ปั๊มโอเวอร์โหลดความร้อน เทอร์โมสตัตกลไกป้องกันอุณหภูมิเกิน (EGO Capillary Thermostat) สัญญาณขีดจำกัดสูงสุดจาก PID วาล์วระบายแรงดันเกิน และปุ่มหยุดฉุกเฉิน การสั่งตัดทุกครั้งมีขึ้นเพื่อป้องกันฮีตเตอร์ไหม้แห้ง ซีลปั๊มไหม้ ไอน้ำระเบิด หรือน้ำมันร้อนลุกติดไฟ</p>
+      <p>เมื่อเครื่องหยุดกลางกะ ช่างควรจดบันทึกไฟแจ้งเตือนที่ติดอยู่ ตรวจสอบเกจวัดแรงดันหน้าตู้ และอ่านค่าอุณหภูมิทั้งขาจ่ายและขาคืนก่อนปิด-เปิดไฟหลัก การกดรีเซ็ตโดยไม่ตรวจสอบจะลบเบาะแสวิเคราะห์ปัญหาและอาจทำให้ฮีตเตอร์ไหม้ละลายภายในเวลาไม่ถึง 15 วินาทีหากมีฟองอากาศอั้นในกระบอกฮีตเตอร์</p>
+      <ul><li>ตรวจพื้นฐานไฮดรอลิกก่อนเสมอ: ยืนยันว่าบอลวาล์วขาจ่าย/ขาคืนที่แม่พิมพ์เปิดสุด และแรงดันระบบอยู่ที่ 2.0–4.5 bar (แบบน้ำ) หรือ 1.5–3.5 bar (แบบน้ำมัน)</li><li>ห้ามต่อจัมเปอร์ข้ามสวิตช์แรงดัน สวิตช์ลูกลอย หรือเทอร์โมสตัต EGO เด็ดขาด การปล่อยฮีตเตอร์ 12 kW ทำงานแห้งจะทำลายปลอกสเตนเลสในไม่กี่วินาที</li><li>ก่อนถอดข้อต่อหรือตัวกรองของเครื่องแบบน้ำแรงดันสูง (&gt;95°C) หรือน้ำมันร้อน (&gt;80°C) ต้องเดินรอบลดอุณหภูมิอัตโนมัติให้ต่ำกว่า 60°C และระบายแรงดันในท่อออกก่อนเสมอ</li></ul>
+      <h2>2. ตารางวิเคราะห์และแก้ไขสัญญาณแจ้งเตือนเครื่องควบคุมอุณหภูมิแม่พิมพ์หลัก</h2>
+      <p>ใช้ตารางวิเคราะห์หน้างานนี้เพื่อเชื่อมโยงสัญญาณแจ้งเตือนที่พบบ่อยทั้ง 7 อาการของรุ่นน้ำและรุ่นน้ำมันเข้ากับสาเหตุหลักและวิธีแก้ไขที่ผ่านการพิสูจน์แล้ว</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>สัญญาณแจ้งเตือน / อาการ</th><th>สาเหตุหลัก</th><th>การตรวจเช็กหน้างานอย่างรวดเร็ว</th><th>วิธีแก้ไข</th></tr></thead><tbody>
+            <tr><td>เฟสสลับ / ไฟตกเฟส (REV)</td><td>สลับลำดับสาย 3 เฟสขาเข้าตอนติดตั้ง; ฟิวส์เมนขาด; ขั้วสาย L1/L2/L3 หลวม</td><td>วัดแรงดันไฟ L1-L2, L2-L3, L1-L3 (ต้องสมดุลภายใน ±5%)</td><td>ตัดไฟล็อกเอาต์แล้วสลับสายเฟสขาเข้า 2 เส้นใดก็ได้ (ห้ามยุ่งกับสายดิน PE); ขันขั้วต่อให้แน่น</td></tr>
+            <tr><td>แรงดันหรือระดับน้ำ / น้ำมันต่ำ (LOW-P)</td><td>น้ำเข้า &lt;1.5 bar; วาล์วป้อนปิด; ตัวกรอง Y-Strainer อุดตัน; น้ำมันรั่วจนต่ำกว่าสวิตช์ลูกลอย</td><td>ตรวจเกจแรงดันน้ำขาเข้า (เป้าหมาย 2–4 bar) และช่องมองระดับถังขยายตัวน้ำมัน</td><td>เปิดวาล์วจ่ายน้ำ ล้างตัวกรอง Y-Strainer 40 เมช ไล่อากาศที่ค้าง หรือเติมน้ำมันถ่ายเทความร้อนเกรดเดียวกัน</td></tr>
+            <tr><td>ปั๊มโอเวอร์โหลดตัด (PUMP-OL)</td><td>วงจรแม่พิมพ์อุดตัน (แรงดันต้าน &gt;6 bar); ซีลเพลาติดตายจากตะกรัน; รีเลย์ความร้อนเพี้ยน</td><td>ใช้แคลมป์มิเตอร์วัดกระแสขณะปั๊มทำงานเทียบกับค่า FLA บนเนมเพลตมอเตอร์</td><td>ล้างไล่รูหล่อเย็นแม่พิมพ์ที่อุดตัน ตรวจข้อต่อสวมเร็ว ตรวจใบพัดปั๊ม และรีเซ็ตโอเวอร์โหลดหลังมอเตอร์เย็น</td></tr>
+            <tr><td>อุณหภูมิเกิน / ตัด EGO (OH)</td><td>คอนแทกเตอร์ค้างหรือ SSR ช็อตค้างจ่ายไฟตลอด; อากาศขังในกระบอกฮีตเตอร์; น้ำหล่อเย็นไม่ไหล</td><td>ขณะที่ไฟ LED ฮีตเตอร์บน PID ดับ ใช้แคลมป์มิเตอร์คล้องสายฮีตเตอร์ หากมีกระแสไหลแสดงว่า SSR/คอนแทกเตอร์ช็อต</td><td>เปลี่ยน SSR/คอนแทกเตอร์ที่เสีย ไล่อากาศ ตรวจการไหลน้ำหล่อเย็น แล้วกดปุ่มรีเซ็ตสวิตช์ EGO ด้วยมือ</td></tr>
+            <tr><td>ทำความร้อนช้า / ทำอุณหภูมิไม่ถึงค่าตั้ง</td><td>โซลินอยด์หล่อเย็นรั่วปล่อยน้ำร้อนออกท่อทิ้ง; ขาฮีตเตอร์ขาด 1 เฟส; ไม่มีแผ่นฉนวนเพลทแม่พิมพ์</td><td>จับหรือยิงปืนอินฟราเรดวัดท่อน้ำทิ้งหล่อเย็นขณะกำลังอุ่นเครื่อง หากร้อนแสดงว่าบ่าวาล์วโซลินอยด์รั่วเปิด</td><td>ถอดล้างตะกรันแผ่นไดอะแฟรม/บ่าวาล์วโซลินอยด์หล่อเย็น; วัดความต้านทานโอห์มฮีตเตอร์ทั้ง 3 ขา</td></tr>
+            <tr><td>อุณหภูมิแกว่งไม่นิ่ง (±2°C ถึง ±5°C)</td><td>แผ่นแลกเปลี่ยนความร้อนเป็นตะกรัน; น้ำหล่อเย็นเข้า &gt;35°C; แรงดันน้ำเข้าสูงเกิน (&gt;6 bar); ค่า PID เพี้ยน</td><td>บันทึกอุณหภูมิน้ำหล่อเย็นขาเข้าและ ΔT ขาจ่าย-ขาคืนระหว่างรอบการฉีด</td><td>ล้างตะกรันเครื่องแลกเปลี่ยนความร้อน ติดตั้งวาล์วลดแรงดันที่ 3 bar และรันโหมด PID Auto-Tune (AT) ภายใต้โหลดจริง</td></tr>
+            <tr><td>แรงดันน้ำมันสั่น / เสียงโพรงอากาศ (Cavitation)</td><td>มีความชื้นหรือน้ำปนเปื้อนเดือดที่ 100°C ในน้ำมันร้อน; ตะแกรงกรองด้านดูดอุดตัน</td><td>ฟังเสียงปั๊มดังแกรกๆ คล้ายเม็ดกรวดช่วง 100°C–120°C และสังเกตเข็มเกจแรงดันสั่นกระตุก</td><td>เดินรอบไล่ความชื้นแบบควบคุมที่ 105°C–115°C จนไอน้ำหมด; เปลี่ยนถ่ายน้ำมันที่เสื่อมสภาพ</td></tr>
+          </tbody></table></div>
+      <h2>3. การทดสอบวินิจฉัย 5 นาที 3 ขั้นตอนที่แก้ปัญหาได้เกือบทุกเคส</h2>
+      <p>ก่อนสั่งซื้ออะไหล่หรือถอดเครื่องออกจากไลน์ ให้ทำการตรวจวัดด้วยเครื่องมืออย่างรวดเร็ว 3 ขั้นตอนนี้ ซึ่งจะช่วยแยกความผิดปกติทางไฟฟ้าออกจากปัญหาท่อตันหรือฝั่งแม่พิมพ์ได้แม่นยำเกือบ 100%</p>
+      <p>ขั้นแรก ทำการวัดกระแสฮีตเตอร์ 3 เฟสด้วยแคลมป์มิเตอร์: สำหรับฮีตเตอร์ 380V 3 เฟสที่สมดุล กระแสสายที่คาดหวังคือ I = (P_kW × 1,000) ÷ (1.732 × 380) ≈ 1.52 A ต่อ kW (ตัวอย่างเช่น ฮีตเตอร์ 12 kW กินไฟ ~18.2 A ต่อเฟส; ที่ 480V คูณ kW ด้วย 1.20 A) หากวัดได้ 0 แอมป์ในเฟสใดเฟสหนึ่งแสดงว่าฟิวส์ฮีตเตอร์ขาด หน้าสัมผัสคอนแทกเตอร์ไหม้ หรือไส้ฮีตเตอร์ขาด</p>
+      <ul><li>การแตะหรือยิง IR วัดท่อน้ำทิ้งหล่อเย็น: ขณะที่เครื่องกำลังทำความร้อน ท่อน้ำทิ้งของวงจรหล่อเย็นต้องเย็นที่อุณหภูมิห้อง หากท่ออุ่นหรือร้อนพิสูจน์ได้ว่าโซลินอยด์วาล์วหล่อเย็นรั่วปล่อยน้ำเย็นเข้าตัดกำลังในวงจรน้ำร้อน ซึ่งเป็นต้นเหตุราว 30% ของอาการ 'ทำความร้อนช้า'</li><li>การตรวจ ΔT ขาจ่ายเทียบขาคืน: วัดอุณหภูมิท่อร่วมขาเข้าและขาออกแม่พิมพ์ด้วยเทอร์โมมิเตอร์แบบสัมผัส วงจรที่สมบูรณ์จะมี ΔT อยู่ที่ 1°C–3°C หาก ΔT สูงกว่า 6°C ยืนยันว่าอัตราการไหลขาดแคลนรุนแรงจากสายยางพับงอ ข้อต่อสวมเร็วเล็กเกินไป หรือตะกรันหินปูนในแม่พิมพ์</li><li>การตรวจ SSR ช็อตลัดวงจร: โซลิดสเตตรีเลย์มักเสียในลักษณะต่อวงจรค้าง (จ่ายไฟตลอด) บ่อยกว่าขาดวงจร หากอุณหภูมิยังไต่เกินค่าตั้งทั้งที่ไฟสัญญาณเอาต์พุตของ PID ดับอยู่ ให้วัดกระแสขาฮีตเตอร์ทันทีและตัดไฟเพื่อป้องกันการตัดอุณหภูมิเกิน</li></ul>
+      <h2>4. การแยกแยะระหว่างรูแม่พิมพ์ตัน กับ เครื่องควบคุมอุณหภูมิขัดข้อง</h2>
+      <p>พนักงานหน้างานมักโทษเครื่องควบคุมอุณหภูมิแม่พิมพ์ทั้งที่จุดอุดตันจริงอยู่ในตัวแม่พิมพ์หรือสายยางเชื่อมต่อ คุณสามารถแยกความผิดปกติของเครื่องออกจากปัญหาฝั่งแม่พิมพ์ได้ใน 60 วินาทีด้วยวิธีทดสอบบายพาสลูป</p>
+      <p>ลดอุณหภูมิเครื่องลงต่ำกว่า 50°C ถอดสายแม่พิมพ์ออก แล้วต่อสายจัมเปอร์ทนความร้อนสั้นๆ ที่สะอาดเชื่อมตรงระหว่างพอร์ตขาจ่ายกับพอร์ตขาคืนของเครื่อง เปิดปั๊มอีกครั้ง: หากแรงดันระบบนิ่งที่ 2.0–3.0 bar กระแสปั๊มกลับเข้าสู่พิกัดเนมเพลต และอุณหภูมิไต่ตามค่าตั้งอย่างราบรื่น แสดงว่าเครื่องปกติสมบูรณ์ และปัญหาอยู่ที่รูแม่พิมพ์เป็นตะกรัน ข้อต่อสวมเร็วเช็ควาล์วเสีย หรือสายยางถูกทับแบน</p>
+      <ul><li>เกจแรงดันสูง (&gt;5.5 bar) + ΔT ขาคืนสูง = รูหล่อเย็นแม่พิมพ์ตัน หรือไส้ในสายยางเก่าหลุดลอกอุดท่อ</li><li>เกจแรงดันต่ำ (&lt;1.0 bar) + เสียงฟองอากาศเดือด = อากาศรั่วเข้าฝั่งดูด ซีลแมคคานิคอลปั๊มสึก หรือระดับน้ำมันในถังขยายตัวต่ำ</li><li>ติดตั้งตัวกรอง Y-Strainer สเตนเลส 100 ไมครอนแบบถาวรที่พอร์ตขาคืนก่อนเข้าเครื่อง เพื่อดักเกล็ดสนิมจากแม่พิมพ์ไม่ให้เข้าไปอุดโซลินอยด์และแผ่นแลกเปลี่ยนความร้อน</li></ul>
+      <h2>5. ตารางบำรุงรักษาเชิงป้องกันเพื่อลดเวลาเครื่องหยุดชะงักลง 80%</h2>
+      <p>คราบหินปูนแคลเซียมจากน้ำกระด้างและขั้วต่อสายไฟที่หลวมเป็นสาเหตุหลักส่วนใหญ่ของการขัดข้องนอกแผน การใช้รายการตรวจเช็กเชิงป้องกันเพียง 15 นาทีแบบรายสัปดาห์ รายเดือน และรายครึ่งปีจะช่วยยืดอายุฮีตเตอร์ ซีลปั๊ม และโซลินอยด์ได้นานเกิน 5–8 ปี</p>
+      <ul><li>รายสัปดาห์: ล้างตะแกรงกรอง Y-Strainer ขาเข้าและขาคืน ตรวจระดับน้ำมันในถังขยายตัวขณะเย็น (รุ่นน้ำมัน) และตรวจความนิ่งของเกจแรงดันขณะเดินเครื่องคงตัว</li><li>รายเดือน: เป่าฝุ่นครีบระบายความร้อน SSR และฟิลเตอร์พัดลมตู้ไฟฟ้า ตรวจสภาพสายยางหาอาการบวมหรือรั่วซึม และขันย้ำสกรูคอนแทกเตอร์ฮีตเตอร์ 3 เฟส (การรับโหลดความร้อนซ้ำๆ ทำให้หางปลาทองแดงคลายตัวได้)</li><li>รายไตรมาส (รุ่นน้ำ): ล้างแผ่นแลกเปลี่ยนความร้อนและโซลินอยด์วาล์วด้วยน้ำยาล้างตะกรันอินทรีย์สูตรอ่อนผสมสารยับยั้งการกัดกร่อนเมื่อน้ำเติมมีความกระด้างเกิน 100 ppm CaCO₃</li><li>รายครึ่งปี (รุ่นน้ำมัน): เก็บตัวอย่างน้ำมันร้อน 100 mL ตรวจสี ความหนืด และตะกอนคาร์บอน พร้อมทดสอบว่าระบบอินเตอร์ล็อกลดอุณหภูมิอัตโนมัติก่อนปิดเครื่องทำงานถูกต้อง</li></ul>
+
+        <h2 style="margin-top:42px;">คำถามที่พบบ่อย</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>เหตุใดเครื่องควบคุมอุณหภูมิแบบน้ำจึงตัดแจ้งเตือนอุณหภูมิเกิน (OH) ซ้ำๆ ทั้งที่หน้าจอแสดงอุณหภูมิปกติ?</span><span class="faq-plus">+</span></summary><p>อาการนี้มักเกิดจากน้ำเดือดหยุดนิ่งภายในกระบอกฮีตเตอร์เนื่องจากฟองอากาศขังหรือวงจรแม่พิมพ์อุดตัน หรือโซลิดสเตตรีเลย์ (SSR) ช็อตค้างจ่ายไฟให้ฮีตเตอร์ต่อเนื่องหลัง PID สั่งตัดแล้ว ให้วัดกระแสเฟสฮีตเตอร์ขณะที่เอาต์พุต PID ปิดอยู่ และตรวจสอบว่ามีอัตราการไหลขาคืนแรงดีก่อนกดรีเซ็ตเทอร์โมสตัตนิรภัย EGO</p></details>
+        <details class="faq-item"><summary><span>เครื่องทำความร้อนถึง 75°C ได้เร็ว แต่หลังจากนั้นค้างนิ่งไม่ยอมขึ้นถึงค่าตั้ง 95°C เกิดจากอะไร?</span><span class="faq-plus">+</span></summary><p>อันดับแรกตรวจท่อน้ำทิ้งหล่อเย็นขณะกำลังให้ความร้อน: เศษตะกรันเพียงชิ้นเดียวที่ขัดแผ่นไดอะแฟรมโซลินอยด์หล่อเย็นให้แง้มอยู่จะปล่อยน้ำเย็นรั่วเข้าต่อเนื่องจนจำกัดอุณหภูมิสูงสุด อันดับสองใช้แคลมป์มิเตอร์วัดฮีตเตอร์ทั้ง 3 เฟส เพราะหากไส้ฮีตเตอร์ขาดไป 1 ชุด กำลังเครื่อง 12 kW จะลดเหลือ 8 kW ซึ่งไม่พอชดเชยการสูญเสียความร้อนที่อุณหภูมิสูง</p></details>
+        <details class="faq-item"><summary><span>เหตุใดเครื่องควบคุมอุณหภูมิแบบน้ำมันจึงมีเสียงดังแกรกๆ และแรงดันตกช่วงอุณหภูมิราว 105°C?</span><span class="faq-plus">+</span></summary><p>นั่นคืออาการโพรงอากาศจากไอน้ำ (Steam Cavitation) ซึ่งเกิดจากความชื้นที่ปนอยู่ในน้ำมันร้อนหรือน้ำที่ค้างในรูแม่พิมพ์หลังการทดสอบแรงดันน้ำ ให้คงอุณหภูมิเครื่องที่ 105°C–115°C พร้อมแง้มวาล์วระบายอากาศไว้จนน้ำระเหยออกหมดและแรงดันกลับมานิ่ง และควรเป่าแม่พิมพ์ด้วยลมอัดให้แห้งสนิททุกครั้งก่อนต่อใช้งานเครื่องแบบน้ำมัน</p></details>
+        <details class="faq-item"><summary><span>สามารถใช้น้ำประปาธรรมดากับเครื่องควบคุมอุณหภูมิแบบน้ำ 120°C หรือ 180°C ได้หรือไม่?</span><span class="faq-plus">+</span></summary><p>น้ำประปาที่มีความกระด้างไม่ได้ผ่านการบำบัดจะจับตัวเป็นคราบหินปูนแคลเซียมคาร์บอเนตเคลือบปลอกฮีตเตอร์และแผ่นแลกเปลี่ยนความร้อนภายใน 3–6 เดือน โดยเฉพาะเหนือ 90°C ที่ตะกรันก่อตัวเร็วแบบก้าวกระโดด ควรใช้น้ำอ่อน (&lt;50–100 ppm CaCO₃) หรือน้ำระบบปิดที่เติมสารยับยั้งสนิมเพื่อปกป้องท่อ SUS 304 และโซลินอยด์</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">ติดปัญหาเครื่องควบคุมอุณหภูมิแม่พิมพ์ขัดข้องหรือต้องการอะไหล่ด่วน?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">ส่งรหัสแจ้งเตือน ค่าแรงดันที่อ่านได้ และภาพถ่ายป้ายเนมเพลตให้วิศวกรบริการของเราทาง WhatsApp เพื่อช่วยวิเคราะห์ทางไกลอย่างรวดเร็วหรือจัดส่งปั๊ม SSR และฮีตเตอร์แท้ภายใน 48 ชั่วโมง</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="ฝ่ายสนับสนุนเทคนิคและอะไหล่เครื่องควบคุมอุณหภูมิแม่พิมพ์" class="btn btn-primary btn-sm">ขอใบเสนอราคาจากโรงงาน →</button>
+            <a data-wa-msg="สวัสดี KronTherm ฉันได้อ่านคู่มือแก้ปัญหาสัญญาณแจ้งเตือนเครื่องควบคุมอุณหภูมิแม่พิมพ์และต้องการความช่วยเหลือด้านการวิเคราะห์หรือสั่งอะไหล่" class="btn btn-wa btn-sm">แชท WhatsApp กับวิศวกร</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">ผลิตภัณฑ์</span>
+            <h2 class="h2">เครื่องจักรที่แนะนำสำหรับกระบวนการนี้</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">ทั้งหมด 20 รุ่น →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="ภาพด้านหน้าเครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ 120°C รุ่นมาตรฐาน KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 SERIES · แบบน้ำมาตรฐาน (สูงสุด 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ 120°C (MT-W120)</a></h3>
+              <p>เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำวงจรปิด 120°C ความแม่นยำ PID ±0.1°C และท่อ SUS 304 สำหรับการฉีดพลาสติกและการเป่าพลาสติกประสิทธิภาพสูง</p>
+              <div class="submodel-meta"><span class="submodel-chip">อุณหภูมิสูงสุด: 120°C</span><span class="submodel-chip">ความแม่นยำ: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">เริ่มต้น $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="ตู้เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำมันร้อน 200°C KronTherm MT-O200" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-O200 SERIES · แบบน้ำมันร้อนมาตรฐาน (สูงสุด 200°C)</div>
+              <h3><a href="../products/oil-mold-temperature-controller-200c.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำมัน 200°C (MT-O200)</a></h3>
+              <p>เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำมันร้อนแรงดันต่ำ 200°C พร้อมระบบหล่อเย็นทางอ้อมแบบเปลือกและท่อและท่อ SUS 304 สำหรับแม่พิมพ์ยาง เทอร์โมเซ็ต และพลาสติกวิศวกรรม</p>
+              <div class="submodel-meta"><span class="submodel-chip">อุณหภูมิสูงสุด: 200°C</span><span class="submodel-chip">ความแม่นยำ: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">เริ่มต้น $200 USD</span>
+                <a href="../products/oil-mold-temperature-controller-200c.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำแรงดันลบหยุดน้ำรั่ว KronTherm MT-NP" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-NP SERIES · แบบน้ำแรงดันลบระบบดูดสุญญากาศหยุดน้ำรั่ว</div>
+              <h3><a href="../products/negative-pressure-mold-temperature-controller.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์แรงดันลบ (MT-NP)</a></h3>
+              <p>เครื่องควบคุมอุณหภูมิแม่พิมพ์แรงดันลบหยุดน้ำรั่วแบบสองโหมด ใช้ระบบสุญญากาศดูดน้ำผ่านแม่พิมพ์ที่แตกร้าวหรือสึกหรอ เพื่อป้องกันน้ำรั่วและการหยุดสายการผลิต</p>
+              <div class="submodel-meta"><span class="submodel-chip">โหมดสุญญากาศ: สูงสุด 95°C</span><span class="submodel-chip">โหมดแรงดันบวก: สูงสุด 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">เริ่มต้น $200 USD</span>
+                <a href="../products/negative-pressure-mold-temperature-controller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">คู่มือทางเทคนิค</span>
+            <h2 class="h2">คู่มือวิศวกรรมที่เกี่ยวข้อง</h2>
+          </div>
+          <a href="index.html" class="text-link">คู่มือทั้งหมด 16 บทความ →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำ เทียบกับ แบบน้ำมัน: วิธีเลือกให้เหมาะสม</a></h3>
+              <p>เปรียบเทียบประสิทธิภาพการถ่ายเทความร้อน ขีดจำกัดอุณหภูมิใช้งาน (120°C / 180°C / 350°C) ต้นทุนบำรุงรักษา และประเภทเม็ดพลาสติกที่เหมาะสม</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 12</span></div>
+              <h3><a href="thermal-oil-selection-carbon-prevention.html">การเลือกน้ำมันถ่ายเทความร้อนสำหรับเครื่องควบคุมอุณหภูมิแม่พิมพ์ 300°C–350°C และวิธีป้องกันคราบคาร์บอนสะสม</a></h3>
+              <p>เลือกของเหลวถ่ายเทความร้อนชนิดแร่หรือสังเคราะห์ที่ถูกต้องสำหรับเครื่องแบบน้ำมัน 200°C–350°C พร้อมใช้กฎลดอุณหภูมิ ไล่ความชื้น และตรวจน้ำมันที่พิสูจน์แล้วเพื่อป้องกันคราบคาร์บอน</p>
+            </div>
+            <a href="thermal-oil-selection-carbon-prevention.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">วิธีคำนวณกำลังฮีตเตอร์เครื่องควบคุมอุณหภูมิแม่พิมพ์ (สูตร kW และตัวอย่างจริง)</a></h3>
+              <p>เจาะลึกสูตรคำนวณกำลังฮีตเตอร์เครื่องควบคุมอุณหภูมิแม่พิมพ์ พร้อมตารางน้ำหนักแม่พิมพ์ ค่าแฟกเตอร์การสูญเสียความร้อน สมการอัตราไหลปั๊มแบบปั่นป่วน และตัวอย่างแบบน้ำและแบบน้ำมัน</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">หน้าแรก</a> ·
+          <a href="../products/index.html">ผลิตภัณฑ์</a> ·
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a> ·
+          <a href="../applications.html">การใช้งาน</a> ·
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a> ·
+          <a href="../contact.html">ติดต่อเรา</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>เครื่องมือคำนวณขนาดเครื่องจักรทางวิศวกรรมฟรี:</span>
+        <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณกำลังไฟ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์</a>
+        <a href="../tools/chiller-sizing-calculator.html">เครื่องมือคำนวณขนาดชิลเลอร์</a>
+        <span style="margin-left:8px;">ตลาดส่งออกทั่วโลก:</span>
+        <a href="../markets/mexico-latam.html">เม็กซิโกและลาตินอเมริกา</a>
+        <a href="../markets/middle-east.html">ตะวันออกกลางและแอฟริกาเหนือ (MENA)</a>
+        <a href="../markets/southeast-asia.html">เอเชียตะวันออกเฉียงใต้</a>
+        <a href="../markets/india.html">อินเดีย</a>
+        <a href="../markets/turkey.html">ตุรกี</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-common-alarms-troubleshooting.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/mtc-common-alarms-troubleshooting.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-common-alarms-troubleshooting.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-common-alarms-troubleshooting.html" hreflang="th" data-footer-lang="th" class="active" aria-current="page">ไทย</a>
+        <a href="../../id/resources/mtc-common-alarms-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-common-alarms-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-common-alarms-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-common-alarms-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-common-alarms-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="สวัสดี ฉันต้องการปรึกษาวิศวกร KronTherm เรื่องการคำนวณขนาดเครื่องจักรและราคา" class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>ปรึกษาวิศวกร</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="สวัสดี ฉันต้องการปรึกษาวิศวกร KronTherm เรื่องการคำนวณขนาดเครื่องจักรและราคา" class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="ใบเสนอราคาตรงจากโรงงาน" class="btn btn-primary">ขอราคา</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">ใบเสนอราคาตรงจากโรงงาน</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">ขอใบเสนอราคาตรงจากโรงงาน</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">วิศวกรประยุกต์ของเราจะตอบกลับภายใน 1 ชั่วโมงทำการพร้อมสเปกและราคาโรงงาน</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="ชื่อของคุณ *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / เบอร์โทรศัพท์ (พร้อมรหัสประเทศ) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="อีเมลที่ทำงาน *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="ระบุรุ่น กำลัง kW/HP แรงดันไฟฟ้าท้องถิ่น (เช่น 380V 50Hz / 440V 60Hz) และจำนวน..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">ส่งคำขอใบเสนอราคาจากโรงงาน →</button>
+        </form>
+        <div class="modal-divider">หรือแชทโดยตรงทาง WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/th.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

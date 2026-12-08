@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="tools/mtc-power-calculator.html">
+  <title>Công cụ tính công suất kW Máy điều khiển nhiệt độ khuôn | KronTherm</title>
+  <meta name="description" content="Tính công suất gia nhiệt (kW), lưu lượng bơm chảy rối (L/min) và chọn máy điều khiển nhiệt độ khuôn dùng nước hay dùng dầu cho ép phun nhựa và đúc áp lực.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/vi/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/tools/mtc-power-calculator.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/tools/mtc-power-calculator.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Công cụ tính công suất kW Máy điều khiển nhiệt độ khuôn | KronTherm">
+  <meta property="og:description" content="Tính công suất gia nhiệt (kW), lưu lượng bơm chảy rối (L/min) và chọn máy điều khiển nhiệt độ khuôn dùng nước hay dùng dầu cho ép phun nhựa và đúc áp lực.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/vi/tools/mtc-power-calculator.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Công cụ tính công suất kW Máy điều khiển nhiệt độ khuôn | KronTherm">
+  <meta name="twitter:description" content="Tính công suất gia nhiệt (kW), lưu lượng bơm chảy rối (L/min) và chọn máy điều khiển nhiệt độ khuôn dùng nước hay dùng dầu cho ép phun nhựa và đúc áp lực.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Trang chủ",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Công cụ tính toán",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/tools/mtc-power-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Công cụ tính Công suất Gia nhiệt (kW) Máy điều khiển nhiệt độ khuôn",
+      "description": "Tính công suất gia nhiệt (kW), lưu lượng bơm chảy rối (L/min) và chọn máy điều khiển nhiệt độ khuôn dùng nước hay dùng dầu cho ép phun nhựa và đúc áp lực.",
+      "url": "https://jw689132-ship-it.github.io/mowenji/vi/tools/mtc-power-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "vi",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Tôi nên chọn MTC dùng nước áp suất cao 180°C hay MTC dùng dầu tải nhiệt 200°C–350°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bất cứ khi nào nhiệt độ khuôn mục tiêu từ 180°C trở xuống, nước áp suất cao (MT-W120 hoặc MT-W180) gần như luôn được ưu tiên vì nước có nhiệt dung riêng gần gấp đôi và độ dẫn nhiệt cao hơn dầu tải nhiệt, cho chu kỳ ép nhanh hơn và không tốn chi phí thay dầu. Hãy chọn dầu tải nhiệt (MT-O200 hoặc MT-O350) khi vận hành trên 180°C—như đúc áp lực nhôm/kẽm, nhựa kỹ thuật PEEK/PPS/PEI hoặc trục cán đùn nhiệt độ cao—nơi nước áp suất cao sẽ đòi hỏi bình áp lực rất dày nặng."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tại sao công cụ tính lại nhân thêm hệ số an toàn tổn thất nhiệt 1,25× hoặc 1,35×?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ngay cả khi đã lắp tấm cách nhiệt sợi thủy tinh giữa khuôn và bàn kẹp máy ép, vẫn có 15%–25% năng lượng gia nhiệt thất thoát ra không khí xung quanh, ống mềm phân phối và thép bàn kẹp trong lúc hâm khuôn. Máy ép bàn kẹp hở và khuôn đúc áp lực chạy trên 200°C thất thoát tới 35% qua bức xạ. Hệ số an toàn đảm bảo khuôn đạt điểm đặt đúng tiến độ mà thanh nhiệt không phải chạy liên tục ở 100% chu kỳ tải."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tại sao lưu lượng bơm (L/min) lại quan trọng ngang với công suất gia nhiệt (kW)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Công suất kW thanh nhiệt quyết định khuôn lên nhiệt nhanh hay chậm, còn lưu lượng và cột áp bơm quyết định độ đồng đều nhiệt độ trên khắp lòng khuôn khi sản xuất. Nếu môi chất chảy ở chế độ chảy tầng (Re < 2.300), lớp biên tù đọng sẽ cách nhiệt thành kênh làm mát và gây điểm nóng, cong vênh và vết lõm. Duy trì dòng chảy rối (Re > 4.000) và độ chênh ΔT cấp-hồi ≤2°C–3°C giúp ổn định kích thước sản phẩm và rút ngắn thời gian chu kỳ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Khi nào tôi cần MTC hai vùng thay vì một máy một vùng công suất lớn hơn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hãy dùng MTC hai vùng (dòng MT-2Z) khi nửa khuôn cố định (lòng khuôn) và nửa khuôn di động (lõi khuôn) yêu cầu nhiệt độ cài đặt khác nhau để kiểm soát co ngót, độ bóng hoặc tách sản phẩm—rất phổ biến với ốp nội thất ô tô, hộp sâu lòng và thấu kính quang học. Tách một bộ khuôn nhiều lòng cỡ lớn sang hai vùng độc lập cũng giảm sụt áp ống góp và mang lại độ chính xác PID ±0,1°C chặt chẽ hơn cho từng nửa khuôn."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../tools/mtc-power-calculator.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/tools/mtc-power-calculator.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Nhà sản xuất gốc đạt chuẩn ISO 9001:2015 &amp; CE · Giao phụ tùng toàn cầu trong 48 giờ</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+          <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+          <a href="../factory.html">Nhà máy &amp; QA</a>
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a>
+          <a data-wa-msg="Chào KronTherm, tôi muốn nhận báo giá gốc nhà máy và tư vấn tính chọn công suất thiết bị." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>HỆ THỐNG ĐIỀU NHIỆT &amp; PHỤ TRỢ</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Sản phẩm</a>
+            <a href="../applications.html">Ứng dụng</a>
+            <a href="../factory.html">Nhà máy &amp; QA</a>
+            <a href="../resources/index.html">Hướng dẫn kỹ thuật</a>
+            <a href="../tools/mtc-power-calculator.html" class="active">Công cụ tính toán</a>
+            <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+            <a href="../contact.html">Liên hệ</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Chào KronTherm, tôi muốn nhận báo giá gốc nhà máy và tư vấn tính chọn công suất thiết bị." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Báo giá trực tiếp nhà máy" class="btn btn-primary btn-sm">Yêu cầu báo giá</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Sản phẩm</a>
+          <a href="../applications.html">Ứng dụng</a>
+          <a href="../factory.html">Nhà máy &amp; QA</a>
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a>
+          <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+          <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+          <a href="../contact.html">Liên hệ</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Trang chủ</a> /
+      <strong>Công cụ tính công suất kW máy điều khiển nhiệt độ khuôn</strong>
+    </div>
+  </div>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="kicker kicker--light">CÔNG CỤ KỸ THUẬT MIỄN PHÍ · TÍNH CHỌN NHIỆT</span>
+      <h1 class="h1">Công cụ tính Công suất Gia nhiệt (kW) Máy điều khiển nhiệt độ khuôn</h1>
+      <p>Tính chính xác công suất gia nhiệt (kW) và lưu lượng bơm chảy rối tối thiểu (L/min) cần thiết để đưa khuôn ép phun nhựa hoặc khuôn đúc áp lực lên nhiệt độ cài đặt trong thời gian khởi động mục tiêu. Nhập khối lượng khuôn, vật liệu thép khuôn, độ chênh nhiệt độ và điều kiện cách nhiệt để nhận ngay gợi ý dòng MTC dùng nước hoặc dầu tải nhiệt phù hợp.</p>
+      <div class="market-links-strip" style="margin-top:18px;">
+        <a href="mtc-power-calculator.html" class="market-link-chip active">Công cụ tính công suất kW máy điều khiển nhiệt độ khuôn</a>
+        <a href="chiller-sizing-calculator.html" class="market-link-chip">Công cụ tính chọn công suất Chiller</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section section--surface">
+      <div class="container">
+        <div class="calc-layout">
+          <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
+            <h2 class="h3" style="margin-bottom:20px;">Nhập thông số Khuôn &amp; Quy trình của bạn</h2>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcWeight">Khối lượng khuôn (kg)</label>
+                <input id="mtcWeight" type="number" min="20" max="20000" step="10" value="500">
+              </div>
+              <div class="calc-field">
+                <label for="mtcMaterial">Vật liệu thép / hợp kim khuôn</label>
+                <select id="mtcMaterial">
+                  <option value="steel">Thép khuôn P20 / H13 (c = 0,46 kJ/kg·°C)</option>
+                  <option value="aluminum">Hợp kim nhôm (c = 0,90 kJ/kg·°C)</option>
+                  <option value="copper">Đồng Berili (c = 0,42 kJ/kg·°C)</option>
+                </select>
+              </div>
+            </div>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcStartTemp">Nhiệt độ môi trường ban đầu (°C)</label>
+                <input id="mtcStartTemp" type="number" min="5" max="70" step="1" value="25">
+              </div>
+              <div class="calc-field">
+                <label for="mtcTargetTemp">Nhiệt độ khuôn mục tiêu (°C)</label>
+                <input id="mtcTargetTemp" type="number" min="40" max="350" step="5" value="95">
+              </div>
+            </div>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="mtcHeatTime">Thời gian gia nhiệt mong muốn (phút)</label>
+                <input id="mtcHeatTime" type="number" min="10" max="180" step="5" value="30">
+              </div>
+              <div class="calc-field">
+                <label for="mtcLossFactor">Hệ số cách nhiệt máy ép / tổn thất nhiệt</label>
+                <select id="mtcLossFactor">
+                  <option value="1.25">1,25× Khuôn ép phun tiêu chuẩn có cách nhiệt</option>
+                  <option value="1.35">1,35× Bàn kẹp hở / Khuôn đúc áp lực</option>
+                </select>
+              </div>
+            </div>
+          </form>
+
+          <div class="calc-result-card">
+            <span class="kicker kicker--light">KẾT QUẢ TÍNH CHỌN KHUYÊN DÙNG</span>
+            <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
+            <div class="calc-kpi-grid">
+              <div class="calc-kpi"><span>Công suất gia nhiệt khuyên dùng</span><strong id="resMtcKw">12 kW</strong></div>
+              <div class="calc-kpi"><span>Tải nhiệt tính toán</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
+              <div class="calc-kpi"><span>Lưu lượng bơm tối thiểu</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>Môi chất tuần hoàn</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
+              <button id="resMtcQuote" type="button" data-quote="MTC Custom Sizing" class="btn btn-primary">Yêu cầu báo giá chính xác →</button>
+              <a id="resMtcWa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa">Gửi kết quả tính chọn qua WhatsApp</a>
+              <a id="resMtcLink" href="../products/water-mold-temperature-controller-120c.html" class="btn btn-ghost-dark">Xem dòng máy khuyên dùng →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container article-wrap article-body">
+        <h2 style="margin-top:0;">Công thức kỹ thuật đằng sau công cụ tính này</h2>
+        <p>Nhiệt hiện nền cần thiết để nâng nhiệt độ khuôn từ nhiệt độ môi trường (T₁) lên điểm đặt vận hành (T₂) được tính theo công thức Q = m × c × ΔT, trong đó m là tổng khối lượng khuôn (kg), c là nhiệt dung riêng của vật liệu khuôn (0,46 kJ/kg·°C cho thép khuôn P20/H13, 0,90 kJ/kg·°C cho nhôm, hoặc 0,42 kJ/kg·°C cho đồng berili) và ΔT = T₂ − T₁. Chia tổng nhiệt lượng Q (kJ) cho thời gian gia nhiệt mong muốn t (giây) ta thu được công suất gia nhiệt thô theo kilowatt: P_raw (kW) = (m × c × ΔT) / (t × 60).</p>
+        <p>Vì máy ép nhựa thực tế luôn thất thoát nhiệt qua bức xạ, đối lưu và dẫn nhiệt sang bàn kẹp máy, công cụ tính của chúng tôi nhân P_raw với hệ số an toàn 1,25× cho khuôn ép phun tiêu chuẩn có cách nhiệt hoặc 1,35× cho bàn kẹp hở và khuôn đúc áp lực nhiệt độ cao, rồi làm tròn lên cấp công suất thanh nhiệt KronTherm tiêu chuẩn kế tiếp (6 kW đến 72 kW). Đồng thời, lưu lượng bơm (L/min) được tính để giữ chênh lệch nhiệt độ vào-ra ΔT trong phạm vi 2°C–3°C và duy trì chế độ chảy rối (số Reynolds Re &gt; 4.000) qua các mạch làm mát khuôn giúp thành lòng khuôn gia nhiệt và làm nguội đồng đều.</p>
+        <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">Công cụ tính chọn công suất Chiller →</a></p>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Câu hỏi thường gặp</span>
+            <h2 class="h2">Câu hỏi thường gặp cho Bộ phận Mua hàng &amp; Kỹ thuật</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span>Tôi nên chọn MTC dùng nước áp suất cao 180°C hay MTC dùng dầu tải nhiệt 200°C–350°C?</span><span class="faq-plus">+</span></summary>
+            <p>Bất cứ khi nào nhiệt độ khuôn mục tiêu từ 180°C trở xuống, nước áp suất cao (MT-W120 hoặc MT-W180) gần như luôn được ưu tiên vì nước có nhiệt dung riêng gần gấp đôi và độ dẫn nhiệt cao hơn dầu tải nhiệt, cho chu kỳ ép nhanh hơn và không tốn chi phí thay dầu. Hãy chọn dầu tải nhiệt (MT-O200 hoặc MT-O350) khi vận hành trên 180°C—như đúc áp lực nhôm/kẽm, nhựa kỹ thuật PEEK/PPS/PEI hoặc trục cán đùn nhiệt độ cao—nơi nước áp suất cao sẽ đòi hỏi bình áp lực rất dày nặng.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>Tại sao công cụ tính lại nhân thêm hệ số an toàn tổn thất nhiệt 1,25× hoặc 1,35×?</span><span class="faq-plus">+</span></summary>
+            <p>Ngay cả khi đã lắp tấm cách nhiệt sợi thủy tinh giữa khuôn và bàn kẹp máy ép, vẫn có 15%–25% năng lượng gia nhiệt thất thoát ra không khí xung quanh, ống mềm phân phối và thép bàn kẹp trong lúc hâm khuôn. Máy ép bàn kẹp hở và khuôn đúc áp lực chạy trên 200°C thất thoát tới 35% qua bức xạ. Hệ số an toàn đảm bảo khuôn đạt điểm đặt đúng tiến độ mà thanh nhiệt không phải chạy liên tục ở 100% chu kỳ tải.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>Tại sao lưu lượng bơm (L/min) lại quan trọng ngang với công suất gia nhiệt (kW)?</span><span class="faq-plus">+</span></summary>
+            <p>Công suất kW thanh nhiệt quyết định khuôn lên nhiệt nhanh hay chậm, còn lưu lượng và cột áp bơm quyết định độ đồng đều nhiệt độ trên khắp lòng khuôn khi sản xuất. Nếu môi chất chảy ở chế độ chảy tầng (Re &lt; 2.300), lớp biên tù đọng sẽ cách nhiệt thành kênh làm mát và gây điểm nóng, cong vênh và vết lõm. Duy trì dòng chảy rối (Re &gt; 4.000) và độ chênh ΔT cấp-hồi ≤2°C–3°C giúp ổn định kích thước sản phẩm và rút ngắn thời gian chu kỳ.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>Khi nào tôi cần MTC hai vùng thay vì một máy một vùng công suất lớn hơn?</span><span class="faq-plus">+</span></summary>
+            <p>Hãy dùng MTC hai vùng (dòng MT-2Z) khi nửa khuôn cố định (lòng khuôn) và nửa khuôn di động (lõi khuôn) yêu cầu nhiệt độ cài đặt khác nhau để kiểm soát co ngót, độ bóng hoặc tách sản phẩm—rất phổ biến với ốp nội thất ô tô, hộp sâu lòng và thấu kính quang học. Tách một bộ khuôn nhiều lòng cỡ lớn sang hai vùng độc lập cũng giảm sụt áp ống góp và mang lại độ chính xác PID ±0,1°C chặt chẽ hơn cho từng nửa khuôn.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Sản phẩm</span>
+            <h2 class="h2">Thiết bị khuyên dùng cho quy trình này</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Tất cả 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Góc nhìn chính diện máy điều khiển nhiệt độ khuôn dùng nước 120°C tiêu chuẩn KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-W120 · DÙNG NƯỚC TIÊU CHUẨN (LÊN ĐẾN 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">Máy điều khiển nhiệt độ khuôn dùng nước 120°C (MT-W120)</a></h3>
+              <p>Máy điều khiển nhiệt độ khuôn dùng nước 120°C mạch kín độ chính xác PID ±0,1°C và hệ thống ống SUS 304 cho ép phun nhựa và ép thổi hiệu suất cao.</p>
+              <div class="submodel-meta"><span class="submodel-chip">NHIỆT ĐỘ TỐI ĐA: 120°C</span><span class="submodel-chip">ĐỘ CHÍNH XÁC: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Máy điều khiển nhiệt độ khuôn dùng nước áp suất cao 180°C KronTherm MT-W180" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-W180 · NƯỚC ÁP SUẤT CAO (LÊN ĐẾN 180°C)</div>
+              <h3><a href="../products/high-temp-water-mtc-180c.html">Máy điều khiển nhiệt độ khuôn dùng nước nhiệt độ cao 180°C (MT-W180)</a></h3>
+              <p>Máy điều khiển nhiệt độ khuôn dùng nước mạch kín áp suất cao 180°C với bơm dẫn động từ không phớt và làm mát gián tiếp tấm hàn đồng cho nhựa kỹ thuật nhiệt độ cao sạch sẽ.</p>
+              <div class="submodel-meta"><span class="submodel-chip">NHIỆT ĐỘ TỐI ĐA: 180°C</span><span class="submodel-chip">PRESSURE: Lên đến 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-oil-mtc-300c-350c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Máy gia nhiệt dầu tải nhiệt siêu cao 350°C KronTherm MT-O350" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-O350 · DẦU NHIỆT ĐỘ SIÊU CAO (LÊN ĐẾN 350°C)</div>
+              <h3><a href="../products/high-temp-oil-mtc-300c-350c.html">Máy gia nhiệt dầu nhiệt độ cao 300°C / 350°C</a></h3>
+              <p>Máy gia nhiệt dầu tải nhiệt hạng nặng 300°C–350°C trang bị thanh nhiệt mật độ công suất siêu thấp và bình giãn nở sẵn sàng phủ khí nitơ cho PEEK, sợi cacbon và khuôn ép nóng.</p>
+              <div class="submodel-meta"><span class="submodel-chip">NHIỆT ĐỘ TỐI ĐA: 300°C / 350°C</span><span class="submodel-chip">ĐỘ CHÍNH XÁC: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="../products/high-temp-oil-mtc-300c-350c.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Hướng dẫn kỹ thuật</span>
+            <h2 class="h2">Tài liệu hướng dẫn kỹ thuật liên quan</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">Tất cả 16 hướng dẫn →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>HƯỚNG DẪN 04</span></div>
+              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">Cách tính công suất gia nhiệt Máy điều khiển nhiệt độ khuôn (Công thức kW &amp; Ví dụ)</a></h3>
+              <p>Nắm vững công thức tính công suất gia nhiệt máy điều khiển nhiệt độ khuôn kèm bảng tra khối lượng khuôn, hệ số tổn thất nhiệt, tính lưu lượng bơm chảy rối và ví dụ máy nước &amp; dầu.</p>
+            </div>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>GUIDE 01</span></div>
+              <h3><a href="../resources/water-vs-oil-mtc-guide.html">Máy điều khiển nhiệt độ khuôn dùng nước và dùng dầu: Cách lựa chọn</a></h3>
+              <p>So sánh hiệu suất truyền nhiệt, giới hạn nhiệt độ vận hành (120°C / 180°C / 350°C), chi phí bảo trì và các loại nhựa ứng dụng lý tưởng.</p>
+            </div>
+            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>HƯỚNG DẪN 05</span></div>
+              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">Danh mục chẩn đoán &amp; xử lý tại chỗ các cảnh báo thường gặp của Máy điều khiển nhiệt độ khuôn</a></h3>
+              <p>Khắc phục các lỗi cảnh báo phổ biến của máy điều khiển nhiệt độ khuôn—gồm ngược pha, áp suất cấp thấp, quá nhiệt thanh nhiệt và dao động nhiệt—thông qua kiểm tra điện và thủy lực bài bản.</p>
+            </div>
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — khuôn {weight}kg, từ {t1}°C lên {t2}°C trong {mins} phút", "waTpl": "Chào KronTherm, tôi đã tính chọn công suất MTC trên hệ thống: {quote}. Vui lòng gửi thông số kỹ thuật và giá xuất xưởng.", "series": {"w120": {"name": "Dòng MT-W120 (MTC dùng nước 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Nước (≤120°C)"}, "w180": {"name": "Dòng MT-W180 (MTC dùng nước áp suất cao 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Nước áp suất cao (≤180°C)"}, "o200": {"name": "Dòng MT-O200 (MTC dùng dầu tải nhiệt 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Dầu tải nhiệt (≤200°C)"}, "o350": {"name": "Dòng MT-O350 (Máy gia nhiệt dầu 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "Dầu nhiệt độ cao (≤350°C)"}}}</script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Trang chủ</a> ·
+          <a href="../products/index.html">Sản phẩm</a> ·
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a> ·
+          <a href="../applications.html">Ứng dụng</a> ·
+          <a href="../factory.html">Nhà máy &amp; QA</a> ·
+          <a href="../contact.html">Liên hệ</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Công cụ tính chọn kỹ thuật miễn phí:</span>
+        <a href="../tools/mtc-power-calculator.html">Công cụ tính công suất kW máy điều khiển nhiệt độ khuôn</a>
+        <a href="../tools/chiller-sizing-calculator.html">Công cụ tính chọn công suất Chiller</a>
+        <span style="margin-left:8px;">Thị trường xuất khẩu toàn cầu:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; Mỹ Latinh</a>
+        <a href="../markets/middle-east.html">Trung Đông &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Đông Nam Á</a>
+        <a href="../markets/india.html">Ấn Độ</a>
+        <a href="../markets/turkey.html">Thổ Nhĩ Kỳ</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../tools/mtc-power-calculator.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/tools/mtc-power-calculator.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/tools/mtc-power-calculator.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/tools/mtc-power-calculator.html" hreflang="vi" data-footer-lang="vi" class="active" aria-current="page">Tiếng Việt</a>
+        <a href="../../th/tools/mtc-power-calculator.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/tools/mtc-power-calculator.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/tools/mtc-power-calculator.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/tools/mtc-power-calculator.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/tools/mtc-power-calculator.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/tools/mtc-power-calculator.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Chào KronTherm, tôi muốn trao đổi với kỹ sư về tính chọn công suất và báo giá thiết bị." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Hỏi kỹ sư tư vấn</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Chào KronTherm, tôi muốn trao đổi với kỹ sư về tính chọn công suất và báo giá thiết bị." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Báo giá trực tiếp nhà máy" class="btn btn-primary">Nhận báo giá</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Báo giá trực tiếp nhà máy</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Yêu cầu báo giá trực tiếp từ nhà máy</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Kỹ sư ứng dụng của chúng tôi sẽ phản hồi trong vòng 1 giờ làm việc kèm thông số kỹ thuật và giá xuất xưởng.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Họ và tên *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Số điện thoại (kèm mã quốc gia) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Email công việc *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Nêu rõ model, công suất kW/HP, điện áp địa phương (ví dụ: 380V 50Hz / 440V 60Hz) và số lượng..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Gửi yêu cầu nhận báo giá nhà máy →</button>
+        </form>
+        <div class="modal-divider">Hoặc trao đổi trực tiếp qua WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/vi.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+  <script src="../../assets/js/calculators.js" defer></script>
+</body>
+</html>

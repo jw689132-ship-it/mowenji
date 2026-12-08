@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-common-alarms-troubleshooting.html">
+  <title>Kalıp Şartlandırıcı Alarm ve Saha Arıza Rehberi | KronTherm</title>
+  <meta name="description" content="KronTherm&#x27;in saha arıza giderme tablosuyla ters faz, düşük basınç, pompa aşırı yükü, aşırı sıcaklık ve yavaş ısınma alarmlarını hızla teşhis edin.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:title" content="Kalıp Şartlandırıcı Alarm ve Saha Arıza Rehberi | KronTherm">
+  <meta property="og:description" content="KronTherm&#x27;in saha arıza giderme tablosuyla ters faz, düşük basınç, pompa aşırı yükü, aşırı sıcaklık ve yavaş ısınma alarmlarını hızla teşhis edin.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-common-alarms-troubleshooting.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kalıp Şartlandırıcı Alarm ve Saha Arıza Rehberi | KronTherm">
+  <meta name="twitter:description" content="KronTherm&#x27;in saha arıza giderme tablosuyla ters faz, düşük basınç, pompa aşırı yükü, aşırı sıcaklık ve yavaş ısınma alarmlarını hızla teşhis edin.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Ana Sayfa",
+          "item": "https://jw689132-ship-it.github.io/mowenji/tr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Teknik Rehberler",
+          "item": "https://jw689132-ship-it.github.io/mowenji/tr/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Kalıp Şartlandırıcı Yaygın Alarmları ve Arıza Giderme",
+          "item": "https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-common-alarms-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Kalıp Şartlandırıcı Yaygın Alarmları ve Saha Arıza Giderme Kontrol Listesi",
+      "description": "KronTherm'in saha arıza giderme tablosuyla ters faz, düşük basınç, pompa aşırı yükü, aşırı sıcaklık ve yavaş ısınma alarmlarını hızla teşhis edin.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-water.jpg"
+      ],
+      "inLanguage": "tr",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-common-alarms-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ekran normal okuduğu halde su tipi kalıp şartlandırıcım neden sürekli Yüksek Sıcaklık (OH) alarmı veriyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bu durum genellikle sıkışmış hava veya tıkalı kalıp devresi nedeniyle rezistans kazanı içinde durgun kaynama yaşandığını ya da PID kapandıktan sonra rezistansa enerji vermeyi sürdüren kısa devre olmuş bir katı hal rölesini (SSR) gösterir. Manuel EGO emniyet termostatını resetlemeden önce PID çıkışı KAPALI iken rezistans faz akımlarını ölçün ve güçlü dönüş akışını doğrulayın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kalıp şartlandırıcım 75°C'ye hızla çıkıyor, sonra duraklıyor ve 95°C set değerine ulaşmıyor—sorun nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İlk olarak ısıtma sırasında soğutma drenaj borusunu kontrol edin: soğutma selenoid diyaframını hafif açık tutan tek bir kireç parçası devreye sürekli soğuk su sızdırarak maksimum sıcaklığı sınırlar. İkinci olarak üç rezistans fazını da pens ampermetreyle ölçün—bir rezistans fazını kaybetmek 12 kW üniteyi 8 kW'a düşürür ve yüksek sıcaklık kalıp kayıplarını aşamaz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kızgın yağ tipi kalıp şartlandırıcım neden tam 105°C civarında yüksek sesle tıkırdıyor ve basıncı düşüyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bu, termal yağ içinde hapsolmuş nemin veya su basıncı testinden sonra kalıp kanallarında kalan suyun yol açtığı klasik buhar kavitasyonudur. Tüm su kaynayıp buharlaşana ve basınç sabitlenene kadar hava tahliye/egzoz vanası hafif aralık halde üniteyi 105°C–115°C'de tutun ve yağ tipi şartlandırıcı bağlamadan önce kalıpları daima basınçlı havayla kurutun."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "120°C veya 180°C su tipi kalıp şartlandırıcıda normal şebeke suyu kullanabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Şartlandırılmamış sert şebeke suyu 3–6 ay içinde rezistans kılıflarında ve plakalı eşanjörlerde yalıtkan kalsiyum karbonat kireci biriktirir—özellikle kireçlenmenin üstel olarak hızlandığı 90°C üzerinde. SUS 304 borulamayı ve selenoidleri korumak için yumuşatılmış su (<50–100 ppm CaCO₃) veya korozyon inhibitörlü kapalı devre şartlandırılmış su kullanın."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 ve CE Sertifikalı Doğrudan Üretici · 48 Saatte Küresel Yedek Parça Sevkiyatı</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Hesaplama Araçları</a>
+          <a href="../markets/mexico-latam.html">İhracat Pazarları</a>
+          <a href="../factory.html">Fabrika ve Kalite Güvence</a>
+          <a href="../resources/index.html">Teknik Rehberler</a>
+          <a data-wa-msg="Merhaba, KronTherm&#x27;den fabrika fiyatı ve kapasite seçimi desteği almak istiyorum." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>TERMAL &amp; YARDIMCI SİSTEMLER</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Ürünler</a>
+            <a href="../applications.html">Uygulamalar</a>
+            <a href="../factory.html">Fabrika ve Kalite Güvence</a>
+            <a href="../resources/index.html" class="active">Teknik Rehberler</a>
+            <a href="../tools/mtc-power-calculator.html">Hesaplama Araçları</a>
+            <a href="../markets/mexico-latam.html">İhracat Pazarları</a>
+            <a href="../contact.html">İletişim</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Merhaba, KronTherm&#x27;den fabrika fiyatı ve kapasite seçimi desteği almak istiyorum." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Doğrudan Fabrika Teklifi" class="btn btn-primary btn-sm">Teklif İste</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Ürünler</a>
+          <a href="../applications.html">Uygulamalar</a>
+          <a href="../factory.html">Fabrika ve Kalite Güvence</a>
+          <a href="../resources/index.html">Teknik Rehberler</a>
+          <a href="../tools/mtc-power-calculator.html">Hesaplama Araçları</a>
+          <a href="../markets/mexico-latam.html">İhracat Pazarları</a>
+          <a href="../contact.html">İletişim</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Ana Sayfa</a> /
+      <a href="index.html">Teknik Rehberler</a> /
+      <strong>Kalıp Şartlandırıcı Yaygın Alarmları ve Arıza Giderme</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">REHBER 05 · KALIP ŞARTLANDIRMA</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Kalıp Şartlandırıcı Yaygın Alarmları ve Saha Arıza Giderme Kontrol Listesi</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">KronTherm Termal Mühendislik Ekibi · 2026 Güncellemesi · 7 dk okuma</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Kalıp Şartlandırıcı Yaygın Alarmları ve Saha Arıza Giderme Kontrol Listesi" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Pratik Saha Arıza Giderme Kuralı</div>
+          <p>Kalıp şartlandırıcı alarmlarının %75'inden fazlası yalnızca dört saha sorunundan kaynaklanır: akışı boğan tıkalı Y-filtreler veya kapalı kalıp vanaları, 2,0 bar altındaki besleme suyu basıncı, hafif açık kalmış bir soğutma selenoidi veya gevşek 3 fazlı rezistans klemensleri. Emniyet kilitlerini asla köprülemeyin veya aşırı sıcaklık açmasını üst üste sıfırlamayın—pens ampermetre, manometre ve dönüş hattı ΔT kontrolüyle elektriksel veya hidrolik kök nedeni 5–10 dakikada izole edin.</p>
+        </div>
+
+      <h2>1. 7 Noktalı Kalıp Şartlandırıcı Emniyet Kilidi Sistemi Tesisinizi Nasıl Korur?</h2>
+      <p>Schneider/Omron şalt malzemeleriyle üretilen endüstriyel kalıp şartlandırıcılar; faz sırası, besleme basıncı/yağ seviyesi, pompa termik aşırı yükü, mekanik aşırı sıcaklık (EGO kılcal termostat), PID yüksek limit alarmı, emniyet tahliye valfi aşırı basıncı ve acil durdurmayı kapsayan 7 noktalı bir emniyet kilidi devresi içerir. Her kesici; yıkıcı kuru rezistans yanmasını, pompa salmastrası yanmasını, ani buhar patlamasını veya termal yağ tutuşmasını önlemek için vardır.</p>
+      <p>Bir şartlandırıcı vardiya ortasında durduğunda teknisyenler ana şalteri kapatıp açmadan önce tam alarm göstergesini kaydetmeli, ön panel sistem manometresini kontrol etmeli ve hem gidiş hem dönüş sıcaklıklarını okumalıdır. Aktif bir arızayı körlemesine sıfırlamak teşhis ipuçlarını siler ve kazan hava yapmışsa rezistansları 15 saniyenin altında yakabilir.</p>
+      <ul><li>Önce hidrolik temelleri kontrol edin: kalıp gidiş/dönüş küresel vanalarının tam açık olduğunu ve sistem basıncının 2,0–4,5 bar (su) veya 1,5–3,5 bar (yağ) aralığında bulunduğunu doğrulayın.</li><li>Basınç şalterini, şamandıra şalterini veya EGO yüksek limit termostatını asla köprülemeyin—12 kW bir boru rezistansı susuz çalıştırmak paslanmaz kılıfı saniyeler içinde imha eder.</li><li>Basınçlı su (&gt;95°C) veya kızgın yağ (&gt;80°C) rakorlarını ya da pislik tutucusunu açmadan önce daima 60°C altına kadar otomatik soğutma çevrimini çalıştırın ve hat basıncını tahliye edin.</li></ul>
+      <h2>2. Ana Kalıp Şartlandırıcı Alarm Teşhis ve Saha Onarım Matrisi</h2>
+      <p>En yaygın yedi su ve yağ tipi kalıp şartlandırıcı alarmını doğrudan birincil kök nedenlerine ve doğrulanmış düzeltici işlemlere bağlamak için bu saha teşhis tablosunu kullanın.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Alarm / Belirti</th><th>Birincil Kök Nedenler</th><th>Hızlı Saha Doğrulaması</th><th>Düzeltici İşlem</th></tr></thead><tbody>
+            <tr><td>Ters Faz / Faz Kaybı (REV)</td><td>Kurulumda ters bağlanmış 3 faz sırası; atmış ana sigorta; gevşek L1/L2/L3 pabucu</td><td>L1-L2, L2-L3, L1-L3 gerilimlerini ölçün (±%5 içinde dengeli olmalıdır)</td><td>Enerjiyi kilitleyip gelen iki faz ucunun yerini değiştirin (PE toprağa dokunmayın); pabuçları sıkın</td></tr>
+            <tr><td>Düşük Su / Yağ Basıncı veya Seviyesi (LOW-P)</td><td>Besleme suyu &lt;1,5 bar; kapalı besleme vanası; tıkalı Y-filtre; şamandıra altına düşmüş yağ kaçağı</td><td>Giriş suyu manometresini (hedef 2–4 bar) ve yağ genleşme tankı seviye camını kontrol edin</td><td>Besleme vanasını açın, 40 mesh Y-filtreyi temizleyin, sıkışmış havayı alın veya uygun termal yağ ekleyin</td></tr>
+            <tr><td>Pompa Aşırı Yük Açması (PUMP-OL)</td><td>Tıkalı kalıp devresi (&gt;6 bar karşı basınç); kireçten sıkışmış mil salmastrası; termik röle kayması</td><td>Pompa çalışma akımını pens ampermetreyle motor etiketi tam yük akımına (FLA) karşı ölçün</td><td>Daralmış kalıp kanallarını yıkayın, hızlı kaplinleri ve çarkı kontrol edin, soğuduktan sonra termiği resetleyin</td></tr>
+            <tr><td>Aşırı Sıcaklık / EGO Limiti (OH)</td><td>Yapışmış kontaktör veya kısa devre olmuş kapalı kalan SSR; ısıtıcıda hava cebi; soğutma akışı yok</td><td>PID ısıtma LED'i SÖNÜK iken rezistans kablolarını pens ampermetreyle ölçün—akım varsa SSR/kontaktör kısa devredir</td><td>Arızalı SSR/kontaktörü değiştirin, havayı tahliye edin, soğutma akışını doğrulayın, ardından EGO şalterini manuel resetleyin</td></tr>
+            <tr><td>Yavaş Isınma / Set Değerine Ulaşamama</td><td>Soğutma selenoid valfi drenaja sıcak su kaçırıyor; yanık rezistans fazı; eksik plaka yalıtımı</td><td>Isıtma sırasında soğutma drenaj borusuna dokunun veya IR termometreyle ölçün—sıcaksa selenoid oturma yüzeyi kaçırıyordur</td><td>Soğutma selenoid diyaframını/oturma yüzeyini söküp kireçten arındırın; 3 rezistans fazını ohmmetreyle ölçün</td></tr>
+            <tr><td>Sıcaklık Salınımı (±2°C ila ±5°C)</td><td>Kireçlenmiş plakalı eşanjör; soğutma girişi &gt;35°C; aşırı besleme basıncı (&gt;6 bar); bozuk PID ayarı</td><td>Üretim çevrimi boyunca soğutma suyu giriş sıcaklığını ve gidiş-dönüş ΔT farkını kaydedin</td><td>Eşanjörü kireçten arındırın, 3 bar'a basınç regülatörü takın, yük altında PID Auto-Tune (AT) çalıştırın</td></tr>
+            <tr><td>Yağ Basıncı Titremesi / Kavitasyon Sesi</td><td>Termal yağ içinde 100°C'de kaynayan su/nem bulaşması; tıkalı emiş filtresi</td><td>100°C–120°C arasında pompada çakıl sesi gibi tıkırtı dinleyin ve manometre ibresinin sıçramasını izleyin</td><td>Buhar kesilene kadar kontrollü 105°C–115°C nem tahliye çevrimi çalıştırın; bozulmuş yağı değiştirin</td></tr>
+          </tbody></table></div>
+      <h2>3. Çoğu Servis Çağrısını Çözen Üç 5 Dakikalık Teşhis Testi</h2>
+      <p>Yedek parça sipariş etmeden veya bir üniteyi hattan çekmeden önce bu üç hızlı ölçüm kontrolünü uygulayın. Birlikte elektriksel arızaları hidrolik veya kalıp tarafı tıkanıklıklardan neredeyse %100 kesinlikle ayırırlar.</p>
+      <p>İlk olarak Üç Fazlı Rezistans Pens Ampermetre Testini yapın: dengeli 380V 3 fazlı bir rezistans için beklenen hat akımı I = (P_kW × 1.000) ÷ (1,732 × 380) ≈ kW başına 1,52 A'dır (örneğin 12 kW bir rezistans faz başına ~18,2 A çeker; 480V'ta kW değerini 1,20 A ile çarpın). Bir fazda sıfır amper görmek doğrudan atmış bir rezistans sigortasına, yanmış kontaktör kontağına veya kopuk rezistans teline işaret eder.</p>
+      <ul><li>Soğutma Drenajı Temas / IR Testi: Kalıp şartlandırıcı aktif olarak ısıtırken soğutma drenaj hattı oda sıcaklığında kalmalıdır. Sıcak bir drenaj hattı, soğutma selenoid valfinin sıcak devreye soğuk su kaçırdığını kanıtlar—bu durum tüm 'zayıf ısıtma' şikayetlerinin yaklaşık %30'undan sorumludur.</li><li>Gidiş-Dönüş ΔT Kontrolü: Kalıp manifoldu giriş ve çıkış borularını temas termometresiyle ölçün. Sağlıklı bir devre 1°C–3°C ΔT gösterir; 6°C üzerindeki ΔT bükülmüş hortumlar, küçük hızlı kaplinler veya kalıp içi kireçlenme nedeniyle ciddi akış yetersizliğini doğrular.</li><li>SSR Kısa Devre Kontrolü: Katı hal röleleri açık devre yerine çoğunlukla kapalı (iletimde) kalarak arızalanır. PID çıkış ışığı sönükken sıcaklık set değerinin üzerine tırmanmaya devam ediyorsa derhal rezistans faz akımlarını ölçün ve aşırı sıcaklık açmasını önlemek için enerjiyi kesin.</li></ul>
+      <h2>4. Kalıp Tarafı Tıkanıklıklarını Şartlandırıcı Arızalarından Ayırma</h2>
+      <p>Tesis operatörleri gerçek tıkanıklık kalıp veya bağlantı hortumlarının içindeyken sıkça kalıp şartlandırıcıyı suçlar. Kısa devre (by-pass) köprü testiyle 60 saniyede şartlandırıcı arızasını kalıp tıkanıklığından ayırabilirsiniz.</p>
+      <p>Üniteyi 50°C altına soğutun, kalıp hortumlarını sökün ve şartlandırıcının gidiş ile dönüş portları arasına doğrudan temiz, kısa ve yüksek sıcaklığa dayanıklı bir köprü hortumu bağlayın. Pompayı yeniden başlatın: sistem basıncı 2,0–3,0 bar'da düzgün sabitleniyor, pompa akımı etiket değerine dönüyor ve ısıtma set değerini pürüzsüz izliyorsa şartlandırıcı sağlamdır; sorun kireçlenmiş kalıp kanallarında, arızalı çek valfli hızlı kaplinlerde veya ezilmiş hortumlardadır.</p>
+      <ul><li>Yüksek basınç manometresi (&gt;5,5 bar) + yüksek dönüş ΔT = tıkalı kalıp kanalı veya yaşlanmış kauçuk hortum içinde çökmüş iç astar.</li><li>Düşük basınç manometresi (&lt;1,0 bar) + fokurdama sesi = emiş tarafı hava kaçağı, aşınmış pompa mekanik salmastrası veya düşük genleşme tankı seviyesi.</li><li>Kalıp pas pullarının selenoidleri ve plakalı eşanjörleri tıkamasını önlemek için şartlandırıcı öncesi dönüş portuna kalıcı 100 mikron paslanmaz Y-filtre takın.</li></ul>
+      <h2>5. Şartlandırıcı Duruşlarını %80 Azaltan Önleyici Bakım Programı</h2>
+      <p>Sert su kalsiyum kireci ve gevşeyen elektrik klemensleri plansız şartlandırıcı arızalarının büyük çoğunluğuna neden olur. Haftalık, aylık ve altı aylık aralıklarda basit 15 dakikalık bir önleyici kontrol listesi uygulamak rezistans, pompa salmastrası ve selenoid ömrünü 5–8 yılın üzerine taşır.</p>
+      <ul><li>Haftalık: Giriş ve dönüş Y-filtre süzgeçlerini temizleyin, soğuk genleşme tankı yağ seviyesini doğrulayın (yağlı üniteler) ve kararlı çalışma sırasında manometre stabilitesini kontrol edin.</li><li>Aylık: SSR soğutucu kanatçıklarındaki ve pano soğutma fanı filtrelerindeki tozu üfleyin, hortumlarda kabarma veya sızıntı olup olmadığını inceleyin ve 3 fazlı rezistans kontaktör vidalarını yeniden torklayın (termal yük çevrimleri bakır pabuçları zamanla gevşetir).</li><li>Üç Aylık (Su Tipi Şartlandırıcılar): Besleme suyu sertliği 100 ppm CaCO₃'ü aştığında plakalı eşanjörü ve selenoid valfi hafif inhibitörlü organik kireç çözücü ile yıkayın.</li><li>Altı Aylık (Yağ Tipi Şartlandırıcılar): Renk, viskozite ve karbon tortusu kontrolü için 100 mL termal yağ numunesi alın; otomatik kapanma soğutma kilidinin doğru çalıştığını doğrulayın.</li></ul>
+
+        <h2 style="margin-top:42px;">Sıkça Sorulan Sorular</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Ekran normal okuduğu halde su tipi kalıp şartlandırıcım neden sürekli Yüksek Sıcaklık (OH) alarmı veriyor?</span><span class="faq-plus">+</span></summary><p>Bu durum genellikle sıkışmış hava veya tıkalı kalıp devresi nedeniyle rezistans kazanı içinde durgun kaynama yaşandığını ya da PID kapandıktan sonra rezistansa enerji vermeyi sürdüren kısa devre olmuş bir katı hal rölesini (SSR) gösterir. Manuel EGO emniyet termostatını resetlemeden önce PID çıkışı KAPALI iken rezistans faz akımlarını ölçün ve güçlü dönüş akışını doğrulayın.</p></details>
+        <details class="faq-item"><summary><span>Kalıp şartlandırıcım 75°C'ye hızla çıkıyor, sonra duraklıyor ve 95°C set değerine ulaşmıyor—sorun nedir?</span><span class="faq-plus">+</span></summary><p>İlk olarak ısıtma sırasında soğutma drenaj borusunu kontrol edin: soğutma selenoid diyaframını hafif açık tutan tek bir kireç parçası devreye sürekli soğuk su sızdırarak maksimum sıcaklığı sınırlar. İkinci olarak üç rezistans fazını da pens ampermetreyle ölçün—bir rezistans fazını kaybetmek 12 kW üniteyi 8 kW'a düşürür ve yüksek sıcaklık kalıp kayıplarını aşamaz.</p></details>
+        <details class="faq-item"><summary><span>Kızgın yağ tipi kalıp şartlandırıcım neden tam 105°C civarında yüksek sesle tıkırdıyor ve basıncı düşüyor?</span><span class="faq-plus">+</span></summary><p>Bu, termal yağ içinde hapsolmuş nemin veya su basıncı testinden sonra kalıp kanallarında kalan suyun yol açtığı klasik buhar kavitasyonudur. Tüm su kaynayıp buharlaşana ve basınç sabitlenene kadar hava tahliye/egzoz vanası hafif aralık halde üniteyi 105°C–115°C'de tutun ve yağ tipi şartlandırıcı bağlamadan önce kalıpları daima basınçlı havayla kurutun.</p></details>
+        <details class="faq-item"><summary><span>120°C veya 180°C su tipi kalıp şartlandırıcıda normal şebeke suyu kullanabilir miyim?</span><span class="faq-plus">+</span></summary><p>Şartlandırılmamış sert şebeke suyu 3–6 ay içinde rezistans kılıflarında ve plakalı eşanjörlerde yalıtkan kalsiyum karbonat kireci biriktirir—özellikle kireçlenmenin üstel olarak hızlandığı 90°C üzerinde. SUS 304 borulamayı ve selenoidleri korumak için yumuşatılmış su (&lt;50–100 ppm CaCO₃) veya korozyon inhibitörlü kapalı devre şartlandırılmış su kullanın.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Bir Kalıp Şartlandırıcı Arızasında mı Kaldınız veya Yedek Parça mı Lazım?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Hızlı uzaktan arıza teşhisi veya orijinal pompa, SSR ve rezistansların 48 saatte sevkiyatı için alarm kodunuzu, basınç değerinizi ve etiket fotoğrafınızı WhatsApp'tan servis mühendislerimize gönderin.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Kalıp Şartlandırıcı Teknik Destek ve Yedek Parça" class="btn btn-primary btn-sm">Fabrika Teklifi İste →</button>
+            <a data-wa-msg="Merhaba KronTherm, kalıp şartlandırıcı alarm giderme rehberinizi okudum; ünitem için arıza teşhisi veya yedek parça desteği rica ediyorum." class="btn btn-wa btn-sm">WhatsApp Mühendis Hattı</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Ürünler</span>
+            <h2 class="h2">Bu Proses İçin Önerilen Ekipmanlar</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Tüm 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-W120 standart 120°C su tipi kalıp şartlandırıcı ön görünüm" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 SERİSİ · STANDART SU TİPİ (120°C'YE KADAR)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C Su Tipi Kalıp Şartlandırıcı (MT-W120)</a></h3>
+              <p>Yüksek verimli plastik enjeksiyon ve şişirme kalıplama için ±0,1°C PID hassasiyetli ve SUS 304 borulamalı kapalı devre 120°C su tipi kalıp şartlandırıcı.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAKS. SICAKLIK: 120°C</span><span class="submodel-chip">HASSASİYET: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-O200 200°C kızgın yağ tipi kalıp şartlandırıcı kabini" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-O200 SERİSİ · STANDART KIZGIN YAĞ TİPİ (200°C'YE KADAR)</div>
+              <h3><a href="../products/oil-mold-temperature-controller-200c.html">200°C Kızgın Yağ Tipi Kalıp Şartlandırıcı (MT-O200)</a></h3>
+              <p>Kauçuk, termoset ve mühendislik plastiği kalıpları için indirekt gövde-borulu soğutmalı ve SUS 304 borulamalı düşük basınçlı 200°C kızgın yağ tipi kalıp şartlandırıcı.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAKS. SICAKLIK: 200°C</span><span class="submodel-chip">HASSASİYET: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="../products/oil-mold-temperature-controller-200c.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-NP negatif basınçlı kaçak önleyici su tipi kalıp şartlandırıcı" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-NP SERİSİ · VAKUM EMİŞLİ KAÇAK ÖNLEYİCİ SU TİPİ KALIP ŞARTLANDIRICI</div>
+              <h3><a href="../products/negative-pressure-mold-temperature-controller.html">Negatif Basınçlı Kalıp Şartlandırıcı (MT-NP)</a></h3>
+              <p>Sızıntıyı ve duruşları önlemek amacıyla çatlak veya aşınmış kalıplardan suyu vakum altında çeken çift modlu negatif basınçlı kaçak önleyici kalıp şartlandırıcı.</p>
+              <div class="submodel-meta"><span class="submodel-chip">VAKUM MODU: 95°C'ye kadar</span><span class="submodel-chip">POZİTİF MOD: 120°C'ye kadar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="../products/negative-pressure-mold-temperature-controller.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Teknik Rehberler</span>
+            <h2 class="h2">İlgili Mühendislik Rehberleri</h2>
+          </div>
+          <a href="index.html" class="text-link">Tüm 16 Rehber →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">Su Tipi ve Yağ Tipi Kalıp Şartlandırıcı: Hangisini Seçmelisiniz?</a></h3>
+              <p>Isı transfer verimliliği, çalışma sıcaklığı sınırları (120°C / 180°C / 350°C), bakım maliyetleri ve ideal polimer uygulamalarını karşılaştırın.</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">Rehberin Tamamını Oku →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>REHBER 12</span></div>
+              <h3><a href="thermal-oil-selection-carbon-prevention.html">300°C–350°C Kalıp Şartlandırıcılar İçin Isı Transfer Yağı Seçimi ve Karbon Birikimini Önleme</a></h3>
+              <p>200°C–350°C yağ şartlandırıcıları için doğru mineral veya sentetik termal akışkanı seçin ve karbonlaşmayı önlemek üzere kanıtlanmış soğutma, nem alma ve yağ analizi kurallarını uygulayın.</p>
+            </div>
+            <a href="thermal-oil-selection-carbon-prevention.html" class="text-link">Rehberin Tamamını Oku →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>REHBER 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">Kalıp Şartlandırıcı Isıtma Gücü Nasıl Hesaplanır? (kW Formülü ve Örnekler)</a></h3>
+              <p>Kalıp ağırlığı tabloları, ısı kaybı faktörleri, türbülanslı pompa debisi hesapları ve çözümlü su/yağ örnekleriyle kalıp şartlandırıcı ısıtma gücü formülüne hakim olun.</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">Rehberin Tamamını Oku →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Ana Sayfa</a> ·
+          <a href="../products/index.html">Ürünler</a> ·
+          <a href="../resources/index.html">Teknik Rehberler</a> ·
+          <a href="../applications.html">Uygulamalar</a> ·
+          <a href="../factory.html">Fabrika ve Kalite Güvence</a> ·
+          <a href="../contact.html">İletişim</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Ücretsiz Mühendislik Kapasite Hesaplama Araçları:</span>
+        <a href="../tools/mtc-power-calculator.html">Kalıp Şartlandırıcı kW Güç Hesaplayıcı</a>
+        <a href="../tools/chiller-sizing-calculator.html">Chiller Kapasite Hesaplayıcı</a>
+        <span style="margin-left:8px;">Küresel İhracat Pazarları:</span>
+        <a href="../markets/mexico-latam.html">Meksika ve Latin Amerika</a>
+        <a href="../markets/middle-east.html">Orta Doğu ve MENA</a>
+        <a href="../markets/southeast-asia.html">Güneydoğu Asya</a>
+        <a href="../markets/india.html">Hindistan</a>
+        <a href="../markets/turkey.html">Türkiye</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-common-alarms-troubleshooting.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/mtc-common-alarms-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/mtc-common-alarms-troubleshooting.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-common-alarms-troubleshooting.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-common-alarms-troubleshooting.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/mtc-common-alarms-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-common-alarms-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-common-alarms-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-common-alarms-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-common-alarms-troubleshooting.html" hreflang="tr" data-footer-lang="tr" class="active" aria-current="page">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Merhaba, ekipman boyutlandırma ve fiyatlandırma konusunda bir KronTherm mühendisiyle görüşmek istiyorum." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Mühendise Sor</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Merhaba, ekipman boyutlandırma ve fiyatlandırma konusunda bir KronTherm mühendisiyle görüşmek istiyorum." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Doğrudan Fabrika Teklifi" class="btn btn-primary">Teklif Al</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Doğrudan Fabrika Teklifi</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Doğrudan Fabrika Teklifi İste</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Uygulama mühendisimiz teknik özellikler ve fabrika fiyatlarıyla 1 iş saati içinde yanıt verecektir.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Adınız Soyadınız *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Telefon (ülke koduyla) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Kurumsal E-posta *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Model, kW/HP kapasite, yerel voltaj (ör. 380V 50Hz / 440V 60Hz) ve adet bilgisini belirtin..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Fabrika Teklifi İçin Talebi Gönder →</button>
+        </form>
+        <div class="modal-divider">Veya Doğrudan WhatsApp'tan Yazın</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/tr.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

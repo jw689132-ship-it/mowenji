@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="hi_IN">
@@ -93,7 +93,9 @@
           </div>
           <span class="topbar-slogan">KronTherm तकनीकी लाइब्रेरी · प्लास्टिक प्रोसेसर्स के लिए व्यावहारिक इंजीनियरिंग गाइड्स</span>
         </div>
-        <div class="topbar-links"><a data-wa-msg="नमस्ते, मुझे ऑक्सिलरी उपकरण के साइज़िंग के संबंध में एक तकनीकी प्रश्न पूछना है।" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">कैलकुलेटर</a>
+          <a href="../markets/mexico-latam.html">निर्यात बाज़ार</a><a data-wa-msg="नमस्ते, मुझे ऑक्सिलरी उपकरण के साइज़िंग के संबंध में एक तकनीकी प्रश्न पूछना है।" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
       </div>
     </div>
 
@@ -147,32 +149,148 @@
   <main>
     <section class="section">
       <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">तकनीकी गाइड</span>
+            <h2 class="h2">इंजीनियरिंग नॉलेज बेस (16 तकनीकी गाइड)</h2>
+            <p class="muted" style="margin-top:8px;">प्लांट मैनेजरों और उपकरण खरीदारों के लिए तैयार व्यावहारिक इंजीनियरिंग फ़ॉर्मूले, मॉडल तुलनाएँ और अलार्म ट्रबलशूटिंग चेकलिस्ट।</p>
+          </div>
+        </div>
+        <div class="filter-bar" data-filter-group="guides">
+          <button type="button" class="filter-pill active" data-filter="all">सभी 16 गाइड</button>
+          <button type="button" class="filter-pill" data-filter="mtc">मोल्ड तापमान नियंत्रण</button>
+          <button type="button" class="filter-pill" data-filter="chiller">औद्योगिक चिलर</button>
+          <button type="button" class="filter-pill" data-filter="granulator">प्लास्टिक ग्रैनुलेटर / क्रशर</button>
+          <button type="button" class="filter-pill" data-filter="plant">प्लांट इंजीनियरिंग</button>
+        </div>
         <div class="cases-grid" style="margin-top:0;">
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
             <div>
-              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>गाइड 01</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">वाटर टाइप बनाम ऑयल टाइप मोल्ड तापमान नियंत्रक: सही चुनाव कैसे करें</a></h2>
-              <p>हीट ट्रांसफर दक्षता, संचालन तापमान सीमा (120°C / 180°C / 350°C), मेंटेनेंस लागत और उपयुक्त रेज़िन अनुप्रयोगों की तुलना करें।</p>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>GUIDE 01</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">वॉटर टाइप बनाम ऑयल टाइप मोल्ड तापमान नियंत्रक (MTC): सही चयन कैसे करें</a></h2>
+              <p>ऊष्मा अंतरण दक्षता, ऑपरेटिंग तापमान सीमा (120°C / 180°C / 350°C), रखरखाव लागत और उपयुक्त रेज़िन अनुप्रयोगों की तुलना करें।</p>
             </div>
             <div class="case-equip"><a href="water-vs-oil-mtc-guide.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
             <div>
               <div class="case-top"><span>औद्योगिक चिलर</span><span>गाइड 02</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/industrial-chiller.html#sizer">इंजेक्शन मोल्डिंग चिलर टनेज गणना सूत्र</a></h2>
-              <p>जानें कि क्लैम्पिंग फोर्स, शॉट वेट, रेज़िन मेल्ट हीट और 45°C गर्मियों का वर्कशॉप तापमान आपकी वास्तविक चिलर HP कैसे तय करते हैं।</p>
+              <h2 class="h3" style="margin-top:14px;"><a href="injection-molding-chiller-sizing-formula.html">इंजेक्शन मोल्डिंग चिलर टनेज और HP साइज़िंग फ़ॉर्मूला (100T–1000T चार्ट सहित)</a></h2>
+              <p>रेज़िन एन्थैल्पी फ़ॉर्मूले, परिवेश डीरेटिंग कारकों और सत्यापित 100T–1000T प्रेस साइज़िंग चार्ट का उपयोग करके सटीक इंजेक्शन मोल्डिंग चिलर टनेज, kW और HP की गणना करें।</p>
             </div>
-            <div class="case-equip"><a href="../products/industrial-chiller.html#sizer" class="text-link">इंटरैक्टिव चिलर साइज़र खोलें →</a></div>
+            <div class="case-equip"><a href="injection-molding-chiller-sizing-formula.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
             <div>
-              <div class="case-top"><span>प्लास्टिक ग्रैनुलेटर</span><span>गाइड 03</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/plastic-granulator.html">लो-डस्ट रीग्राइंड के लिए रोटर ज्योमेट्री और SKD-11 ब्लेड का चयन</a></h2>
-              <p>कठोर स्प्रू, ब्लो-मोल्डेड बोतलों और एक्सट्रूज़न पर्जिंग के लिए स्टैगर्ड क्लॉ रोटर बनाम V-कट फ्लैट ब्लेड कब चुनें।</p>
+              <div class="case-top"><span>प्लास्टिक ग्रैनुलेटर / क्रशर</span><span>गाइड 03</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="plastic-granulator-rotor-blade-selection.html">कम-धूल वाले प्लास्टिक रीग्राइंड के लिए ग्रैनुलेटर रोटर ज्यामिति और SKD-11 ब्लेड का चयन</a></h2>
+              <p>2% से कम धूल के साथ एकसमान रीग्राइंड पाने हेतु सर्वोत्तम ग्रैनुलेटर रोटर ज्यामिति, SKD-11 या कार्बाइड ब्लेड एलॉय, रोटर क्लियरेंस और स्क्रीन मेश का चयन करें।</p>
             </div>
-            <div class="case-equip"><a href="../products/plastic-granulator.html" class="text-link">ग्रैनुलेटर विवरण देखें →</a></div>
+            <div class="case-equip"><a href="plastic-granulator-rotor-blade-selection.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>गाइड 04</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-heating-power-calculation-guide.html">मोल्ड तापमान नियंत्रक (MTC) हीटिंग पावर की गणना कैसे करें (kW फ़ॉर्मूला और उदाहरण)</a></h2>
+              <p>मोल्ड भार चार्ट, थर्मल हानि कारक, टर्बुलेंट पंप फ़्लो गणित तथा हल किए गए वॉटर और ऑयल उदाहरणों के साथ मोल्ड तापमान नियंत्रक हीटिंग पावर फ़ॉर्मूला समझें।</p>
+            </div>
+            <div class="case-equip"><a href="mtc-heating-power-calculation-guide.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>गाइड 05</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-common-alarms-troubleshooting.html">मोल्ड तापमान नियंत्रक (MTC) के सामान्य अलार्म और फ़ील्ड ट्रबलशूटिंग चेकलिस्ट</a></h2>
+              <p>व्यवस्थित इलेक्ट्रिकल और हाइड्रोलिक फ़ील्ड जाँच का उपयोग करके सामान्य मोल्ड तापमान नियंत्रक अलार्म—जैसे रिवर्स फ़ेज़, लो सप्लाई प्रेशर, हीटर ओवर-टेम्परेचर और टेम्परेचर हंटिंग—का निवारण करें।</p>
+            </div>
+            <div class="case-equip"><a href="mtc-common-alarms-troubleshooting.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>औद्योगिक चिलर</span><span>गाइड 06</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="air-cooled-vs-water-cooled-chiller-guide.html">एयर-कूल्ड बनाम वॉटर-कूल्ड औद्योगिक चिलर: 5-वर्षीय बिजली, पानी और TCO तुलना</a></h2>
+              <p>5-वर्षीय बिजली खपत, कूलिंग टॉवर जल वाष्पीकरण, केमिकल ट्रीटमेंट लागत और 40–60 HP TCO क्रॉसओवर बिंदु पर एयर-कूल्ड तथा वॉटर-कूल्ड औद्योगिक चिलरों की तुलना करें।</p>
+            </div>
+            <div class="case-equip"><a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>औद्योगिक चिलर</span><span>गाइड 07</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="chiller-high-pressure-alarm-troubleshooting.html">औद्योगिक चिलर हाई-प्रेशर, फ़्लो और फ़्रीज़ अलार्म: मूल कारण और फ़ील्ड समाधान</a></h2>
+              <p>रेफ्रिजरेंट प्रेशर बेसलाइन, कंडेंसर अप्रोच जाँच और सुरक्षित फ़ील्ड रिपेयर प्रक्रियाओं का उपयोग करके औद्योगिक चिलर के हाई-प्रेशर, लो-फ़्लो और इवैपोरेटर एंटी-फ़्रीज़ अलार्म की पहचान व समाधान करें।</p>
+            </div>
+            <div class="case-equip"><a href="chiller-high-pressure-alarm-troubleshooting.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>औद्योगिक चिलर</span><span>गाइड 08</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="high-ambient-48c-chiller-guide.html">45°C–48°C वर्कशॉप के लिए औद्योगिक चिलर साइज़िंग: मध्य पूर्व, भारत और मेक्सिको गाइड</a></h2>
+              <p>45°C–48°C चिलर डीरेटिंग कारक, R134a T3 विशिष्टताओं और आउटडोर इंस्टॉलेशन दिशानिर्देशों के साथ मध्य पूर्व, भारत और मेक्सिको के प्लांट में दोपहर के हाई-प्रेशर ट्रिप रोकें।</p>
+            </div>
+            <div class="case-equip"><a href="high-ambient-48c-chiller-guide.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>गाइड 09</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="die-casting-mold-temperature-control-guide.html">एल्युमिनियम और ज़िंक डाई कास्टिंग मोल्ड प्री-हीटिंग तथा 350°C थर्मल ऑयल नियंत्रण गाइड</a></h2>
+              <p>300°C–350°C डुअल-ज़ोन थर्मल ऑयल प्री-हीटिंग, स्थिर-अवस्था ऊष्मा निकासी और मैग्नेटिक-ड्राइव पंप सुरक्षा प्रोटोकॉल के साथ एल्युमिनियम, ज़िंक और मैग्नीशियम डाई कास्टिंग गुणवत्ता अनुकूलित करें।</p>
+            </div>
+            <div class="case-equip"><a href="die-casting-mold-temperature-control-guide.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>गाइड 10</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-vs-chiller-injection-molding-guide.html">मोल्ड तापमान नियंत्रक (MTC) बनाम औद्योगिक चिलर: क्या आपको दोनों की आवश्यकता है?</a></h2>
+              <p>जानें कि साइकिल टाइम और पार्ट गुणवत्ता नियंत्रित करने के लिए इंजेक्शन मोल्डिंग प्रेसों को कब केवल चिलर, कब केवल MTC या कब संयुक्त चिल्ड-वॉटर MTC लूप की आवश्यकता होती है।</p>
+            </div>
+            <div class="case-equip"><a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>गाइड 11</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="prevent-warping-sink-marks-mold-temperature.html">प्रिसिज़न मोल्ड तापमान वॉरपेज, फ़्लो मार्क और ग्लॉस दोषों को कैसे समाप्त करता है</a></h2>
+              <p>जानें कि अस्थिर मोल्ड वॉल तापमान, लैमिनार कूलेंट फ़्लो और कैविटी-से-कोर ΔT प्रिसिज़न मोल्डिंग में वॉरपेज, सिंक मार्क और ग्लास-फ़ाइबर धारियाँ कैसे पैदा करते हैं।</p>
+            </div>
+            <div class="case-equip"><a href="prevent-warping-sink-marks-mold-temperature.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>मोल्ड तापमान नियंत्रण</span><span>गाइड 12</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="thermal-oil-selection-carbon-prevention.html">300°C–350°C MTC के लिए हीट ट्रांसफ़र ऑयल का चयन और कार्बन जमाव की रोकथाम</a></h2>
+              <p>200°C–350°C ऑयल MTC के लिए सही मिनरल या सिंथेटिक थर्मल फ़्लूइड चुनें और कार्बन कोकिंग रोकने हेतु प्रमाणित कूल-डाउन, डीहाइड्रेशन व ऑयल-टेस्टिंग नियम अपनाएँ।</p>
+            </div>
+            <div class="case-equip"><a href="thermal-oil-selection-carbon-prevention.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
+            <div>
+              <div class="case-top"><span>प्लास्टिक ग्रैनुलेटर / क्रशर</span><span>गाइड 13</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="granulator-blade-sharpening-gap-maintenance.html">प्लास्टिक ग्रैनुलेटर ब्लेड गैप समायोजन, शार्पनिंग शेड्यूल और धूल नियंत्रण</a></h2>
+              <p>रेज़िन मोटाई के अनुसार सटीक रोटर-से-स्टेटर ब्लेड गैप सेट करें, फ़ाइन्स बढ़ने से पहले वेट शार्पनिंग शेड्यूल करें और वर्जिन-ब्लेंड गुणवत्ता हेतु रीग्राइंड धूल नियंत्रित करें।</p>
+            </div>
+            <div class="case-equip"><a href="granulator-blade-sharpening-gap-maintenance.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>औद्योगिक चिलर</span><span>गाइड 14</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="closed-loop-vs-open-loop-cooling-systems.html">प्लास्टिक प्लांट के लिए क्लोज्ड-लूप चिल्ड वॉटर बनाम ओपन कूलिंग टॉवर सिस्टम</a></h2>
+              <p>स्केलिंग जोखिम, पानी की खपत, बिजली लागत और सर्वोत्तम टू-लूप प्लास्टिक प्लांट आर्किटेक्चर पर क्लोज्ड-लूप चिल्ड वॉटर व ओपन इवैपोरेटिव कूलिंग टॉवर की तुलना करें।</p>
+            </div>
+            <div class="case-equip"><a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>प्लांट इंजीनियरिंग</span><span>गाइड 15</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="industrial-voltage-frequency-export-guide.html">निर्यात वोल्टेज और पावर गाइड: प्लास्टिक ऑक्ज़ीलियरी के लिए 380V/50Hz बनाम 440V/60Hz बनाम 415V/50Hz</a></h2>
+              <p>समझें कि 50Hz-से-60Hz पंप एफ़िनिटी नियम, वोल्टेज-वर्ग हीटर लोड और डेल्टा नो-न्यूट्रल ग्रिड निर्यातित MTC, चिलर व प्लास्टिक ग्रैनुलेटर को कैसे प्रभावित करते हैं।</p>
+            </div>
+            <div class="case-equip"><a href="industrial-voltage-frequency-export-guide.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>प्लांट इंजीनियरिंग</span><span>गाइड 16</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="central-auxiliary-plant-layout-guide.html">10–50 मोल्डिंग प्रेसों के लिए सेंट्रल चिलर, MTC और रीग्राइंड सिस्टम की डिज़ाइनिंग</a></h2>
+              <p>10–50 मोल्डिंग प्रेसों के लिए N+1 सेंट्रल चिल्ड-वॉटर लूप, बफ़र टैंक, रिवर्स-रिटर्न पाइपिंग हेडर, प्रेस-साइड MTC स्टेशन और एकॉस्टिक रीग्राइंड रूम तैयार करें।</p>
+            </div>
+            <div class="case-equip"><a href="central-auxiliary-plant-layout-guide.html" class="text-link">पूरी गाइड पढ़ें →</a></div>
           </article>
         </div>
       </div>
@@ -186,6 +304,7 @@
         <span><a href="../index.html">होम</a> · <a href="../products/index.html">उत्पाद</a> · <a href="../contact.html">संपर्क</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>निःशुल्क इंजीनियरिंग साइज़िंग टूल:</span> <a href="../tools/mtc-power-calculator.html">MTC kW पावर कैलकुलेटर</a> <a href="../tools/chiller-sizing-calculator.html">चिलर साइज़िंग कैलकुलेटर</a> <span style="margin-left:8px;">वैश्विक निर्यात बाज़ार:</span> <a href="../markets/mexico-latam.html">मेक्सिको और लैटिन अमेरिका</a> <a href="../markets/middle-east.html">मध्य पूर्व और MENA</a> <a href="../markets/southeast-asia.html">दक्षिण-पूर्व एशिया</a> <a href="../markets/india.html">भारत</a> <a href="../markets/turkey.html">तुर्किये</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../resources/" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/resources/" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

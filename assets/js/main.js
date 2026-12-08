@@ -601,6 +601,25 @@
     });
   }
 
+  /* ---------- 11. Category Filter Tabs (Sub-models & Guides) ---------- */
+  function initFilterTabs() {
+    document.querySelectorAll("[data-filter-group]").forEach((bar) => {
+      const group = bar.getAttribute("data-filter-group");
+      const items = document.querySelectorAll(`[data-filter-item="${group}"]`);
+      if (!items.length) return;
+      bar.querySelectorAll("[data-filter]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const val = btn.getAttribute("data-filter");
+          bar.querySelectorAll("[data-filter]").forEach((b) => b.classList.toggle("active", b === btn));
+          items.forEach((el) => {
+            const cat = el.getAttribute("data-cat") || "";
+            el.classList.toggle("hidden-card", val !== "all" && cat !== val);
+          });
+        });
+      });
+    });
+  }
+
   /* ---------- Init ---------- */
   function boot() {
     initTrackingScripts();
@@ -611,6 +630,7 @@
     initChillerSizer();
     initApplications();
     initGallery();
+    initFilterTabs();
     initModals();
     bindForms(document);
   }

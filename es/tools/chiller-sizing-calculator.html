@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="tools/chiller-sizing-calculator.html">
+  <title>Calculadora de HP y Tonelaje de Chiller Industrial | KronTherm</title>
+  <meta name="description" content="Dimensione su chiller industrial en HP, kW y RT por producción horaria de plástico (kg/h) o tonelaje de prensa, con derrateo tropical automático para 45°C–48°C.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/es/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/tools/chiller-sizing-calculator.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Calculadora de HP y Tonelaje de Chiller Industrial | KronTherm">
+  <meta property="og:description" content="Dimensione su chiller industrial en HP, kW y RT por producción horaria de plástico (kg/h) o tonelaje de prensa, con derrateo tropical automático para 45°C–48°C.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/es/tools/chiller-sizing-calculator.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculadora de HP y Tonelaje de Chiller Industrial | KronTherm">
+  <meta name="twitter:description" content="Dimensione su chiller industrial en HP, kW y RT por producción horaria de plástico (kg/h) o tonelaje de prensa, con derrateo tropical automático para 45°C–48°C.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://jw689132-ship-it.github.io/mowenji/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculadoras",
+          "item": "https://jw689132-ship-it.github.io/mowenji/es/tools/chiller-sizing-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Calculadora de Dimensionamiento de HP y Tonelaje para Chiller Industrial",
+      "description": "Dimensione su chiller industrial en HP, kW y RT por producción horaria de plástico (kg/h) o tonelaje de prensa, con derrateo tropical automático para 45°C–48°C.",
+      "url": "https://jw689132-ship-it.github.io/mowenji/es/tools/chiller-sizing-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Por qué la producción horaria de plástico (kg/h) es más precisa que el tonelaje de fuerza de cierre?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dos inyectoras de 250 toneladas pueden imponer cargas térmicas muy distintas: un molde de envases de pared delgada en PP con ciclo de 6 segundos procesa muchos más kg/h de resina de alta entalpía que un bisel automotriz de pared gruesa en ABS con ciclo de 45 segundos. Siempre que conozca peso de disparo y tiempo de ciclo, use el Modo Producción (kg/h) para dimensionamiento exacto y reserve el Modo Tonelaje de Prensa para estimaciones preliminares de planta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué ocurre si opero un chiller estándar de 35°C en una planta de verano a 45°C–48°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con aire ambiente elevado, un condensador enfriado por aire subdimensionado no logra rechazar el calor del refrigerante con rapidez suficiente, elevando la presión de descarga hasta que el presostato de alta presión dispara el compresor —frecuentemente en plena tarde productiva. Incluso antes de dispararse, la capacidad efectiva cae más de 20%, dejando subir la temperatura del agua del molde y alargando los ciclos. Seleccionar un chiller tropicalizado AC-T48 sobredimensionado evita paros en verano."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Conviene instalar un chiller central de tornillo o varios chillers tipo gabinete a pie de máquina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las plantas con 1–4 prensas o procesos que exigen temperaturas de agua distintas (por ejemplo, 5°C para soplado y 12°C para inyección estándar) se benefician de chillers modulares tipo gabinete AC/WC (3–60 HP) sin riesgo de punto único de falla. Las instalaciones que operan 6 o más prensas de manera continua en un cabezal común de agua helada logran menor consumo kWh/tonelada y menor espacio en piso con un chiller central de tornillo WCS o ACS (40–200 HP) acompañado de bomba de respaldo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito etilenglicol o propilenglicol al operar con agua helada a 5°C de salida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A una consigna estable de 5°C de salida, todavía puede operarse agua suavizada tratada limpia en chillers estándar de casco y tubos o serpentín en tanque provistos de interruptores anticongelamiento, siempre que el flujo sea ininterrumpido. Sin embargo, si su proceso exige temperaturas de salida inferiores a 5°C (0°C a −15°C) para ciclos rápidos de preformas PET o soplado, debe agregar una mezcla de glicol al 20%–35% y especificar un chiller de glicol de baja temperatura Serie LT de KronTherm."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../tools/chiller-sizing-calculator.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/tools/chiller-sizing-calculator.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Fabricante Directo Certificado ISO 9001:2015 y CE · Envío Global de Refacciones en 48 Horas</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Calculadoras</a>
+          <a href="../markets/mexico-latam.html">Mercados de Exportación</a>
+          <a href="../factory.html">Fábrica y Calidad</a>
+          <a href="../resources/index.html">Guías Técnicas</a>
+          <a data-wa-msg="Hola, me gustaría recibir precios de fábrica y asesoría de dimensionamiento de KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>SISTEMAS TÉRMICOS Y AUXILIARES</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Productos</a>
+            <a href="../applications.html">Aplicaciones</a>
+            <a href="../factory.html">Fábrica y Calidad</a>
+            <a href="../resources/index.html">Guías Técnicas</a>
+            <a href="../tools/mtc-power-calculator.html" class="active">Calculadoras</a>
+            <a href="../markets/mexico-latam.html">Mercados de Exportación</a>
+            <a href="../contact.html">Contacto</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Hola, me gustaría recibir precios de fábrica y asesoría de dimensionamiento de KronTherm." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Cotización Directa de Fábrica" class="btn btn-primary btn-sm">Solicitar Cotización</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Productos</a>
+          <a href="../applications.html">Aplicaciones</a>
+          <a href="../factory.html">Fábrica y Calidad</a>
+          <a href="../resources/index.html">Guías Técnicas</a>
+          <a href="../tools/mtc-power-calculator.html">Calculadoras</a>
+          <a href="../markets/mexico-latam.html">Mercados de Exportación</a>
+          <a href="../contact.html">Contacto</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Inicio</a> /
+      <strong>Calculadora de Dimensionamiento de Chiller Industrial</strong>
+    </div>
+  </div>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="kicker kicker--light">HERRAMIENTA DE INGENIERÍA GRATUITA · ENFRIAMIENTO DE PROCESO</span>
+      <h1 class="h1">Calculadora de Dimensionamiento de HP y Tonelaje para Chiller Industrial</h1>
+      <p>Calcule la capacidad requerida de su chiller industrial en caballos de fuerza (HP), kilowatts (kW), toneladas de refrigeración (RT) y caudal de agua helada utilizando ya sea la producción horaria de plástico (kg/h) o la fuerza de cierre de la máquina de inyección. Los factores de derrateo integrados compensan automáticamente temperaturas ambiente de verano de 40°C–48°C y salidas frías de agua helada de 5°C.</p>
+      <div class="market-links-strip" style="margin-top:18px;">
+        <a href="mtc-power-calculator.html" class="market-link-chip">Calculadora de Potencia kW para Termorregulador</a>
+        <a href="chiller-sizing-calculator.html" class="market-link-chip active">Calculadora de Dimensionamiento de Chiller</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section section--surface">
+      <div class="container">
+        <div class="calc-layout">
+          <form id="chillerCalcForm" class="calc-card" onsubmit="return false;">
+            <h2 class="h3" style="margin-bottom:16px;">Configure Su Carga de Enfriamiento y Condiciones Ambientales</h2>
+            <div class="calc-mode-tabs">
+              <button type="button" class="calc-mode-btn active" data-calc-mode="throughput">Por Producción de Plástico (kg/h)</button>
+              <button type="button" class="calc-mode-btn" data-calc-mode="tonnage">Por Tonelaje de Prensa (T)</button>
+            </div>
+            <div id="chModeThroughput">
+              <div class="calc-field">
+                <label for="chResin">Resina Plástica Principal</label>
+                <select id="chResin">
+                  <option value="pp_pe">PP / HDPE / LDPE (Alta Entalpía ~520 kJ/kg)</option>
+                  <option value="pa_pom">PA (Nylon) / POM / PBT (~480 kJ/kg)</option>
+                  <option value="pc_pmma">PC / PMMA / Óptico (~390 kJ/kg)</option>
+                  <option value="pet_pvc">PET / PVC / Moldeo por Soplado (~360 kJ/kg)</option>
+                  <option value="abs_ps">ABS / PS / HIPS (~340 kJ/kg)</option>
+                </select>
+              </div>
+              <div class="calc-field">
+                <label for="chKgHr">Producción Horaria de Plástico (kg/h)</label>
+                <input id="chKgHr" type="number" min="10" max="5000" step="10" value="180">
+              </div>
+            </div>
+            <div id="chModeTonnage" class="hidden">
+              <div class="calc-field-row">
+                <div class="calc-field">
+                  <label for="chPressTon">Fuerza de Cierre de una Máquina de Inyección (Toneladas)</label>
+                  <input id="chPressTon" type="number" min="30" max="3000" step="10" value="350">
+                </div>
+                <div class="calc-field">
+                  <label for="chPressQty">Número de Inyectoras Conectadas</label>
+                  <input id="chPressQty" type="number" min="1" max="50" step="1" value="4">
+                </div>
+              </div>
+            </div>
+            <div class="calc-field">
+              <label for="chAmbient">Temperatura Ambiente Pico en Nave (Verano)</label>
+              <select id="chAmbient">
+                <option value="35">35°C Clima Estándar</option>
+                <option value="40">40°C Planta Cálida</option>
+                <option value="45" selected>45°C Verano Caluroso (Sudeste Asiático / México)</option>
+                <option value="48">48°C Extremo Tropical (Medio Oriente / India)</option>
+              </select>
+            </div>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="chCoolingType">Tipo de Enfriamiento del Condensador</label>
+                <select id="chCoolingType">
+                  <option value="air">Enfriado por Aire (Sin Torre de Enfriamiento)</option>
+                  <option value="water">Enfriado por Agua (Con Torre de Enfriamiento)</option>
+                </select>
+              </div>
+              <div class="calc-field">
+                <label for="chOutletTemp">Temperatura Objetivo de Salida de Agua Helada</label>
+                <select id="chOutletTemp">
+                  <option value="5">5°C Baja Temp. Ciclo Rápido / Soplado</option>
+                  <option value="10" selected>10°C Inyección de Plástico Estándar</option>
+                  <option value="15">15°C Hidráulica y Enfriamiento General de Proceso</option>
+                </select>
+              </div>
+            </div>
+          </form>
+
+          <div class="calc-result-card">
+            <span class="kicker kicker--light">ESPECIFICACIÓN DE CHILLER RECOMENDADA</span>
+            <h3 id="resChSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">AC-T48 Series</h3>
+            <div class="calc-kpi-grid">
+              <div class="calc-kpi"><span>Capacidad de Chiller Recomendada</span><strong id="resChHp">15 HP</strong></div>
+              <div class="calc-kpi"><span>Capacidad de Enfriamiento Requerida</span><strong id="resChKw">40.6 kW</strong></div>
+              <div class="calc-kpi"><span>Tonelaje de Refrigeración (RT)</span><strong id="resChRt">11.5 RT</strong></div>
+              <div class="calc-kpi"><span>Caudal de Agua Helada</span><strong id="resChFlow">7.0 m³/h</strong></div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
+              <button id="resChQuote" type="button" data-quote="Chiller Custom Sizing" class="btn btn-primary">Solicitar Cotización Exacta →</button>
+              <a id="resChWa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa">Enviar Cálculo por WhatsApp</a>
+              <a id="resChLink" href="../products/tropical-48c-industrial-chiller.html" class="btn btn-ghost-dark">Ver Serie Recomendada →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container article-wrap article-body">
+        <h2 style="margin-top:0;">Metodología de Cálculo de Chiller y Derrateo por Alta Temperatura Ambiente</h2>
+        <p>En Modo Producción, la carga térmica se calcula directamente a partir del calor extraído al polímero: Q_load (kW) = (ṁ × Δh) / 3,600, donde ṁ es la producción horaria de plástico (kg/h) y Δh es el cambio de entalpía de la resina desde la inyección del fundido hasta la expulsión (desde ~340 kJ/kg para ABS/PS amorfos hasta ~520 kJ/kg para PP/HDPE semicristalinos). En Modo Tonelaje de Prensa, nuestro motor aplica una relación térmica calibrada por fuerza de cierre ponderada por clase de resina y número de máquinas conectadas, añadiendo un margen de ingeniería de 20% para enfriadores de aceite hidráulico, pérdidas en tubería aislada y calor del motor de bomba.</p>
+        <p>Las capacidades nominales de los chillers se publican a 35°C de aire ambiente y 7°C–12°C de agua helada de salida. Cuando las temperaturas de nave alcanzan 45°C–48°C en Sudeste Asiático, norte de México, India o Medio Oriente, la presión de condensación sube bruscamente recortando la capacidad frigorífica neta entre 15% y 25% —mientras que una salida fría de 5°C reduce la capacidad del evaporador otro ~15%. Nuestra calculadora aplica ambos derrateos automáticamente, emparejando su carga con chillers tipo gabinete AC/WC estándar, chillers centrales de tornillo o unidades tropicalizadas KronTherm AC-T48.</p>
+        <p style="margin-top:18px;"><a href="mtc-power-calculator.html" class="text-link">Calculadora de Potencia kW para Termorregulador →</a></p>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Preguntas Frecuentes</span>
+            <h2 class="h2">Preguntas Frecuentes para Compradores e Ingeniería</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span>¿Por qué la producción horaria de plástico (kg/h) es más precisa que el tonelaje de fuerza de cierre?</span><span class="faq-plus">+</span></summary>
+            <p>Dos inyectoras de 250 toneladas pueden imponer cargas térmicas muy distintas: un molde de envases de pared delgada en PP con ciclo de 6 segundos procesa muchos más kg/h de resina de alta entalpía que un bisel automotriz de pared gruesa en ABS con ciclo de 45 segundos. Siempre que conozca peso de disparo y tiempo de ciclo, use el Modo Producción (kg/h) para dimensionamiento exacto y reserve el Modo Tonelaje de Prensa para estimaciones preliminares de planta.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>¿Qué ocurre si opero un chiller estándar de 35°C en una planta de verano a 45°C–48°C?</span><span class="faq-plus">+</span></summary>
+            <p>Con aire ambiente elevado, un condensador enfriado por aire subdimensionado no logra rechazar el calor del refrigerante con rapidez suficiente, elevando la presión de descarga hasta que el presostato de alta presión dispara el compresor —frecuentemente en plena tarde productiva. Incluso antes de dispararse, la capacidad efectiva cae más de 20%, dejando subir la temperatura del agua del molde y alargando los ciclos. Seleccionar un chiller tropicalizado AC-T48 sobredimensionado evita paros en verano.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>¿Conviene instalar un chiller central de tornillo o varios chillers tipo gabinete a pie de máquina?</span><span class="faq-plus">+</span></summary>
+            <p>Las plantas con 1–4 prensas o procesos que exigen temperaturas de agua distintas (por ejemplo, 5°C para soplado y 12°C para inyección estándar) se benefician de chillers modulares tipo gabinete AC/WC (3–60 HP) sin riesgo de punto único de falla. Las instalaciones que operan 6 o más prensas de manera continua en un cabezal común de agua helada logran menor consumo kWh/tonelada y menor espacio en piso con un chiller central de tornillo WCS o ACS (40–200 HP) acompañado de bomba de respaldo.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>¿Necesito etilenglicol o propilenglicol al operar con agua helada a 5°C de salida?</span><span class="faq-plus">+</span></summary>
+            <p>A una consigna estable de 5°C de salida, todavía puede operarse agua suavizada tratada limpia en chillers estándar de casco y tubos o serpentín en tanque provistos de interruptores anticongelamiento, siempre que el flujo sea ininterrumpido. Sin embargo, si su proceso exige temperaturas de salida inferiores a 5°C (0°C a −15°C) para ciclos rápidos de preformas PET o soplado, debe agregar una mezcla de glicol al 20%–35% y especificar un chiller de glicol de baja temperatura Serie LT de KronTherm.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Productos</span>
+            <h2 class="h2">Equipo Recomendado para Este Proceso</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Todos los 20 Modelos →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Vista frontal del chiller industrial tipo gabinete enfriado por aire KronTherm Serie AC" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Serie AC · Enfriamiento de Proceso Listo para Conectar</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">Chiller Enfriado por Aire (Serie AC)</a></h3>
+              <p>Chillers tipo gabinete enfriados por aire listos para operar de 3 a 60 HP con compresores scroll Copeland y tanques de acero inoxidable integrados sin requerir torre de enfriamiento.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACIDAD: 3–60 HP</span><span class="submodel-chip">TEMP. DE SALIDA: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Desde $180 USD</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">Ver Especificaciones Completas →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Chiller industrial enfriado por aire tropicalizado para 48°C ambiente KronTherm AC-T48" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Serie AC-T48 · Servicio Real T3 de Alta Temperatura Ambiente</div>
+              <h3><a href="../products/tropical-48c-industrial-chiller.html">Chiller Tropicalizado 48°C (Serie AC-T48)</a></h3>
+              <p>Chillers industriales tropicalizados T3 reales especificados hasta 48°C ambiente con compresores R134a y condensadores epóxicos sobredimensionados que eliminan disparos por alta presión en verano.</p>
+              <div class="submodel-meta"><span class="submodel-chip">AMB. MÁX.: Hasta 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: R134a Baja Presión</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Desde $180 USD</span>
+                <a href="../products/tropical-48c-industrial-chiller.html" class="text-link">Ver Especificaciones Completas →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="Chiller central de doble tornillo enfriado por agua KronTherm Serie WCS" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Serie WCS · Planta Central de Uso Rudo</div>
+              <h3><a href="../products/water-cooled-screw-chiller.html">Chiller de Tornillo Enfriado por Agua (Serie WCS)</a></h3>
+              <p>Chillers centrales de doble tornillo enfriados por agua de 40 a 200 HP con compresores Hanbell o Bitzer y control PLC Siemens para enfriamiento continuo 24/7 en toda la planta.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACIDAD: 40–200 HP</span><span class="submodel-chip">CARGA TÉRMICA: 135–675 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Desde $180 USD</span>
+                <a href="../products/water-cooled-screw-chiller.html" class="text-link">Ver Especificaciones Completas →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Guías Técnicas</span>
+            <h2 class="h2">Guías de Ingeniería Relacionadas</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">Todas las 16 Guías →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLERS INDUSTRIALES</span><span>GUÍA 02</span></div>
+              <h3><a href="../resources/injection-molding-chiller-sizing-formula.html">Fórmula de Dimensionamiento de Tonelaje y HP de Chiller para Inyección de Plástico (Con Tabla 100T–1000T)</a></h3>
+              <p>Calcule exactamente las toneladas, kW y HP de su chiller para inyección de plástico usando fórmulas de entalpía de resina, factores de derrateo ambiental y tabla verificada para prensas de 100T–1000T.</p>
+            </div>
+            <a href="../resources/injection-molding-chiller-sizing-formula.html" class="text-link">Leer Guía Completa →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLERS INDUSTRIALES</span><span>GUÍA 08</span></div>
+              <h3><a href="../resources/high-ambient-48c-chiller-guide.html">Dimensionamiento de Chillers Industriales para Plantas de 45°C–48°C: Guía para Medio Oriente, India y México</a></h3>
+              <p>Evite disparos vespertinos por alta presión en plantas de Medio Oriente, India y México con factores de derrateo a 45°C–48°C, especificaciones R134a T3 y pautas de instalación exterior.</p>
+            </div>
+            <a href="../resources/high-ambient-48c-chiller-guide.html" class="text-link">Leer Guía Completa →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLERS INDUSTRIALES</span><span>GUÍA 06</span></div>
+              <h3><a href="../resources/air-cooled-vs-water-cooled-chiller-guide.html">Chiller Industrial Enfriado por Aire vs. Enfriado por Agua: Comparativa a 5 Años de Energía, Agua y TCO</a></h3>
+              <p>Compare chillers industriales enfriados por aire y enfriados por agua en consumo eléctrico a 5 años, evaporación de agua en torre, químicos de tratamiento y el punto de cruce TCO de 40–60 HP.</p>
+            </div>
+            <a href="../resources/air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Leer Guía Completa →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — {input}, {amb}°C ambiente, {out}°C salida", "waTpl": "Hola, dimensioné un chiller industrial en KronTherm: {quote}. Por favor envíen especificaciones y precio de fábrica.", "series": {"ac_box": {"name": "Chiller Tipo Gabinete Enfriado por Aire Serie AC", "href": "../products/air-cooled-box-chiller.html", "code": "AC"}, "wc_box": {"name": "Chiller Tipo Gabinete Enfriado por Agua Serie WC", "href": "../products/water-cooled-box-chiller.html", "code": "WC"}, "ac_screw": {"name": "Chiller de Tornillo Enfriado por Aire Exterior Serie ACS", "href": "../products/air-cooled-screw-chiller.html", "code": "ACS"}, "wc_screw": {"name": "Chiller Central de Tornillo Enfriado por Agua Serie WCS", "href": "../products/water-cooled-screw-chiller.html", "code": "WCS"}, "ac_t48": {"name": "Chiller Tropicalizado para Alta Temp. Ambiente 48°C AC-T48", "href": "../products/tropical-48c-industrial-chiller.html", "code": "AC-T48"}, "lt_glycol": {"name": "Chiller de Glicol de Baja Temperatura Serie LT", "href": "../products/low-temp-glycol-chiller.html", "code": "LT"}}}</script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Inicio</a> ·
+          <a href="../products/index.html">Productos</a> ·
+          <a href="../resources/index.html">Guías Técnicas</a> ·
+          <a href="../applications.html">Aplicaciones</a> ·
+          <a href="../factory.html">Fábrica y Calidad</a> ·
+          <a href="../contact.html">Contacto</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Herramientas Gratuitas de Dimensionamiento de Ingeniería:</span>
+        <a href="../tools/mtc-power-calculator.html">Calculadora de Potencia kW para Termorregulador</a>
+        <a href="../tools/chiller-sizing-calculator.html">Calculadora de Dimensionamiento de Chiller</a>
+        <span style="margin-left:8px;">Mercados Globales de Exportación:</span>
+        <a href="../markets/mexico-latam.html">México y Latinoamérica</a>
+        <a href="../markets/middle-east.html">Medio Oriente y MENA</a>
+        <a href="../markets/southeast-asia.html">Sudeste Asiático</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Turquía</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../tools/chiller-sizing-calculator.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/tools/chiller-sizing-calculator.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/tools/chiller-sizing-calculator.html" hreflang="es" data-footer-lang="es" class="active" aria-current="page">Español</a>
+        <a href="../../vi/tools/chiller-sizing-calculator.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/tools/chiller-sizing-calculator.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/tools/chiller-sizing-calculator.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/tools/chiller-sizing-calculator.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/tools/chiller-sizing-calculator.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/tools/chiller-sizing-calculator.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/tools/chiller-sizing-calculator.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Hola, quisiera hablar con un ingeniero de KronTherm sobre dimensionamiento y precios de equipo." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Consultar a un Ingeniero</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hola, quisiera hablar con un ingeniero de KronTherm sobre dimensionamiento y precios de equipo." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Cotización Directa de Fábrica" class="btn btn-primary">Cotizar Ahora</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Cotización Directa de Fábrica</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Solicitar Cotización Directa de Fábrica</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Nuestro ingeniero de aplicaciones responderá en menos de 1 hora hábil con especificaciones y precios de fábrica.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Su Nombre *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Teléfono (con código de país) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Correo Corporativo *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Indique modelo, capacidad kW/HP, voltaje local (p. ej., 380V 50Hz / 440V 60Hz) y cantidad..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Enviar Solicitud de Cotización de Fábrica →</button>
+        </form>
+        <div class="modal-divider">O Chatee Directo por WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/es.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+  <script src="../../assets/js/calculators.js" defer></script>
+</body>
+</html>

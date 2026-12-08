@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="id_ID">
@@ -129,6 +129,51 @@
           "value": "CE, ISO 9001:2015, RoHS"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara memilih antara pengontrol suhu cetakan tipe air (120°C–180°C) dan tipe oli termal (200°C–350°C)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pilih MTC tipe air kapan pun suhu permukaan cetakan yang dibutuhkan adalah 180°C atau lebih rendah. Air memberikan kapasitas panas spesifik sekitar dua kali lipat dan efisiensi perpindahan panas yang lebih unggul dibandingkan oli termal, beroperasi lebih bersih tanpa bau oli, serta berbiaya operasional lebih rendah. Gunakan unit air bertekanan 180°C di atas 100°C agar air tetap cair tanpa mendidih. Beralihlah ke MTC oli termal untuk proses yang membutuhkan suhu 200°C–350°C—seperti die casting / pengecoran tekan aluminium/seng, resin teknik PEEK/PPS/LCP, vulkanisasi karet, atau cetakan suhu tinggi tanpa tekanan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara menghitung daya pemanasan (kW) dan laju aliran pompa MTC yang dibutuhkan untuk mesin cetak saya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Daya pemanasan bergantung pada massa cetakan, kenaikan suhu target, dan waktu pemanasan awal yang diizinkan: Q (kW) = [Berat Cetakan (kg) × 0,11 kcal/kg·°C × ΔT (°C) × faktor keamanan 1,3] ÷ [860 × Waktu Pemanasan Awal (jam)]. Sebagai panduan cepat di lapangan, mesin injection molding 100–250T biasanya menggunakan unit 6–9 kW, mesin 300–650T menggunakan 12–18 kW, dan mesin 800–1600T menggunakan 24–36 kW. Aliran pompa harus mempertahankan aliran turbulen Reynolds di dalam saluran cetakan agar selisih suhu pasokan-ke-kembali (ΔT) tetap berada dalam 1°C–2°C di seluruh rongga cetakan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah KronTherm dapat mengkustomisasi unit MTC untuk listrik 220V, 415V, 440V, atau 480V 60Hz serta komunikasi PLC pabrik?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Unit standar dibuat untuk 380V 3-fase 50Hz, dan pabrik kami di Ningbo melakukan pengkabelan khusus untuk konfigurasi 208V/220V/240V, 415V, 440V, atau 480V 3-fase 50/60Hz menggunakan switchgear Schneider atau Omron yang sesuai serta pompa frekuensi ganda. Antarmuka opsional yang dipasang pabrik meliputi RS485 Modbus RTU, OPC-UA, integrasi EUROMAP 66 / 82.1, umpan balik termokopel cetakan eksternal, dan kabinet terpadu multi-zona."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Interlock keselamatan dan pengujian QA pabrik apa saja yang dilakukan sebelum MTC dikirim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Setiap MTC KronTherm dilengkapi interlock keselamatan 7 titik: proteksi pembalikan urutan fase, relai beban berlebih pompa, pemutus level/tekanan media rendah, pemadaman suhu berlebih independen ganda, pelepas tekanan bypass, tombol berhenti darurat (emergency stop), dan pendinginan otomatis sebelum mati (pada unit oli suhu tinggi dan air bertekanan). Sebelum dikemas peti, setiap mesin menjalani uji tekanan hidrostatis dan uji siklus termal beban penuh 24 jam dengan laporan inspeksi QA tercatat sesuai standar ISO 9001:2015 dan CE."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana ketentuan MOQ, waktu produksi, garansi, dan pengiriman suku cadang?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MOQ adalah 1 unit untuk pesanan standar maupun tegangan khusus, dengan opsi branding private-label OEM/ODM dan warna kabinet khusus bagi distributor dan produsen mesin. Model standar 6–24 kW dikirim dalam 7–12 hari kerja; sistem daya tinggi khusus (36–72 kW) atau multi-zona dikirim dalam 12–20 hari kerja. Semua unit bergaransi 12 bulan dengan dukungan pengiriman global DHL/FedEx 48 jam untuk stok pompa, SSR, pemanas, sensor, dan pengontrol."
+          }
+        }
+      ]
     }
   ]
 }
@@ -147,6 +192,8 @@
           <span class="topbar-slogan">Produsen Sumber Bersertifikasi ISO 9001:2015 &amp; CE · Pengiriman Suku Cadang Global 48 Jam</span>
         </div>
         <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasar Ekspor</a>
           <a href="../factory.html">Pabrik &amp; QA</a>
           <a href="../resources/water-vs-oil-mtc-guide.html">Panduan Air vs. Oli</a>
           <a data-wa-msg="Halo, mohon penawaran harga untuk Pengontrol Suhu Cetakan Seri MT." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
@@ -218,10 +265,7 @@
           <h1 class="h1" style="margin-top:8px;font-size:clamp(1.7rem,2.8vw,2.3rem);">Pengontrol Suhu Cetakan (6 kW – 48 kW)</h1>
           <p class="muted" style="margin-top:12px;">Unit air bertekanan sirkuit tertutup (hingga 180°C) dan oli termal suhu tinggi (hingga 350°C) untuk menghilangkan flow mark, mengurangi warping, dan mempersingkat waktu siklus injeksi.</p>
 
-          <div class="pd-price-card">
-            <div class="pd-price-main"><span class="pd-price-label">Harga ref. pabrik</span><span class="pd-price-val">Mulai <span class="price-num" dir="ltr" data-price-val="mtc">$200</span> USD</span></div>
-            <div class="pd-price-note">* Harga dapat berubah sesuai konfigurasi</div>
-          </div>
+          <div class="pd-price-card"><div class="pd-price-main"><span class="pd-price-label">Harga ref. pabrik</span><span class="pd-price-val">Mulai <span class="price-num" dir="ltr" data-price-val="mtc">$200</span> USD</span></div><div class="pd-price-note">* Harga dapat berubah sesuai konfigurasi</div></div>
 
           <div class="pd-metrics">
             <div class="pd-metric"><span>SUHU MAKS</span><strong>180°C / 350°C</strong></div>
@@ -364,7 +408,196 @@
         </div>
       </div>
     </section>
-  </main>
+  
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Produk</span>
+            <h2 class="h2">Sub-Model Khusus dalam Seri Ini</h2>
+            <p class="muted" style="margin-top:8px;">Jelajahi model khusus yang dirancang untuk kebutuhan suhu, lingkungan pendinginan, dan tugas daur ulang material yang spesifik.</p>
+          </div>
+          <a href="index.html#submodels" class="text-link">Semua 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Tampak depan pengontrol suhu cetakan tipe air standar 120°C KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERI MT-W120 · TIPE AIR STANDAR (HINGGA 120°C)</div>
+              <h3><a href="water-mold-temperature-controller-120c.html">MTC Tipe Air 120°C (MT-W120)</a></h3>
+              <p>Pengontrol suhu cetakan air sirkuit tertutup 120°C dengan akurasi PID ±0,1°C dan perpipaan SUS 304 untuk injection molding dan blow molding berefisiensi tinggi.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 120°C</span><span class="submodel-chip">AKURASI: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Mulai $200 USD</span>
+                <a href="water-mold-temperature-controller-120c.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Pengontrol suhu cetakan air suhu tinggi bertekanan 180°C KronTherm MT-W180" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERI MT-W180 · AIR BERTEKANAN (HINGGA 180°C)</div>
+              <h3><a href="high-temp-water-mtc-180c.html">MTC Air Suhu Tinggi 180°C (MT-W180)</a></h3>
+              <p>MTC air sirkuit tertutup bertekanan 180°C dengan pompa penggerak magnetik tanpa segel dan pendinginan tidak langsung pelat brazing untuk plastik teknik suhu tinggi yang bersih.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 180°C</span><span class="submodel-chip">PRESSURE: Hingga 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Mulai $200 USD</span>
+                <a href="high-temp-water-mtc-180c.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Kabinet pengontrol suhu cetakan oli termal 200°C KronTherm MT-O200" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERI MT-O200 · OLI TERMAL STANDAR (HINGGA 200°C)</div>
+              <h3><a href="oil-mold-temperature-controller-200c.html">MTC Oli Termal 200°C (MT-O200)</a></h3>
+              <p>Pengontrol suhu cetakan oli termal tekanan rendah 200°C dengan pendinginan tidak langsung shell-and-tube dan perpipaan SUS 304 untuk cetakan karet, termoset, dan plastik teknik.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 200°C</span><span class="submodel-chip">AKURASI: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Mulai $200 USD</span>
+                <a href="oil-mold-temperature-controller-200c.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-oil-mtc-300c-350c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Unit pemanas oli termal suhu ultra-tinggi 350°C KronTherm MT-O350" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERI MT-O350 · OLI SUHU ULTRA-TINGGI (HINGGA 350°C)</div>
+              <h3><a href="high-temp-oil-mtc-300c-350c.html">Pemanas Oli Suhu Tinggi 300°C / 350°C</a></h3>
+              <p>Pemanas oli termal tugas berat 300°C–350°C dengan elemen berdensitas watt ultra-rendah dan tangki ekspansi siap-nitrogen untuk PEEK, serat karbon, dan cetakan hot-press.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 300°C / 350°C</span><span class="submodel-chip">AKURASI: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Mulai $200 USD</span>
+                <a href="high-temp-oil-mtc-300c-350c.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Panel depan pengontrol suhu cetakan independen zona ganda KronTherm MT-2Z" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERI MT-2Z · SIRKUIT INDEPENDEN GANDA</div>
+              <h3><a href="dual-zone-mold-temperature-controller.html">MTC Independen Zona Ganda (MT-2Z)</a></h3>
+              <p>Pengontrol suhu cetakan zona ganda hemat ruang yang menyediakan dua sirkuit PID ±0,1°C independen dalam satu kabinet untuk kontrol terpisah cavity, core, atau hot-runner.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2 Independen</span><span class="submodel-chip">AKURASI: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Mulai $200 USD</span>
+                <a href="dual-zone-mold-temperature-controller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="die-casting-mold-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-diecast.webp" type="image/webp"><img src="../../assets/images/app-diecast.jpg" alt="MTC oli termal 320°C KronTherm MT-DC di samping sel die casting aluminium tekanan tinggi" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERI MT-DC · DIE CASTING ALUMINIUM &amp; SENG (HINGGA 320°C)</div>
+              <h3><a href="die-casting-mold-temperature-controller.html">MTC Die Casting (MT-DC)</a></h3>
+              <p>MTC die casting oli termal tugas berat 320°C dengan pendinginan shell-and-tube kapasitas tinggi dan tiup-balik oli otomatis untuk menekan skrap cold-shut dan kelelahan termal.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU MAKS: 320°C Oil</span><span class="submodel-chip">PEMANASAN: 18–48 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Mulai $200 USD</span>
+                <a href="die-casting-mold-temperature-controller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="extrusion-roller-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-extrusion.webp" type="image/webp"><img src="../../assets/images/app-extrusion.jpg" alt="TCU aliran tinggi KronTherm MT-ER terhubung ke susunan tiga rol ekstrusi lembaran plastik" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERI MT-ER · TCU ROL ALIRAN TINGGI (AIR / OLI)</div>
+              <h3><a href="extrusion-roller-temperature-controller.html">TCU Rol Ekstrusi (MT-ER)</a></h3>
+              <p>TCU rol ekstrusi dan kalender aliran tinggi dengan sirkulasi hingga 350 L/min dan pendinginan proporsional untuk menjaga ΔT melintang rol dalam rentang ±0,5°C.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ALIRAN MAKS: 110–350 L/min</span><span class="submodel-chip">ΔT ROL: &lt; 1.0°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Mulai $200 USD</span>
+                <a href="extrusion-roller-temperature-controller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Pengontrol suhu cetakan air tekanan negatif anti-bocor KronTherm MT-NP" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">SERI MT-NP · MTC AIR HISAPAN VAKUM ANTI-BOCOR</div>
+              <h3><a href="negative-pressure-mold-temperature-controller.html">MTC Tekanan Negatif (MT-NP)</a></h3>
+              <p>Pengontrol suhu cetakan tekanan negatif anti-bocor mode ganda yang menarik air melalui cetakan retak atau aus di bawah vakum untuk mencegah kebocoran dan henti produksi.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MODE VAKUM: Hingga 95°C</span><span class="submodel-chip">MODE POSITIF: Hingga 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Mulai $200 USD</span>
+                <a href="negative-pressure-mold-temperature-controller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+<section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Pertanyaan yang Sering Diajukan</span>
+            <h2 class="h2">FAQ Pembeli &amp; Teknik</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary><span>Bagaimana cara memilih antara pengontrol suhu cetakan tipe air (120°C–180°C) dan tipe oli termal (200°C–350°C)?</span><span class="faq-plus">+</span></summary><p>Pilih MTC tipe air kapan pun suhu permukaan cetakan yang dibutuhkan adalah 180°C atau lebih rendah. Air memberikan kapasitas panas spesifik sekitar dua kali lipat dan efisiensi perpindahan panas yang lebih unggul dibandingkan oli termal, beroperasi lebih bersih tanpa bau oli, serta berbiaya operasional lebih rendah. Gunakan unit air bertekanan 180°C di atas 100°C agar air tetap cair tanpa mendidih. Beralihlah ke MTC oli termal untuk proses yang membutuhkan suhu 200°C–350°C—seperti die casting / pengecoran tekan aluminium/seng, resin teknik PEEK/PPS/LCP, vulkanisasi karet, atau cetakan suhu tinggi tanpa tekanan.</p></details>
+          <details class="faq-item"><summary><span>Bagaimana cara menghitung daya pemanasan (kW) dan laju aliran pompa MTC yang dibutuhkan untuk mesin cetak saya?</span><span class="faq-plus">+</span></summary><p>Daya pemanasan bergantung pada massa cetakan, kenaikan suhu target, dan waktu pemanasan awal yang diizinkan: Q (kW) = [Berat Cetakan (kg) × 0,11 kcal/kg·°C × ΔT (°C) × faktor keamanan 1,3] ÷ [860 × Waktu Pemanasan Awal (jam)]. Sebagai panduan cepat di lapangan, mesin injection molding 100–250T biasanya menggunakan unit 6–9 kW, mesin 300–650T menggunakan 12–18 kW, dan mesin 800–1600T menggunakan 24–36 kW. Aliran pompa harus mempertahankan aliran turbulen Reynolds di dalam saluran cetakan agar selisih suhu pasokan-ke-kembali (ΔT) tetap berada dalam 1°C–2°C di seluruh rongga cetakan.</p></details>
+          <details class="faq-item"><summary><span>Apakah KronTherm dapat mengkustomisasi unit MTC untuk listrik 220V, 415V, 440V, atau 480V 60Hz serta komunikasi PLC pabrik?</span><span class="faq-plus">+</span></summary><p>Ya. Unit standar dibuat untuk 380V 3-fase 50Hz, dan pabrik kami di Ningbo melakukan pengkabelan khusus untuk konfigurasi 208V/220V/240V, 415V, 440V, atau 480V 3-fase 50/60Hz menggunakan switchgear Schneider atau Omron yang sesuai serta pompa frekuensi ganda. Antarmuka opsional yang dipasang pabrik meliputi RS485 Modbus RTU, OPC-UA, integrasi EUROMAP 66 / 82.1, umpan balik termokopel cetakan eksternal, dan kabinet terpadu multi-zona.</p></details>
+          <details class="faq-item"><summary><span>Interlock keselamatan dan pengujian QA pabrik apa saja yang dilakukan sebelum MTC dikirim?</span><span class="faq-plus">+</span></summary><p>Setiap MTC KronTherm dilengkapi interlock keselamatan 7 titik: proteksi pembalikan urutan fase, relai beban berlebih pompa, pemutus level/tekanan media rendah, pemadaman suhu berlebih independen ganda, pelepas tekanan bypass, tombol berhenti darurat (emergency stop), dan pendinginan otomatis sebelum mati (pada unit oli suhu tinggi dan air bertekanan). Sebelum dikemas peti, setiap mesin menjalani uji tekanan hidrostatis dan uji siklus termal beban penuh 24 jam dengan laporan inspeksi QA tercatat sesuai standar ISO 9001:2015 dan CE.</p></details>
+          <details class="faq-item"><summary><span>Bagaimana ketentuan MOQ, waktu produksi, garansi, dan pengiriman suku cadang?</span><span class="faq-plus">+</span></summary><p>MOQ adalah 1 unit untuk pesanan standar maupun tegangan khusus, dengan opsi branding private-label OEM/ODM dan warna kabinet khusus bagi distributor dan produsen mesin. Model standar 6–24 kW dikirim dalam 7–12 hari kerja; sistem daya tinggi khusus (36–72 kW) atau multi-zona dikirim dalam 12–20 hari kerja. Semua unit bergaransi 12 bulan dengan dukungan pengiriman global DHL/FedEx 48 jam untuk stok pompa, SSR, pemanas, sensor, dan pengontrol.</p></details>
+        </div>
+      </div>
+    </section>
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Panduan Teknis</span>
+            <h2 class="h2">Panduan Teknik Terkait</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">Semua 16 Panduan →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>GUIDE 01</span></div>
+              <h3><a href="../resources/water-vs-oil-mtc-guide.html">Pengontrol Suhu Cetakan (MTC) Tipe Air vs. Tipe Oli: Cara Memilih</a></h3>
+              <p>Bandingkan efisiensi perpindahan panas, batas suhu operasi (120°C / 180°C / 350°C), biaya perawatan, dan aplikasi resin yang ideal.</p>
+            </div>
+            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">Baca Panduan Lengkap →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>PANDUAN 04</span></div>
+              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">Cara Menghitung Daya Pemanasan Pengontrol Suhu Cetakan / MTC (Rumus kW &amp; Contoh)</a></h3>
+              <p>Kuasai rumus daya pemanasan pengontrol suhu cetakan lengkap dengan tabel berat cetakan, faktor kerugian termal, hitungan aliran pompa turbulen, serta contoh MTC air dan oli.</p>
+            </div>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">Baca Panduan Lengkap →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>PANDUAN 05</span></div>
+              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">Daftar Periksa Pemecahan Masalah Lapangan &amp; Alarm Umum Pengontrol Suhu Cetakan (MTC)</a></h3>
+              <p>Atasi alarm umum pengontrol suhu cetakan—termasuk fase terbalik, tekanan pasokan rendah, suhu pemanas berlebih, dan osilasi suhu (hunting)—melalui pemeriksaan kelistrikan dan hidrolik sistematis di lapangan.</p>
+            </div>
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">Baca Panduan Lengkap →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+</main>
 
   <footer class="site-footer">
     <div class="container">
@@ -373,6 +606,7 @@
         <span><a href="../index.html">Beranda</a> · <a href="index.html">Produk</a> · <a href="../contact.html">Kontak</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>Alat Perhitungan Teknik Gratis:</span> <a href="../tools/mtc-power-calculator.html">Kalkulator Daya kW MTC</a> <a href="../tools/chiller-sizing-calculator.html">Kalkulator Kapasitas Chiller</a> <span style="margin-left:8px;">Pasar Ekspor Global:</span> <a href="../markets/mexico-latam.html">Meksiko &amp; Amerika Latin</a> <a href="../markets/middle-east.html">Timur Tengah &amp; MENA</a> <a href="../markets/southeast-asia.html">Asia Tenggara</a> <a href="../markets/india.html">India</a> <a href="../markets/turkey.html">Turki</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../products/mold-temperature-controller.html" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/products/mold-temperature-controller.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

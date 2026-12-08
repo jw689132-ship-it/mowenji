@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../../assets/images/mtc-water.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="tr_TR">
@@ -129,6 +129,51 @@
           "value": "CE, ISO 9001:2015, RoHS"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Su tipi (120°C–180°C) ile kızgın yağ tipi (200°C–350°C) kalıp şartlandırıcı arasında nasıl seçim yapmalıyım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İstenen kalıp yüzey sıcaklığı 180°C veya altındaysa her zaman su tipi kalıp şartlandırıcı tercih edin. Su, termal yağa kıyasla yaklaşık iki kat daha yüksek özgül ısı kapasitesi ve üstün ısı transfer verimliliği sunar; yağ kokusu olmadan temiz çalışır ve işletme maliyeti daha düşüktür. 100°C'nin üzerinde suyun kaynamadan sıvı fazda kalması için 180°C basınçlı su ünitesi kullanın. Yüksek basınçlı alüminyum/çinko metal enjeksiyon, PEEK/PPS/LCP mühendislik plastikleri, kauçuk vulkanizasyonu veya basınçsız yüksek sıcaklık kalıpları gibi 200°C–350°C gerektiren proseslerde kızgın yağ tipi kalıp şartlandırıcıya geçin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Plastik enjeksiyon makinem için gerekli kalıp şartlandırıcı ısıtma gücünü (kW) ve pompa debisini nasıl hesaplarım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Isıtma gücü kalıp ağırlığına, hedef sıcaklık artışına ve izin verilen ön ısıtma süresine bağlıdır: Q (kW) = [Kalıp Ağırlığı (kg) × 0,11 kcal/kg·°C × ΔT (°C) × 1,3 emniyet katsayısı] ÷ [860 × Ön Isıtma Süresi (saat)]. Pratik saha kılavuzu olarak 100–250T plastik enjeksiyon makinelerinde genellikle 6–9 kW, 300–650T makinelerde 12–18 kW, 800–1600T makinelerde ise 24–36 kW üniteler kullanılır. Pompa debisi, kalıp kanalları içinde türbülanslı Reynolds akışını koruyarak kalıp gidiş-dönüş ΔT farkını 1°C–2°C aralığında tutmalıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "KronTherm, kalıp şartlandırıcıları 220V, 415V, 440V veya 480V 60Hz şebeke gerilimine ve fabrika PLC haberleşmesine göre özelleştirebilir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Standart üniteler 380V 3 Faz 50Hz olarak üretilir; Ningbo fabrikamız uyumlu Schneider veya Omron şalt malzemeleri ve çift frekanslı pompalar kullanarak 208V/220V/240V, 415V, 440V veya 480V 3 Faz 50/60Hz konfigürasyonlarını özel olarak kablolamaktadır. Opsiyonel fabrikada kurulu arayüzler arasında RS485 Modbus RTU, OPC-UA, EUROMAP 66 / 82.1 entegrasyonu, harici kalıp termokupl geri beslemesi ve çok bölgeli birleşik kabinler yer alır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bir kalıp şartlandırıcı sevk edilmeden önce hangi emniyet kilitleri ve fabrika kalite güvence (QA) testleri uygulanır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Her KronTherm kalıp şartlandırıcı 7 noktalı emniyet kilidi içerir: ters faz sırası koruması, pompa aşırı yük rölesi, düşük akışkan seviyesi/basıncı kesicisi, çift bağımsız aşırı sıcaklık kapatması, by-pass basınç tahliyesi, acil durdurma ve otomatik kapanma öncesi soğutma (yüksek sıcaklık yağ ve basınçlı su ünitelerinde). Sandıklamadan önce her makine, ISO 9001:2015 ve CE standartları kapsamında hidrostatik basınç testinden ve kayıtlı kalite güvence raporlarıyla 24 saatlik tam yük termal çevrim testinden geçirilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Minimum sipariş adedi (MOQ), üretim termin süresi, garanti kapsamı ve yedek parça sevkiyat koşulları nelerdir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standart ve özel voltajlı siparişler için MOQ 1 adettir; distribütörler ve makine üreticileri için OEM/ODM özel markalama ve özel kabin renkleri sunulur. Standart 6–24 kW modeller 7–12 iş günü içinde; özel yüksek güçlü (36–72 kW) veya çok bölgeli sistemler 12–20 iş günü içinde sevk edilir. Tüm üniteler, stoktaki pompa, SSR, rezistans, sensör ve kontrolörlerin 48 saat içinde DHL/FedEx ile küresel sevkiyatıyla desteklenen 12 aylık garanti kapsamındadır."
+          }
+        }
+      ]
     }
   ]
 }
@@ -147,6 +192,8 @@
           <span class="topbar-slogan">ISO 9001:2015 ve CE Sertifikalı Üretici Fabrika · 48 Saatte Küresel Yedek Parça Sevkiyatı</span>
         </div>
         <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Hesaplama Araçları</a>
+          <a href="../markets/mexico-latam.html">İhracat Pazarları</a>
           <a href="../factory.html">Fabrika ve Kalite Kontrol</a>
           <a href="../resources/water-vs-oil-mtc-guide.html">Su ve Yağ Tipi Rehberi</a>
           <a data-wa-msg="Merhaba, MT Serisi Kalıp Şartlandırıcı için fiyat teklifi rica ediyorum." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
@@ -218,10 +265,7 @@
           <h1 class="h1" style="margin-top:8px;font-size:clamp(1.7rem,2.8vw,2.3rem);">Kalıp Şartlandırıcı (6 kW – 48 kW)</h1>
           <p class="muted" style="margin-top:12px;">Akış izlerini gidermek, çarpılmayı azaltmak ve enjeksiyon çevrim sürelerini kısaltmak için tasarlanmış kapalı devre basınçlı su (180°C'ye kadar) ve yüksek sıcaklıklı kızgın yağ (350°C'ye kadar) üniteleri.</p>
 
-          <div class="pd-price-card">
-            <div class="pd-price-main"><span class="pd-price-label">Fabrika Referans Fiyatı</span><span class="pd-price-val"><span class="price-num" dir="ltr" data-price-val="mtc">$200</span> USD'den başlayan</span></div>
-            <div class="pd-price-note">* Fiyat konfigürasyona göre değişiklik gösterebilir</div>
-          </div>
+          <div class="pd-price-card"><div class="pd-price-main"><span class="pd-price-label">Fabrika Referans Fiyatı</span><span class="pd-price-val"><span class="price-num" dir="ltr" data-price-val="mtc">$200</span> USD'den başlayan</span></div><div class="pd-price-note">* Fiyat konfigürasyona göre değişiklik gösterebilir</div></div>
 
           <div class="pd-metrics">
             <div class="pd-metric"><span>MAKS. SICAKLIK</span><strong>180°C / 350°C</strong></div>
@@ -364,7 +408,196 @@
         </div>
       </div>
     </section>
-  </main>
+  
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Ürünler</span>
+            <h2 class="h2">Bu Serideki Özel Alt Modeller</h2>
+            <p class="muted" style="margin-top:8px;">Belirli sıcaklık aralıkları, soğutma ortamları ve hammadde geri dönüşüm görevleri için özel olarak tasarlanmış modelleri keşfedin.</p>
+          </div>
+          <a href="index.html#submodels" class="text-link">Tüm 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-W120 standart 120°C su tipi kalıp şartlandırıcı ön görünüm" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 SERİSİ · STANDART SU TİPİ (120°C'YE KADAR)</div>
+              <h3><a href="water-mold-temperature-controller-120c.html">120°C Su Tipi Kalıp Şartlandırıcı (MT-W120)</a></h3>
+              <p>Yüksek verimli plastik enjeksiyon ve şişirme kalıplama için ±0,1°C PID hassasiyetli ve SUS 304 borulamalı kapalı devre 120°C su tipi kalıp şartlandırıcı.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAKS. SICAKLIK: 120°C</span><span class="submodel-chip">HASSASİYET: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="water-mold-temperature-controller-120c.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-W180 180°C basınçlı yüksek sıcaklık su tipi kalıp şartlandırıcı" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W180 SERİSİ · BASINÇLI SU TİPİ (180°C'YE KADAR)</div>
+              <h3><a href="high-temp-water-mtc-180c.html">180°C Yüksek Sıcaklık Su Tipi Kalıp Şartlandırıcı (MT-W180)</a></h3>
+              <p>Temiz yüksek sıcaklık mühendislik plastikleri için manyetik kavramalı salmastrasız pompalı ve indirekt lehimli plakalı soğutmalı 180°C basınçlı kapalı devre su tipi kalıp şartlandırıcı.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAKS. SICAKLIK: 180°C</span><span class="submodel-chip">PRESSURE: 12 bar'a kadar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="high-temp-water-mtc-180c.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-O200 200°C kızgın yağ tipi kalıp şartlandırıcı kabini" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-O200 SERİSİ · STANDART KIZGIN YAĞ TİPİ (200°C'YE KADAR)</div>
+              <h3><a href="oil-mold-temperature-controller-200c.html">200°C Kızgın Yağ Tipi Kalıp Şartlandırıcı (MT-O200)</a></h3>
+              <p>Kauçuk, termoset ve mühendislik plastiği kalıpları için indirekt gövde-borulu soğutmalı ve SUS 304 borulamalı düşük basınçlı 200°C kızgın yağ tipi kalıp şartlandırıcı.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAKS. SICAKLIK: 200°C</span><span class="submodel-chip">HASSASİYET: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="oil-mold-temperature-controller-200c.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="high-temp-oil-mtc-300c-350c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-O350 350°C ultra yüksek sıcaklık kızgın yağ ısıtıcısı ünitesi" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-O350 SERİSİ · ULTRA YÜKSEK SICAKLIK YAĞ (350°C'YE KADAR)</div>
+              <h3><a href="high-temp-oil-mtc-300c-350c.html">300°C / 350°C Yüksek Sıcaklık Yağ Isıtıcısı</a></h3>
+              <p>PEEK, karbon fiber ve sıcak pres kalıpları için ultra düşük yüzey yükü yoğunluklu rezistanslı ve azot yastıklamaya hazır genleşme tanklı ağır hizmet tipi 300°C–350°C kızgın yağ ısıtıcısı.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAKS. SICAKLIK: 300°C / 350°C</span><span class="submodel-chip">HASSASİYET: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="high-temp-oil-mtc-300c-350c.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-2Z çift bölgeli bağımsız kalıp şartlandırıcı ön paneli" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-2Z SERİSİ · ÇİFT BAĞIMSIZ DEVRE</div>
+              <h3><a href="dual-zone-mold-temperature-controller.html">Çift Bölgeli Bağımsız Kalıp Şartlandırıcı (MT-2Z)</a></h3>
+              <p>Ayrı dişi kalıp, erkek maça veya sıcak yolluk kontrolü için tek kabinde iki bağımsız ±0,1°C PID devresi sunan yer tasarruflu çift bölgeli kalıp şartlandırıcı.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2 Bağımsız</span><span class="submodel-chip">HASSASİYET: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="dual-zone-mold-temperature-controller.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="die-casting-mold-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-diecast.webp" type="image/webp"><img src="../../assets/images/app-diecast.jpg" alt="Yüksek basınçlı alüminyum metal enjeksiyon hücresinin yanında KronTherm MT-DC 320°C kızgın yağ kalıp şartlandırıcı" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-DC SERİSİ · ALÜMİNYUM VE ÇİNKO YÜKSEK BASINÇLI METAL ENJEKSİYON (320°C'YE KADAR)</div>
+              <h3><a href="die-casting-mold-temperature-controller.html">Metal Enjeksiyon Kalıp Şartlandırıcı (MT-DC)</a></h3>
+              <p>Soğuk birleşme firesini ve termal yorulmayı azaltmak için yüksek kapasiteli gövde-borulu soğutma ve otomatik yağ geri tahliyeli ağır hizmet tipi 320°C kızgın yağ metal enjeksiyon kalıp şartlandırıcı.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAKS. SICAKLIK: 320°C Oil</span><span class="submodel-chip">ISITMA: 18–48 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="die-casting-mold-temperature-controller.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="extrusion-roller-temperature-controller.html" class="submodel-stage submodel-stage--photo">
+              <picture><source srcset="../../assets/images/app-extrusion.webp" type="image/webp"><img src="../../assets/images/app-extrusion.jpg" alt="Plastik levha ekstrüzyon üç merdaneli gruba bağlı KronTherm MT-ER yüksek debili TCU" width="1200" height="805" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-ER SERİSİ · YÜKSEK DEBİLİ MERDANE TCU (SU / YAĞ)</div>
+              <h3><a href="extrusion-roller-temperature-controller.html">Ekstrüzyon Merdane TCU (MT-ER)</a></h3>
+              <p>Merdane genişliği boyunca ΔT farkını ±0,5°C içinde tutmak için 350 L/min'e kadar sirkülasyon ve oransal soğutma sunan yüksek debili ekstrüzyon ve kalender merdane TCU.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAKS. DEBİ: 110–350 L/min</span><span class="submodel-chip">MERDANE ΔT: &lt; 1.0°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="extrusion-roller-temperature-controller.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-NP negatif basınçlı kaçak önleyici su tipi kalıp şartlandırıcı" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-NP SERİSİ · VAKUM EMİŞLİ KAÇAK ÖNLEYİCİ SU TİPİ KALIP ŞARTLANDIRICI</div>
+              <h3><a href="negative-pressure-mold-temperature-controller.html">Negatif Basınçlı Kalıp Şartlandırıcı (MT-NP)</a></h3>
+              <p>Sızıntıyı ve duruşları önlemek amacıyla çatlak veya aşınmış kalıplardan suyu vakum altında çeken çift modlu negatif basınçlı kaçak önleyici kalıp şartlandırıcı.</p>
+              <div class="submodel-meta"><span class="submodel-chip">VAKUM MODU: 95°C'ye kadar</span><span class="submodel-chip">POZİTİF MOD: 120°C'ye kadar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="negative-pressure-mold-temperature-controller.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+<section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Sıkça Sorulan Sorular</span>
+            <h2 class="h2">Satın Alma ve Mühendislik SSS</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary><span>Su tipi (120°C–180°C) ile kızgın yağ tipi (200°C–350°C) kalıp şartlandırıcı arasında nasıl seçim yapmalıyım?</span><span class="faq-plus">+</span></summary><p>İstenen kalıp yüzey sıcaklığı 180°C veya altındaysa her zaman su tipi kalıp şartlandırıcı tercih edin. Su, termal yağa kıyasla yaklaşık iki kat daha yüksek özgül ısı kapasitesi ve üstün ısı transfer verimliliği sunar; yağ kokusu olmadan temiz çalışır ve işletme maliyeti daha düşüktür. 100°C'nin üzerinde suyun kaynamadan sıvı fazda kalması için 180°C basınçlı su ünitesi kullanın. Yüksek basınçlı alüminyum/çinko metal enjeksiyon, PEEK/PPS/LCP mühendislik plastikleri, kauçuk vulkanizasyonu veya basınçsız yüksek sıcaklık kalıpları gibi 200°C–350°C gerektiren proseslerde kızgın yağ tipi kalıp şartlandırıcıya geçin.</p></details>
+          <details class="faq-item"><summary><span>Plastik enjeksiyon makinem için gerekli kalıp şartlandırıcı ısıtma gücünü (kW) ve pompa debisini nasıl hesaplarım?</span><span class="faq-plus">+</span></summary><p>Isıtma gücü kalıp ağırlığına, hedef sıcaklık artışına ve izin verilen ön ısıtma süresine bağlıdır: Q (kW) = [Kalıp Ağırlığı (kg) × 0,11 kcal/kg·°C × ΔT (°C) × 1,3 emniyet katsayısı] ÷ [860 × Ön Isıtma Süresi (saat)]. Pratik saha kılavuzu olarak 100–250T plastik enjeksiyon makinelerinde genellikle 6–9 kW, 300–650T makinelerde 12–18 kW, 800–1600T makinelerde ise 24–36 kW üniteler kullanılır. Pompa debisi, kalıp kanalları içinde türbülanslı Reynolds akışını koruyarak kalıp gidiş-dönüş ΔT farkını 1°C–2°C aralığında tutmalıdır.</p></details>
+          <details class="faq-item"><summary><span>KronTherm, kalıp şartlandırıcıları 220V, 415V, 440V veya 480V 60Hz şebeke gerilimine ve fabrika PLC haberleşmesine göre özelleştirebilir mi?</span><span class="faq-plus">+</span></summary><p>Evet. Standart üniteler 380V 3 Faz 50Hz olarak üretilir; Ningbo fabrikamız uyumlu Schneider veya Omron şalt malzemeleri ve çift frekanslı pompalar kullanarak 208V/220V/240V, 415V, 440V veya 480V 3 Faz 50/60Hz konfigürasyonlarını özel olarak kablolamaktadır. Opsiyonel fabrikada kurulu arayüzler arasında RS485 Modbus RTU, OPC-UA, EUROMAP 66 / 82.1 entegrasyonu, harici kalıp termokupl geri beslemesi ve çok bölgeli birleşik kabinler yer alır.</p></details>
+          <details class="faq-item"><summary><span>Bir kalıp şartlandırıcı sevk edilmeden önce hangi emniyet kilitleri ve fabrika kalite güvence (QA) testleri uygulanır?</span><span class="faq-plus">+</span></summary><p>Her KronTherm kalıp şartlandırıcı 7 noktalı emniyet kilidi içerir: ters faz sırası koruması, pompa aşırı yük rölesi, düşük akışkan seviyesi/basıncı kesicisi, çift bağımsız aşırı sıcaklık kapatması, by-pass basınç tahliyesi, acil durdurma ve otomatik kapanma öncesi soğutma (yüksek sıcaklık yağ ve basınçlı su ünitelerinde). Sandıklamadan önce her makine, ISO 9001:2015 ve CE standartları kapsamında hidrostatik basınç testinden ve kayıtlı kalite güvence raporlarıyla 24 saatlik tam yük termal çevrim testinden geçirilir.</p></details>
+          <details class="faq-item"><summary><span>Minimum sipariş adedi (MOQ), üretim termin süresi, garanti kapsamı ve yedek parça sevkiyat koşulları nelerdir?</span><span class="faq-plus">+</span></summary><p>Standart ve özel voltajlı siparişler için MOQ 1 adettir; distribütörler ve makine üreticileri için OEM/ODM özel markalama ve özel kabin renkleri sunulur. Standart 6–24 kW modeller 7–12 iş günü içinde; özel yüksek güçlü (36–72 kW) veya çok bölgeli sistemler 12–20 iş günü içinde sevk edilir. Tüm üniteler, stoktaki pompa, SSR, rezistans, sensör ve kontrolörlerin 48 saat içinde DHL/FedEx ile küresel sevkiyatıyla desteklenen 12 aylık garanti kapsamındadır.</p></details>
+        </div>
+      </div>
+    </section>
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Teknik Rehberler</span>
+            <h2 class="h2">İlgili Mühendislik Rehberleri</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">Tüm 16 Rehber →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>GUIDE 01</span></div>
+              <h3><a href="../resources/water-vs-oil-mtc-guide.html">Su Tipi ve Yağ Tipi Kalıp Şartlandırıcı: Hangisini Seçmelisiniz?</a></h3>
+              <p>Isı transfer verimliliği, çalışma sıcaklığı sınırları (120°C / 180°C / 350°C), bakım maliyetleri ve ideal polimer uygulamalarını karşılaştırın.</p>
+            </div>
+            <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">Rehberin Tamamını Oku →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>REHBER 04</span></div>
+              <h3><a href="../resources/mtc-heating-power-calculation-guide.html">Kalıp Şartlandırıcı Isıtma Gücü Nasıl Hesaplanır? (kW Formülü ve Örnekler)</a></h3>
+              <p>Kalıp ağırlığı tabloları, ısı kaybı faktörleri, türbülanslı pompa debisi hesapları ve çözümlü su/yağ örnekleriyle kalıp şartlandırıcı ısıtma gücü formülüne hakim olun.</p>
+            </div>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">Rehberin Tamamını Oku →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>REHBER 05</span></div>
+              <h3><a href="../resources/mtc-common-alarms-troubleshooting.html">Kalıp Şartlandırıcı Yaygın Alarmları ve Saha Arıza Giderme Kontrol Listesi</a></h3>
+              <p>Sistematik elektriksel ve hidrolik saha kontrolleriyle ters faz, düşük besleme basıncı, rezistans aşırı sıcaklığı ve sıcaklık salınımı dahil yaygın kalıp şartlandırıcı alarmlarını giderin.</p>
+            </div>
+            <a href="../resources/mtc-common-alarms-troubleshooting.html" class="text-link">Rehberin Tamamını Oku →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+</main>
 
   <footer class="site-footer">
     <div class="container">
@@ -373,6 +606,7 @@
         <span><a href="../index.html">Ana Sayfa</a> · <a href="index.html">Ürünler</a> · <a href="../contact.html">İletişim</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>Ücretsiz Mühendislik Kapasite Hesaplama Araçları:</span> <a href="../tools/mtc-power-calculator.html">Kalıp Şartlandırıcı kW Güç Hesaplayıcı</a> <a href="../tools/chiller-sizing-calculator.html">Chiller Kapasite Hesaplayıcı</a> <span style="margin-left:8px;">Küresel İhracat Pazarları:</span> <a href="../markets/mexico-latam.html">Meksika ve Latin Amerika</a> <a href="../markets/middle-east.html">Orta Doğu ve MENA</a> <a href="../markets/southeast-asia.html">Güneydoğu Asya</a> <a href="../markets/india.html">Hindistan</a> <a href="../markets/turkey.html">Türkiye</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../products/mold-temperature-controller.html" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/products/mold-temperature-controller.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

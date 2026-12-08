@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="vi_VN">
@@ -92,7 +92,9 @@
           </div>
           <span class="topbar-slogan">Thư viện kỹ thuật KronTherm · Hướng dẫn kỹ thuật thực tế cho nhà máy gia công nhựa</span>
         </div>
-        <div class="topbar-links"><a data-wa-msg="Xin chào, tôi có câu hỏi kỹ thuật về việc tính chọn công suất thiết bị phụ trợ." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+          <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a><a data-wa-msg="Xin chào, tôi có câu hỏi kỹ thuật về việc tính chọn công suất thiết bị phụ trợ." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
       </div>
     </div>
 
@@ -146,32 +148,148 @@
   <main>
     <section class="section">
       <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Hướng dẫn kỹ thuật</span>
+            <h2 class="h2">Kho kiến thức kỹ thuật (16 Tài liệu hướng dẫn)</h2>
+            <p class="muted" style="margin-top:8px;">Công thức tính toán kỹ thuật thực tiễn, so sánh model và danh mục xử lý sự cố cảnh báo dành cho quản đốc nhà máy và kỹ sư mua sắm thiết bị.</p>
+          </div>
+        </div>
+        <div class="filter-bar" data-filter-group="guides">
+          <button type="button" class="filter-pill active" data-filter="all">Tất cả 16 hướng dẫn</button>
+          <button type="button" class="filter-pill" data-filter="mtc">Điều khiển nhiệt độ khuôn</button>
+          <button type="button" class="filter-pill" data-filter="chiller">Chiller công nghiệp</button>
+          <button type="button" class="filter-pill" data-filter="granulator">Máy nghiền nhựa</button>
+          <button type="button" class="filter-pill" data-filter="plant">Kỹ thuật nhà máy</button>
+        </div>
         <div class="cases-grid" style="margin-top:0;">
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
             <div>
-              <div class="case-top"><span>ĐIỀU NHIỆT KHUÔN</span><span>HƯỚNG DẪN 01</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">Máy điều khiển nhiệt độ khuôn dạng nước hay dạng dầu: Cách lựa chọn đúng</a></h2>
-              <p>So sánh hiệu suất truyền nhiệt, giới hạn nhiệt độ làm việc (120°C / 180°C / 350°C), chi phí bảo trì và các dòng nhựa phù hợp.</p>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>GUIDE 01</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">Máy điều khiển nhiệt độ khuôn dùng nước và dùng dầu: Cách lựa chọn</a></h2>
+              <p>So sánh hiệu suất truyền nhiệt, giới hạn nhiệt độ vận hành (120°C / 180°C / 350°C), chi phí bảo trì và các loại nhựa ứng dụng lý tưởng.</p>
             </div>
-            <div class="case-equip"><a href="water-vs-oil-mtc-guide.html" class="text-link">Đọc hướng dẫn đầy đủ →</a></div>
+            <div class="case-equip"><a href="water-vs-oil-mtc-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
             <div>
-              <div class="case-top"><span>MÁY LÀM LẠNH CÔNG NGHIỆP</span><span>HƯỚNG DẪN 02</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/industrial-chiller.html#sizer">Công thức tính công suất Chiller cho máy ép phun nhựa</a></h2>
-              <p>Cách lực kẹp khuôn, trọng lượng bắn nhựa, nhiệt nóng chảy vật liệu và nhiệt độ xưởng mùa hè 45°C quyết định công suất HP Chiller thực tế.</p>
+              <div class="case-top"><span>CHILLER CÔNG NGHIỆP</span><span>HƯỚNG DẪN 02</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="injection-molding-chiller-sizing-formula.html">Công thức tính Tấn lạnh &amp; HP Chiller cho Ép phun nhựa (Kèm bảng tra 100T–1000T)</a></h2>
+              <p>Tính chính xác tấn lạnh, kW và HP Chiller ép phun nhựa theo công thức entanpi nhựa, hệ số suy giảm theo nhiệt độ môi trường và bảng tra đã kiểm chứng cho máy ép 100T–1000T.</p>
             </div>
-            <div class="case-equip"><a href="../products/industrial-chiller.html#sizer" class="text-link">Mở công cụ tính công suất Chiller →</a></div>
+            <div class="case-equip"><a href="injection-molding-chiller-sizing-formula.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
             <div>
               <div class="case-top"><span>MÁY NGHIỀN NHỰA</span><span>HƯỚNG DẪN 03</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/plastic-granulator.html">Cách chọn kết cấu trục dao &amp; lưỡi dao SKD-11 cho hạt nghiền ít bụi</a></h2>
-              <p>Khi nào nên chọn trục dao vuốt so le hay dao phẳng cắt chữ V cho đuôi keo cứng, chai nhựa thổi và nhựa cục đùn.</p>
+              <h2 class="h3" style="margin-top:14px;"><a href="plastic-granulator-rotor-blade-selection.html">Lựa chọn Hình học Rô-to Máy nghiền &amp; Dao SKD-11 cho Hạt nhựa tái sinh ít bụi</a></h2>
+              <p>Chọn hình học rô-to máy nghiền tối ưu, hợp kim dao SKD-11 hoặc cacbua, khe hở dao và cỡ lưới sàng để đạt hạt nhựa nghiền đồng đều với tỷ lệ bụi dưới 2%.</p>
             </div>
-            <div class="case-equip"><a href="../products/plastic-granulator.html" class="text-link">Xem thông số máy nghiền →</a></div>
+            <div class="case-equip"><a href="plastic-granulator-rotor-blade-selection.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>HƯỚNG DẪN 04</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-heating-power-calculation-guide.html">Cách tính công suất gia nhiệt Máy điều khiển nhiệt độ khuôn (Công thức kW &amp; Ví dụ)</a></h2>
+              <p>Nắm vững công thức tính công suất gia nhiệt máy điều khiển nhiệt độ khuôn kèm bảng tra khối lượng khuôn, hệ số tổn thất nhiệt, tính lưu lượng bơm chảy rối và ví dụ máy nước &amp; dầu.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-heating-power-calculation-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>HƯỚNG DẪN 05</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-common-alarms-troubleshooting.html">Danh mục chẩn đoán &amp; xử lý tại chỗ các cảnh báo thường gặp của Máy điều khiển nhiệt độ khuôn</a></h2>
+              <p>Khắc phục các lỗi cảnh báo phổ biến của máy điều khiển nhiệt độ khuôn—gồm ngược pha, áp suất cấp thấp, quá nhiệt thanh nhiệt và dao động nhiệt—thông qua kiểm tra điện và thủy lực bài bản.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-common-alarms-troubleshooting.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>CHILLER CÔNG NGHIỆP</span><span>HƯỚNG DẪN 06</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="air-cooled-vs-water-cooled-chiller-guide.html">Chiller công nghiệp giải nhiệt gió so với giải nhiệt nước: So sánh Điện năng, Nước &amp; Tổng chi phí sở hữu (TCO) 5 năm</a></h2>
+              <p>So sánh Chiller công nghiệp giải nhiệt gió và giải nhiệt nước qua tiêu thụ điện 5 năm, lượng nước bay hơi tháp giải nhiệt, chi phí hóa chất xử lý và điểm giao cắt TCO 40–60 HP.</p>
+            </div>
+            <div class="case-equip"><a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>CHILLER CÔNG NGHIỆP</span><span>HƯỚNG DẪN 07</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="chiller-high-pressure-alarm-troubleshooting.html">Lỗi Áp suất cao, Lưu lượng &amp; Chống đông trên Chiller công nghiệp: Nguyên nhân gốc &amp; Cách xử lý tại chỗ</a></h2>
+              <p>Khoanh vùng và xử lý triệt để lỗi áp suất cao, lưu lượng thấp và chống đông dàn bay hơi trên Chiller công nghiệp bằng chuẩn áp suất gas lạnh, kiểm tra độ chênh ngưng tụ và quy trình sửa chữa an toàn.</p>
+            </div>
+            <div class="case-equip"><a href="chiller-high-pressure-alarm-troubleshooting.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>CHILLER CÔNG NGHIỆP</span><span>HƯỚNG DẪN 08</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="high-ambient-48c-chiller-guide.html">Tính chọn Chiller công nghiệp cho nhà xưởng 45°C–48°C: Cẩm nang cho Trung Đông, Ấn Độ &amp; Mexico</a></h2>
+              <p>Ngăn chặn lỗi ngắt áp suất cao buổi chiều tại các nhà máy Trung Đông, Ấn Độ và Mexico bằng hệ số suy giảm công suất 45°C–48°C, tiêu chuẩn R134a T3 và hướng dẫn lắp đặt ngoài trời.</p>
+            </div>
+            <div class="case-equip"><a href="high-ambient-48c-chiller-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>HƯỚNG DẪN 09</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="die-casting-mold-temperature-control-guide.html">Hướng dẫn Gia nhiệt sơ bộ khuôn Đúc áp lực Nhôm &amp; Kẽm và Điều khiển Dầu tải nhiệt 350°C</a></h2>
+              <p>Tối ưu chất lượng đúc áp lực nhôm, kẽm và magie bằng giải pháp gia nhiệt sơ bộ dầu tải nhiệt hai vùng 300°C–350°C, tách nhiệt ổn định và quy trình an toàn bơm dẫn động từ.</p>
+            </div>
+            <div class="case-equip"><a href="die-casting-mold-temperature-control-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>HƯỚNG DẪN 10</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-vs-chiller-injection-molding-guide.html">Máy điều khiển nhiệt độ khuôn so với Chiller công nghiệp: Bạn có cần cả hai không?</a></h2>
+              <p>Tìm hiểu khi nào máy ép phun nhựa chỉ cần Chiller, khi nào chỉ cần MTC, hoặc khi nào cần ghép nối vòng nước lạnh Chiller cấp cho MTC để tối ưu chu kỳ và chất lượng sản phẩm.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>HƯỚNG DẪN 11</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="prevent-warping-sink-marks-mold-temperature.html">Cách Kiểm soát Nhiệt độ Khuôn Chính xác Triệt tiêu Cong vênh, Vết dòng chảy &amp; Lỗi độ bóng</a></h2>
+              <p>Chẩn đoán cách nhiệt độ thành khuôn bất ổn, dòng chảy tầng và chênh lệch ΔT giữa lòng-lõi khuôn gây ra cong vênh, vết lõm và vệt sợi thủy tinh trong ép phun chính xác.</p>
+            </div>
+            <div class="case-equip"><a href="prevent-warping-sink-marks-mold-temperature.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>ĐIỀU KHIỂN NHIỆT ĐỘ KHUÔN</span><span>HƯỚNG DẪN 12</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="thermal-oil-selection-carbon-prevention.html">Lựa chọn Dầu tải nhiệt cho MTC 300°C–350°C &amp; Phòng chống Đóng cặn Cacbon</a></h2>
+              <p>Chọn đúng dầu tải nhiệt gốc khoáng hay tổng hợp cho MTC dầu 200°C–350°C và áp dụng quy tắc làm nguội, tách ẩm và xét nghiệm dầu đã kiểm chứng để ngăn đóng cặn than.</p>
+            </div>
+            <div class="case-equip"><a href="thermal-oil-selection-carbon-prevention.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
+            <div>
+              <div class="case-top"><span>MÁY NGHIỀN NHỰA</span><span>HƯỚNG DẪN 13</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="granulator-blade-sharpening-gap-maintenance.html">Căn chỉnh Khe hở Dao, Lịch Mài dao &amp; Kiểm soát Bụi cho Máy nghiền nhựa</a></h2>
+              <p>Thiết lập chính xác khe hở dao quay-dao tĩnh theo độ dày nhựa, lên lịch mài ướt trước khi bụi mịn tăng vọt và kiểm soát bụi hạt băm để pha nhựa nguyên sinh đồng đều.</p>
+            </div>
+            <div class="case-equip"><a href="granulator-blade-sharpening-gap-maintenance.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>CHILLER CÔNG NGHIỆP</span><span>HƯỚNG DẪN 14</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="closed-loop-vs-open-loop-cooling-systems.html">Hệ thống Nước lạnh Mạch kín so với Tháp Giải nhiệt Hở cho Nhà máy Nhựa</a></h2>
+              <p>So sánh nước lạnh mạch kín và tháp giải nhiệt bay hơi hở về nguy cơ đóng cặn, tiêu thụ nước, chi phí điện năng và kiến trúc hai vòng làm mát tối ưu cho nhà máy nhựa.</p>
+            </div>
+            <div class="case-equip"><a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>KỸ THUẬT NHÀ MÁY</span><span>HƯỚNG DẪN 15</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="industrial-voltage-frequency-export-guide.html">Hướng dẫn Điện áp &amp; Nguồn điện Xuất khẩu: 380V/50Hz so với 440V/60Hz và 415V/50Hz cho Thiết bị phụ trợ ngành nhựa</a></h2>
+              <p>Hiểu rõ quy luật tương tự của bơm khi chuyển 50Hz sang 60Hz, tải thanh nhiệt tỷ lệ bình phương điện áp và lưới điện Tam giác không trung tính ảnh hưởng ra sao tới MTC, Chiller và máy nghiền nhựa xuất khẩu.</p>
+            </div>
+            <div class="case-equip"><a href="industrial-voltage-frequency-export-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>KỸ THUẬT NHÀ MÁY</span><span>HƯỚNG DẪN 16</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="central-auxiliary-plant-layout-guide.html">Thiết kế Hệ thống Chiller Trung tâm, MTC &amp; Nghiền tái chế cho Xưởng 10–50 Máy ép phun nhựa</a></h2>
+              <p>Thiết kế kiến trúc vòng nước lạnh trung tâm N+1, bồn đệm, ống góp vòng hồi ngược, trạm MTC cạnh máy ép và phòng nghiền cách âm cho xưởng 10–50 máy ép nhựa.</p>
+            </div>
+            <div class="case-equip"><a href="central-auxiliary-plant-layout-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a></div>
           </article>
         </div>
       </div>
@@ -185,6 +303,7 @@
         <span><a href="../index.html">Trang chủ</a> · <a href="../products/index.html">Sản phẩm</a> · <a href="../contact.html">Liên hệ</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>Công cụ tính chọn kỹ thuật miễn phí:</span> <a href="../tools/mtc-power-calculator.html">Công cụ tính công suất kW máy điều khiển nhiệt độ khuôn</a> <a href="../tools/chiller-sizing-calculator.html">Công cụ tính chọn công suất Chiller</a> <span style="margin-left:8px;">Thị trường xuất khẩu toàn cầu:</span> <a href="../markets/mexico-latam.html">Mexico &amp; Mỹ Latinh</a> <a href="../markets/middle-east.html">Trung Đông &amp; MENA</a> <a href="../markets/southeast-asia.html">Đông Nam Á</a> <a href="../markets/india.html">Ấn Độ</a> <a href="../markets/turkey.html">Thổ Nhĩ Kỳ</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../resources/" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/resources/" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

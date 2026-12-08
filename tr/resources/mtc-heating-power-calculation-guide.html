@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-heating-power-calculation-guide.html">
+  <title>Kalıp Şartlandırıcı Isıtma Gücü kW Formülü ve Çözümlü Örnekler | KronTherm</title>
+  <meta name="description" content="Çelik ağırlığı formülleri, ısı kaybı katsayıları ve çözümlü su ile kızgın yağ şartlandırıcı örnekleriyle kalıp şartlandırıcı ısıtma kW ve pompa debisini hesaplayın.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-studio.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:title" content="Kalıp Şartlandırıcı Isıtma Gücü kW Formülü ve Çözümlü Örnekler | KronTherm">
+  <meta property="og:description" content="Çelik ağırlığı formülleri, ısı kaybı katsayıları ve çözümlü su ile kızgın yağ şartlandırıcı örnekleriyle kalıp şartlandırıcı ısıtma kW ve pompa debisini hesaplayın.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-heating-power-calculation-guide.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-studio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kalıp Şartlandırıcı Isıtma Gücü kW Formülü ve Çözümlü Örnekler | KronTherm">
+  <meta name="twitter:description" content="Çelik ağırlığı formülleri, ısı kaybı katsayıları ve çözümlü su ile kızgın yağ şartlandırıcı örnekleriyle kalıp şartlandırıcı ısıtma kW ve pompa debisini hesaplayın.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-studio.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Ana Sayfa",
+          "item": "https://jw689132-ship-it.github.io/mowenji/tr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Teknik Rehberler",
+          "item": "https://jw689132-ship-it.github.io/mowenji/tr/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Kalıp Şartlandırıcı Isıtma Gücü kW Hesabı",
+          "item": "https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-heating-power-calculation-guide.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Kalıp Şartlandırıcı Isıtma Gücü Nasıl Hesaplanır? (kW Formülü ve Örnekler)",
+      "description": "Çelik ağırlığı formülleri, ısı kaybı katsayıları ve çözümlü su ile kızgın yağ şartlandırıcı örnekleriyle kalıp şartlandırıcı ısıtma kW ve pompa debisini hesaplayın.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/mtc-studio.jpg"
+      ],
+      "inLanguage": "tr",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/tr/resources/mtc-heating-power-calculation-guide.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Bir kalıp şartlandırıcıyı yalnızca plastik enjeksiyon makinesinin tonajına göre boyutlandırabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tonaj yalnızca kaba bir başlangıç tahmini verir (80°C suda tipik olarak 100T–200T için 6 kW, 250T–450T için 9–12 kW, 500T–800T için 18–24 kW). Daima gerçek kalıp ağırlığını ve hedef sıcaklığı kontrol edin; çünkü 450T bir makinede 140°C PA66 basan 1.500 kg ağırlığındaki bir kalıp standart tonaj tahmininin üç katı olan 36–48 kW gerektirir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "18 kW kalıp şartlandırıcımın ısınması neden hesaplananın iki katı sürüyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En yaygın üç neden; makine plakalarına ısı yalıtım plakası takılmaması (rezistans kW'ının %40'ına kadarının soğuk makine plakalarına iletilmesi), devreye sürekli soğuk su kaçıran hafif sızdıran bir soğutma selenoid valfi veya gerçek çıkışı 18 kW'tan 12 kW'a düşüren açık devre olmuş bir rezistans fazıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "36 kW bir kalıp şartlandırıcı gün boyu kesintisiz 36 kW elektrik mi çeker?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Tam 36 kW güç çekişi yalnızca 30–60 dakikalık sabah ön ısıtması sırasında gerçekleşir. Kalıp çalışma sıcaklığına ulaştığında PID katı hal röleleri (SSR) ısıtma gücünü %15–%30'a (veya eriyik plastik ısısı kalıp sıcaklığını korurken %0'a) kısarak ortalama vardiya enerji tüketimini düşük tutar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tek bir büyük tek bölgeli ünite yerine ne zaman çift bölgeli kalıp şartlandırıcı seçmeliyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Maça ve dişi kalıp yarıları (parça çıkışını veya çarpılmayı kontrol etmek için) farklı sıcaklık gerektirdiğinde, kalıp ağırlığı 1.200 kg'ı aştığında veya toplam soğutma devresi sayısı 8–10 hattı geçip tek pompada aşırı basınç düşümü oluşturacağında çift bölgeli kalıp şartlandırıcı seçin."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-heating-power-calculation-guide.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/mtc-heating-power-calculation-guide.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 ve CE Sertifikalı Doğrudan Üretici · 48 Saatte Küresel Yedek Parça Sevkiyatı</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Hesaplama Araçları</a>
+          <a href="../markets/mexico-latam.html">İhracat Pazarları</a>
+          <a href="../factory.html">Fabrika ve Kalite Güvence</a>
+          <a href="../resources/index.html">Teknik Rehberler</a>
+          <a data-wa-msg="Merhaba, KronTherm&#x27;den fabrika fiyatı ve kapasite seçimi desteği almak istiyorum." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>TERMAL &amp; YARDIMCI SİSTEMLER</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Ürünler</a>
+            <a href="../applications.html">Uygulamalar</a>
+            <a href="../factory.html">Fabrika ve Kalite Güvence</a>
+            <a href="../resources/index.html" class="active">Teknik Rehberler</a>
+            <a href="../tools/mtc-power-calculator.html">Hesaplama Araçları</a>
+            <a href="../markets/mexico-latam.html">İhracat Pazarları</a>
+            <a href="../contact.html">İletişim</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Merhaba, KronTherm&#x27;den fabrika fiyatı ve kapasite seçimi desteği almak istiyorum." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Doğrudan Fabrika Teklifi" class="btn btn-primary btn-sm">Teklif İste</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Ürünler</a>
+          <a href="../applications.html">Uygulamalar</a>
+          <a href="../factory.html">Fabrika ve Kalite Güvence</a>
+          <a href="../resources/index.html">Teknik Rehberler</a>
+          <a href="../tools/mtc-power-calculator.html">Hesaplama Araçları</a>
+          <a href="../markets/mexico-latam.html">İhracat Pazarları</a>
+          <a href="../contact.html">İletişim</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Ana Sayfa</a> /
+      <a href="index.html">Teknik Rehberler</a> /
+      <strong>Kalıp Şartlandırıcı Isıtma Gücü kW Hesabı</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">REHBER 04 · KALIP ŞARTLANDIRMA</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Kalıp Şartlandırıcı Isıtma Gücü Nasıl Hesaplanır? (kW Formülü ve Örnekler)</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">KronTherm Termal Mühendislik Ekibi · 2026 Güncellemesi · 7 dk okuma</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="Kalıp Şartlandırıcı Isıtma Gücü Nasıl Hesaplanır? (kW Formülü ve Örnekler)" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Pratik Mühendislik Kuralı</div>
+          <p>Kalıp şartlandırıcı rezistans kW gücü soğuk başlangıç ısınma süresine göre belirlenir: P (kW) = [Kalıp Ağırlığı (kg) × 0,46 × (T_hedef − T_ortam) × Emniyet Katsayısı] ÷ (3.600 × Isınma Saati). 100°C altındaki izoleli su kalıpları için 1,35, 180°C'ye kadar basınçlı su için 1,45 ve 200°C–300°C yağ kalıpları için 1,60–1,75 emniyet katsayısı kullanın; ardından pompa debisinin ΔT ≤ 3°C ile türbülanslı sirkülasyonu (Re &gt; 4.000) desteklediğini doğrulayın.</p>
+        </div>
+
+      <h2>1. Kalıp Isıtma Gücü Formülünün Açıklaması</h2>
+      <p>Kalıp şartlandırıcıyı küçük seçmek sabah kalıp ön ısıtma süresini 30 dakikadan 2 saatin üzerine uzatarak ilk sağlam parça çıkana kadar vardiya işçiliğini ve makine erişilebilirliğini boşa harcar. Buna karşın çok kademeli SSR kontrolü olmadan gereğinden büyük seçmek tesisin pik elektrik talebini şişirir ve hafif kalıplarda sıcaklık aşımına (overshoot) neden olur.</p>
+      <p>Temel Isıtma Gücü Formülü: P (kW) = [W × Cp × (T2 − T1) × S] ÷ (3.600 × t). Bu denklemde W toplam kalıp çeliği kütlesi (kg), Cp P20/H13 kalıp çeliğinin özgül ısı kapasitesi (0,46 kJ/kg·°C, 0,11 kcal/kg·°C'ye eşdeğer), T1 soğuk ortam kalıp sıcaklığı (°C), T2 hedef çalışma sıcaklığı (°C), t saat cinsinden istenen ısınma süresi (ör. 0,5 saat = 30 dk, 0,75 saat = 45 dk) ve S birleşik termal kayıp ile akışkan duyulur ısı faktörüdür.</p>
+      <ul><li>Metrik kcal eşdeğer kontrolü: P (kW) = [W (kg) × 0,11 × (T2 − T1) × S] ÷ (860 × t) olup %0,1 içinde aynı sonucu verir.</li><li>Kalıp bağlama plakaları ile makine plakaları arasında 10–15 mm ısı yalıtım plakası bulunan 100°C altındaki kalıplar için S = 1,30–1,35 seçin.</li><li>100°C–180°C basınçlı su kalıpları için (daha yüksek radyasyon/konveksiyon kaybı artı borulama ısınması nedeniyle) S = 1,45–1,50 seçin.</li><li>İzolesiz plaka iletimi ve yüzey radyasyon kayıplarının sıcaklıkla keskin biçimde arttığı 200°C–320°C kızgın yağ kalıpları için S = 1,60–1,75 seçin.</li></ul>
+      <h2>2. Çözümlü Örnekler: Su Tipi ve Yüksek Sıcaklık Kızgın Yağ Tipi Kalıp Şartlandırıcı</h2>
+      <p>Örnek A — PC Otomotiv Lens Kalıbı İçin 120°C Su Tipi Kalıp Şartlandırıcı: 1.200 kg'lık bir H13 çelik kalıp T1 = 25°C'den başlayarak yalıtım plakaları takılı halde (S = 1,35) t = 0,5 saat (30 dakika) içinde T2 = 95°C'ye (ΔT = 70°C) ulaşmalıdır. Hesap: P = (1.200 × 0,46 × 70 × 1,35) ÷ (3.600 × 0,5) = 52.164 ÷ 1.800 = 28,98 kW. Seçim: 30 kW veya 36 kW su tipi kalıp şartlandırıcı—ya da daha iyisi, sabit ve hareketli kalıp yarılarını bağımsız kontrol etmek için çift bölgeli 18 kW + 18 kW ünite seçin. Tesis 45 dakikalık ısınmayı (t = 0,75 saat) kabul ederse gereken güç 19,3 kW'a düşerek 24 kW bir üniteye imkan tanır.</p>
+      <p>Örnek B — PEEK / Yüksek Basınçlı Metal Enjeksiyon Kalıbı İçin 300°C Kızgın Yağ Kalıp Şartlandırıcı: 800 kg'lık bir H13 kalıp T1 = 25°C'den T2 = 220°C'ye (ΔT = 195°C) ısıtılmaktadır. H13 takım çeliğinde termal şok çatlamasını önlemek için ısınma t = 1,0 saat (~3,25°C/dk) ile sınırlandırılır ve S = 1,60 alınır. Hesap: P = (800 × 0,46 × 195 × 1,60) ÷ (3.600 × 1,0) = 114.816 ÷ 3.600 = 31,89 kW. Seçim: Kararlı durumda tutma gücünün otomatik olarak 6–9 kW'a kısılması için PID katı hal röleli (SSR) modülasyonlu 36 kW 300°C kızgın yağ kalıp şartlandırıcı belirleyin.</p>
+      <ul><li>200°C+ bir H13 çelik kalıbı asla oda sıcaklığından 45–60 dakikanın altında set değerine zorlamayın; 5°C/dk'yı aşan termal gradyanlar yüzey mikro çatlamalarını hızlandırır.</li><li>Her iki kalıp plakasına da mutlaka ısı yalıtım plakası (cam elyaf-epoksi veya fenolik laminat, 10–15 mm kalınlık) monte edin—makine plakalarına giden kararlı durum ısı kaybını %35–%50 azaltırlar.</li><li>Maça ve dişi kalıp sıcaklıklarının &gt;10°C farklılaştığı çift bölgeli kalıplarda (ör. derin nervürler veya optik lensler), tek bir büyük ısıtıcıyı küresel vanalarla kısmak yerine toplam kW gücünü iki bağımsız bölgeye bölün.</li></ul>
+      <h2>3. Kalıp Ağırlığına Göre Önerilen Kalıp Şartlandırıcı Isıtma Gücü Tablosu</h2>
+      <p>Aşağıdaki referans tablo, 25°C ortam başlangıcıyla kW formülünü doğrudan standart KronTherm ısıtma kademelerine (6, 9, 12, 18, 24, 36, 48 ve 72 kW) dönüştürür. Su satırları 45 dakikalık ısınma hedefini; 240°C kızgın yağ satırları H13 çeliğini korumak için kontrollü 60 dakikalık (2.500 kg kalıplar için 90 dakikalık) rampayı esas alır.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Toplam Kalıp Ağırlığı</th><th>80°C Su Tipi (45 dk)</th><th>140°C Basınçlı Su (45 dk)</th><th>240°C Kızgın Yağ (60 dk)</th><th>Önerilen Konfigürasyon</th></tr></thead><tbody>
+            <tr><td>300 kg</td><td>6 kW (hesap 3,8 kW)</td><td>9–12 kW (hesap 8,5 kW)</td><td>18 kW (hesap 13,6 kW)</td><td>Tek bölgeli kompakt şartlandırıcı</td></tr>
+            <tr><td>600 kg</td><td>9 kW (hesap 7,6 kW)</td><td>18 kW (hesap 17,0 kW)</td><td>30–36 kW (hesap 27,2 kW)</td><td>Tek bölgeli veya 2×9 kW çift bölgeli</td></tr>
+            <tr><td>1,000 kg</td><td>12–18 kW (hesap 12,7 kW)</td><td>30–36 kW (hesap 28,4 kW)</td><td>48 kW (hesap 45,3 kW)</td><td>Tek bölgeli veya 2×18 kW çift bölgeli</td></tr>
+            <tr><td>1,500 kg</td><td>24 kW (hesap 19,0 kW)</td><td>48 kW (hesap 42,6 kW)</td><td>72 kW (hesap 68,0 kW)</td><td>Çift bölgeli 2×24 kW / 2×36 kW</td></tr>
+            <tr><td>2,500 kg</td><td>36 kW (hesap 31,6 kW)</td><td>72 kW (veya 2×36 kW)</td><td>2×48 kW (90 dk rampa)</td><td>Çift bölgeli yüksek debili şartlandırıcı</td></tr>
+          </tbody></table></div>
+      <h2>4. Sirkülasyon Pompasının Boyutlandırılması: Neden Yalnızca kW Eksik Bir Kriterdir?</h2>
+      <p>Zayıf bir sirkülasyon pompasıyla eşleştirilen 36 kW bir rezistans, nominal enerjisini çeliğe aktaramaz—ısı rezistans gövdesinde birikerek yüksek limit emniyet termostatını attırırken kalıbın uzak tarafı 8°C soğuk kalır. Pompa debisi, kalıp soğutma kanalları içinde türbülanslı akışı (Reynolds sayısı Re &gt; 4.000) koruyacak ve gidiş-dönüş ΔT farkını 1°C–3°C içinde tutacak şekilde boyutlandırılmalıdır.</p>
+      <p>Gerekli Debi Formülü: Debi (L/min) = (Q_kW × 60) ÷ (Cp_akışkan × ρ × ΔT). Su için (Cp = 4,186 kJ/kg·K, ρ = 1,0 kg/L) bu ifade 14,33 × Q_kW ÷ ΔT şeklinde sadeleşir. 200°C'deki termal yağ için (Cp ≈ 2,2 kJ/kg·K, ρ ≈ 0,80 kg/L) hacimsel ısı kapasitesi suyun yarısından azdır—bu da bir yağ şartlandırıcısının aynı ΔT'de aynı kW ısıyı aktarmak veya çekmek için su şartlandırıcısından yaklaşık 2,4× daha yüksek pompa debisine (L/min) ihtiyaç duyduğu anlamına gelir.</p>
+      <ul><li>Su kanalı akış hızı hedefi: 8–12 mm delinmiş kalıp kanallarında 0,8–1,2 m/s hız, Re &gt; 4.000 türbülanslı ısı transferini garanti eder.</li><li>Termal yağ akış hızı hedefi: Daha yüksek yağ viskozitesini aşmak ve kanal duvarlarında durgun film aşırı ısınmasını önlemek için 1,5–2,5 m/s.</li><li>Pompa eğrisini sıfır basınçlı açık ağız debisinde değil çalışma basma yüksekliğinde (tipik 3,0–5,0 bar) kontrol edin: maksimum 60 L/min beyan edilen bir pompa, dar 10 devreli bir konformal kalıptan yalnızca 25 L/min geçirebilir.</li></ul>
+      <h2>5. Kararlı Durum Soğutma Kapasitesini Gözden Kaçırmayın</h2>
+      <p>Plastik enjeksiyonda ve yüksek basınçlı metal enjeksiyonda kalıp şartlandırıcı başlangıçta kalıbı ısıtır—ancak çevrimsel üretim başladığında erimiş polimer veya metal çoğunlukla kalıbın ortam havasına kaybettiğinden daha fazla ısı enjekte eder. Kararlı durumda şartlandırıcının PID kontrolörü ağırlıklı olarak soğutma moduna geçer; soğuk suyu doğrudan (direkt soğutmalı 120°C su ünitelerinde) veya paslanmaz çelik lehimli plakalı/borulu eşanjör üzerinden (indirekt 180°C su ve 350°C yağ ünitelerinde) darbeli olarak verir.</p>
+      <p>Şartlandırıcınızın soğutma eşanjörü kapasitesinin kalıba giren net ekzotermik plastik ısısını aştığını (indirekt modellerde tipik olarak nominal rezistans kW değerinin 1,5× ila 2,5× katı) doğrulayın ve PID devresinin her baskıda göz sıcaklığını ±0,1°C–±0,5°C içinde tutabilmesi için 2–4 bar'da temiz 20°C–30°C soğutma suyu sağlayın.</p>
+      <ul><li>Direkt soğutma (standart 120°C su tipi şartlandırıcı), soğuk/kule suyu doğrudan basınçlı devreye enjekte edildiği için en hızlı soğutma tepkisini verir—kireçlenmeyi önlemek için şartlandırılmış yumuşak su (&lt;100 ppm CaCO₃) kullanın.</li><li>İndirekt soğutma (plakalı veya borulu eşanjör), dahili kalıp devresini tamamen kapalı ve temiz tutarak karmaşık konformal kalıp kanallarında kireç birikmesini engeller.</li><li>Tesisiniz yüksek kapasitede sıcak yolluklu PET veya kalın etli PA66 basıyorsa, şartlandırıcı soğutma eşanjörünün rezistans kW değeriyle birlikte büyütülmesi için tedarikçinize saatlik kg/h hammadde yükünüzü bildirin.</li></ul>
+
+        <h2 style="margin-top:42px;">Sıkça Sorulan Sorular</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Bir kalıp şartlandırıcıyı yalnızca plastik enjeksiyon makinesinin tonajına göre boyutlandırabilir miyim?</span><span class="faq-plus">+</span></summary><p>Tonaj yalnızca kaba bir başlangıç tahmini verir (80°C suda tipik olarak 100T–200T için 6 kW, 250T–450T için 9–12 kW, 500T–800T için 18–24 kW). Daima gerçek kalıp ağırlığını ve hedef sıcaklığı kontrol edin; çünkü 450T bir makinede 140°C PA66 basan 1.500 kg ağırlığındaki bir kalıp standart tonaj tahmininin üç katı olan 36–48 kW gerektirir.</p></details>
+        <details class="faq-item"><summary><span>18 kW kalıp şartlandırıcımın ısınması neden hesaplananın iki katı sürüyor?</span><span class="faq-plus">+</span></summary><p>En yaygın üç neden; makine plakalarına ısı yalıtım plakası takılmaması (rezistans kW'ının %40'ına kadarının soğuk makine plakalarına iletilmesi), devreye sürekli soğuk su kaçıran hafif sızdıran bir soğutma selenoid valfi veya gerçek çıkışı 18 kW'tan 12 kW'a düşüren açık devre olmuş bir rezistans fazıdır.</p></details>
+        <details class="faq-item"><summary><span>36 kW bir kalıp şartlandırıcı gün boyu kesintisiz 36 kW elektrik mi çeker?</span><span class="faq-plus">+</span></summary><p>Hayır. Tam 36 kW güç çekişi yalnızca 30–60 dakikalık sabah ön ısıtması sırasında gerçekleşir. Kalıp çalışma sıcaklığına ulaştığında PID katı hal röleleri (SSR) ısıtma gücünü %15–%30'a (veya eriyik plastik ısısı kalıp sıcaklığını korurken %0'a) kısarak ortalama vardiya enerji tüketimini düşük tutar.</p></details>
+        <details class="faq-item"><summary><span>Tek bir büyük tek bölgeli ünite yerine ne zaman çift bölgeli kalıp şartlandırıcı seçmeliyim?</span><span class="faq-plus">+</span></summary><p>Maça ve dişi kalıp yarıları (parça çıkışını veya çarpılmayı kontrol etmek için) farklı sıcaklık gerektirdiğinde, kalıp ağırlığı 1.200 kg'ı aştığında veya toplam soğutma devresi sayısı 8–10 hattı geçip tek pompada aşırı basınç düşümü oluşturacağında çift bölgeli kalıp şartlandırıcı seçin.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Kesin kW ve Pompa Debisi Hesabı mı İstiyorsunuz?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Kalıp ağırlığınızı, hammadde tipinizi, hedef kalıp sıcaklığınızı ve istediğiniz ısınma süresini paylaşın—KronTherm mühendisleri su veya yağ kalıp şartlandırıcınızı ücretsiz boyutlandırsın.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Kalıp Şartlandırıcı Isıtma Gücü Hesabı ve Teklifi" class="btn btn-primary btn-sm">Fabrika Teklifi İste →</button>
+            <a data-wa-msg="Merhaba KronTherm, kalıp şartlandırıcı ısıtma gücü hesaplama rehberinizi okudum; kalıbım için kesin kW ve pompa debisini belirlemekte yardım rica ediyorum." class="btn btn-wa btn-sm">WhatsApp Mühendis Hattı</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Ürünler</span>
+            <h2 class="h2">Bu Proses İçin Önerilen Ekipmanlar</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Tüm 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-W120 standart 120°C su tipi kalıp şartlandırıcı ön görünüm" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 SERİSİ · STANDART SU TİPİ (120°C'YE KADAR)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C Su Tipi Kalıp Şartlandırıcı (MT-W120)</a></h3>
+              <p>Yüksek verimli plastik enjeksiyon ve şişirme kalıplama için ±0,1°C PID hassasiyetli ve SUS 304 borulamalı kapalı devre 120°C su tipi kalıp şartlandırıcı.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAKS. SICAKLIK: 120°C</span><span class="submodel-chip">HASSASİYET: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp" type="image/webp"><img src="../../assets/images/mtc-studio.jpg" alt="KronTherm MT-W180 180°C basınçlı yüksek sıcaklık su tipi kalıp şartlandırıcı" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W180 SERİSİ · BASINÇLI SU TİPİ (180°C'YE KADAR)</div>
+              <h3><a href="../products/high-temp-water-mtc-180c.html">180°C Yüksek Sıcaklık Su Tipi Kalıp Şartlandırıcı (MT-W180)</a></h3>
+              <p>Temiz yüksek sıcaklık mühendislik plastikleri için manyetik kavramalı salmastrasız pompalı ve indirekt lehimli plakalı soğutmalı 180°C basınçlı kapalı devre su tipi kalıp şartlandırıcı.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAKS. SICAKLIK: 180°C</span><span class="submodel-chip">PRESSURE: 12 bar'a kadar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="KronTherm MT-2Z çift bölgeli bağımsız kalıp şartlandırıcı ön paneli" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-2Z SERİSİ · ÇİFT BAĞIMSIZ DEVRE</div>
+              <h3><a href="../products/dual-zone-mold-temperature-controller.html">Çift Bölgeli Bağımsız Kalıp Şartlandırıcı (MT-2Z)</a></h3>
+              <p>Ayrı dişi kalıp, erkek maça veya sıcak yolluk kontrolü için tek kabinde iki bağımsız ±0,1°C PID devresi sunan yer tasarruflu çift bölgeli kalıp şartlandırıcı.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2 Bağımsız</span><span class="submodel-chip">HASSASİYET: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD'den başlayan</span>
+                <a href="../products/dual-zone-mold-temperature-controller.html" class="text-link">Tüm Teknik Özellikleri Gör →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Teknik Rehberler</span>
+            <h2 class="h2">İlgili Mühendislik Rehberleri</h2>
+          </div>
+          <a href="index.html" class="text-link">Tüm 16 Rehber →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">Su Tipi ve Yağ Tipi Kalıp Şartlandırıcı: Hangisini Seçmelisiniz?</a></h3>
+              <p>Isı transfer verimliliği, çalışma sıcaklığı sınırları (120°C / 180°C / 350°C), bakım maliyetleri ve ideal polimer uygulamalarını karşılaştırın.</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">Rehberin Tamamını Oku →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>REHBER 09</span></div>
+              <h3><a href="die-casting-mold-temperature-control-guide.html">Alüminyum ve Çinko Yüksek Basınçlı Metal Enjeksiyon Kalıp Ön Isıtma ve 350°C Kızgın Yağ Kontrol Rehberi</a></h3>
+              <p>300°C–350°C çift bölgeli kızgın yağ ön ısıtma, kararlı durum ısı çekimi ve manyetik kavramalı pompa güvenlik protokolleriyle alüminyum, çinko ve magnezyum yüksek basınçlı metal enjeksiyon kalitesini optimize edin.</p>
+            </div>
+            <a href="die-casting-mold-temperature-control-guide.html" class="text-link">Rehberin Tamamını Oku →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KALIP ŞARTLANDIRMA</span><span>REHBER 11</span></div>
+              <h3><a href="prevent-warping-sink-marks-mold-temperature.html">Hassas Kalıp Sıcaklığı Çarpılma, Akış İzi ve Parlaklık Kusurlarını Nasıl Ortadan Kaldırır?</a></h3>
+              <p>Kararsız kalıp duvar sıcaklığının, laminer akışın ve dişi-maça ΔT farkının hassas plastik enjeksiyonda çarpılma, çöküntü izi ve cam elyaf çizgilerini nasıl tetiklediğini teşhis edin.</p>
+            </div>
+            <a href="prevent-warping-sink-marks-mold-temperature.html" class="text-link">Rehberin Tamamını Oku →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Ana Sayfa</a> ·
+          <a href="../products/index.html">Ürünler</a> ·
+          <a href="../resources/index.html">Teknik Rehberler</a> ·
+          <a href="../applications.html">Uygulamalar</a> ·
+          <a href="../factory.html">Fabrika ve Kalite Güvence</a> ·
+          <a href="../contact.html">İletişim</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Ücretsiz Mühendislik Kapasite Hesaplama Araçları:</span>
+        <a href="../tools/mtc-power-calculator.html">Kalıp Şartlandırıcı kW Güç Hesaplayıcı</a>
+        <a href="../tools/chiller-sizing-calculator.html">Chiller Kapasite Hesaplayıcı</a>
+        <span style="margin-left:8px;">Küresel İhracat Pazarları:</span>
+        <a href="../markets/mexico-latam.html">Meksika ve Latin Amerika</a>
+        <a href="../markets/middle-east.html">Orta Doğu ve MENA</a>
+        <a href="../markets/southeast-asia.html">Güneydoğu Asya</a>
+        <a href="../markets/india.html">Hindistan</a>
+        <a href="../markets/turkey.html">Türkiye</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-heating-power-calculation-guide.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/mtc-heating-power-calculation-guide.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/mtc-heating-power-calculation-guide.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-heating-power-calculation-guide.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-heating-power-calculation-guide.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/mtc-heating-power-calculation-guide.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-heating-power-calculation-guide.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-heating-power-calculation-guide.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-heating-power-calculation-guide.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-heating-power-calculation-guide.html" hreflang="tr" data-footer-lang="tr" class="active" aria-current="page">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Merhaba, ekipman boyutlandırma ve fiyatlandırma konusunda bir KronTherm mühendisiyle görüşmek istiyorum." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Mühendise Sor</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Merhaba, ekipman boyutlandırma ve fiyatlandırma konusunda bir KronTherm mühendisiyle görüşmek istiyorum." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Doğrudan Fabrika Teklifi" class="btn btn-primary">Teklif Al</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Doğrudan Fabrika Teklifi</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Doğrudan Fabrika Teklifi İste</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Uygulama mühendisimiz teknik özellikler ve fabrika fiyatlarıyla 1 iş saati içinde yanıt verecektir.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Adınız Soyadınız *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Telefon (ülke koduyla) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Kurumsal E-posta *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Model, kW/HP kapasite, yerel voltaj (ör. 380V 50Hz / 440V 60Hz) ve adet bilgisini belirtin..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Fabrika Teklifi İçin Talebi Gönder →</button>
+        </form>
+        <div class="modal-divider">Veya Doğrudan WhatsApp'tan Yazın</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/tr.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

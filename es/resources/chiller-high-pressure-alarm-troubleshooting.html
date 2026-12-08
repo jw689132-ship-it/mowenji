@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <title>Solución a Alarmas HP, Flujo y Hielo en Chiller | KronTherm</title>
+  <meta name="description" content="Resuelva rápido alarmas de alta presión, bajo flujo y congelamiento en chillers industriales usando presiones base R410A/R134a, ΔT de condensador y pasos en campo.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/es/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/workshop-site2.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Solución a Alarmas HP, Flujo y Hielo en Chiller | KronTherm">
+  <meta property="og:description" content="Resuelva rápido alarmas de alta presión, bajo flujo y congelamiento en chillers industriales usando presiones base R410A/R134a, ΔT de condensador y pasos en campo.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/es/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Solución a Alarmas HP, Flujo y Hielo en Chiller | KronTherm">
+  <meta name="twitter:description" content="Resuelva rápido alarmas de alta presión, bajo flujo y congelamiento en chillers industriales usando presiones base R410A/R134a, ΔT de condensador y pasos en campo.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://jw689132-ship-it.github.io/mowenji/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guías Técnicas",
+          "item": "https://jw689132-ship-it.github.io/mowenji/es/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Solución de Alarmas HP, Flujo y Congelamiento en Chillers",
+          "item": "https://jw689132-ship-it.github.io/mowenji/es/resources/chiller-high-pressure-alarm-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Alarmas de Alta Presión, Flujo y Congelamiento en Chillers Industriales: Causas Raíz y Soluciones en Campo",
+      "description": "Resuelva rápido alarmas de alta presión, bajo flujo y congelamiento en chillers industriales usando presiones base R410A/R134a, ΔT de condensador y pasos en campo.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg"
+      ],
+      "inLanguage": "es",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/es/resources/chiller-high-pressure-alarm-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Por qué mi chiller enfriado por aire se dispara por Alta Presión únicamente entre la 1:00 PM y las 4:00 PM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La temperatura ambiente pico vespertina empuja la presión de condensación justo arriba del presostato de seguridad cuando los serpentines están parcialmente tapados de polvo, el aire caliente de escape recircula bajo un techo bajo o un chiller estándar R410A para 35°C trabaja en calor ambiente de más de 42°C. Lave profundamente los serpentines primero y mida la temperatura real del aire que entra al condensador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo sé si a mi chiller le falta refrigerante o tiene el condensador sucio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un condensador sucio produce presión de descarga ALTA (>20% arriba de lo normal) con presión de succión normal o ligeramente alta y línea de líquido caliente. La falta de refrigerante produce presión de succión BAJA, descarga baja a normal, burbujeo continuo en la mirilla de líquido y sobrecalentamiento de succión alto (>10°C)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo operar mi chiller industrial a 3°C usando solo agua normal sin glicol?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Incluso con una lectura de salida de 3°C, la evaporación local del refrigerante dentro del intercambiador ocurre entre −2°C y −4°C, formando hielo rápidamente dentro de los canales de placas. Mantenga las consignas de agua pura en ≥5°C–6°C, o añada 25%–30% de glicol inhibido para operación entre 0°C y 4°C."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué debo revisar de inmediato si un evaporador de placas soldadas se congela y fuga agua hacia el lado refrigerante?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Corte la energía principal de inmediato y no vuelva a arrancar el compresor. Cierre las válvulas de aislamiento de agua helada, drene el circuito de agua y llame a un técnico en refrigeración para verificar si llegó agua al cárter de aceite del compresor antes de reemplazar evaporador, filtro deshidratador y deshidratar al vacío todo el circuito."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/chiller-high-pressure-alarm-troubleshooting.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/chiller-high-pressure-alarm-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Fabricante Directo Certificado ISO 9001:2015 y CE · Envío Global de Refacciones en 48 Horas</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Calculadoras</a>
+          <a href="../markets/mexico-latam.html">Mercados de Exportación</a>
+          <a href="../factory.html">Fábrica y Calidad</a>
+          <a href="../resources/index.html">Guías Técnicas</a>
+          <a data-wa-msg="Hola, me gustaría recibir precios de fábrica y asesoría de dimensionamiento de KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>SISTEMAS TÉRMICOS Y AUXILIARES</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Productos</a>
+            <a href="../applications.html">Aplicaciones</a>
+            <a href="../factory.html">Fábrica y Calidad</a>
+            <a href="../resources/index.html" class="active">Guías Técnicas</a>
+            <a href="../tools/mtc-power-calculator.html">Calculadoras</a>
+            <a href="../markets/mexico-latam.html">Mercados de Exportación</a>
+            <a href="../contact.html">Contacto</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Hola, me gustaría recibir precios de fábrica y asesoría de dimensionamiento de KronTherm." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Cotización Directa de Fábrica" class="btn btn-primary btn-sm">Solicitar Cotización</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Productos</a>
+          <a href="../applications.html">Aplicaciones</a>
+          <a href="../factory.html">Fábrica y Calidad</a>
+          <a href="../resources/index.html">Guías Técnicas</a>
+          <a href="../tools/mtc-power-calculator.html">Calculadoras</a>
+          <a href="../markets/mexico-latam.html">Mercados de Exportación</a>
+          <a href="../contact.html">Contacto</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Inicio</a> /
+      <a href="index.html">Guías Técnicas</a> /
+      <strong>Solución de Alarmas HP, Flujo y Congelamiento en Chillers</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">GUÍA 07 · CHILLERS INDUSTRIALES</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Alarmas de Alta Presión, Flujo y Congelamiento en Chillers Industriales: Causas Raíz y Soluciones en Campo</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">Por el Equipo de Ingeniería Térmica de KronTherm · Actualizado 2026 · 7 min de lectura</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/workshop-site2.webp" type="image/webp"><img src="../../assets/images/workshop-site2.jpg" alt="Alarmas de Alta Presión, Flujo y Congelamiento en Chillers Industriales: Causas Raíz y Soluciones en Campo" width="1376" height="768" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Regla Rápida de Diagnóstico en Planta</div>
+          <p>Más del 60% de los disparos de verano por alta presión (HP) en chillers se deben a aletas sucias por polvo en unidades enfriadas por aire o a tubos con sarro cálcico en condensadores enfriados por agua: nunca agregue ni libere refrigerante antes de revisar el rechazo de calor del condensador. Ante cualquier alarma de bajo flujo o anticongelamiento, verifique de inmediato la velocidad de agua helada y el ΔT del evaporador (objetivo 3°C–5°C), ya que reiniciar un intercambiador de placas sin flujo puede congelarlo y reventarlo en menos de 60 segundos.</p>
+        </div>
+
+      <h2>1. Presiones Base Normales de Refrigerante (Revise Manómetros Antes de Actuar)</h2>
+      <p>Todo chiller industrial integra manómetros de alta presión (descarga) y baja presión (succión), pero técnicos sin capacitación suelen interpretar una presión alta de descarga como 'falta refrigerante' o ventear gas a ciegas cuando falló un capacitor de ventilador. Comparar las presiones vivas contra los rangos estándar de refrigerante a 7°C–10°C de salida de agua helada separa al instante fallas de rechazo térmico de problemas de carga o válvula de expansión.</p>
+      <p>Rangos normales de operación (a 35°C de aire ambiente o 32°C de agua de torre): R410A trabaja a 7.5–9.0 bar en succión / 24–29 bar en descarga (disparo HP ~39–41 bar); R407C trabaja a 4.5–5.8 bar succión / 16–20 bar descarga (disparo HP ~26–28 bar); R134a opera a 2.5–3.4 bar succión / 10–13 bar descarga (disparo HP ~18–20 bar). Una presión de descarga que sube &gt;20% sobre la base con succión normal o ligeramente alta confirma falla de rechazo térmico en condensador.</p>
+      <ul><li>Chequeo de Aproximación del Condensador (Enfriado por Agua): reste la temperatura de salida del agua de condensación a la temperatura saturada de condensación (leída en la escala del manómetro). Una aproximación sana es de 3°C–5°C; arriba de 8°C prueba incrustación severa de sarro dentro de los tubos.</li><li>Chequeo de ΔT en Evaporador: reste la temperatura de salida a la de entrada del agua helada. El ΔT normal es 3°C–5°C; un ΔT &gt; 7°C indica bajo flujo de agua helada y riesgo inminente de congelamiento.</li><li>Chequeo de ΔT en Filtro Deshidratador: toque o mida con pirómetro IR ambos lados del filtro deshidratador en la línea de líquido. Cualquier caída &gt;2°C o formación de escarcha indica filtro tapado estrangulando al evaporador.</li></ul>
+      <h2>2. Tabla Maestra de Diagnóstico y Reparación en Campo de Alarmas de Chiller</h2>
+      <p>Use esta matriz de diagnóstico en planta para atender las seis alarmas críticas de paro en chillers industriales sin arriesgar amarre del compresor ni fractura por hielo en el evaporador.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Alarma del Chiller</th><th>Indicio Típico en Manómetro / Temp.</th><th>Causas Raíz Principales</th><th>Solución Verificada en Campo</th></tr></thead><tbody>
+            <tr><td>Disparo por Alta Presión (HP)</td><td>Descarga &gt;28 bar (R407C) o &gt;39 bar (R410A); línea de líquido muy caliente</td><td>Aletas de aire sucias; ventilador dañado o invertido; tubos con sarro; recirculación de aire caliente; ambiente &gt;42°C</td><td>Lavar serpentines; revisar giro y capacitor de ventilador; cepillar/desincrustar tubos; liberar 2 m de descarga de aire</td></tr>
+            <tr><td>Alarma de Flujo de Agua Helada (FLW)</td><td>Presión de bomba alta o en cero; ΔT de evaporador &gt;7°C</td><td>Todas las válvulas de molde cerradas sin bypass; filtro tipo Y tapado; bomba con aire; interruptor de paleta atorado</td><td>Abrir válvula bypass (instalar bypass diferencial DP); limpiar filtro malla 40; purgar carcasa de bomba; probar continuidad del interruptor de flujo</td></tr>
+            <tr><td>Protección Anticongelamiento (FRZ)</td><td>Salida de evaporador cae &lt;3°C–4°C; hielo en cabezal de succión</td><td>Consigna bajada &lt;5°C sin glicol; bajo flujo de agua; sensor NTC de salida dañado; falta de carga</td><td>Subir consigna ≥6°C (o añadir 25%–35% glicol); restablecer flujo completo de agua; verificar sensor NTC en agua con hielo</td></tr>
+            <tr><td>Disparo por Baja Presión (LP)</td><td>Succión &lt;3.5 bar (R407C) o &lt;6.0 bar (R410A); burbujas en mirilla de líquido</td><td>Fuga de refrigerante; filtro deshidratador obstruido; válvula TXV atorada cerrada; hielo grueso cubriendo evaporador</td><td>Buscar fugas con nitrógeno/jabón y reparar; cambiar filtro deshidratador; hacer vacío (&lt;500 micras) y cargar por peso</td></tr>
+            <tr><td>Sobrecarga de Compresor (COMP-OL)</td><td>Amperaje en marcha &gt;115% del FLA de placa; carcasa del compresor muy caliente</td><td>Presión de condensación alta; bajo voltaje de red (&lt;-10%); desbalance entre fases &gt;2%; rodamientos scroll gastados</td><td>Corregir causa raíz de HP primero; medir voltajes L1/L2/L3 con carga; probar aislamiento con megger (&gt;20 MΩ)</td></tr>
+            <tr><td>Falla de Fase / Voltaje (PH-ERR)</td><td>La unidad se niega a arrancar en puesta en marcha o tras caída de red</td><td>Secuencia trifásica invertida; fusible fundido; bajo voltaje de acometida (&lt;342V en red 380V)</td><td>Intercambiar dos fases de entrada en instalación inicial; verificar estabilidad de red; instalar regulador de voltaje</td></tr>
+          </tbody></table></div>
+      <h2>3. Cómo Resolver Disparos Crónicos de Alta Presión (HP) en Verano</h2>
+      <p>Chillers enfriados por aire que operan impecables todo el invierno de pronto se disparan cada tarde a la 1:00 PM en cuanto el ambiente supera los 36°C. En más de la mitad de estos casos, neblina de aceite y polvo plástico se han compactado en el interior de las 3 o 4 hileras de aletas de aluminio —viéndose limpios por fuera mientras pierden 40% del flujo de aire.</p>
+      <p>En chillers enfriados por agua, los disparos HP de verano provienen de relleno de torre sucio, banda patinada en el ventilador de torre entregando agua de condensación a más de 36°C o sarro de carbonato de calcio recubriendo los tubos de cobre de casco y tubos. El cepillado mecánico con nylon o la circulación de desincrustante sulfámico/fosfórico inhibido recupera la presión original de condensación en 2 a 4 horas.</p>
+      <ul><li>Lave las aletas enfriadas por aire de adentro hacia afuera (contra el flujo normal de aire) con boquilla de abanico a 20–40 bar y limpiador alcalino no corrosivo para serpentines —nunca use hidrolavadoras &gt;100 bar que doblan y sellan las aletas.</li><li>Verifique el sentido de giro del ventilador del condensador: los ventiladores de descarga superior deben jalar aire hacia adentro por los serpentines laterales y expulsar aire caliente verticalmente hacia arriba (coloque una tira de papel en la rejilla para comprobar succión).</li><li>Confirme despejes mínimos: ≥1.5–2.0 m en costados de entrada de aire y descarga vertical completamente libre para que el aire caliente de 50°C nunca recircule hacia la toma.</li></ul>
+      <h2>4. Protección de Evaporadores Frente a Catástrofes por Flujo y Congelamiento</h2>
+      <p>Los intercambiadores de placas soldadas (BPHE) y evaporadores de casco y tubos brindan enfriamiento compacto y altamente eficiente, pero no perdonan el congelamiento interno del agua. El agua se expande un 9% al congelarse, fracturando las placas internas de acero inoxidable y permitiendo que el agua entre a presión en el circuito frigorífico directo al cárter del compresor Copeland o Hanbell —convirtiendo una limpieza de filtro de $20 USD en una reparación de más de $4,000 USD.</p>
+      <p>Cuando una planta opera varias prensas con un solo chiller, los operadores cierran con frecuencia colectores de molde en cambios de turno o herramental. Sin una válvula automática de bypass por presión diferencial (o línea bypass de flujo mínimo del cabezal de ida hacia el tanque pulmón del chiller), el caudal en el evaporador cae casi a cero y dispara alarmas de flujo/congelamiento.</p>
+      <ul><li>Nunca configure un chiller con agua pura por debajo de 5°C; para agua helada de 0°C a 4°C (como enfriamiento rápido de preformas PET o reactores químicos), dosifique de 20% a 35% de propilenglicol o etilenglicol inhibido.</li><li>Instale un filtro tipo Y malla 40 (400 micras) justo antes de cada evaporador de placas e inspecciónelo cada mes: un solo trozo de cinta PTFE u óxido de molde puede tapar canales de placas y congelar la mitad del intercambiador.</li><li>Calibre la sonda anticongelamiento cada año: un sensor NTC desviado +3°C hacia arriba mostrará 6°C mientras el agua real dentro de las placas ya se está congelando a 3°C.</li></ul>
+      <h2>5. Cuatro Errores de Campo que Destruyen Compresores Permanentemente</h2>
+      <p>Bajo presión de producción, las cuadrillas de mantenimiento a veces toman atajos para echar a andar un chiller 20 minutos a costa de quemar el motor del compresor días después. Haga cumplir estas cuatro reglas estrictas en todos los turnos.</p>
+      <ul><li>Nunca restablezca una alarma HP, LP o de Congelamiento más de dos veces sin diagnosticar: los arranques repetidos con retorno de líquido refrigerante o falta de lubricación rayan de manera irreversible las espirales scroll y los rotores de tornillo.</li><li>Nunca rellene R407C en fase vapor: el R407C es una mezcla zeotrópica de 3 componentes (R32/R125/R134a) que se fracciona durante una fuga —cargue siempre en fase líquida con cilindro invertido, o recupere completamente y cargue gas virgen por peso.</li><li>Nunca puentee el interruptor de flujo con un alambre durante producción: una sola válvula cerrada por descuido reventará por congelamiento el intercambiador en menos de 60 segundos.</li><li>Nunca omita hacer vacío tras abrir el circuito frigorífico: el aire residual actúa como gas no condensable elevando permanentemente la presión de descarga en 3–5 bar, mientras la humedad forma ácido fluorhídrico que corroe los devanados del motor del compresor.</li></ul>
+
+        <h2 style="margin-top:42px;">Preguntas Frecuentes</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>¿Por qué mi chiller enfriado por aire se dispara por Alta Presión únicamente entre la 1:00 PM y las 4:00 PM?</span><span class="faq-plus">+</span></summary><p>La temperatura ambiente pico vespertina empuja la presión de condensación justo arriba del presostato de seguridad cuando los serpentines están parcialmente tapados de polvo, el aire caliente de escape recircula bajo un techo bajo o un chiller estándar R410A para 35°C trabaja en calor ambiente de más de 42°C. Lave profundamente los serpentines primero y mida la temperatura real del aire que entra al condensador.</p></details>
+        <details class="faq-item"><summary><span>¿Cómo sé si a mi chiller le falta refrigerante o tiene el condensador sucio?</span><span class="faq-plus">+</span></summary><p>Un condensador sucio produce presión de descarga ALTA (&gt;20% arriba de lo normal) con presión de succión normal o ligeramente alta y línea de líquido caliente. La falta de refrigerante produce presión de succión BAJA, descarga baja a normal, burbujeo continuo en la mirilla de líquido y sobrecalentamiento de succión alto (&gt;10°C).</p></details>
+        <details class="faq-item"><summary><span>¿Puedo operar mi chiller industrial a 3°C usando solo agua normal sin glicol?</span><span class="faq-plus">+</span></summary><p>No. Incluso con una lectura de salida de 3°C, la evaporación local del refrigerante dentro del intercambiador ocurre entre −2°C y −4°C, formando hielo rápidamente dentro de los canales de placas. Mantenga las consignas de agua pura en ≥5°C–6°C, o añada 25%–30% de glicol inhibido para operación entre 0°C y 4°C.</p></details>
+        <details class="faq-item"><summary><span>¿Qué debo revisar de inmediato si un evaporador de placas soldadas se congela y fuga agua hacia el lado refrigerante?</span><span class="faq-plus">+</span></summary><p>Corte la energía principal de inmediato y no vuelva a arrancar el compresor. Cierre las válvulas de aislamiento de agua helada, drene el circuito de agua y llame a un técnico en refrigeración para verificar si llegó agua al cárter de aceite del compresor antes de reemplazar evaporador, filtro deshidratador y deshidratar al vacío todo el circuito.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">¿Sufre Disparos Recurrentes de Chiller en Su Línea?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Envíe por WhatsApp a nuestros ingenieros una foto de los manómetros del chiller, código de alarma y temperatura ambiente para diagnóstico rápido de causa raíz o cotización de equipo tropicalizado.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Consulta de Diagnóstico y Actualización de Chiller" class="btn btn-primary btn-sm">Solicitar Cotización de Fábrica →</button>
+            <a data-wa-msg="Hola KronTherm, leí su guía de alarmas HP/Flujo/Congelamiento de chillers y necesito ayuda para diagnosticar una alarma recurrente en nuestra planta." class="btn btn-wa btn-sm">WhatsApp con Ingeniero</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Productos</span>
+            <h2 class="h2">Equipo Recomendado para Este Proceso</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Todos los 20 Modelos →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Vista frontal del chiller industrial tipo gabinete enfriado por aire KronTherm Serie AC" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Serie AC · Enfriamiento de Proceso Listo para Conectar</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">Chiller Enfriado por Aire (Serie AC)</a></h3>
+              <p>Chillers tipo gabinete enfriados por aire listos para operar de 3 a 60 HP con compresores scroll Copeland y tanques de acero inoxidable integrados sin requerir torre de enfriamiento.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACIDAD: 3–60 HP</span><span class="submodel-chip">TEMP. DE SALIDA: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Desde $180 USD</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">Ver Especificaciones Completas →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="Chiller industrial tipo gabinete enfriado por agua KronTherm Serie WC" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Serie WC · Condensador Limpiable de Alto COP</div>
+              <h3><a href="../products/water-cooled-box-chiller.html">Chiller Enfriado por Agua (Serie WC)</a></h3>
+              <p>Chillers tipo gabinete enfriados por agua de alta eficiencia de 5 a 80 HP con condensadores limpiables de casco y tubos para inyección interior silenciosa y cuartos limpios.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACIDAD: 5–80 HP</span><span class="submodel-chip">TEMP. DE SALIDA: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Desde $180 USD</span>
+                <a href="../products/water-cooled-box-chiller.html" class="text-link">Ver Especificaciones Completas →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/low-temp-glycol-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="Chiller industrial de proceso de baja temperatura con glicol KronTherm Serie LT" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Serie LT · Enfriamiento Bajo Cero con Glicol y Salmuera</div>
+              <h3><a href="../products/low-temp-glycol-chiller.html">Chiller de Glicol Baja Temp. (Serie LT)</a></h3>
+              <p>Chillers de proceso de glicol bajo cero que entregan salmuera o glicol de -15°C a 5°C con evaporadores inoxidables anticorrosivos para moldeo de pared delgada, reactores y rodillos de hule.</p>
+              <div class="submodel-meta"><span class="submodel-chip">TEMP. DE SALIDA: -15°C a +5°C</span><span class="submodel-chip">MEDIUM: Glicol / Salmuera</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Desde $180 USD</span>
+                <a href="../products/low-temp-glycol-chiller.html" class="text-link">Ver Especificaciones Completas →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Guías Técnicas</span>
+            <h2 class="h2">Guías de Ingeniería Relacionadas</h2>
+          </div>
+          <a href="index.html" class="text-link">Todas las 16 Guías →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLERS INDUSTRIALES</span><span>GUÍA 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">Dimensionamiento de Chillers Industriales para Plantas de 45°C–48°C: Guía para Medio Oriente, India y México</a></h3>
+              <p>Evite disparos vespertinos por alta presión en plantas de Medio Oriente, India y México con factores de derrateo a 45°C–48°C, especificaciones R134a T3 y pautas de instalación exterior.</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">Leer Guía Completa →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLERS INDUSTRIALES</span><span>GUÍA 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">Chiller Industrial Enfriado por Aire vs. Enfriado por Agua: Comparativa a 5 Años de Energía, Agua y TCO</a></h3>
+              <p>Compare chillers industriales enfriados por aire y enfriados por agua en consumo eléctrico a 5 años, evaporación de agua en torre, químicos de tratamiento y el punto de cruce TCO de 40–60 HP.</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Leer Guía Completa →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLERS INDUSTRIALES</span><span>GUÍA 14</span></div>
+              <h3><a href="closed-loop-vs-open-loop-cooling-systems.html">Sistemas de Agua Helada en Circuito Cerrado vs. Torres de Enfriamiento Abiertas en Plantas de Plástico</a></h3>
+              <p>Compare el agua helada en circuito cerrado y las torres evaporativas abiertas en riesgo de incrustación, consumo de agua, costo eléctrico y la arquitectura óptima de doble circuito para plantas plásticas.</p>
+            </div>
+            <a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">Leer Guía Completa →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Inicio</a> ·
+          <a href="../products/index.html">Productos</a> ·
+          <a href="../resources/index.html">Guías Técnicas</a> ·
+          <a href="../applications.html">Aplicaciones</a> ·
+          <a href="../factory.html">Fábrica y Calidad</a> ·
+          <a href="../contact.html">Contacto</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Herramientas Gratuitas de Dimensionamiento de Ingeniería:</span>
+        <a href="../tools/mtc-power-calculator.html">Calculadora de Potencia kW para Termorregulador</a>
+        <a href="../tools/chiller-sizing-calculator.html">Calculadora de Dimensionamiento de Chiller</a>
+        <span style="margin-left:8px;">Mercados Globales de Exportación:</span>
+        <a href="../markets/mexico-latam.html">México y Latinoamérica</a>
+        <a href="../markets/middle-east.html">Medio Oriente y MENA</a>
+        <a href="../markets/southeast-asia.html">Sudeste Asiático</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Turquía</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="es" data-footer-lang="es" class="active" aria-current="page">Español</a>
+        <a href="../../vi/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Hola, quisiera hablar con un ingeniero de KronTherm sobre dimensionamiento y precios de equipo." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Consultar a un Ingeniero</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hola, quisiera hablar con un ingeniero de KronTherm sobre dimensionamiento y precios de equipo." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Cotización Directa de Fábrica" class="btn btn-primary">Cotizar Ahora</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Cotización Directa de Fábrica</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Solicitar Cotización Directa de Fábrica</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Nuestro ingeniero de aplicaciones responderá en menos de 1 hora hábil con especificaciones y precios de fábrica.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Su Nombre *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Teléfono (con código de país) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Correo Corporativo *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Indique modelo, capacidad kW/HP, voltaje local (p. ej., 380V 50Hz / 440V 60Hz) y cantidad..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Enviar Solicitud de Cotización de Fábrica →</button>
+        </form>
+        <div class="modal-divider">O Chatee Directo por WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/es.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

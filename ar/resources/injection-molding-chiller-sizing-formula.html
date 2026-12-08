@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/injection-molding-chiller-sizing-formula.html">
+  <title>معادلة وجدول حساب سعة التشيلر لماكينات حقن البلاستيك | KronTherm</title>
+  <meta name="description" content="احسب بالضبط طن التبريد وقدرة HP لتشيلر حقن البلاستيك باستخدام معادلات المحتوى الحراري للخامات وأمثلة محلولة وجدول مقاسات 100T–1000T من KronTherm.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/chiller-air.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="معادلة وجدول حساب سعة التشيلر لماكينات حقن البلاستيك | KronTherm">
+  <meta property="og:description" content="احسب بالضبط طن التبريد وقدرة HP لتشيلر حقن البلاستيك باستخدام معادلات المحتوى الحراري للخامات وأمثلة محلولة وجدول مقاسات 100T–1000T من KronTherm.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/ar/resources/injection-molding-chiller-sizing-formula.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="معادلة وجدول حساب سعة التشيلر لماكينات حقن البلاستيك | KronTherm">
+  <meta name="twitter:description" content="احسب بالضبط طن التبريد وقدرة HP لتشيلر حقن البلاستيك باستخدام معادلات المحتوى الحراري للخامات وأمثلة محلولة وجدول مقاسات 100T–1000T من KronTherm.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://jw689132-ship-it.github.io/mowenji/ar/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "الأدلة التقنية",
+          "item": "https://jw689132-ship-it.github.io/mowenji/ar/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "معادلة حساب سعة التشيلر بالطن والقدرة الحصانية (HP)",
+          "item": "https://jw689132-ship-it.github.io/mowenji/ar/resources/injection-molding-chiller-sizing-formula.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "معادلة حساب سعة تشيلر حقن البلاستيك بالطن وHP (مع جدول 100T–1000T)",
+      "description": "احسب بالضبط طن التبريد وقدرة HP لتشيلر حقن البلاستيك باستخدام معادلات المحتوى الحراري للخامات وأمثلة محلولة وجدول مقاسات 100T–1000T من KronTherm.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg"
+      ],
+      "inLanguage": "ar",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/ar/resources/injection-molding-chiller-sizing-formula.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "كم طنًا من سعة التشيلر أحتاج لماكينة حقن بلاستيك بقوة 500 طن؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لحقن خامات PP أو ABS العامة على ماكينة 500T (بإنتاجية 80–130 kg/h)، يتطلب تبريد القالب عادةً 11–17.5 kW (3.1–5.0 RT)، وهو ما يوافق تشيلرًا مبردًا بالهواء بقدرة 8–10 HP عند حرارة محيطة 35°C. وإذا كانت الماكينة تنتج عبوات رقيقة الجدران فائقة السرعة بمعدل 180+ kg/h أو تعمل في ورشة حرارتها 45°C، فانتقل إلى 12–15 HP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل ينبغي أن يقوم تشيلر حقن البلاستيك أيضًا بتبريد الزيت الهيدروليكي للماكينة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "في معظم المصانع، لا. يحتاج الزيت الهيدروليكي إلى مياه تبريد بدرجة 28°C–32°C، وهو ما يوفره برج تبريد منخفض التكلفة بكفاءة. أما توجيه الزيت الهيدروليكي إلى تشيلر بدرجة 10°C فيستهلك 25%–35% سعة إضافية من التشيلر ويضاعف تكلفة الكهرباء لكل kW مسحوب؛ لذا لا تستخدم التشيلر للزيت إلا في المواقع المغلقة شحيحة المياه أو الورش الصغيرة التي تضم ماكينة أو ماكينتين."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما هو فرق الحرارة ΔT المثالي للمياه المبردة عبر قالب حقن البلاستيك؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "استهدف فرق حرارة (ΔT) بين مدخل ومخرج القالب بمقدار 2°C–3°C للقطع الدقيقة، ولا تتجاوز 5°C أبدًا. فارتفاع ΔT فوق 5°C يدل على ضعف سرعة التدفق، مما يسبب انكماشًا غير متجانس واعوجاجًا وبقعًا ساخنة قرب البروزات السميكة أو نقاط الحقن."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف يتحول 1 HP من قدرة التشيلر إلى kW وطن تبريد (RT)؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "في مبردات البلاستيك الصناعية عند التصنيف القياسي (مخرج مياه 7°C–10°C وحرارة محيطة 35°C)، يوفر كل 1 HP اسمي قرابة 2.9–3.0 kW (0.83–0.85 RT) في الوحدات المبردة بالهواء، و3.3–3.5 kW (0.94–1.00 RT) في الوحدات المبردة بالماء. تحقق دائمًا من قدرة التبريد الاسمية بـ kW بدلًا من الاعتماد على HP المحرك وحدها."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">مصنع مصدر معتمد وفق ISO 9001:2015 وCE · شحن عالمي لقطع الغيار خلال 48 ساعة</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">الحاسبات الهندسية</a>
+          <a href="../markets/mexico-latam.html">أسواق التصدير</a>
+          <a href="../factory.html">المصنع وضمان الجودة</a>
+          <a href="../resources/index.html">الأدلة التقنية</a>
+          <a data-wa-msg="مرحبًا، أرغب في الحصول على أسعار المصنع ومشورة تحديد السعة من KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>أنظمة التحكم الحراري والمعدات المساعدة</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">المنتجات</a>
+            <a href="../applications.html">التطبيقات</a>
+            <a href="../factory.html">المصنع وضمان الجودة</a>
+            <a href="../resources/index.html" class="active">الأدلة التقنية</a>
+            <a href="../tools/mtc-power-calculator.html">الحاسبات الهندسية</a>
+            <a href="../markets/mexico-latam.html">أسواق التصدير</a>
+            <a href="../contact.html">اتصل بنا</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="مرحبًا، أرغب في الحصول على أسعار المصنع ومشورة تحديد السعة من KronTherm." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="عرض سعر مباشر من المصنع" class="btn btn-primary btn-sm">اطلب عرض سعر</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">المنتجات</a>
+          <a href="../applications.html">التطبيقات</a>
+          <a href="../factory.html">المصنع وضمان الجودة</a>
+          <a href="../resources/index.html">الأدلة التقنية</a>
+          <a href="../tools/mtc-power-calculator.html">الحاسبات الهندسية</a>
+          <a href="../markets/mexico-latam.html">أسواق التصدير</a>
+          <a href="../contact.html">اتصل بنا</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">الرئيسية</a> /
+      <a href="index.html">الأدلة التقنية</a> /
+      <strong>معادلة حساب سعة التشيلر بالطن والقدرة الحصانية (HP)</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">دليل 02 · مبردات المياه الصناعية (تشيلر)</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">معادلة حساب سعة تشيلر حقن البلاستيك بالطن وHP (مع جدول 100T–1000T)</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">إعداد فريق الهندسة الحرارية في KronTherm · محدث لعام 2026 · مدة القراءة: 8 دقائق</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="معادلة حساب سعة تشيلر حقن البلاستيك بالطن وHP (مع جدول 100T–1000T)" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">القاعدة الهندسية السريعة للتقدير</div>
+          <p>للتقدير المبدئي السريع، خصص 1 طن تبريد (3.52 kW) لكل 50–60 طنًا من قوة الغلق للخامات شبه البلورية سريعة الدورة (PP وHDPE وPA) أو لكل 70–85 طنًا للبوليمرات غير المتبلورة (ABS وPS وPC). وللشراء النهائي، تحقق دائمًا من صافي سحب الحرارة من القالب عبر الإنتاجية الساعية للخامة (kg/h × ΔH ÷ 3,600)، واضرب في معامل أمان 1.20–1.30، وطبّق معامل التخفيض للحرارة المحيطة عندما يتجاوز هواء الورشة 35°C.</p>
+        </div>
+
+      <h2>1. المعادلة الأساسية لحساب سعة التشيلر من الإنتاجية الساعية للخامة</h2>
+      <p>إن تحديد حجم تشيلر حقن البلاستيك استنادًا إلى قوة غلق الماكينة وحدها غالبًا ما يؤدي إلى تقليل السعة بنسبة 30% في خطوط العبوات رقيقة الجدران والمبالغة في السعة بنسبة 40% في ماكينات القطع الفنية سميكة الجدران. فالحمل الحراري الفعلي الداخل إلى تجاويف القالب ينشأ من كتلة البلاستيك المنصهر المحقون في الساعة وإجمالي المحتوى الحراري (الحرارة المحسوسة مضافًا إليها الحرارة الكامنة للتبلور) المسحوب بين درجة حرارة الحقن ودرجة حرارة إخراج المنتج.</p>
+      <p>المعادلة الأساسية لتبريد القالب: Q_mold (kW) = [M (kg/h) × ΔH (kJ/kg)] ÷ 3,600. وللتحويل من kW إلى طن تبريد (RT) اقسم على 3.517 (حيث 1 RT = 3.517 kW = 3,024 kcal/h = 12,000 BTU/h). وللحصول على القدرة الحصانية الاسمية (HP) لتشيلر مبرد بالهواء عند حرارة محيطة قياسية 35°C ومخرج مياه 7°C–10°C، اقسم حمل التبريد التصميمي (kW) على 2.9–3.0 kW/HP (أو 3.3–3.5 kW/HP للتشيلرات المبردة بالماء).</p>
+      <ul><li>الإنتاجية الساعية للخامة M (kg/h) = [الوزن الكلي للضربة شاملًا المصبات الباردة (g) ÷ 1,000] × [3,600 ÷ زمن الدورة (s)].</li><li>تطلق البوليمرات شبه البلورية (PP وHDPE وLDPE وPOM وPA) حرارة كامنة كبيرة للانصهار أثناء التصلب، وتتطلب سعة تبريد أعلى بنسبة 55%–85% لكل كيلوجرام مقارنة بالخامات غير المتبلورة (ABS وPS وPMMA).</li><li>أضف معامل أمان تصميميًا 1.20–1.25 لتغطية إشعاع مجمّعات القنوات الساخنة والاكتساب الحراري في مواسير المياه المبردة وتحسينات زمن الدورة مستقبلًا.</li><li>أبقِ تبريد الزيت الهيدروليكي على دائرة برج تبريد منفصلة بدرجة 28°C–32°C متى أمكن؛ لأن تبريد الزيت الهيدروليكي بمياه تشيلر 10°C يهدر 25%–35% من سعة التشيلر على حرارة منخفضة القيمة.</li></ul>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>نوع الخامة</th><th>البنية البوليمرية</th><th>حرارة المصهور ← الإخراج</th><th>الحرارة المسحوبة ΔH (kJ/kg)</th><th>الإنتاجية لكل 1 RT (3.52 kW)</th></tr></thead><tbody>
+            <tr><td>HDPE</td><td>شبه بلوري</td><td>220°C → 65°C</td><td>550 kJ/kg</td><td>23.0 kg/h</td></tr>
+            <tr><td>PA6 / PA66 (نايلون)</td><td>شبه بلوري</td><td>275°C → 95°C</td><td>510 kJ/kg</td><td>24.8 kg/h</td></tr>
+            <tr><td>PP (بولي بروبيلين)</td><td>شبه بلوري</td><td>220°C → 70°C</td><td>460 kJ/kg</td><td>27.5 kg/h</td></tr>
+            <tr><td>LDPE</td><td>شبه بلوري</td><td>200°C → 60°C</td><td>470 kJ/kg</td><td>26.9 kg/h</td></tr>
+            <tr><td>PET (بريفورم)</td><td>تبريد مفاجئ سريع</td><td>275°C → 75°C</td><td>400 kJ/kg</td><td>31.6 kg/h</td></tr>
+            <tr><td>PC (بولي كربونات)</td><td>غير متبلور</td><td>290°C → 110°C</td><td>330 kJ/kg</td><td>38.4 kg/h</td></tr>
+            <tr><td>ABS</td><td>غير متبلور</td><td>230°C → 75°C</td><td>300 kJ/kg</td><td>42.2 kg/h</td></tr>
+            <tr><td>PS / GPPS</td><td>غير متبلور</td><td>210°C → 70°C</td><td>250 kJ/kg</td><td>50.6 kg/h</td></tr>
+            <tr><td>PVC صلب</td><td>غير متبلور</td><td>185°C → 65°C</td><td>195 kJ/kg</td><td>64.9 kg/h</td></tr>
+          </tbody></table></div>
+      <h2>2. مثال حسابي تطبيقي خطوة بخطوة (ماكينة حقن 350T لخامة PP)</h2>
+      <p>لنفترض ماكينة حقن بلاستيك هيدروليكية سيرفو بقوة غلق 350 طنًا تنتج مشابك ديكور سيارات من البولي بروبيلين (PP). يحتوي القالب ذو الـ 4 تجاويف (قنوات باردة) على وزن ضربة كلي 420 g (0.42 kg) بزمن دورة 24 ثانية في ورشة تصل حرارة هوائها صيفًا إلى 40°C. ويعمل مبرد الزيت الهيدروليكي على برج تبريد قائم، لذا يغطي التشيلر تبريد القالب حصريًا.</p>
+      <p>الخطوة 1 — حساب الإنتاجية الساعية: 3,600 ÷ 24 s = 150 ضربة/ساعة؛ M = 0.42 kg × 150 = 63 kg/h. الخطوة 2 — صافي الحمل الحراري للقالب: Q_mold = (63 × 460) ÷ 3,600 = 8.05 kW (2.29 RT). الخطوة 3 — تطبيق معامل أمان 1.25 لفواقد المجمّع وهامش الدورة: Q_design = 8.05 × 1.25 = 10.06 kW (2.86 RT). الخطوة 4 — التخفيض الحراري لهواء محيط 40°C (تفقد التشيلرات القياسية المبردة بالهواء ~12% من سعتها عند 40°C مقابل تصنيف الكتالوج 35°C): Q_nominal = 10.06 ÷ 0.88 = 11.43 kW (3.25 RT). الخطوة 5 — التحويل إلى قدرة HP مبردة بالهواء: 11.43 ÷ 2.9 = 3.94 HP، لذا نختار مبرد مياه صناعيًا (تشيلر) مبردًا بالهواء بقدرة 5 HP (~14.5 kW اسمي عند 35°C).</p>
+      <ul><li>التحقق من تدفق المياه المبردة: Flow (L/min) = (Q_design kW × 14.33) ÷ ΔT. ولحمل 10.06 kW عند ارتفاع حرارة ضيق 3°C في القالب، يكون التدفق المطلوب = (10.06 × 14.33) ÷ 3 = 48.1 L/min (2.88 m³/h).</li><li>التحقق من ضغط رفع المضخة: تتطلب القوالب القياسية متعددة التجاويف المزودة بوصلات سريعة فرق ضغط 2.5–3.5 bar (رفع 25–35 m) للحفاظ على جريان مضطرب (رقم رينولدز Re &gt; 4,000) عبر الدوائر المتوازية.</li><li>لو كانت هذه الماكينة تطرح أيضًا 6.0 kW من حرارة الزيت الهيدروليكي على التشيلر، لارتفع الحمل التصميمي الكلي إلى 17.5 kW، ما يفرض اختيار تشيلر 8 HP بدلًا من 5 HP.</li></ul>
+      <h2>3. جدول مقاسات تشيلر حقن البلاستيك لماكينات 100T–1000T</h2>
+      <p>عند تخطيط صالة حقن جديدة أو إعداد ميزانية محطة تبريد مركزية قبل تثبيت أوزان الضربات النهائية للقوالب، استخدم جدول قوة الغلق المرجعي أدناه. وتفترض القيم تبريدًا مخصصًا للقوالب بمياه إمداد 10°C–12°C وهواء محيط 35°C وإنتاجًا مختلطًا من PP/ABS بنسب مصبات باردة تقليدية.</p>
+      <p>لماكينات العبوات رقيقة الجدران فائقة السرعة (مثل دورات عبوات الطعام IML بزمن 5–8 ثوانٍ) أو خطوط بريفورم PET، اصعد بمقاس أو مقاسين فوق العمود القياسي لأن الإنتاجية الساعية (kg/h) تقارب ضعف الإنتاجية في الحقن العام.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>قوة غلق الماكينة</th><th>الإنتاجية النموذجية (kg/h)</th><th>صافي حمل القالب (kW / RT)</th><th>قدرة التشيلر المبرد بالهواء الموصى بها (HP)</th><th>التدفق المستهدف (L/min عند ΔT 3°C)</th></tr></thead><tbody>
+            <tr><td>100T</td><td>15–25 kg/h</td><td>2.0–3.2 kW (0.6–0.9 RT)</td><td>2–3 HP</td><td>10–16 L/min</td></tr>
+            <tr><td>160T</td><td>25–40 kg/h</td><td>3.5–5.5 kW (1.0–1.6 RT)</td><td>3 HP</td><td>17–26 L/min</td></tr>
+            <tr><td>250T</td><td>40–65 kg/h</td><td>5.5–8.5 kW (1.6–2.4 RT)</td><td>5 HP</td><td>26–41 L/min</td></tr>
+            <tr><td>350T</td><td>55–90 kg/h</td><td>7.5–12.0 kW (2.1–3.4 RT)</td><td>5–8 HP</td><td>36–57 L/min</td></tr>
+            <tr><td>500T</td><td>80–130 kg/h</td><td>11.0–17.5 kW (3.1–5.0 RT)</td><td>8–10 HP</td><td>53–84 L/min</td></tr>
+            <tr><td>650T</td><td>110–175 kg/h</td><td>15.0–23.0 kW (4.3–6.5 RT)</td><td>10–12 HP</td><td>72–110 L/min</td></tr>
+            <tr><td>800T</td><td>140–220 kg/h</td><td>19.0–29.0 kW (5.4–8.2 RT)</td><td>12–15 HP</td><td>91–139 L/min</td></tr>
+            <tr><td>1,000T</td><td>180–280 kg/h</td><td>24.0–37.0 kW (6.8–10.5 RT)</td><td>15–20 HP</td><td>115–177 L/min</td></tr>
+          </tbody></table></div>
+      <h2>4. معاملات التنوع للتشيلر المركزي في المصانع متعددة الماكينات</h2>
+      <p>عند تحديد سعة نظام مياه مبردة مركزي يخدم من 6 إلى 30 ماكينة حقن بلاستيك، فإن جمع الحمل الأقصى الاسمي لكل ماكينة دون معامل تنوع يضخّم المحطة ويسبب تكرار التشغيل والإيقاف في ورديات الحمل المنخفض. وفي المقابل، فإن افتراض معامل تنوع منخفض جدًا يترك القوالب متعطشة للتبريد خلال ذروة ظهيرة الصيف عندما تنتج جميع الماكينات عبوات PP معًا.</p>
+      <p>في المصانع متعددة الماكينات، طبّق معامل تنوع 0.85 لـ 4–8 ماكينات، و0.80 لـ 9–15 ماكينة، و0.75 لـ 16 ماكينة فأكثر عند تشغيل جداول إنتاج متنوعة—إلا إذا كانت جميع الماكينات تشغّل قوالب تغليف مستمرة متطابقة 24/7، فعندها استخدم 0.95–1.00. واقرن الأنظمة المركزية بتشيلرات Scroll مزدوجة الدائرة أو تشيلرات حلزونية من Hanbell (بتدرج سعة 25%–50%–75%–100%) مع خزان توازن معزول بسعة 10–15 لترًا لكل kW تبريد لتثبيت حرارة المياه ضمن ±0.5°C.</p>
+      <ul><li>قاعدة عملية لخزان التوازن: يحتاج التشيلر المركزي بقدرة 100 kW إلى خزان توازن معزول من الستانلس ستيل بسعة 1,000–1,500 L لمنع إعادة تشغيل الضاغط المتكررة أثناء تبديل القوالب.</li><li>ركّب دائرة مضخات عمليات ثانوية بمغير تردد (VFD) ليبقى ضغط المجمّع ثابتًا عند 3.5–4.0 bar سواء كانت 4 ماكينات أو 20 ماكينة مفتوحة للتشغيل.</li><li>استخدم تشيلرين مستقلين (نظام احتياطي N+1 أو 2×50%) في المصانع التي تتجاوز 60 HP بحيث لا يوقف التنظيف الدوري للمكثف عجلة الإنتاج أبدًا.</li></ul>
+      <h2>5. أربعة أخطاء شائعة في حساب السعة تسبب تطاول زمن الدورة</h2>
+      <p>حتى عندما تتطابق قدرة kW المحسوبة مع حمل الخامة على الورق، تفقد صالات الحقن الفعلية قدرة تبريد مؤثرة بسبب عدم تطابق درجة حرارة المياه المبردة، وحرارة الجو المحيط، وسوء التصميم الهيدروليكي. ومعالجة هذه العوامل الأربعة عند اختيار المعدات تمنع تمدد أزمنة الدورات المزمن خلال الصيف.</p>
+      <p>لا تفترض أبدًا أن القدرة الاسمية بـ HP تساوي قدرة تبريد موحدة بين المصنعين أو نقاط التشغيل المختلفة. فخفض درجة حرارة إمداد المياه المبردة من 12°C إلى 6°C يقلل قدرة تبريد الضاغط بنحو 15%–18% بسبب انخفاض كثافة غاز السحب. اطلب دائمًا منحنى قدرة التشيلر عند درجة حرارة الماء الخارج (LWT) الفعلية لديك وذروة حرارة الصيف المحيطة.</p>
+      <ul><li>تجاهل درجة حرارة الماء الخارج (LWT): تشيلر 10 HP ينتج 30 kW عند LWT 12°C قد ينتج 25 kW فقط عند LWT 6°C.</li><li>خراطيم القالب والوصلات السريعة صغيرة المقاس: النزول بقطر الخرطوم الداخلي من 12 mm إلى 8 mm يضاعف هبوط الضغط أربع مرات، ما يحول التدفق إلى جريان طبقي (Re &lt; 2,300) ويخفض انتقال الحرارة بنسبة 50%.</li><li>تعرق القالب في الورش الرطبة: في المناخات التي تتجاوز فيها الرطوبة النسبية 75% (جنوب شرق آسيا، وسواحل الهند، وجنوب الصين، وسواحل الخليج)، تتكثف المياه المبردة دون 12°C–14°C على أسطح القوالب—لذا افحص نقطة الندى أو استخدم مزيل رطوبة للقالب بدلًا من ضبط الحرارة عشوائيًا على 7°C.</li><li>وضع التشيلرات المبردة بالهواء في الداخل دون مجاري طرد: كل تشيلر 10 HP يطرد نحو 38 kW من الحرارة داخل الصالة، مما يرفع حرارة الهواء المحيط فوق 42°C ويُطلق إنذارات الضغط العالي.</li></ul>
+
+        <h2 style="margin-top:42px;">الأسئلة الشائعة</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>كم طنًا من سعة التشيلر أحتاج لماكينة حقن بلاستيك بقوة 500 طن؟</span><span class="faq-plus">+</span></summary><p>لحقن خامات PP أو ABS العامة على ماكينة 500T (بإنتاجية 80–130 kg/h)، يتطلب تبريد القالب عادةً 11–17.5 kW (3.1–5.0 RT)، وهو ما يوافق تشيلرًا مبردًا بالهواء بقدرة 8–10 HP عند حرارة محيطة 35°C. وإذا كانت الماكينة تنتج عبوات رقيقة الجدران فائقة السرعة بمعدل 180+ kg/h أو تعمل في ورشة حرارتها 45°C، فانتقل إلى 12–15 HP.</p></details>
+        <details class="faq-item"><summary><span>هل ينبغي أن يقوم تشيلر حقن البلاستيك أيضًا بتبريد الزيت الهيدروليكي للماكينة؟</span><span class="faq-plus">+</span></summary><p>في معظم المصانع، لا. يحتاج الزيت الهيدروليكي إلى مياه تبريد بدرجة 28°C–32°C، وهو ما يوفره برج تبريد منخفض التكلفة بكفاءة. أما توجيه الزيت الهيدروليكي إلى تشيلر بدرجة 10°C فيستهلك 25%–35% سعة إضافية من التشيلر ويضاعف تكلفة الكهرباء لكل kW مسحوب؛ لذا لا تستخدم التشيلر للزيت إلا في المواقع المغلقة شحيحة المياه أو الورش الصغيرة التي تضم ماكينة أو ماكينتين.</p></details>
+        <details class="faq-item"><summary><span>ما هو فرق الحرارة ΔT المثالي للمياه المبردة عبر قالب حقن البلاستيك؟</span><span class="faq-plus">+</span></summary><p>استهدف فرق حرارة (ΔT) بين مدخل ومخرج القالب بمقدار 2°C–3°C للقطع الدقيقة، ولا تتجاوز 5°C أبدًا. فارتفاع ΔT فوق 5°C يدل على ضعف سرعة التدفق، مما يسبب انكماشًا غير متجانس واعوجاجًا وبقعًا ساخنة قرب البروزات السميكة أو نقاط الحقن.</p></details>
+        <details class="faq-item"><summary><span>كيف يتحول 1 HP من قدرة التشيلر إلى kW وطن تبريد (RT)؟</span><span class="faq-plus">+</span></summary><p>في مبردات البلاستيك الصناعية عند التصنيف القياسي (مخرج مياه 7°C–10°C وحرارة محيطة 35°C)، يوفر كل 1 HP اسمي قرابة 2.9–3.0 kW (0.83–0.85 RT) في الوحدات المبردة بالهواء، و3.3–3.5 kW (0.94–1.00 RT) في الوحدات المبردة بالماء. تحقق دائمًا من قدرة التبريد الاسمية بـ kW بدلًا من الاعتماد على HP المحرك وحدها.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">هل تحتاج لحساب سعة التشيلر مجانًا لماكيناتك؟</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">شاركنا قوة الغلق لماكيناتك ونوع الخامة والإنتاجية الساعية (kg/h) وذروة حرارة الصيف المحيطة—وسيرسل لك مهندس من KronTherm ورقة حساب دقيقة بقدرة kW/HP خلال ساعة واحدة.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="حساب سعة وعرض سعر لتشيلر حقن البلاستيك" class="btn btn-primary btn-sm">اطلب عرض سعر من المصنع ←</button>
+            <a data-wa-msg="مرحبًا KronTherm، قرأت دليل حساب سعة تشيلر حقن البلاستيك وأحتاج مساعدة في حساب قدرة HP الدقيقة لتشيلر ماكيناتي." class="btn btn-wa btn-sm">تحدث مع مهندس عبر واتساب</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">المنتجات</span>
+            <h2 class="h2">المعدات الموصى بها لهذه العملية</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">جميع الموديلات الـ 20 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="منظر أمامي لمبرد المياه الصناعي (تشيلر) الصندوقي المبرد بالهواء KronTherm سلسلة AC" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">سلسلة AC · تبريد عمليات فوري جاهز للتشغيل</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">مبرد مياه صناعي (تشيلر) صندوقي مبرد بالهواء (سلسلة AC)</a></h3>
+              <p>مبردات مياه صناعية (تشيلر) صندوقية مبردة بالهواء جاهزة للتشغيل من 3 إلى 60 HP بضواغط Copeland Scroll وخزانات ستانلس ستيل مدمجة دون حاجة لبرج تبريد.</p>
+              <div class="submodel-meta"><span class="submodel-chip">القدرة: 3–60 HP</span><span class="submodel-chip">حرارة المخرج: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">يبدأ من $180 USD</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">عرض المواصفات الكاملة ←</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="التشيلر الحلزوني المركزي المبرد بالماء KronTherm سلسلة WCS" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">سلسلة WCS · محطة تبريد مركزية للخدمة الشاقة</div>
+              <h3><a href="../products/water-cooled-screw-chiller.html">تشيلر حلزوني مبرد بالماء (سلسلة WCS)</a></h3>
+              <p>تشيلرات حلزونية مركزية مزدوجة مبردة بالماء بقدرات من 40 إلى 200 HP بضواغط Hanbell أو Bitzer ونظام تحكم Siemens PLC لتبريد المصنع بالكامل على مدار الساعة (24/7).</p>
+              <div class="submodel-meta"><span class="submodel-chip">القدرة: 40–200 HP</span><span class="submodel-chip">حمل التبريد: 135–675 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">يبدأ من $180 USD</span>
+                <a href="../products/water-cooled-screw-chiller.html" class="text-link">عرض المواصفات الكاملة ←</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="مبرد المياه الصناعي (تشيلر) المداري المبرد بالهواء KronTherm AC-T48 للأجواء الحارة حتى 48°C" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">سلسلة AC-T48 · خدمة T3 الحقيقية للمناخات الحارة</div>
+              <h3><a href="../products/tropical-48c-industrial-chiller.html">تشيلر مداري لحرارة 48°C (سلسلة AC-T48)</a></h3>
+              <p>تشيلرات صناعية مدارية بمعيار T3 الحقيقي مصنفة حتى 48°C حرارة محيطة بضواغط R134a ومكثفات كبيرة الحجم مطلية بالإيبوكسي تقضي على أعطال الضغط العالي صيفًا.</p>
+              <div class="submodel-meta"><span class="submodel-chip">أقصى حرارة محيطة: حتى 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: ضغط منخفض R134a</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">يبدأ من $180 USD</span>
+                <a href="../products/tropical-48c-industrial-chiller.html" class="text-link">عرض المواصفات الكاملة ←</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">الأدلة التقنية</span>
+            <h2 class="h2">الأدلة الهندسية ذات الصلة</h2>
+          </div>
+          <a href="index.html" class="text-link">جميع الأدلة الـ 16 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>مبردات المياه الصناعية (تشيلر)</span><span>دليل 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">مبرد المياه الصناعي (تشيلر) المبرد بالهواء مقابل المبرد بالماء: مقارنة الطاقة والمياه والتكلفة الكلية لـ 5 سنوات</a></h3>
+              <p>قارن بين التشيلرات الصناعية المبردة بالهواء والمبردة بالماء من حيث استهلاك الكهرباء على مدى 5 سنوات، وتبخر مياه برج التبريد، وتكاليف المعالجة الكيميائية، ونقطة التعادل المالي عند 40–60 HP.</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">قراءة الدليل الكامل ←</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>مبردات المياه الصناعية (تشيلر)</span><span>دليل 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">تحديد سعة مبردات المياه الصناعية (التشيلرات) لورش 45°C–48°C: دليل الشرق الأوسط والهند والمكسيك</a></h3>
+              <p>امنع توقفات الضغط العالي بعد الظهر في مصانع الشرق الأوسط والهند والمكسيك عبر معاملات التخفيض الحراري لحرارة 45°C–48°C ومواصفات T3 بوسيط R134a وإرشادات التركيب الخارجي.</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">قراءة الدليل الكامل ←</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>التحكم بدرجة حرارة القوالب</span><span>دليل 10</span></div>
+              <h3><a href="mtc-vs-chiller-injection-molding-guide.html">جهاز التحكم بدرجة حرارة القوالب مقابل مبرد المياه الصناعي (تشيلر): هل تحتاج كليهما؟</a></h3>
+              <p>تعرّف متى تحتاج ماكينات حقن البلاستيك إلى تشيلر وحده، أو جهاز تحكم بحرارة القوالب وحده، أو حلقة مزدوجة من جهاز تحكم مغذى بمياه تشيلر لضبط زمن الدورة وجودة المنتج.</p>
+            </div>
+            <a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">قراءة الدليل الكامل ←</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">الرئيسية</a> ·
+          <a href="../products/index.html">المنتجات</a> ·
+          <a href="../resources/index.html">الأدلة التقنية</a> ·
+          <a href="../applications.html">التطبيقات</a> ·
+          <a href="../factory.html">المصنع وضمان الجودة</a> ·
+          <a href="../contact.html">اتصل بنا</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>أدوات هندسية مجانية لحساب القدرات:</span>
+        <a href="../tools/mtc-power-calculator.html">حاسبة قدرة التسخين (kW) لجهاز التحكم بحرارة القوالب</a>
+        <a href="../tools/chiller-sizing-calculator.html">حاسبة تحديد حجم مبرد المياه الصناعي (تشيلر)</a>
+        <span style="margin-left:8px;">أسواق التصدير العالمية:</span>
+        <a href="../markets/mexico-latam.html">المكسيك وأمريكا اللاتينية</a>
+        <a href="../markets/middle-east.html">الشرق الأوسط وشمال أفريقيا</a>
+        <a href="../markets/southeast-asia.html">جنوب شرق آسيا</a>
+        <a href="../markets/india.html">الهند</a>
+        <a href="../markets/turkey.html">تركيا</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/injection-molding-chiller-sizing-formula.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/injection-molding-chiller-sizing-formula.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/injection-molding-chiller-sizing-formula.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/injection-molding-chiller-sizing-formula.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/injection-molding-chiller-sizing-formula.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/injection-molding-chiller-sizing-formula.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/injection-molding-chiller-sizing-formula.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/injection-molding-chiller-sizing-formula.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/injection-molding-chiller-sizing-formula.html" hreflang="ar" data-footer-lang="ar" class="active" aria-current="page">العربية</a>
+        <a href="../../tr/resources/injection-molding-chiller-sizing-formula.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="مرحبًا، أرغب في التحدث مع مهندس من KronTherm حول تحديد سعة المعدات والأسعار." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>استشر مهندسًا</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="مرحبًا، أرغب في التحدث مع مهندس من KronTherm حول تحديد سعة المعدات والأسعار." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="عرض سعر مباشر من المصنع" class="btn btn-primary">طلب عرض سعر</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">عرض سعر مباشر من المصنع</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">اطلب عرض سعر مباشر من المصنع</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">سيرد مهندس التطبيقات لدينا خلال ساعة عمل واحدة بالمواصفات الفنية وأسعار المصنع.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="الاسم الكامل *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="رقم واتساب / الهاتف (مع رمز الدولة) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="البريد الإلكتروني للعمل *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="اذكر الموديل، والقدرة (kW/HP)، والجهد الكهربائي المحلي (مثل 380V 50Hz أو 440V 60Hz)، والكمية..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">إرسال الطلب للحصول على سعر المصنع ←</button>
+        </form>
+        <div class="modal-divider">أو تواصل مباشرة عبر واتساب</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/ar.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

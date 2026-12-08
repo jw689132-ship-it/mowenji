@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="../../assets/images/chiller-air.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="id_ID">
@@ -129,6 +129,51 @@
           "value": "CE, ISO 9001:2015, RoHS"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Sebaiknya pabrik kami memasang chiller proses industri berpendingin udara atau berpendingin air?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pilih chiller berpendingin udara (3–60 HP) jika Anda menginginkan instalasi plug-and-play tanpa cooling tower, tanpa perpipaan air tambahan, dan perawatan pengolahan air minimal—ideal untuk ruang cetak injeksi skala kecil hingga menengah dengan ventilasi pembuangan yang baik. Pilih chiller box atau screw berpendingin air (10–200 HP) jika suhu lingkungan tinggi, ruang lantai dalam ruangan terbatas, kebisingan harus rendah, atau total beban pendinginan melebihi 30–40 HP, karena unit berpendingin air memberikan COP 15%–25% lebih tinggi dan konsumsi listrik jangka panjang yang lebih rendah."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara menentukan kapasitas chiller industri (HP / kW) untuk injection molding, blow molding, atau ekstrusi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Untuk injection molding / cetak injeksi, hitung beban panas dari kapasitas olah plastik per jam: Q (kW) = Kapasitas Resin per Jam (kg/h) × Panas Spesifik & Beban Laten (umumnya 0,14–0,22 kWh/kg tergantung PP, PE, ABS, atau PET) × margin keamanan 1,25, atau perkirakan sekitar 1 HP (≈2,9 kW pendinginan) per 35–45 ton gaya cekam (clamping force) tergantung ketebalan dinding dan kecepatan siklus. Selalu sertakan beban pendinginan oli hidrolik jika terhubung pada sirkuit yang sama. Kirimkan jenis resin, output kg/h per jam, dan tonase mesin Anda untuk lembar perhitungan terverifikasi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah chiller industri KronTherm dapat beroperasi terus-menerus tanpa trip tekanan tinggi di iklim 45°C–48°C?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Chiller standar dirancang untuk suhu lingkungan 38°C, sedangkan Seri Tropikalisasi 48°C kami mengintegrasikan kondensor-V sirip aluminium hidrofilik berukuran 30%–40% lebih besar, kipas aksial bertekanan statis tinggi, pengisian refrigeran suhu lingkungan tinggi R134a, dan komponen kelistrikan suhu tinggi Schneider. Unit ini beroperasi terus-menerus tanpa alarm tekanan tinggi (HP) pada beban puncak musim panas di Timur Tengah, India, Asia Tenggara, dan Meksiko utara."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Merek kompresor, refrigeran, dan tegangan ekspor apa saja yang dapat disediakan KronTherm?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chiller tipe box (3–40 HP) menggunakan kompresor scroll asli Emerson Copeland atau Danfoss, sedangkan chiller screw sentral (40–200 HP) menggunakan kompresor twin-screw semi-hermetik Hanbell atau Bitzer dengan kontrol kapasitas bertahap 4 tingkat atau tanpa tingkat (stepless). Pilihan refrigeran mencakup R407C, R410A, dan R134a sesuai regulasi wilayah. Kami memproduksi untuk 380V/50Hz, 220V/60Hz, 415V/50Hz, 440V/60Hz, dan 480V/60Hz dengan kepatuhan CE dan ISO 9001:2015."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dukungan komisioning, garansi, dan opsi pabrik OEM/turnkey apa saja yang tersedia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Setiap chiller diuji tekanan, dikeringkan vakum, diisi refrigeran dari pabrik, dan diuji beban selama 24 jam sebelum dikirim sehingga siap langsung disambungkan ke listrik dan pipa air dingin. KronTherm menyediakan tata letak perpipaan P&ID untuk sirkuit pendinginan sentral, komisioning video jarak jauh, garansi penuh 12 bulan, pengiriman udara 48 jam untuk sensor pengganti, katup ekspansi, pompa, dan kontaktor, serta branding OEM bagi distributor regional."
+          }
+        }
+      ]
     }
   ]
 }
@@ -147,6 +192,8 @@
           <span class="topbar-slogan">Produsen Sumber Bersertifikasi ISO 9001:2015 &amp; CE · Opsi Kondensor Tropis (Hingga Suhu Ambien 48°C)</span>
         </div>
         <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasar Ekspor</a>
           <a href="../factory.html">Pabrik &amp; QA</a>
           <a data-wa-msg="Halo, mohon penawaran harga untuk Chiller Industri KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
         </div>
@@ -216,10 +263,7 @@
           <h1 class="h1" style="margin-top:8px;font-size:clamp(1.7rem,2.8vw,2.3rem);">Chiller Proses Industri (3 HP – 200 HP)</h1>
           <p class="muted" style="margin-top:12px;">Pendinginan proses sirkuit tertutup yang andal untuk cetakan injeksi, oli hidrolik, die blow molding, dan tangki pendingin ekstrusi — tersedia tipe berpendingin udara plug-and-play dan berpendingin air efisiensi tinggi.</p>
 
-          <div class="pd-price-card">
-            <div class="pd-price-main"><span class="pd-price-label">Harga ref. pabrik</span><span class="pd-price-val">Mulai <span class="price-num" dir="ltr" data-price-val="chiller">$180</span> USD</span></div>
-            <div class="pd-price-note">* Harga dapat berubah sesuai konfigurasi</div>
-          </div>
+          <div class="pd-price-card"><div class="pd-price-main"><span class="pd-price-label">Harga ref. pabrik</span><span class="pd-price-val">Mulai <span class="price-num" dir="ltr" data-price-val="chiller">$180</span> USD</span></div><div class="pd-price-note">* Harga dapat berubah sesuai konfigurasi</div></div>
 
           <div class="pd-metrics">
             <div class="pd-metric"><span>KAPASITAS</span><strong>3–200 HP</strong></div>
@@ -327,7 +371,166 @@
         </div>
       </div>
     </section>
-  </main>
+  
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Produk</span>
+            <h2 class="h2">Sub-Model Khusus dalam Seri Ini</h2>
+            <p class="muted" style="margin-top:8px;">Jelajahi model khusus yang dirancang untuk kebutuhan suhu, lingkungan pendinginan, dan tugas daur ulang material yang spesifik.</p>
+          </div>
+          <a href="index.html#submodels" class="text-link">Semua 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Tampak depan chiller industri tipe box berpendingin udara KronTherm Seri AC" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Seri AC · Pendinginan Proses Plug-and-Play</div>
+              <h3><a href="air-cooled-box-chiller.html">Chiller Box Berpendingin Udara (Seri AC)</a></h3>
+              <p>Chiller box berpendingin udara plug-and-play dari 3 hingga 60 HP dengan kompresor scroll Copeland dan tangki baja tahan karat bawaan tanpa memerlukan cooling tower.</p>
+              <div class="submodel-meta"><span class="submodel-chip">KAPASITAS: 3–60 HP</span><span class="submodel-chip">SUHU KELUAR: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Mulai $180 USD</span>
+                <a href="air-cooled-box-chiller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="water-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="Chiller industri tipe box berpendingin air KronTherm Seri WC" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Seri WC · Kondensor COP Tinggi Mudah Dibersihkan</div>
+              <h3><a href="water-cooled-box-chiller.html">Chiller Box Berpendingin Air (Seri WC)</a></h3>
+              <p>Chiller box berpendingin air berefisiensi tinggi dari 5 hingga 80 HP dengan kondensor shell-and-tube yang mudah dibersihkan untuk ruang cetak injeksi dalam ruangan yang tenang dan cleanroom.</p>
+              <div class="submodel-meta"><span class="submodel-chip">KAPASITAS: 5–80 HP</span><span class="submodel-chip">SUHU KELUAR: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Mulai $180 USD</span>
+                <a href="water-cooled-box-chiller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="water-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="Chiller twin-screw sentral berpendingin air KronTherm Seri WCS" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Seri WCS · Pabrik Sentral Tugas Berat</div>
+              <h3><a href="water-cooled-screw-chiller.html">Chiller Screw Berpendingin Air (Seri WCS)</a></h3>
+              <p>Chiller twin-screw sentral berpendingin air dari 40 hingga 200 HP dengan kompresor Hanbell atau Bitzer dan kontrol Siemens PLC untuk pendinginan pabrik 24/7.</p>
+              <div class="submodel-meta"><span class="submodel-chip">KAPASITAS: 40–200 HP</span><span class="submodel-chip">BEBAN PENDINGINAN: 135–675 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Mulai $180 USD</span>
+                <a href="water-cooled-screw-chiller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="air-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Chiller industri twin-screw berpendingin udara outdoor KronTherm Seri ACS" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Seri ACS · Pabrik Sentral Outdoor Tanpa Cooling Tower</div>
+              <h3><a href="air-cooled-screw-chiller.html">Chiller Screw Berpendingin Udara (Seri ACS)</a></h3>
+              <p>Chiller twin-screw berpendingin udara outdoor tahan cuaca dari 30 hingga 160 HP yang dirancang untuk sirkuit air dingin sentral tanpa cooling tower di pabrik plastik dan industri.</p>
+              <div class="submodel-meta"><span class="submodel-chip">KAPASITAS: 30–160 HP</span><span class="submodel-chip">BEBAN PENDINGINAN: 90–475 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Mulai $180 USD</span>
+                <a href="air-cooled-screw-chiller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Chiller industri berpendingin udara tropikalisasi suhu ambien tinggi 48°C KronTherm AC-T48" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Seri AC-T48 · Tugas Suhu Ambien Tinggi T3 Sejati</div>
+              <h3><a href="tropical-48c-industrial-chiller.html">Chiller Tropis 48°C (Seri AC-T48)</a></h3>
+              <p>Chiller industri tropikalisasi T3 sejati berating suhu lingkungan hingga 48°C dengan kompresor R134a dan kondensor berlapis epoksi berukuran besar yang meniadakan trip tekanan tinggi musim panas.</p>
+              <div class="submodel-meta"><span class="submodel-chip">AMBIEN MAKS: Hingga 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: R134a Tekanan Rendah</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Mulai $180 USD</span>
+                <a href="tropical-48c-industrial-chiller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="low-temp-glycol-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="Chiller proses glikol suhu rendah KronTherm Seri LT" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Seri LT · Pendinginan Brine &amp; Glikol Sub-Nol</div>
+              <h3><a href="low-temp-glycol-chiller.html">Chiller Glikol Suhu Rendah (Seri LT)</a></h3>
+              <p>Chiller proses glikol sub-nol yang menyuplai brine dingin -15°C hingga 5°C dengan evaporator baja tahan karat tahan korosi untuk cetak dinding tipis, reaktor, dan rol karet.</p>
+              <div class="submodel-meta"><span class="submodel-chip">SUHU KELUAR: -15°C hingga +5°C</span><span class="submodel-chip">MEDIUM: Glikol / Brine</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Mulai $180 USD</span>
+                <a href="low-temp-glycol-chiller.html" class="text-link">Lihat Spesifikasi Lengkap →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+<section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Pertanyaan yang Sering Diajukan</span>
+            <h2 class="h2">FAQ Pembeli &amp; Teknik</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary><span>Sebaiknya pabrik kami memasang chiller proses industri berpendingin udara atau berpendingin air?</span><span class="faq-plus">+</span></summary><p>Pilih chiller berpendingin udara (3–60 HP) jika Anda menginginkan instalasi plug-and-play tanpa cooling tower, tanpa perpipaan air tambahan, dan perawatan pengolahan air minimal—ideal untuk ruang cetak injeksi skala kecil hingga menengah dengan ventilasi pembuangan yang baik. Pilih chiller box atau screw berpendingin air (10–200 HP) jika suhu lingkungan tinggi, ruang lantai dalam ruangan terbatas, kebisingan harus rendah, atau total beban pendinginan melebihi 30–40 HP, karena unit berpendingin air memberikan COP 15%–25% lebih tinggi dan konsumsi listrik jangka panjang yang lebih rendah.</p></details>
+          <details class="faq-item"><summary><span>Bagaimana cara menentukan kapasitas chiller industri (HP / kW) untuk injection molding, blow molding, atau ekstrusi?</span><span class="faq-plus">+</span></summary><p>Untuk injection molding / cetak injeksi, hitung beban panas dari kapasitas olah plastik per jam: Q (kW) = Kapasitas Resin per Jam (kg/h) × Panas Spesifik &amp; Beban Laten (umumnya 0,14–0,22 kWh/kg tergantung PP, PE, ABS, atau PET) × margin keamanan 1,25, atau perkirakan sekitar 1 HP (≈2,9 kW pendinginan) per 35–45 ton gaya cekam (clamping force) tergantung ketebalan dinding dan kecepatan siklus. Selalu sertakan beban pendinginan oli hidrolik jika terhubung pada sirkuit yang sama. Kirimkan jenis resin, output kg/h per jam, dan tonase mesin Anda untuk lembar perhitungan terverifikasi.</p></details>
+          <details class="faq-item"><summary><span>Apakah chiller industri KronTherm dapat beroperasi terus-menerus tanpa trip tekanan tinggi di iklim 45°C–48°C?</span><span class="faq-plus">+</span></summary><p>Ya. Chiller standar dirancang untuk suhu lingkungan 38°C, sedangkan Seri Tropikalisasi 48°C kami mengintegrasikan kondensor-V sirip aluminium hidrofilik berukuran 30%–40% lebih besar, kipas aksial bertekanan statis tinggi, pengisian refrigeran suhu lingkungan tinggi R134a, dan komponen kelistrikan suhu tinggi Schneider. Unit ini beroperasi terus-menerus tanpa alarm tekanan tinggi (HP) pada beban puncak musim panas di Timur Tengah, India, Asia Tenggara, dan Meksiko utara.</p></details>
+          <details class="faq-item"><summary><span>Merek kompresor, refrigeran, dan tegangan ekspor apa saja yang dapat disediakan KronTherm?</span><span class="faq-plus">+</span></summary><p>Chiller tipe box (3–40 HP) menggunakan kompresor scroll asli Emerson Copeland atau Danfoss, sedangkan chiller screw sentral (40–200 HP) menggunakan kompresor twin-screw semi-hermetik Hanbell atau Bitzer dengan kontrol kapasitas bertahap 4 tingkat atau tanpa tingkat (stepless). Pilihan refrigeran mencakup R407C, R410A, dan R134a sesuai regulasi wilayah. Kami memproduksi untuk 380V/50Hz, 220V/60Hz, 415V/50Hz, 440V/60Hz, dan 480V/60Hz dengan kepatuhan CE dan ISO 9001:2015.</p></details>
+          <details class="faq-item"><summary><span>Dukungan komisioning, garansi, dan opsi pabrik OEM/turnkey apa saja yang tersedia?</span><span class="faq-plus">+</span></summary><p>Setiap chiller diuji tekanan, dikeringkan vakum, diisi refrigeran dari pabrik, dan diuji beban selama 24 jam sebelum dikirim sehingga siap langsung disambungkan ke listrik dan pipa air dingin. KronTherm menyediakan tata letak perpipaan P&amp;ID untuk sirkuit pendinginan sentral, komisioning video jarak jauh, garansi penuh 12 bulan, pengiriman udara 48 jam untuk sensor pengganti, katup ekspansi, pompa, dan kontaktor, serta branding OEM bagi distributor regional.</p></details>
+        </div>
+      </div>
+    </section>
+<section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Panduan Teknis</span>
+            <h2 class="h2">Panduan Teknik Terkait</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">Semua 16 Panduan →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLER INDUSTRI</span><span>PANDUAN 02</span></div>
+              <h3><a href="../resources/injection-molding-chiller-sizing-formula.html">Rumus Perhitungan Tonase &amp; HP Chiller Injection Molding (Dengan Tabel 100T–1000T)</a></h3>
+              <p>Hitung tonase, kW, dan HP chiller injection molding yang tepat menggunakan rumus entalpi resin, faktor derating ambien, dan tabel pemilihan mesin cetak 100T–1000T terverifikasi.</p>
+            </div>
+            <a href="../resources/injection-molding-chiller-sizing-formula.html" class="text-link">Baca Panduan Lengkap →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLER INDUSTRI</span><span>PANDUAN 06</span></div>
+              <h3><a href="../resources/air-cooled-vs-water-cooled-chiller-guide.html">Chiller Industri Berpendingin Udara vs. Berpendingin Air: Perbandingan Listrik, Air &amp; TCO 5 Tahun</a></h3>
+              <p>Bandingkan chiller industri berpendingin udara dan berpendingin air mencakup konsumsi listrik 5 tahun, penguapan air cooling tower, biaya kimia pengolahan air, dan titik impas TCO 40–60 HP.</p>
+            </div>
+            <a href="../resources/air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Baca Panduan Lengkap →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLER INDUSTRI</span><span>PANDUAN 08</span></div>
+              <h3><a href="../resources/high-ambient-48c-chiller-guide.html">Menghitung Ukuran Chiller Industri untuk Bengkel 45°C–48°C: Panduan Timur Tengah, India &amp; Meksiko</a></h3>
+              <p>Cegah trip tekanan tinggi siang hari di pabrik Timur Tengah, India, dan Meksiko dengan faktor derating chiller 45°C–48°C, spesifikasi T3 R134a, dan pedoman instalasi outdoor.</p>
+            </div>
+            <a href="../resources/high-ambient-48c-chiller-guide.html" class="text-link">Baca Panduan Lengkap →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+</main>
 
   <footer class="site-footer">
     <div class="container">
@@ -336,6 +539,7 @@
         <span><a href="../index.html">Beranda</a> · <a href="index.html">Produk</a> · <a href="../contact.html">Kontak</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>Alat Perhitungan Teknik Gratis:</span> <a href="../tools/mtc-power-calculator.html">Kalkulator Daya kW MTC</a> <a href="../tools/chiller-sizing-calculator.html">Kalkulator Kapasitas Chiller</a> <span style="margin-left:8px;">Pasar Ekspor Global:</span> <a href="../markets/mexico-latam.html">Meksiko &amp; Amerika Latin</a> <a href="../markets/middle-east.html">Timur Tengah &amp; MENA</a> <a href="../markets/southeast-asia.html">Asia Tenggara</a> <a href="../markets/india.html">India</a> <a href="../markets/turkey.html">Turki</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../products/industrial-chiller.html" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/products/industrial-chiller.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

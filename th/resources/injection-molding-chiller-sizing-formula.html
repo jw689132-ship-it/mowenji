@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/injection-molding-chiller-sizing-formula.html">
+  <title>สูตรคำนวณและตารางเลือกขนาดชิลเลอร์สำหรับงานฉีดพลาสติก | KronTherm</title>
+  <meta name="description" content="คำนวณขนาดตันความเย็นและแรงม้า (HP) ของชิลเลอร์งานฉีดพลาสติกอย่างแม่นยำด้วยสูตรเอนทาลปีเม็ดพลาสติก ตัวอย่างการคำนวณ และตารางเทียบขนาด 100T–1000T จาก KronTherm">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/th/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/injection-molding-chiller-sizing-formula.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/chiller-air.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="สูตรคำนวณและตารางเลือกขนาดชิลเลอร์สำหรับงานฉีดพลาสติก | KronTherm">
+  <meta property="og:description" content="คำนวณขนาดตันความเย็นและแรงม้า (HP) ของชิลเลอร์งานฉีดพลาสติกอย่างแม่นยำด้วยสูตรเอนทาลปีเม็ดพลาสติก ตัวอย่างการคำนวณ และตารางเทียบขนาด 100T–1000T จาก KronTherm">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/th/resources/injection-molding-chiller-sizing-formula.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="สูตรคำนวณและตารางเลือกขนาดชิลเลอร์สำหรับงานฉีดพลาสติก | KronTherm">
+  <meta name="twitter:description" content="คำนวณขนาดตันความเย็นและแรงม้า (HP) ของชิลเลอร์งานฉีดพลาสติกอย่างแม่นยำด้วยสูตรเอนทาลปีเม็ดพลาสติก ตัวอย่างการคำนวณ และตารางเทียบขนาด 100T–1000T จาก KronTherm">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "หน้าแรก",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "คู่มือทางเทคนิค",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "สูตรคำนวณตันความเย็นและแรงม้า (HP) ชิลเลอร์",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/resources/injection-molding-chiller-sizing-formula.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "สูตรคำนวณตันความเย็นและแรงม้า (HP) ชิลเลอร์สำหรับงานฉีดพลาสติก (พร้อมตาราง 100T–1000T)",
+      "description": "คำนวณขนาดตันความเย็นและแรงม้า (HP) ของชิลเลอร์งานฉีดพลาสติกอย่างแม่นยำด้วยสูตรเอนทาลปีเม็ดพลาสติก ตัวอย่างการคำนวณ และตารางเทียบขนาด 100T–1000T จาก KronTherm",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/chiller-air.jpg"
+      ],
+      "inLanguage": "th",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/th/resources/injection-molding-chiller-sizing-formula.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "เครื่องฉีดพลาสติกขนาด 500 ตัน ต้องใช้ชิลเลอร์ขนาดกี่ตันความเย็น?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "สำหรับงานฉีด PP หรือ ABS ทั่วไปบนเครื่องฉีด 500T (ปริมาณผลิต 80–130 kg/h) การหล่อเย็นแม่พิมพ์มักต้องการ 11–17.5 kW (3.1–5.0 RT) ซึ่งเหมาะกับชิลเลอร์ระบายความร้อนด้วยอากาศขนาด 8–10 HP ที่อุณหภูมิแวดล้อม 35°C แต่หากฉีดบรรจุภัณฑ์ผนังบางความเร็วสูงที่ 180+ kg/h หรืออยู่ในโรงงานร้อน 45°C ให้ขยับขึ้นเป็น 12–15 HP"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ชิลเลอร์งานฉีดพลาสติกควรใช้หล่อเย็นน้ำมันไฮดรอลิกของเครื่องฉีดด้วยหรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "สำหรับโรงงานส่วนใหญ่ ไม่ควร น้ำมันไฮดรอลิกต้องการน้ำหล่อเย็นที่ 28°C–32°C ซึ่งคูลลิ่งทาวเวอร์ต้นทุนต่ำจัดการได้อย่างมีประสิทธิภาพ การดึงน้ำเย็น 10°C จากชิลเลอร์มาหล่อเย็นน้ำมันไฮดรอลิกจะกินกำลังชิลเลอร์เพิ่มขึ้น 25%–35% และทำให้ค่าไฟต่อ kW ความร้อนที่ระบายเพิ่มขึ้นสองเท่า จึงควรใช้ชิลเลอร์หล่อเย็นน้ำมันเฉพาะโรงงานระบบปิดที่ขาดแคลนน้ำหรือโรงงานขนาดเล็ก 1–2 เครื่องฉีดเท่านั้น"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ค่าผลต่างอุณหภูมิน้ำเย็น ΔT ระหว่างขาเข้า-ขาออกแม่พิมพ์ฉีดที่เหมาะสมคือเท่าไร?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ตั้งเป้าผลต่างอุณหภูมิ (ΔT) ระหว่างทางเข้าและทางออกแม่พิมพ์ไว้ที่ 2°C–3°C สำหรับชิ้นงานความแม่นยำสูง และห้ามเกิน 5°C ค่า ΔT ที่สูงกว่า 5°C บ่งชี้ว่าความเร็วการไหลไม่เพียงพอ ทำให้เกิดการหดตัวไม่สม่ำเสมอ ชิ้นงานบิดงอ และจุดสะสมความร้อนบริเวณปุ่มหนาหรือเกตฉีด"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ชิลเลอร์ 1 HP แปลงเป็น kW และตันความเย็น (RT) ได้เท่าไร?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "สำหรับเครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์) ในงานพลาสติกที่พิกัดมาตรฐาน (น้ำขาออก 7°C–10°C, แวดล้อม 35°C) ขนาด 1 HP อ้างอิงให้กำลังประมาณ 2.9–3.0 kW (0.83–0.85 RT) ในรุ่นระบายความร้อนด้วยอากาศ และ 3.3–3.5 kW (0.94–1.00 RT) ในรุ่นระบายความร้อนด้วยน้ำ ควรตรวจสอบค่า kW ความเย็นตามพิกัดจริงเสมอแทนการดูแค่แรงม้ามอเตอร์"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/injection-molding-chiller-sizing-formula.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ผู้ผลิตต้นทางมาตรฐาน ISO 9001:2015 และ CE · จัดส่งอะไหล่ทั่วโลกภายใน 48 ชั่วโมง</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a>
+          <a data-wa-msg="สวัสดี ฉันต้องการขอราคาโรงงานและคำแนะนำในการเลือกขนาดเครื่องจาก KronTherm" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>ระบบควบคุมอุณหภูมิและอุปกรณ์เสริมอุตสาหกรรม</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">ผลิตภัณฑ์</a>
+            <a href="../applications.html">การใช้งาน</a>
+            <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+            <a href="../resources/index.html" class="active">คู่มือทางเทคนิค</a>
+            <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+            <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+            <a href="../contact.html">ติดต่อเรา</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="สวัสดี ฉันต้องการขอราคาโรงงานและคำแนะนำในการเลือกขนาดเครื่องจาก KronTherm" class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="ใบเสนอราคาตรงจากโรงงาน" class="btn btn-primary btn-sm">ขอใบเสนอราคา</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">ผลิตภัณฑ์</a>
+          <a href="../applications.html">การใช้งาน</a>
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a>
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+          <a href="../contact.html">ติดต่อเรา</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">หน้าแรก</a> /
+      <a href="index.html">คู่มือทางเทคนิค</a> /
+      <strong>สูตรคำนวณตันความเย็นและแรงม้า (HP) ชิลเลอร์</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">คู่มือ 02 · เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">สูตรคำนวณตันความเย็นและแรงม้า (HP) ชิลเลอร์สำหรับงานฉีดพลาสติก (พร้อมตาราง 100T–1000T)</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">โดยทีมวิศวกรรมความร้อน KronTherm · อัปเดตปี 2026 · ใช้เวลาอ่าน 8 นาที</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="สูตรคำนวณตันความเย็นและแรงม้า (HP) ชิลเลอร์สำหรับงานฉีดพลาสติก (พร้อมตาราง 100T–1000T)" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">หลักเกณฑ์วิศวกรรมฉบับย่อ</div>
+          <p>สำหรับการประเมินขนาดเบื้องต้นอย่างรวดเร็ว ให้จัดสรรความเย็น 1 ตันความเย็น (3.52 kW) ต่อแรงปิดแม่พิมพ์ 50–60 ตันสำหรับพลาสติกกลุ่มกึ่งผลึกที่รอบผลิตเร็ว (PP, HDPE, PA) หรือต่อ 70–85 ตันสำหรับพลาสติกกลุ่มอสัณฐาน (ABS, PS, PC) แต่ก่อนสั่งซื้อจริงควรตรวจสอบภาระดึงความร้อนแม่พิมพ์สุทธิจากปริมาณพลาสติกต่อชั่วโมงเสมอ (kg/h × ΔH ÷ 3,600) คูณด้วยค่าเผื่อความปลอดภัย 1.20–1.30 และคำนวณค่าลดทอนตามอุณหภูมิแวดล้อมเมื่ออากาศในโรงงานสูงกว่า 35°C</p>
+        </div>
+
+      <h2>1. สูตรหลักในการคำนวณขนาดชิลเลอร์จากปริมาณการผลิตพลาสติก</h2>
+      <p>การเลือกขนาดชิลเลอร์งานฉีดพลาสติกโดยดูจากแรงปิดแม่พิมพ์ (ตัน) เพียงอย่างเดียวมักทำให้ไลน์บรรจุภัณฑ์ผนังบางได้เครื่องเล็กเกินไปถึง 30% และทำให้เครื่องฉีดชิ้นงานเทคนิคผนังหนาได้เครื่องใหญ่เกินจำเป็นถึง 40% ภาระความร้อนจริงที่เข้าสู่โพรงแม่พิมพ์มาจากมวลของพลาสติกหลอมเหลวที่ฉีดต่อชั่วโมงและค่าเอนทาลปีรวม (ความร้อนสัมผัสและค่ายความร้อนแฝงของการตกผลึก) ที่ต้องดึงออกระหว่างอุณหภูมิหลอมเหลวจนถึงอุณหภูมิปลดชิ้นงาน</p>
+      <p>สูตรหล่อเย็นแม่พิมพ์หลัก: Q_mold (kW) = [M (kg/h) × ΔH (kJ/kg)] ÷ 3,600 แปลง kW เป็นตันความเย็น (RT) โดยหารด้วย 3.517 (1 RT = 3.517 kW = 3,024 kcal/h = 12,000 BTU/h) หากต้องการหาแรงม้าอ้างอิง (HP) ของชิลเลอร์ระบายความร้อนด้วยอากาศที่อุณหภูมิแวดล้อมมาตรฐาน 35°C และน้ำขาออก 7°C–10°C ให้หารภาระทำความเย็นออกแบบ (kW) ด้วย 2.9–3.0 kW/HP (หรือ 3.3–3.5 kW/HP สำหรับชิลเลอร์ระบายความร้อนด้วยน้ำ)</p>
+      <ul><li>ปริมาณพลาสติกต่อชั่วโมง M (kg/h) = [น้ำหนักช็อตรวมทางวิ่งเย็น (g) ÷ 1,000] × [3,600 ÷ รอบเวลาฉีด (s)]</li><li>พอลิเมอร์กึ่งผลึก (PP, HDPE, LDPE, POM, PA) คายความร้อนแฝงของการหลอมเหลวจำนวนมากขณะแข็งตัว จึงต้องการกำลังทำความเย็นต่อกิโลกรัมมากกว่าพลาสติกอสัณฐาน (ABS, PS, PMMA) ถึง 55%–85%</li><li>เพิ่มค่าเผื่อความปลอดภัยในการออกแบบ 1.20–1.25 เพื่อครอบคลุมการแผ่รังสีความร้อนจากท่อร่วมฮอตรันเนอร์ การรับความร้อนตามแนวท่อน้ำเย็น และการเร่งลดรอบเวลาฉีดในอนาคต</li><li>ควรแยกวงจรหล่อเย็นน้ำมันไฮดรอลิกไปใช้คูลลิ่งทาวเวอร์ 28°C–32°C ทุกครั้งที่ทำได้ เพราะการใช้น้ำเย็น 10°C จากชิลเลอร์มาหล่อเย็นน้ำมันไฮดรอลิกเป็นการสิ้นเปลืองกำลังชิลเลอร์ถึง 25%–35% กับความร้อนเกรดต่ำ</li></ul>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>ชนิดเม็ดพลาสติก</th><th>โครงสร้างพอลิเมอร์</th><th>อุณหภูมิหลอม → ปลดชิ้นงาน</th><th>ความร้อนที่ต้องดึงออก ΔH (kJ/kg)</th><th>ปริมาณการผลิตต่อ 1 RT (3.52 kW)</th></tr></thead><tbody>
+            <tr><td>HDPE</td><td>กึ่งผลึก (Semi-crystalline)</td><td>220°C → 65°C</td><td>550 kJ/kg</td><td>23.0 kg/h</td></tr>
+            <tr><td>PA6 / PA66 (ไนลอน)</td><td>กึ่งผลึก (Semi-crystalline)</td><td>275°C → 95°C</td><td>510 kJ/kg</td><td>24.8 kg/h</td></tr>
+            <tr><td>PP (โพลีโพรพิลีน)</td><td>กึ่งผลึก (Semi-crystalline)</td><td>220°C → 70°C</td><td>460 kJ/kg</td><td>27.5 kg/h</td></tr>
+            <tr><td>LDPE</td><td>กึ่งผลึก (Semi-crystalline)</td><td>200°C → 60°C</td><td>470 kJ/kg</td><td>26.9 kg/h</td></tr>
+            <tr><td>PET (พรีฟอร์ม)</td><td>หล่อเย็นเร็วฉับพลัน</td><td>275°C → 75°C</td><td>400 kJ/kg</td><td>31.6 kg/h</td></tr>
+            <tr><td>PC (โพลีคาร์บอเนต)</td><td>อสัณฐาน (Amorphous)</td><td>290°C → 110°C</td><td>330 kJ/kg</td><td>38.4 kg/h</td></tr>
+            <tr><td>ABS</td><td>อสัณฐาน (Amorphous)</td><td>230°C → 75°C</td><td>300 kJ/kg</td><td>42.2 kg/h</td></tr>
+            <tr><td>PS / GPPS</td><td>อสัณฐาน (Amorphous)</td><td>210°C → 70°C</td><td>250 kJ/kg</td><td>50.6 kg/h</td></tr>
+            <tr><td>PVC แข็ง</td><td>อสัณฐาน (Amorphous)</td><td>185°C → 65°C</td><td>195 kJ/kg</td><td>64.9 kg/h</td></tr>
+          </tbody></table></div>
+      <h2>2. ตัวอย่างการคำนวณขนาดทีละขั้นตอน (เครื่องฉีด PP ขนาด 350T)</h2>
+      <p>พิจารณาเครื่องฉีดพลาสติกเซอร์โวไฮดรอลิกขนาด 350 ตันที่ผลิตคลิปแต่งรถยนต์ด้วยโพลีโพรพิลีน (PP) แม่พิมพ์ทางวิ่งเย็น 4 คาวิตี้มีน้ำหนักช็อตรวม 420 g (0.42 kg) เดินเครื่องที่รอบเวลา 24 วินาทีในโรงงานที่อากาศฤดูร้อนสูงถึง 40°C โดยชุดหล่อเย็นน้ำมันไฮดรอลิกต่ออยู่กับคูลลิ่งทาวเวอร์เดิม ดังนั้นชิลเลอร์จะรับภาระหล่อเย็นแม่พิมพ์เพียงอย่างเดียว</p>
+      <p>ขั้นตอนที่ 1 — คำนวณปริมาณการผลิตต่อชั่วโมง: 3,600 ÷ 24 s = 150 ช็อต/ชม.; M = 0.42 kg × 150 = 63 kg/h ขั้นตอนที่ 2 — ภาระความร้อนแม่พิมพ์สุทธิ: Q_mold = (63 × 460) ÷ 3,600 = 8.05 kW (2.29 RT) ขั้นตอนที่ 3 — คูณค่าเผื่อความปลอดภัย 1.25 สำหรับการสูญเสียที่ท่อร่วมและเผื่อลดรอบเวลา: Q_design = 8.05 × 1.25 = 10.06 kW (2.86 RT) ขั้นตอนที่ 4 — ลดทอนกำลังสำหรับอากาศแวดล้อม 40°C (ชิลเลอร์ระบายอากาศมาตรฐานสูญเสียกำลัง ~12% ที่ 40°C เทียบกับพิกัดแค็ตตาล็อก 35°C): Q_nominal = 10.06 ÷ 0.88 = 11.43 kW (3.25 RT) ขั้นตอนที่ 5 — แปลงเป็นแรงม้าชิลเลอร์ระบายอากาศ: 11.43 ÷ 2.9 = 3.94 HP ดังนั้นจึงควรเลือกรุ่นชิลเลอร์อุตสาหกรรมระบายความร้อนด้วยอากาศขนาด 5 HP (~14.5 kW พิกัดที่ 35°C)</p>
+      <ul><li>ตรวจสอบอัตราการไหลน้ำเย็น: อัตราไหล (L/min) = (Q_design kW × 14.33) ÷ ΔT สำหรับ 10.06 kW ที่ผลต่างอุณหภูมิแม่พิมพ์ 3°C อัตราไหลที่ต้องใช้ = (10.06 × 14.33) ÷ 3 = 48.1 L/min (2.88 m³/h)</li><li>ตรวจสอบแรงส่งปั๊ม (Pump Head): แม่พิมพ์หลายคาวิตี้มาตรฐานที่มีข้อต่อสวมเร็วต้องการความดันต่าง 2.5–3.5 bar (เฮด 25–35 m) เพื่อคงสภาพการไหลแบบปั่นป่วน (เลขเรย์โนลด์ส Re &gt; 4,000) ทั่วทุกวงจรขนาน</li><li>หากเครื่องฉีดนี้โอนภาระความร้อนน้ำมันไฮดรอลิกอีก 6.0 kW มาที่ชิลเลอร์ด้วย ภาระออกแบบรวมจะพุ่งเป็น 17.5 kW ทำให้ต้องใช้ชิลเลอร์ขนาด 8 HP แทน 5 HP</li></ul>
+      <h2>3. ตารางเทียบขนาดชิลเลอร์งานฉีดพลาสติก 100T–1000T</h2>
+      <p>เมื่อวางผังห้องฉีดพลาสติกใหม่หรือจัดทำงบประมาณระบบหล่อเย็นรวมศูนย์ก่อนทราบน้ำหนักช็อตจริงของแม่พิมพ์ สามารถใช้ตารางอ้างอิงตามขนาดตันเครื่องฉีดด้านล่างนี้ ค่าทั้งหมดอ้างอิงการหล่อเย็นแม่พิมพ์โดยเฉพาะที่น้ำขาจ่าย 10°C–12°C อากาศแวดล้อม 35°C และการผลิตผสม PP/ABS ที่มีสัดส่วนทางวิ่งเย็นทั่วไป</p>
+      <p>สำหรับเครื่องฉีดบรรจุภัณฑ์ผนังบางความเร็วสูง (เช่น กล่องอาหาร IML รอบเวลา 5–8 วินาที) หรือไลน์พรีฟอร์ม PET ให้ขยับขนาดชิลเลอร์เพิ่มขึ้น 1 ถึง 2 ระดับจากคอลัมน์มาตรฐาน เพราะปริมาณพลาสติกต่อชั่วโมง (kg/h) สูงกว่างานฉีดทั่วไปราวสองเท่า</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>แรงปิดแม่พิมพ์เครื่องฉีด</th><th>ปริมาณการผลิตทั่วไป (kg/h)</th><th>ภาระแม่พิมพ์สุทธิ (kW / RT)</th><th>ขนาด HP ระบายอากาศที่แนะนำ</th><th>อัตราไหลเป้าหมาย (L/min ที่ ΔT 3°C)</th></tr></thead><tbody>
+            <tr><td>100T</td><td>15–25 kg/h</td><td>2.0–3.2 kW (0.6–0.9 RT)</td><td>2–3 HP</td><td>10–16 L/min</td></tr>
+            <tr><td>160T</td><td>25–40 kg/h</td><td>3.5–5.5 kW (1.0–1.6 RT)</td><td>3 HP</td><td>17–26 L/min</td></tr>
+            <tr><td>250T</td><td>40–65 kg/h</td><td>5.5–8.5 kW (1.6–2.4 RT)</td><td>5 HP</td><td>26–41 L/min</td></tr>
+            <tr><td>350T</td><td>55–90 kg/h</td><td>7.5–12.0 kW (2.1–3.4 RT)</td><td>5–8 HP</td><td>36–57 L/min</td></tr>
+            <tr><td>500T</td><td>80–130 kg/h</td><td>11.0–17.5 kW (3.1–5.0 RT)</td><td>8–10 HP</td><td>53–84 L/min</td></tr>
+            <tr><td>650T</td><td>110–175 kg/h</td><td>15.0–23.0 kW (4.3–6.5 RT)</td><td>10–12 HP</td><td>72–110 L/min</td></tr>
+            <tr><td>800T</td><td>140–220 kg/h</td><td>19.0–29.0 kW (5.4–8.2 RT)</td><td>12–15 HP</td><td>91–139 L/min</td></tr>
+            <tr><td>1,000T</td><td>180–280 kg/h</td><td>24.0–37.0 kW (6.8–10.5 RT)</td><td>15–20 HP</td><td>115–177 L/min</td></tr>
+          </tbody></table></div>
+      <h2>4. ค่าแฟกเตอร์ความหลากหลาย (Diversity Factor) ของชิลเลอร์รวมศูนย์ในโรงงานหลายเครื่องฉีด</h2>
+      <p>เมื่อคำนวณขนาดระบบน้ำเย็นรวมศูนย์ที่จ่ายให้เครื่องฉีดพลาสติก 6 ถึง 30 เครื่อง การนำโหลดสูงสุดตามป้ายของทุกเครื่องมาบวกรวมกันโดยไม่ใช้แฟกเตอร์ความหลากหลายจะทำให้ระบบใหญ่เกินความจำเป็นและเกิดการตัดต่อถี่ในกะโหลดต่ำ ในทางกลับกัน หากตั้งค่าแฟกเตอร์ต่ำเกินไป แม่พิมพ์จะขาดความเย็นในช่วงบ่ายฤดูร้อนที่ทุกเครื่องเดินงานกล่อง PP พร้อมกัน</p>
+      <p>ในโรงงานหลายเครื่องฉีด ให้ใช้แฟกเตอร์ความหลากหลาย 0.85 สำหรับ 4–8 เครื่อง, 0.80 สำหรับ 9–15 เครื่อง และ 0.75 สำหรับ 16 เครื่องขึ้นไปที่ผลิตชิ้นงานคละรุ่น ยกเว้นทุกเครื่องเดินงานแม่พิมพ์บรรจุภัณฑ์ต่อเนื่องเหมือนกันตลอด 24/7 ให้ใช้ 0.95–1.00 ควรจับคู่ระบบรวมศูนย์กับชิลเลอร์สโครลสองวงจรหรือชิลเลอร์สกรู Hanbell (แบ่งสเตจ 25%–50%–75%–100%) ร่วมกับถังพักน้ำหุ้มฉนวนขนาด 10–15 ลิตรต่อ kW ความเย็น เพื่อรักษาอุณหภูมิน้ำให้เสถียรภายใน ±0.5°C</p>
+      <ul><li>หลักเกณฑ์ขนาดถังพักน้ำ: ชิลเลอร์รวมศูนย์ขนาด 100 kW ต้องการถังพักน้ำสเตนเลสหุ้มฉนวนขนาด 1,000–1,500 L เพื่อป้องกันคอมเพรสเซอร์สตาร์ตซ้ำถี่ระหว่างการเปลี่ยนแม่พิมพ์</li><li>ติดตั้งวงจรปั๊มกระบวนการผลิตรองแบบอินเวอร์เตอร์ปรับรอบ (VFD) เพื่อคงแรงดันท่อเมนให้คงที่ที่ 3.5–4.0 bar ไม่ว่าจะเปิดใช้งาน 4 เครื่องหรือ 20 เครื่อง</li><li>ใช้ชิลเลอร์อิสระคู่ (ระบบสำรอง N+1 หรือ 2×50%) สำหรับโรงงานที่ต้องการกำลังเกิน 60 HP เพื่อให้การล้างคอนเดนเซอร์ตามรอบไม่กระทบให้การผลิตต้องหยุดชะงัก</li></ul>
+      <h2>5. กับดักการคำนวณขนาด 4 ประการที่ทำให้รอบเวลาผลิตยืดเยื้อ</h2>
+      <p>แม้ค่า kW ที่คำนวณบนกระดาษจะตรงกับภาระความร้อนของเม็ดพลาสติก แต่หน้างานจริงโรงงานฉีดมักสูญเสียกำลังทำความเย็นจริงจากความไม่สอดคล้องของอุณหภูมิน้ำเย็น ความร้อนแวดล้อม และการออกแบบระบบท่อที่ไม่เหมาะสม การแก้ไขปัจจัยทั้ง 4 ประการตั้งแต่ขั้นตอนเลือกรุ่นจะช่วยป้องกันปัญหารอบเวลาฉีดช้าลงเรื้อรังในช่วงฤดูร้อน</p>
+      <p>อย่านึกว่าแรงม้าอ้างอิง (HP) จะให้ความเย็นเท่ากันทุกผู้ผลิตหรือทุกจุดทำงาน การลดอุณหภูมิน้ำเย็นขาจ่ายจาก 12°C ลงเหลือ 6°C ทำให้กำลังทำความเย็นของคอมเพรสเซอร์ลดลงราว 15%–18% เนื่องจากความหนาแน่นก๊าซด้านดูดลดลง ควรขอกราฟสมรรถนะชิลเลอร์ที่อุณหภูมิน้ำขาออกจริง (LWT) และอุณหภูมิแวดล้อมสูงสุดช่วงฤดูร้อนเสมอ</p>
+      <ul><li>มองข้ามอุณหภูมิน้ำขาออก (LWT): ชิลเลอร์ 10 HP ที่ให้กำลัง 30 kW ณ LWT 12°C อาจให้กำลังเพียง 25 kW ณ LWT 6°C</li><li>สายยางแม่พิมพ์และข้อต่อสวมเร็วมีขนาดเล็กเกินไป: การลดขนาดรูในสายยางจาก 12 mm เหลือ 8 mm ทำให้แรงดันตกเพิ่มขึ้น 4 เท่า จนการไหลกลายเป็นแบบราบเรียบ (Re &lt; 2,300) และทำให้การถ่ายเทความร้อนลดลงถึง 50%</li><li>แม่พิมพ์เป็นเหงื่อ (หยดน้ำเกาะ) ในโรงงานชื้น: ในภูมิอากาศความชื้นสัมพัทธ์ 75%+ (เอเชียตะวันออกเฉียงใต้ ชายฝั่งอินเดีย จีนตอนใต้) น้ำเย็นต่ำกว่า 12°C–14°C จะกลั่นตัวเป็นหยดน้ำบนหน้าแม่พิมพ์ ควรตรวจจุดน้ำค้างหรือใช้เครื่องลดความชื้นแม่พิมพ์แทนการตั้ง 7°C โดยไม่ตรวจสอบ</li><li>วางชิลเลอร์ระบายความร้อนด้วยอากาศไว้ในอาคารโดยไม่ต่อท่อดักท์ระบายลมร้อน: ชิลเลอร์ทุกๆ 10 HP จะคายความร้อน ~38 kW เข้าสู่ห้อง ทำให้อากาศแวดล้อมพุ่งเกิน 42°C และกระตุ้นสัญญาณตัดแรงดันสูง</li></ul>
+
+        <h2 style="margin-top:42px;">คำถามที่พบบ่อย</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>เครื่องฉีดพลาสติกขนาด 500 ตัน ต้องใช้ชิลเลอร์ขนาดกี่ตันความเย็น?</span><span class="faq-plus">+</span></summary><p>สำหรับงานฉีด PP หรือ ABS ทั่วไปบนเครื่องฉีด 500T (ปริมาณผลิต 80–130 kg/h) การหล่อเย็นแม่พิมพ์มักต้องการ 11–17.5 kW (3.1–5.0 RT) ซึ่งเหมาะกับชิลเลอร์ระบายความร้อนด้วยอากาศขนาด 8–10 HP ที่อุณหภูมิแวดล้อม 35°C แต่หากฉีดบรรจุภัณฑ์ผนังบางความเร็วสูงที่ 180+ kg/h หรืออยู่ในโรงงานร้อน 45°C ให้ขยับขึ้นเป็น 12–15 HP</p></details>
+        <details class="faq-item"><summary><span>ชิลเลอร์งานฉีดพลาสติกควรใช้หล่อเย็นน้ำมันไฮดรอลิกของเครื่องฉีดด้วยหรือไม่?</span><span class="faq-plus">+</span></summary><p>สำหรับโรงงานส่วนใหญ่ ไม่ควร น้ำมันไฮดรอลิกต้องการน้ำหล่อเย็นที่ 28°C–32°C ซึ่งคูลลิ่งทาวเวอร์ต้นทุนต่ำจัดการได้อย่างมีประสิทธิภาพ การดึงน้ำเย็น 10°C จากชิลเลอร์มาหล่อเย็นน้ำมันไฮดรอลิกจะกินกำลังชิลเลอร์เพิ่มขึ้น 25%–35% และทำให้ค่าไฟต่อ kW ความร้อนที่ระบายเพิ่มขึ้นสองเท่า จึงควรใช้ชิลเลอร์หล่อเย็นน้ำมันเฉพาะโรงงานระบบปิดที่ขาดแคลนน้ำหรือโรงงานขนาดเล็ก 1–2 เครื่องฉีดเท่านั้น</p></details>
+        <details class="faq-item"><summary><span>ค่าผลต่างอุณหภูมิน้ำเย็น ΔT ระหว่างขาเข้า-ขาออกแม่พิมพ์ฉีดที่เหมาะสมคือเท่าไร?</span><span class="faq-plus">+</span></summary><p>ตั้งเป้าผลต่างอุณหภูมิ (ΔT) ระหว่างทางเข้าและทางออกแม่พิมพ์ไว้ที่ 2°C–3°C สำหรับชิ้นงานความแม่นยำสูง และห้ามเกิน 5°C ค่า ΔT ที่สูงกว่า 5°C บ่งชี้ว่าความเร็วการไหลไม่เพียงพอ ทำให้เกิดการหดตัวไม่สม่ำเสมอ ชิ้นงานบิดงอ และจุดสะสมความร้อนบริเวณปุ่มหนาหรือเกตฉีด</p></details>
+        <details class="faq-item"><summary><span>ชิลเลอร์ 1 HP แปลงเป็น kW และตันความเย็น (RT) ได้เท่าไร?</span><span class="faq-plus">+</span></summary><p>สำหรับเครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์) ในงานพลาสติกที่พิกัดมาตรฐาน (น้ำขาออก 7°C–10°C, แวดล้อม 35°C) ขนาด 1 HP อ้างอิงให้กำลังประมาณ 2.9–3.0 kW (0.83–0.85 RT) ในรุ่นระบายความร้อนด้วยอากาศ และ 3.3–3.5 kW (0.94–1.00 RT) ในรุ่นระบายความร้อนด้วยน้ำ ควรตรวจสอบค่า kW ความเย็นตามพิกัดจริงเสมอแทนการดูแค่แรงม้ามอเตอร์</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">ต้องการบริการคำนวณขนาดชิลเลอร์ฟรีสำหรับเครื่องฉีดของคุณหรือไม่?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">ส่งข้อมูลขนาดตันเครื่องฉีด ชนิดเม็ดพลาสติก ปริมาณการผลิตต่อชั่วโมง (kg/h) และอุณหภูมิแวดล้อมสูงสุดช่วงฤดูร้อน วิศวกร KronTherm จะส่งใบคำนวณขนาด kW/HP ที่แม่นยำให้ภายใน 1 ชั่วโมง</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="คำนวณขนาดและขอใบเสนอราคาชิลเลอร์งานฉีดพลาสติก" class="btn btn-primary btn-sm">ขอใบเสนอราคาจากโรงงาน →</button>
+            <a data-wa-msg="สวัสดี KronTherm ฉันได้อ่านคู่มือคำนวณขนาดชิลเลอร์งานฉีดพลาสติกและต้องการความช่วยเหลือในการคำนวณขนาด HP ที่เหมาะสมสำหรับเครื่องฉีดของเรา" class="btn btn-wa btn-sm">แชท WhatsApp กับวิศวกร</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">ผลิตภัณฑ์</span>
+            <h2 class="h2">เครื่องจักรที่แนะนำสำหรับกระบวนการนี้</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">ทั้งหมด 20 รุ่น →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="ภาพด้านหน้าเครื่องทำน้ำเย็นอุตสาหกรรมแบบกล่องระบายความร้อนด้วยอากาศ KronTherm AC Series" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC Series · ระบบหล่อเย็นพร้อมเสียบปลั๊กใช้งานทันที</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">ชิลเลอร์แบบกล่องระบายความร้อนด้วยอากาศ (AC Series)</a></h3>
+              <p>ชิลเลอร์แบบกล่องระบายความร้อนด้วยอากาศพร้อมใช้งานขนาด 3 ถึง 60 HP ใช้คอมเพรสเซอร์สโครล Copeland และถังสเตนเลสในตัวโดยไม่ต้องใช้คูลลิ่งทาวเวอร์</p>
+              <div class="submodel-meta"><span class="submodel-chip">กำลังการทำความเย็น: 3–60 HP</span><span class="submodel-chip">อุณหภูมิน้ำออก: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">เริ่มต้น $180 USD</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="เครื่องทำน้ำเย็นอุตสาหกรรมแบบสกรูคู่ระบายความร้อนด้วยน้ำระบบรวมศูนย์ KronTherm WCS Series" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WCS Series · ระบบรวมศูนย์โรงงานงานหนัก</div>
+              <h3><a href="../products/water-cooled-screw-chiller.html">ชิลเลอร์สกรูระบายความร้อนด้วยน้ำ (WCS Series)</a></h3>
+              <p>ชิลเลอร์สกรูคู่ระบายความร้อนด้วยน้ำระบบรวมศูนย์ขนาด 40 ถึง 200 HP ใช้คอมเพรสเซอร์ Hanbell หรือ Bitzer พร้อมระบบควบคุม Siemens PLC สำหรับการหล่อเย็นทั้งโรงงานตลอด 24/7</p>
+              <div class="submodel-meta"><span class="submodel-chip">กำลังการทำความเย็น: 40–200 HP</span><span class="submodel-chip">ภาระการทำความเย็น: 135–675 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">เริ่มต้น $180 USD</span>
+                <a href="../products/water-cooled-screw-chiller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="เครื่องทำน้ำเย็นอุตสาหกรรมระบายความร้อนด้วยอากาศเขตร้อน 48°C KronTherm AC-T48" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC-T48 Series · พิกัดอุณหภูมิแวดล้อมสูงระดับ T3 แท้</div>
+              <h3><a href="../products/tropical-48c-industrial-chiller.html">ชิลเลอร์เขตร้อน 48°C (AC-T48 Series)</a></h3>
+              <p>ชิลเลอร์อุตสาหกรรมเขตร้อนระดับ T3 แท้ รองรับอุณหภูมิแวดล้อมสูงถึง 48°C ด้วยคอมเพรสเซอร์ R134a และคอนเดนเซอร์เคลือบอีพ็อกซีขนาดใหญ่พิเศษ ขจัดปัญหาตัดแรงดันสูงช่วงฤดูร้อน</p>
+              <div class="submodel-meta"><span class="submodel-chip">อุณหภูมิแวดล้อมสูงสุด: สูงสุด 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: R134a แรงดันต่ำ</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">เริ่มต้น $180 USD</span>
+                <a href="../products/tropical-48c-industrial-chiller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">คู่มือทางเทคนิค</span>
+            <h2 class="h2">คู่มือวิศวกรรมที่เกี่ยวข้อง</h2>
+          </div>
+          <a href="index.html" class="text-link">คู่มือทั้งหมด 16 บทความ →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">ชิลเลอร์อุตสาหกรรมระบายความร้อนด้วยอากาศ เทียบกับ ระบายความร้อนด้วยน้ำ: เปรียบเทียบค่าไฟ ค่าน้ำ และ TCO 5 ปี</a></h3>
+              <p>เปรียบเทียบเครื่องทำน้ำเย็นอุตสาหกรรมแบบระบายความร้อนด้วยอากาศและระบายความร้อนด้วยน้ำตลอด 5 ปี ทั้งการใช้ไฟฟ้า การระเหยน้ำคูลลิ่งทาวเวอร์ ต้นทุนเคมีบำบัดน้ำ และจุดตัดความคุ้มค่า TCO ที่ 40–60 HP</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">การคำนวณขนาดชิลเลอร์อุตสาหกรรมสำหรับโรงงาน 45°C–48°C: คู่มือตะวันออกกลาง อินเดีย และเม็กซิโก</a></h3>
+              <p>ป้องกันปัญหาตัดแรงดันสูงช่วงบ่ายในโรงงานตะวันออกกลาง อินเดีย และเม็กซิโก ด้วยค่าลดทอนกำลังชิลเลอร์ที่ 45°C–48°C สเปก T3 R134a และแนวทางติดตั้งกลางแจ้ง</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>การควบคุมอุณหภูมิแม่พิมพ์</span><span>คู่มือ 10</span></div>
+              <h3><a href="mtc-vs-chiller-injection-molding-guide.html">เครื่องควบคุมอุณหภูมิแม่พิมพ์ เทียบกับ เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์): คุณต้องใช้ทั้งสองอย่างหรือไม่?</a></h3>
+              <p>เรียนรู้ว่าเมื่อใดเครื่องฉีดพลาสติกต้องใช้ชิลเลอร์อย่างเดียว เครื่องควบคุมอุณหภูมิแม่พิมพ์อย่างเดียว หรือวงจรร่วมระหว่างน้ำเย็นชิลเลอร์กับเครื่องควบคุมอุณหภูมิแม่พิมพ์เพื่อคุมรอบเวลาและคุณภาพชิ้นงาน</p>
+            </div>
+            <a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">หน้าแรก</a> ·
+          <a href="../products/index.html">ผลิตภัณฑ์</a> ·
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a> ·
+          <a href="../applications.html">การใช้งาน</a> ·
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a> ·
+          <a href="../contact.html">ติดต่อเรา</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>เครื่องมือคำนวณขนาดเครื่องจักรทางวิศวกรรมฟรี:</span>
+        <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณกำลังไฟ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์</a>
+        <a href="../tools/chiller-sizing-calculator.html">เครื่องมือคำนวณขนาดชิลเลอร์</a>
+        <span style="margin-left:8px;">ตลาดส่งออกทั่วโลก:</span>
+        <a href="../markets/mexico-latam.html">เม็กซิโกและลาตินอเมริกา</a>
+        <a href="../markets/middle-east.html">ตะวันออกกลางและแอฟริกาเหนือ (MENA)</a>
+        <a href="../markets/southeast-asia.html">เอเชียตะวันออกเฉียงใต้</a>
+        <a href="../markets/india.html">อินเดีย</a>
+        <a href="../markets/turkey.html">ตุรกี</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/injection-molding-chiller-sizing-formula.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/injection-molding-chiller-sizing-formula.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/injection-molding-chiller-sizing-formula.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/injection-molding-chiller-sizing-formula.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/injection-molding-chiller-sizing-formula.html" hreflang="th" data-footer-lang="th" class="active" aria-current="page">ไทย</a>
+        <a href="../../id/resources/injection-molding-chiller-sizing-formula.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/injection-molding-chiller-sizing-formula.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/injection-molding-chiller-sizing-formula.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/injection-molding-chiller-sizing-formula.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/injection-molding-chiller-sizing-formula.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="สวัสดี ฉันต้องการปรึกษาวิศวกร KronTherm เรื่องการคำนวณขนาดเครื่องจักรและราคา" class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>ปรึกษาวิศวกร</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="สวัสดี ฉันต้องการปรึกษาวิศวกร KronTherm เรื่องการคำนวณขนาดเครื่องจักรและราคา" class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="ใบเสนอราคาตรงจากโรงงาน" class="btn btn-primary">ขอราคา</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">ใบเสนอราคาตรงจากโรงงาน</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">ขอใบเสนอราคาตรงจากโรงงาน</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">วิศวกรประยุกต์ของเราจะตอบกลับภายใน 1 ชั่วโมงทำการพร้อมสเปกและราคาโรงงาน</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="ชื่อของคุณ *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / เบอร์โทรศัพท์ (พร้อมรหัสประเทศ) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="อีเมลที่ทำงาน *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="ระบุรุ่น กำลัง kW/HP แรงดันไฟฟ้าท้องถิ่น (เช่น 380V 50Hz / 440V 60Hz) และจำนวน..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">ส่งคำขอใบเสนอราคาจากโรงงาน →</button>
+        </form>
+        <div class="modal-divider">หรือแชทโดยตรงทาง WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/th.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/industrial-voltage-frequency-export-guide.html">
+  <title>Hướng dẫn Điện áp xuất khẩu: 380V so với 440V &amp; 415V | KronTherm</title>
+  <meta name="description" content="Tránh quá tải động cơ, quá công suất thanh nhiệt 60% và lỗi mất dây trung tính khi xuất khẩu MTC, Chiller và máy nghiền nhựa sang lưới điện 380V, 415V, 440V hoặc 480V.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/workshop-site2.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Hướng dẫn Điện áp xuất khẩu: 380V so với 440V &amp; 415V | KronTherm">
+  <meta property="og:description" content="Tránh quá tải động cơ, quá công suất thanh nhiệt 60% và lỗi mất dây trung tính khi xuất khẩu MTC, Chiller và máy nghiền nhựa sang lưới điện 380V, 415V, 440V hoặc 480V.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/vi/resources/industrial-voltage-frequency-export-guide.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hướng dẫn Điện áp xuất khẩu: 380V so với 440V &amp; 415V | KronTherm">
+  <meta name="twitter:description" content="Tránh quá tải động cơ, quá công suất thanh nhiệt 60% và lỗi mất dây trung tính khi xuất khẩu MTC, Chiller và máy nghiền nhựa sang lưới điện 380V, 415V, 440V hoặc 480V.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Trang chủ",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hướng dẫn kỹ thuật",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hướng dẫn Điện áp & Nguồn điện xuất khẩu",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/resources/industrial-voltage-frequency-export-guide.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Hướng dẫn Điện áp & Nguồn điện Xuất khẩu: 380V/50Hz so với 440V/60Hz và 415V/50Hz cho Thiết bị phụ trợ ngành nhựa",
+      "description": "Tránh quá tải động cơ, quá công suất thanh nhiệt 60% và lỗi mất dây trung tính khi xuất khẩu MTC, Chiller và máy nghiền nhựa sang lưới điện 380V, 415V, 440V hoặc 480V.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg"
+      ],
+      "inLanguage": "vi",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/vi/resources/industrial-voltage-frequency-export-guide.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Tôi có thể chạy Chiller hoặc MTC 380V/50Hz tiêu chuẩn trên lưới 415V/50Hz tại Malaysia, Ấn Độ hay Úc không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dù tần số 50Hz khớp nhau, mức 415V cao hơn +9,2% so với 380V—đẩy thanh nhiệt nhúng 380V chạy quá tải +19% công suất và kéo điện áp điều khiển pha-trung tính lên 240V. Luôn yêu cầu thanh nhiệt định mức 415V và đầu phân áp biến áp điều khiển 415V ngay tại nhà máy; chi phí nâng cấp lúc sản xuất gần như không đáng kể nhưng tránh được cháy sớm thanh nhiệt và khởi động từ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tôi chỉ cần lắp thêm biến áp hạ áp ngoài để chạy máy 380V/50Hz trên lưới nhà máy 480V/60Hz được không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Biến áp hạ được điện áp từ 480V xuống 380V nhưng KHÔNG đổi được tần số—đầu ra vẫn là 60Hz. Nghĩa là bơm ly tâm 50Hz vẫn quay nhanh hơn 20% và ăn công suất trục cao hơn 73%, lập tức nhảy quá tải, trong khi động cơ 380V/60Hz lại bị thiếu từ thông và quá nhiệt. Luôn đặt hàng thiết bị chế tạo chuẩn gốc cho lưới 480V/60Hz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nhà máy tôi ở Mexico dùng điện 220V 3 pha 60Hz không có dây trung tính—KronTherm có sản xuất được MTC, Chiller và máy nghiền cho lưới này không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. KronTherm thường xuyên sản xuất hệ thống Tam giác 220V/3P/60Hz tùy chỉnh với aptomat nâng cỡ, thanh cái đồng tiết diện lớn, cánh bơm gọt chỉnh cho 60Hz, máy nén 220V/60Hz và biến áp điều khiển nội bộ 220V sang 24V DC nên hoàn toàn không cần dây trung tính ngoài."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Chuyện gì xảy ra nếu đấu ngược hai dây pha đầu vào (ngược thứ tự pha) khi lắp Chiller hoặc MTC mới?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quay ngược chiều khiến máy nén xoắn ốc/trục vít chạy lùi (gây ồn lớn, không làm lạnh và bó cứng hỏng hẳn chỉ sau vài phút), làm sụt cột áp bơm ly tâm hơn 60% và quay rô-to máy nghiền đập vào lưng dao tĩnh. Các máy KronTherm đều có rơ-le thứ tự pha khóa không cho khởi động và chớp cảnh báo cho đến khi đảo lại hai dây pha bất kỳ (L1/L2)."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/industrial-voltage-frequency-export-guide.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/industrial-voltage-frequency-export-guide.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Nhà sản xuất gốc đạt chuẩn ISO 9001:2015 &amp; CE · Giao phụ tùng toàn cầu trong 48 giờ</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+          <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+          <a href="../factory.html">Nhà máy &amp; QA</a>
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a>
+          <a data-wa-msg="Chào KronTherm, tôi muốn nhận báo giá gốc nhà máy và tư vấn tính chọn công suất thiết bị." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>HỆ THỐNG ĐIỀU NHIỆT &amp; PHỤ TRỢ</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Sản phẩm</a>
+            <a href="../applications.html">Ứng dụng</a>
+            <a href="../factory.html">Nhà máy &amp; QA</a>
+            <a href="../resources/index.html" class="active">Hướng dẫn kỹ thuật</a>
+            <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+            <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+            <a href="../contact.html">Liên hệ</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Chào KronTherm, tôi muốn nhận báo giá gốc nhà máy và tư vấn tính chọn công suất thiết bị." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Báo giá trực tiếp nhà máy" class="btn btn-primary btn-sm">Yêu cầu báo giá</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Sản phẩm</a>
+          <a href="../applications.html">Ứng dụng</a>
+          <a href="../factory.html">Nhà máy &amp; QA</a>
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a>
+          <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+          <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+          <a href="../contact.html">Liên hệ</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Trang chủ</a> /
+      <a href="index.html">Hướng dẫn kỹ thuật</a> /
+      <strong>Hướng dẫn Điện áp &amp; Nguồn điện xuất khẩu</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">HƯỚNG DẪN 15 · KỸ THUẬT NHÀ MÁY</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Hướng dẫn Điện áp &amp; Nguồn điện Xuất khẩu: 380V/50Hz so với 440V/60Hz và 415V/50Hz cho Thiết bị phụ trợ ngành nhựa</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">Bởi Đội ngũ Kỹ thuật Nhiệt KronTherm · Cập nhật 2026 · 8 phút đọc</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/workshop-site2.webp" type="image/webp"><img src="../../assets/images/workshop-site2.jpg" alt="Hướng dẫn Điện áp &amp; Nguồn điện Xuất khẩu: 380V/50Hz so với 440V/60Hz và 415V/50Hz cho Thiết bị phụ trợ ngành nhựa" width="1376" height="768" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Quy tắc ước tính kỹ thuật nhanh</div>
+          <p>Tuyệt đối không đấu bơm ly tâm 50Hz hay thanh nhiệt nhúng 380V vào lưới nhà máy 440V/60Hz hay 480V/60Hz—công suất trục bơm vọt tăng 73% ở 60Hz và công suất thanh nhiệt tăng vọt tới 60% theo tỷ lệ V². Luôn xác nhận rõ điện áp dây, tần số và việc có dây Trung tính (N) hay không trước khi lắp ráp tại nhà máy.</p>
+        </div>
+
+      <h2>1. Tiêu chuẩn điện công nghiệp 3 pha toàn cầu theo khu vực xuất khẩu</h2>
+      <p>Thiết bị phụ trợ ngành nhựa của Trung Quốc và châu Âu mặc định được chế tạo cho nguồn 380V–400V, 3 pha, 50Hz có dây trung tính (3P+N+PE). Khi nhập khẩu máy điều khiển nhiệt độ khuôn, máy làm lạnh nước công nghiệp hoặc máy nghiền nhựa sang Bắc Mỹ, Mỹ Latinh, Đông Nam Á, Trung Đông hay các nước khối Thịnh vượng chung, việc suy đoán điện áp 'gần tương đương là chạy được' là một trong những sai lầm chạy thử tốn kém nhất mà kỹ sư mua sắm có thể mắc phải.</p>
+      <p>Dùng bảng ma trận nguồn điện theo khu vực dưới đây để xác định chính xác cấu hình điện cần ghi trên đơn đặt hàng trước khi thiết bị rời xưởng sản xuất.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Khu vực xuất khẩu / Thị trường trọng điểm</th><th>Điện áp công nghiệp 3 pha</th><th>Tần số lưới</th><th>Đấu dây / Trung tính</th><th>Tùy chỉnh thiết bị phụ trợ bắt buộc</th></tr></thead><tbody>
+            <tr><td>Trung Quốc, EU, Việt Nam, Thái Lan, Indonesia, Thổ Nhĩ Kỳ</td><td>380V – 400V</td><td>50 Hz</td><td>3P + N + PE</td><td>Cấu hình tiêu chuẩn IEC / CE (mạch điều khiển 380V/220V)</td></tr>
+            <tr><td>Malaysia, Singapore, Ấn Độ, Úc, Anh, UAE</td><td>415V</td><td>50 Hz</td><td>3P + N + PE</td><td>Thanh nhiệt MTC định mức 415V &amp; đầu phân áp biến áp điều khiển</td></tr>
+            <tr><td>Mỹ, Canada, Mexico (nhà máy hiện đại)</td><td>460V – 480V</td><td>60 Hz</td><td>3P + PE (Không dây trung tính)</td><td>Động cơ/cánh bơm 60Hz, thanh nhiệt 480V, biến áp hạ áp điều khiển tích hợp, khí cụ UL/CSA</td></tr>
+            <tr><td>Mexico (xưởng cũ), Colombia, Peru, Philippines, Ả Rập Xê Út</td><td>440V or 220V (380V/60Hz KSA)</td><td>60 Hz</td><td>3P + PE (Tam giác - Delta)</td><td>Cánh bơm gọt chỉnh 60Hz, máy nén 60Hz, biến áp điều khiển nội bộ, thanh nhiệt đúng áp</td></tr>
+            <tr><td>Đài Loan, Nhật Bản (200V), Brazil (tùy vùng 220V/380V)</td><td>200V / 220V / 380V</td><td>60 Hz (Đông Nhật Bản 50Hz)</td><td>3P + PE</td><td>Tăng cỡ dây cáp, aptomat &amp; SSR (lưới 220V ăn dòng gấp 1,73× so với 380V)</td></tr>
+          </tbody></table></div>
+      <h2>2. Vật lý của lệch tần số (Thiết bị 50Hz chạy trên lưới 60Hz)</h2>
+      <p>Tốc độ đồng bộ động cơ không đồng bộ tuân theo công thức N = 120 × f / P, với f là tần số và P là số cực. Đấu một động cơ bơm hoặc máy nghiền 2 cực chuẩn 50Hz lên lưới điện 60Hz làm tốc độ quay tăng đúng +20% (từ 2.900 RPM lên 3.480 RPM). Dù nhiều động cơ 380V/50Hz thông thường chịu được 440V/60Hz về mặt điện từ do tỷ số từ thông V/Hz gần như giữ nguyên (380/50 = 7,6 so với 440/60 = 7,33), tải cơ khí phía sau lại là câu chuyện hoàn toàn khác.</p>
+      <p>Đối với bơm ly tâm (trong MTC và Chiller) cùng quạt dàn ngưng, Quy luật tương tự (Affinity Laws) chi phối mức tăng tải: lưu lượng tăng 1,20×, cột áp tăng 1,20² = 1,44× và công suất trục nhảy vọt theo lập phương tốc độ—1,20³ = 1,728× (+73% công suất tiêu thụ). Cho cánh bơm cỡ 50Hz chạy trên lưới 60Hz lập tức làm quá tải động cơ và nhảy rơ-le nhiệt chỉ sau vài giây trừ khi nhà máy gọt nhỏ đường kính cánh bơm hoặc nâng cỡ thân động cơ.</p>
+      <ul><li>Máy nén Chiller: tần số 60Hz nâng lưu lượng nén và dòng điện tiêu thụ thêm ~18%–20%; luôn chỉ định đúng mã điện áp máy nén 60Hz chính hãng (ví dụ: Copeland TF5/TF7/TFD) thay vì ép chạy máy 50Hz.</li><li>Máy nghiền nhựa: tốc độ vòng quay tăng +20% đẩy tốc độ đỉnh dao, độ ồn và bụi nhựa tăng theo trừ khi chỉnh lại tỷ số puly truyền đai theo tỷ lệ 5/6.</li><li>Cuộn hút khởi động từ và van điện từ: cuộn hút AC 50Hz và van điện từ làm mát sẽ nóng rực hoặc rung rè trên lưới 60Hz—hãy chọn cuộn hút lưỡng tần 50/60Hz hoặc mạch điều khiển 24V DC.</li></ul>
+      <h2>3. Vật lý của lệch điện áp: Vì sao thanh nhiệt cháy nhanh hơn động cơ</h2>
+      <p>Tải thuần trở—đặc biệt là ống thanh nhiệt nhúng bên trong máy điều khiển nhiệt độ khuôn—tuân theo định luật Ohm: P = V² / R. Do công suất tỷ lệ với bình phương điện áp, đấu thanh nhiệt MTC 380V lên lưới 440V làm công suất nhiệt vọt tăng (440/380)² = 1,34× (+34%), và lên lưới 480V tăng (480/380)² = 1,60× (+60%). Mức tăng đột biến mật độ công suất bề mặt đó lập tức đốt cháy dầu tải nhiệt, làm nhảy aptomat, quá nhiệt rơ-le bán dẫn SSR và nổ vỡ vỏ thanh nhiệt chỉ trong vài ngày.</p>
+      <p>Lưới điện 3 pha điện áp thấp 220V (phổ biến tại Mexico, Colombia, Đài Loan và một số vùng Brazil) lại đặt ra bài toán phần cứng ngược lại: tăng dòng điện. Vì dòng 3 pha tuân theo I = P / (√3 × V × cosφ), một tải thanh nhiệt 24 kW tiêu thụ 36,5 A ở 380V, 31,5 A ở 440V, nhưng lên tới 63,0 A ở 220V—bắt buộc dùng dây đồng lớn hơn 73%, aptomat khối MCCB to hơn, khởi động từ nặng hơn và tản nhiệt cỡ lớn hơn cho từng SSR.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Tình huống lệch lưới điện</th><th>Tác động công suất thanh nhiệt MTC</th><th>Tác động công suất bơm ly tâm</th><th>Hư hỏng tức thì khi chạy thử</th></tr></thead><tbody>
+            <tr><td>Máy 380V/50Hz đấu lưới 415V/50Hz</td><td>+19% công suất (tỷ lệ V²)</td><td>~0% thay đổi tải cơ</td><td>Giảm tuổi thọ thanh nhiệt/SSR; điện áp điều khiển lên cao 240V</td></tr>
+            <tr><td>Máy 380V/50Hz đấu lưới 440V/60Hz</td><td>+34% công suất (quá tải nhiệt)</td><td>+73% công suất trục (Quy luật tương tự)</td><td>Nhảy quá tải bơm tức thì + cháy thanh nhiệt/cháy dầu</td></tr>
+            <tr><td>Máy 380V/50Hz đấu lưới 480V/60Hz</td><td>+60% công suất (quá tải nặng)</td><td>+73% công suất trục + bão hòa từ thông</td><td>Nhảy aptomat, nổ thanh nhiệt, cháy bo mạch điều khiển</td></tr>
+            <tr><td>Máy 480V/60Hz đấu lưới 380V/50Hz</td><td>-37% công suất (gia nhiệt chậm)</td><td>-42% công suất bơm (-31% cột áp)</td><td>Dòng chảy khuôn bị chảy tầng, khởi động ì ạch, báo lỗi thấp áp</td></tr>
+          </tbody></table></div>
+      <h2>4. Bẫy thiếu dây trung tính (Tam giác 3P+PE so với Sao 3P+N+PE)</h2>
+      <p>Một rắc rối cực kỳ phổ biến khi lắp đặt thiết bị ở nước ngoài là thiếu dây Trung tính (Neutral). Các nhà máy chuẩn 380V/50Hz tại Trung Quốc, châu Âu và Đông Nam Á kéo tuyến nguồn 5 dây (L1, L2, L3, Trung tính, PE) nên thiết bị phụ trợ lấy thẳng điện áp pha-trung tính 220V để cấp cho bộ PID, mô-đun PLC, khởi động từ và van điện từ.</p>
+      <p>Tại Bắc Mỹ (480V), Mexico (440V/220V), Philippines (440V/220V) và nhiều khu công nghiệp Ả Rập Xê Út, tuyến nguồn 3 pha xưởng là hệ Tam giác 4 dây (CHỈ có L1, L2, L3 và tiếp địa PE—không có dây Trung tính). Đấu máy phụ trợ 3P+N tiêu chuẩn vào lưới Tam giác sẽ làm tủ điều khiển mất nguồn hoàn toàn hoặc tạo trạng thái trung tính nổi cực nguy hiểm thiêu rụi bo vi xử lý ngay khi một van điện từ đóng điện. Mọi thiết bị xuất khẩu của KronTherm chế tạo cho lưới Tam giác 440V, 480V, 415V hoặc 220V đều tích hợp sẵn biến áp hạ áp điều khiển công nghiệp (cấp nguồn điều khiển cách ly sạch 24V DC hoặc 110V/220V AC), kèm rơ-le bảo vệ ngược pha và mất pha.</p>
+      <ul><li>Tuyệt đối không câu tắt cực Trung tính của máy sang dây Tiếp địa (PE) để chữa cháy tại hiện trường—việc này vi phạm quy chuẩn an toàn IEC/NEC, làm nhảy aptomat chống giật RCD/GFCI và rò điện ra vỏ máy khi tiếp địa bị lỏng.</li><li>Luôn kiểm tra thứ tự pha khi khởi động: bộ giám sát thứ tự pha tích hợp ngăn máy nén xoắn ốc/trục vít và bơm ly tâm quay ngược chiều.</li><li>Nếu điện áp nhà máy dao động quá ±7% vào giờ khởi động ca cao điểm, hãy chỉ định bộ nguồn công nghiệp dải rộng và rơ-le giám sát điện áp.</li></ul>
+      <h2>5. Danh mục kiểm tra điện trước khi đặt hàng &amp; Quy tắc chọn cáp/aptomat</h2>
+      <p>Trước khi chốt đơn đặt hàng xuất khẩu, hãy dành 5 phút đo bằng đồng hồ vạn năng đã hiệu chuẩn tại thanh cái máy ép chính trong giờ tải đỉnh để xác nhận điều kiện điện thực tế. Dùng quy tắc tính nhanh dòng toàn tải 3 pha (FLA) sau để chọn aptomat nguồn và cáp đồng chính xác: với tải thuần trở thanh nhiệt MTC, nhân kW với 1,52 ở 380V, 1,31 ở 440V, 1,20 ở 480V hoặc 2,62 ở 220V; với tải động cơ cảm kháng (Chiller và máy nghiền ở cosφ ≈ 0,85, η ≈ 0,90), nhân kW với 2,00 ở 380V, 1,72 ở 440V, 1,58 ở 480V hoặc 3,45 ở 220V—sau đó chọn aptomat tổng bằng 1,25× FLA (hoặc 1,5×–1,75× cho máy nghiền quán tính lớn khởi động trực tiếp).</p>
+      <ul><li>Ghi rõ điện áp dây danh định và tần số lưới (ví dụ: '440V / 3 Pha / 60Hz / Không Trung tính') ngay trên hóa đơn chiếu lệ (Proforma Invoice).</li><li>Khai báo nhiệt độ môi trường tối đa mùa hè tại tủ điện: trên 40°C phải giảm tải aptomat và cáp đồng thêm 10%–15% đồng thời gắn thêm quạt làm mát tủ.</li><li>Xác nhận yêu cầu chứng nhận địa phương từ đầu—CE (EU/toàn cầu), linh kiện UL508A / CSA (Bắc Mỹ), SASO/SABER (Ả Rập Xê Út) hoặc NOM (Mexico).</li><li>Với máy nghiền nhựa từ 15 kW (20 HP) trở lên, hãy chọn tủ khởi động Sao-Tam giác (Y-Δ) hoặc khởi động mềm để cắt giảm 65% dòng khởi động rô-to khóa và bảo vệ trạm biến áp yếu.</li></ul>
+
+        <h2 style="margin-top:42px;">Câu hỏi thường gặp</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Tôi có thể chạy Chiller hoặc MTC 380V/50Hz tiêu chuẩn trên lưới 415V/50Hz tại Malaysia, Ấn Độ hay Úc không?</span><span class="faq-plus">+</span></summary><p>Dù tần số 50Hz khớp nhau, mức 415V cao hơn +9,2% so với 380V—đẩy thanh nhiệt nhúng 380V chạy quá tải +19% công suất và kéo điện áp điều khiển pha-trung tính lên 240V. Luôn yêu cầu thanh nhiệt định mức 415V và đầu phân áp biến áp điều khiển 415V ngay tại nhà máy; chi phí nâng cấp lúc sản xuất gần như không đáng kể nhưng tránh được cháy sớm thanh nhiệt và khởi động từ.</p></details>
+        <details class="faq-item"><summary><span>Tôi chỉ cần lắp thêm biến áp hạ áp ngoài để chạy máy 380V/50Hz trên lưới nhà máy 480V/60Hz được không?</span><span class="faq-plus">+</span></summary><p>Biến áp hạ được điện áp từ 480V xuống 380V nhưng KHÔNG đổi được tần số—đầu ra vẫn là 60Hz. Nghĩa là bơm ly tâm 50Hz vẫn quay nhanh hơn 20% và ăn công suất trục cao hơn 73%, lập tức nhảy quá tải, trong khi động cơ 380V/60Hz lại bị thiếu từ thông và quá nhiệt. Luôn đặt hàng thiết bị chế tạo chuẩn gốc cho lưới 480V/60Hz.</p></details>
+        <details class="faq-item"><summary><span>Nhà máy tôi ở Mexico dùng điện 220V 3 pha 60Hz không có dây trung tính—KronTherm có sản xuất được MTC, Chiller và máy nghiền cho lưới này không?</span><span class="faq-plus">+</span></summary><p>Có. KronTherm thường xuyên sản xuất hệ thống Tam giác 220V/3P/60Hz tùy chỉnh với aptomat nâng cỡ, thanh cái đồng tiết diện lớn, cánh bơm gọt chỉnh cho 60Hz, máy nén 220V/60Hz và biến áp điều khiển nội bộ 220V sang 24V DC nên hoàn toàn không cần dây trung tính ngoài.</p></details>
+        <details class="faq-item"><summary><span>Chuyện gì xảy ra nếu đấu ngược hai dây pha đầu vào (ngược thứ tự pha) khi lắp Chiller hoặc MTC mới?</span><span class="faq-plus">+</span></summary><p>Quay ngược chiều khiến máy nén xoắn ốc/trục vít chạy lùi (gây ồn lớn, không làm lạnh và bó cứng hỏng hẳn chỉ sau vài phút), làm sụt cột áp bơm ly tâm hơn 60% và quay rô-to máy nghiền đập vào lưng dao tĩnh. Các máy KronTherm đều có rơ-le thứ tự pha khóa không cho khởi động và chớp cảnh báo cho đến khi đảo lại hai dây pha bất kỳ (L1/L2).</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Đang nhập khẩu thiết bị phụ trợ cho lưới điện 440V, 480V, 415V hoặc 220V?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Chia sẻ quốc gia nhận hàng, điện áp nhà máy, tần số và danh mục công suất kW/HP thiết bị phụ trợ để nhận báo giá gốc nhà máy đấu nối chuẩn CE hoặc linh kiện UL.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Yêu cầu báo giá điện áp tùy chỉnh" class="btn btn-primary btn-sm">Yêu cầu báo giá gốc nhà máy →</button>
+            <a data-wa-msg="Chào KronTherm, tôi đã đọc Hướng dẫn 15 (Hướng dẫn Điện áp xuất khẩu) và cần đặt MTC, Chiller hoặc máy nghiền nhựa tùy chỉnh điện áp cho lưới điện địa phương của chúng tôi." class="btn btn-wa btn-sm">Kỹ sư WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Sản phẩm</span>
+            <h2 class="h2">Thiết bị khuyên dùng cho quy trình này</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Tất cả 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Chiller công nghiệp giải nhiệt gió nhiệt đới hóa chịu nhiệt 48°C KronTherm AC-T48" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Dòng AC-T48 · Chuẩn T3 chịu nhiệt môi trường cao thực thụ</div>
+              <h3><a href="../products/tropical-48c-industrial-chiller.html">Chiller nhiệt đới hóa 48°C (Dòng AC-T48)</a></h3>
+              <p>Chiller công nghiệp nhiệt đới hóa chuẩn T3 thực thụ chịu nhiệt độ môi trường tới 48°C với máy nén R134a và dàn ngưng phủ epoxy quá cỡ triệt tiêu lỗi áp suất cao mùa hè.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MÔI TRƯỜNG TỐI ĐA: Lên đến 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: R134a áp suất thấp</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Từ $180 USD</span>
+                <a href="../products/tropical-48c-industrial-chiller.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp" type="image/webp"><img src="../../assets/images/mtc-water.jpg" alt="Góc nhìn chính diện máy điều khiển nhiệt độ khuôn dùng nước 120°C tiêu chuẩn KronTherm MT-W120" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">DÒNG MT-W120 · DÙNG NƯỚC TIÊU CHUẨN (LÊN ĐẾN 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">Máy điều khiển nhiệt độ khuôn dùng nước 120°C (MT-W120)</a></h3>
+              <p>Máy điều khiển nhiệt độ khuôn dùng nước 120°C mạch kín độ chính xác PID ±0,1°C và hệ thống ống SUS 304 cho ép phun nhựa và ép thổi hiệu suất cao.</p>
+              <div class="submodel-meta"><span class="submodel-chip">NHIỆT ĐỘ TỐI ĐA: 120°C</span><span class="submodel-chip">ĐỘ CHÍNH XÁC: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">Từ $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/heavy-duty-plastic-crusher.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/granulator-heavy.webp" type="image/webp"><img src="../../assets/images/granulator-heavy.jpg" alt="Máy băm nhựa hạng nặng chuyên cục xả keo, ống và khối nhựa KronTherm dòng GR-H" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Dòng GR-H · Rô-to dao răng vuốt mô-men xoắn cực đại</div>
+              <h3><a href="../products/heavy-duty-plastic-crusher.html">Máy băm nhựa hạng nặng (Dòng GR-H)</a></h3>
+              <p>Máy băm nhựa hạng nặng mô-men xoắn cao 22 đến 75 kW trang bị rô-to răng vuốt thép 42CrMo đặc và bánh đà đôi chuyên nghiền ống dày, cục xả keo đặc và khối nhựa lớn.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CÔNG SUẤT ĐỘNG CƠ: 22–75 kW</span><span class="submodel-chip">THROUGHPUT: 350–1500 kg/h</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="granulator">Từ $350 USD</span>
+                <a href="../products/heavy-duty-plastic-crusher.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Hướng dẫn kỹ thuật</span>
+            <h2 class="h2">Tài liệu hướng dẫn kỹ thuật liên quan</h2>
+          </div>
+          <a href="index.html" class="text-link">Tất cả 16 hướng dẫn →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLER CÔNG NGHIỆP</span><span>HƯỚNG DẪN 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">Tính chọn Chiller công nghiệp cho nhà xưởng 45°C–48°C: Cẩm nang cho Trung Đông, Ấn Độ &amp; Mexico</a></h3>
+              <p>Ngăn chặn lỗi ngắt áp suất cao buổi chiều tại các nhà máy Trung Đông, Ấn Độ và Mexico bằng hệ số suy giảm công suất 45°C–48°C, tiêu chuẩn R134a T3 và hướng dẫn lắp đặt ngoài trời.</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>KỸ THUẬT NHÀ MÁY</span><span>HƯỚNG DẪN 16</span></div>
+              <h3><a href="central-auxiliary-plant-layout-guide.html">Thiết kế Hệ thống Chiller Trung tâm, MTC &amp; Nghiền tái chế cho Xưởng 10–50 Máy ép phun nhựa</a></h3>
+              <p>Thiết kế kiến trúc vòng nước lạnh trung tâm N+1, bồn đệm, ống góp vòng hồi ngược, trạm MTC cạnh máy ép và phòng nghiền cách âm cho xưởng 10–50 máy ép nhựa.</p>
+            </div>
+            <a href="central-auxiliary-plant-layout-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLER CÔNG NGHIỆP</span><span>HƯỚNG DẪN 07</span></div>
+              <h3><a href="chiller-high-pressure-alarm-troubleshooting.html">Lỗi Áp suất cao, Lưu lượng &amp; Chống đông trên Chiller công nghiệp: Nguyên nhân gốc &amp; Cách xử lý tại chỗ</a></h3>
+              <p>Khoanh vùng và xử lý triệt để lỗi áp suất cao, lưu lượng thấp và chống đông dàn bay hơi trên Chiller công nghiệp bằng chuẩn áp suất gas lạnh, kiểm tra độ chênh ngưng tụ và quy trình sửa chữa an toàn.</p>
+            </div>
+            <a href="chiller-high-pressure-alarm-troubleshooting.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Trang chủ</a> ·
+          <a href="../products/index.html">Sản phẩm</a> ·
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a> ·
+          <a href="../applications.html">Ứng dụng</a> ·
+          <a href="../factory.html">Nhà máy &amp; QA</a> ·
+          <a href="../contact.html">Liên hệ</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Công cụ tính chọn kỹ thuật miễn phí:</span>
+        <a href="../tools/mtc-power-calculator.html">Công cụ tính công suất kW máy điều khiển nhiệt độ khuôn</a>
+        <a href="../tools/chiller-sizing-calculator.html">Công cụ tính chọn công suất Chiller</a>
+        <span style="margin-left:8px;">Thị trường xuất khẩu toàn cầu:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; Mỹ Latinh</a>
+        <a href="../markets/middle-east.html">Trung Đông &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Đông Nam Á</a>
+        <a href="../markets/india.html">Ấn Độ</a>
+        <a href="../markets/turkey.html">Thổ Nhĩ Kỳ</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/industrial-voltage-frequency-export-guide.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/industrial-voltage-frequency-export-guide.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/industrial-voltage-frequency-export-guide.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/industrial-voltage-frequency-export-guide.html" hreflang="vi" data-footer-lang="vi" class="active" aria-current="page">Tiếng Việt</a>
+        <a href="../../th/resources/industrial-voltage-frequency-export-guide.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/industrial-voltage-frequency-export-guide.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/industrial-voltage-frequency-export-guide.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/industrial-voltage-frequency-export-guide.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/industrial-voltage-frequency-export-guide.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/industrial-voltage-frequency-export-guide.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Chào KronTherm, tôi muốn trao đổi với kỹ sư về tính chọn công suất và báo giá thiết bị." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Hỏi kỹ sư tư vấn</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Chào KronTherm, tôi muốn trao đổi với kỹ sư về tính chọn công suất và báo giá thiết bị." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Báo giá trực tiếp nhà máy" class="btn btn-primary">Nhận báo giá</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Báo giá trực tiếp nhà máy</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Yêu cầu báo giá trực tiếp từ nhà máy</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Kỹ sư ứng dụng của chúng tôi sẽ phản hồi trong vòng 1 giờ làm việc kèm thông số kỹ thuật và giá xuất xưởng.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Họ và tên *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Số điện thoại (kèm mã quốc gia) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Email công việc *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Nêu rõ model, công suất kW/HP, điện áp địa phương (ví dụ: 380V 50Hz / 440V 60Hz) và số lượng..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Gửi yêu cầu nhận báo giá nhà máy →</button>
+        </form>
+        <div class="modal-divider">Hoặc trao đổi trực tiếp qua WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/vi.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

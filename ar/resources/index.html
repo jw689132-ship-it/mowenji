@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="ar_SA">
@@ -93,7 +93,9 @@
           </div>
           <span class="topbar-slogan">مكتبة KronTherm التقنية · أدلة هندسية عملية لمصانع البلاستيك</span>
         </div>
-        <div class="topbar-links"><a data-wa-msg="مرحبًا، لدي استفسار فني حول تحديد مقاسات المعدات المساعدة." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">الحاسبات الهندسية</a>
+          <a href="../markets/mexico-latam.html">أسواق التصدير</a><a data-wa-msg="مرحبًا، لدي استفسار فني حول تحديد مقاسات المعدات المساعدة." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
       </div>
     </div>
 
@@ -147,32 +149,148 @@
   <main>
     <section class="section">
       <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">الأدلة التقنية</span>
+            <h2 class="h2">قاعدة المعرفة الهندسية (16 دليلاً تقنيًا)</h2>
+            <p class="muted" style="margin-top:8px;">معادلات هندسية عملية ومقارنات بين الموديلات وقوائم فحص أعطال وإنذارات، أُعدت خصيصًا لمديري المصانع ومشتري المعدات الصناعية.</p>
+          </div>
+        </div>
+        <div class="filter-bar" data-filter-group="guides">
+          <button type="button" class="filter-pill active" data-filter="all">جميع الأدلة الـ 16</button>
+          <button type="button" class="filter-pill" data-filter="mtc">التحكم بدرجة حرارة القوالب</button>
+          <button type="button" class="filter-pill" data-filter="chiller">مبردات المياه الصناعية (تشيلر)</button>
+          <button type="button" class="filter-pill" data-filter="granulator">كسارات ومطاحن البلاستيك</button>
+          <button type="button" class="filter-pill" data-filter="plant">هندسة المصانع</button>
+        </div>
         <div class="cases-grid" style="margin-top:0;">
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
             <div>
-              <div class="case-top"><span>التحكم بحرارة القوالب</span><span>دليل 01</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">جهاز التحكم بحرارة القوالب بالماء مقابل الزيت الحراري: كيف تختار الأنسب؟</a></h2>
-              <p>قارن بين كفاءة النقل الحراري، وحدود درجات التشغيل (120°C / 180°C / 350°C)، وتكلفة الصيانة، وتطبيقات الخامات المثالية.</p>
+              <div class="case-top"><span>التحكم بدرجة حرارة القوالب</span><span>GUIDE 01</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">جهاز التحكم بدرجة حرارة القوالب بالماء مقابل الزيت الحراري: كيف تختار؟</a></h2>
+              <p>قارن بين كفاءة انتقال الحرارة، وحدود درجات حرارة التشغيل (120°C / 180°C / 350°C)، وتكاليف الصيانة، وتطبيقات الخامات البلاستيكية المثالية.</p>
             </div>
-            <div class="case-equip"><a href="water-vs-oil-mtc-guide.html" class="text-link">اقرأ الدليل الكامل ←</a></div>
+            <div class="case-equip"><a href="water-vs-oil-mtc-guide.html" class="text-link">قراءة الدليل الكامل ←</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
             <div>
-              <div class="case-top"><span>المبردات الصناعية</span><span>دليل 02</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/industrial-chiller.html#sizer">معادلة حساب سعة المبرد الصناعي لماكينات حقن البلاستيك</a></h2>
-              <p>كيف تحدد قوة الإغلاق ووزن الحقنة وحرارة انصهار الخامة ودرجة حرارة المصنع صيفًا (45°C) القدرة الفعلية (HP) للمبرد المطلوب.</p>
+              <div class="case-top"><span>مبردات المياه الصناعية (تشيلر)</span><span>دليل 02</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="injection-molding-chiller-sizing-formula.html">معادلة حساب سعة تشيلر حقن البلاستيك بالطن وHP (مع جدول 100T–1000T)</a></h2>
+              <p>احسب بدقة طن التبريد وقدرة kW وHP لتشيلر حقن البلاستيك باستخدام معادلات المحتوى الحراري للخامات ومعاملات الخفض للحرارة المحيطة وجدول مقاسات معتمد لماكينات 100T–1000T.</p>
             </div>
-            <div class="case-equip"><a href="../products/industrial-chiller.html#sizer" class="text-link">افتح حاسبة المبرد التفاعلية ←</a></div>
+            <div class="case-equip"><a href="injection-molding-chiller-sizing-formula.html" class="text-link">قراءة الدليل الكامل ←</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
             <div>
               <div class="case-top"><span>كسارات ومطاحن البلاستيك</span><span>دليل 03</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/plastic-granulator.html">اختيار هندسة الدوار وشفرات SKD-11 للحصول على مجروش منخفض الغبار</a></h2>
-              <p>متى تختار الدوار ذو المخالب المتدرجة مقابل الشفرات المسطحة بقص حرف V للزوائد الصلبة والعبوات المنفوخة وبقايا البثق.</p>
+              <h2 class="h3" style="margin-top:14px;"><a href="plastic-granulator-rotor-blade-selection.html">اختيار هندسة دوار الكسارة وشفرات SKD-11 لإنتاج مجروش بلاستيك منخفض الغبار</a></h2>
+              <p>اختر هندسة الدوار المثلى، وسبيكة الشفرات من SKD-11 أو الكربيد، وخلوص الدوار، وفتحات الغربال لتحقيق مجروش متجانس بنسبة غبار أقل من 2%.</p>
             </div>
-            <div class="case-equip"><a href="../products/plastic-granulator.html" class="text-link">عرض مواصفات الكسارات ←</a></div>
+            <div class="case-equip"><a href="plastic-granulator-rotor-blade-selection.html" class="text-link">قراءة الدليل الكامل ←</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>التحكم بدرجة حرارة القوالب</span><span>دليل 04</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-heating-power-calculation-guide.html">كيف تحسب قدرة التسخين لجهاز التحكم بدرجة حرارة القوالب (معادلة kW وأمثلة تطبيقية)</a></h2>
+              <p>أتقن معادلة قدرة التسخين لجهاز التحكم بدرجة حرارة القوالب مع جداول وزن القالب ومعاملات الفاقد الحراري وحساب تدفق المضخة المضطرب وأمثلة محلولة للماء والزيت.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-heating-power-calculation-guide.html" class="text-link">قراءة الدليل الكامل ←</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>التحكم بدرجة حرارة القوالب</span><span>دليل 05</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-common-alarms-troubleshooting.html">الإنذارات الشائعة لجهاز التحكم بدرجة حرارة القوالب وقائمة الفحص الميداني</a></h2>
+              <p>شخّص وعالج الإنذارات الشائعة لجهاز التحكم بدرجة حرارة القوالب—بما في ذلك انعكاس الطور وانخفاض ضغط الإمداد وارتفاع حرارة السخان وتذبذب الحرارة—عبر فحوصات كهربائية وهيدروليكية منهجية.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-common-alarms-troubleshooting.html" class="text-link">قراءة الدليل الكامل ←</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>مبردات المياه الصناعية (تشيلر)</span><span>دليل 06</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="air-cooled-vs-water-cooled-chiller-guide.html">مبرد المياه الصناعي (تشيلر) المبرد بالهواء مقابل المبرد بالماء: مقارنة الطاقة والمياه والتكلفة الكلية لـ 5 سنوات</a></h2>
+              <p>قارن بين التشيلرات الصناعية المبردة بالهواء والمبردة بالماء من حيث استهلاك الكهرباء على مدى 5 سنوات، وتبخر مياه برج التبريد، وتكاليف المعالجة الكيميائية، ونقطة التعادل المالي عند 40–60 HP.</p>
+            </div>
+            <div class="case-equip"><a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">قراءة الدليل الكامل ←</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>مبردات المياه الصناعية (تشيلر)</span><span>دليل 07</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="chiller-high-pressure-alarm-troubleshooting.html">إنذارات الضغط العالي والتدفق والتجمد في مبرد المياه الصناعي (تشيلر): الأسباب الجذرية والإصلاحات الميدانية</a></h2>
+              <p>حدد وعالج إنذارات الضغط العالي وانخفاض التدفق وحماية المبخر من التجمد باستخدام خطوط الأساس لضغط وسائط التبريد وفحص تقارب المكثف وإجراءات الإصلاح الميدانية الآمنة.</p>
+            </div>
+            <div class="case-equip"><a href="chiller-high-pressure-alarm-troubleshooting.html" class="text-link">قراءة الدليل الكامل ←</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>مبردات المياه الصناعية (تشيلر)</span><span>دليل 08</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="high-ambient-48c-chiller-guide.html">تحديد سعة مبردات المياه الصناعية (التشيلرات) لورش 45°C–48°C: دليل الشرق الأوسط والهند والمكسيك</a></h2>
+              <p>امنع توقفات الضغط العالي بعد الظهر في مصانع الشرق الأوسط والهند والمكسيك عبر معاملات التخفيض الحراري لحرارة 45°C–48°C ومواصفات T3 بوسيط R134a وإرشادات التركيب الخارجي.</p>
+            </div>
+            <div class="case-equip"><a href="high-ambient-48c-chiller-guide.html" class="text-link">قراءة الدليل الكامل ←</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>التحكم بدرجة حرارة القوالب</span><span>دليل 09</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="die-casting-mold-temperature-control-guide.html">دليل التسخين المبدئي لقوالب صب الألمنيوم والزنك بالضغط والتحكم بالزيت الحراري 350°C</a></h2>
+              <p>ارتقِ بجودة صب الألمنيوم والزنك والمغنيسيوم بالضغط عبر التسخين المبدئي ثنائي المناطق بالزيت الحراري 300°C–350°C وسحب الحرارة المستقر وبروتوكولات أمان المضخة المغناطيسية.</p>
+            </div>
+            <div class="case-equip"><a href="die-casting-mold-temperature-control-guide.html" class="text-link">قراءة الدليل الكامل ←</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>التحكم بدرجة حرارة القوالب</span><span>دليل 10</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-vs-chiller-injection-molding-guide.html">جهاز التحكم بدرجة حرارة القوالب مقابل مبرد المياه الصناعي (تشيلر): هل تحتاج كليهما؟</a></h2>
+              <p>تعرّف متى تحتاج ماكينات حقن البلاستيك إلى تشيلر وحده، أو جهاز تحكم بحرارة القوالب وحده، أو حلقة مزدوجة من جهاز تحكم مغذى بمياه تشيلر لضبط زمن الدورة وجودة المنتج.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">قراءة الدليل الكامل ←</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>التحكم بدرجة حرارة القوالب</span><span>دليل 11</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="prevent-warping-sink-marks-mold-temperature.html">كيف يقضي التحكم الدقيق بحرارة القالب على الاعوجاج وعلامات التدفق وعيوب اللمعان</a></h2>
+              <p>شخّص كيف يؤدي عدم استقرار حرارة جدار القالب والجريان الطبقي لسائل التبريد وفرق الحرارة ΔT بين التجويف والقلب إلى الاعوجاج وعلامات الانكماش وبروز الألياف الزجاجية.</p>
+            </div>
+            <div class="case-equip"><a href="prevent-warping-sink-marks-mold-temperature.html" class="text-link">قراءة الدليل الكامل ←</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>التحكم بدرجة حرارة القوالب</span><span>دليل 12</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="thermal-oil-selection-carbon-prevention.html">اختيار زيت نقل الحرارة لأجهزة التحكم بدرجة حرارة القوالب 300°C–350°C ومنع تراكم الكربون</a></h2>
+              <p>اختر سائل نقل الحرارة المعدني أو الصناعي المناسب لأجهزة الزيت 200°C–350°C وطبّق قواعد التبريد التلقائي وطرد الرطوبة وفحص الزيت المخبري لمنع التكربن.</p>
+            </div>
+            <div class="case-equip"><a href="thermal-oil-selection-carbon-prevention.html" class="text-link">قراءة الدليل الكامل ←</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
+            <div>
+              <div class="case-top"><span>كسارات ومطاحن البلاستيك</span><span>دليل 13</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="granulator-blade-sharpening-gap-maintenance.html">ضبط خلوص شفرات كسارة البلاستيك، وجدول الشحذ، والتحكم بالغبار</a></h2>
+              <p>اضبط بدقة خلوص الشفرات الدوارة والثابتة حسب سماكة الخامة، وجدول الشحذ الرطب قبل ارتفاع المسحوق، وتحكم في غبار المجروش للحفاظ على جودة الخلط مع الخامة البكر.</p>
+            </div>
+            <div class="case-equip"><a href="granulator-blade-sharpening-gap-maintenance.html" class="text-link">قراءة الدليل الكامل ←</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>مبردات المياه الصناعية (تشيلر)</span><span>دليل 14</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="closed-loop-vs-open-loop-cooling-systems.html">أنظمة المياه المبردة مغلقة الدائرة مقابل أبراج التبريد المفتوحة لمصانع البلاستيك</a></h2>
+              <p>قارن بين المياه المبردة مغلقة الدائرة وأبراج التبريد التبخيرية المفتوحة من حيث مخاطر التكلس واستهلاك المياه وتكلفة الكهرباء والهندسة المثلى لنظام الدائرتين في مصانع البلاستيك.</p>
+            </div>
+            <div class="case-equip"><a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">قراءة الدليل الكامل ←</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>هندسة المصانع</span><span>دليل 15</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="industrial-voltage-frequency-export-guide.html">دليل جهود وطاقة التصدير: 380V/50Hz مقابل 440V/60Hz مقابل 415V/50Hz لمعدات البلاستيك المساعدة</a></h2>
+              <p>افهم كيف تؤثر قوانين التشابه للمضخات بين 50Hz و60Hz وتناسب قدرة السخانات مع مربع الجهد وشبكات دلتا دون محايد على أجهزة التحكم والتشيلرات والكسارات المصدرة.</p>
+            </div>
+            <div class="case-equip"><a href="industrial-voltage-frequency-export-guide.html" class="text-link">قراءة الدليل الكامل ←</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>هندسة المصانع</span><span>دليل 16</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="central-auxiliary-plant-layout-guide.html">تصميم نظام مركزي للتشيلر وأجهزة التحكم بحرارة القوالب وإعادة التدوير لـ 10–50 ماكينة حقن بلاستيك</a></h2>
+              <p>صمّم دائرة مياه مبردة مركزية احتياطية N+1، وخزان توازن، ومجمّع مواسير بالعودة العكسية، ومحطات أجهزة تحكم بجانب الماكينات، وغرفة تكسير عازلة للصوت لـ 10–50 ماكينة حقن.</p>
+            </div>
+            <div class="case-equip"><a href="central-auxiliary-plant-layout-guide.html" class="text-link">قراءة الدليل الكامل ←</a></div>
           </article>
         </div>
       </div>
@@ -186,6 +304,7 @@
         <span><a href="../index.html">الرئيسية</a> · <a href="../products/index.html">المنتجات</a> · <a href="../contact.html">اتصل بنا</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>أدوات هندسية مجانية لحساب القدرات:</span> <a href="../tools/mtc-power-calculator.html">حاسبة قدرة التسخين (kW) لجهاز التحكم بحرارة القوالب</a> <a href="../tools/chiller-sizing-calculator.html">حاسبة تحديد حجم مبرد المياه الصناعي (تشيلر)</a> <span style="margin-left:8px;">أسواق التصدير العالمية:</span> <a href="../markets/mexico-latam.html">المكسيك وأمريكا اللاتينية</a> <a href="../markets/middle-east.html">الشرق الأوسط وشمال أفريقيا</a> <a href="../markets/southeast-asia.html">جنوب شرق آسيا</a> <a href="../markets/india.html">الهند</a> <a href="../markets/turkey.html">تركيا</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../resources/" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/resources/" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

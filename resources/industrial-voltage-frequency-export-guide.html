@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../">
+  <meta name="kt-page" content="resources/industrial-voltage-frequency-export-guide.html">
+  <title>Export Voltage Guide: 380V vs. 440V vs. 415V | KronTherm</title>
+  <meta name="description" content="Avoid motor overload, 60% heater over-power, and missing-neutral failures when exporting MTCs, chillers, and granulators to 380V, 415V, 440V, or 480V grids.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/industrial-voltage-frequency-export-guide.html">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../assets/images/workshop-site2.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Export Voltage Guide: 380V vs. 440V vs. 415V | KronTherm">
+  <meta property="og:description" content="Avoid motor overload, 60% heater over-power, and missing-neutral failures when exporting MTCs, chillers, and granulators to 380V, 415V, 440V, or 480V grids.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/resources/industrial-voltage-frequency-export-guide.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Export Voltage Guide: 380V vs. 440V vs. 415V | KronTherm">
+  <meta name="twitter:description" content="Avoid motor overload, 60% heater over-power, and missing-neutral failures when exporting MTCs, chillers, and granulators to 380V, 415V, 440V, or 480V grids.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://jw689132-ship-it.github.io/mowenji/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Technical Guides",
+          "item": "https://jw689132-ship-it.github.io/mowenji/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Export Voltage & Power Guide",
+          "item": "https://jw689132-ship-it.github.io/mowenji/resources/industrial-voltage-frequency-export-guide.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Export Voltage & Power Guide: 380V/50Hz vs. 440V/60Hz vs. 415V/50Hz for Plastics Auxiliaries",
+      "description": "Avoid motor overload, 60% heater over-power, and missing-neutral failures when exporting MTCs, chillers, and granulators to 380V, 415V, 440V, or 480V grids.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg"
+      ],
+      "inLanguage": "en",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/resources/industrial-voltage-frequency-export-guide.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I run a standard 380V/50Hz chiller or MTC on a 415V/50Hz grid in Malaysia, India, or Australia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "While 50Hz frequency matches, 415V is +9.2% above 380V—which pushes 380V immersion heaters to +19% over-wattage and raises line-to-neutral control voltage to 240V. Always request factory 415V-rated heating elements and a 415V control transformer tap; the upgrade costs almost nothing at manufacturing time and prevents premature heater and contactor burnout."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I just install an external step-down transformer to run a 380V/50Hz machine on a 480V/60Hz plant grid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A transformer lowers voltage from 480V to 380V, but it does NOT change frequency—the output is still 60Hz. That means 50Hz centrifugal pumps will still spin 20% faster and draw 73% more shaft power, tripping overloads immediately, while 380V/60Hz motors suffer low magnetic flux and overheating. Always order equipment factory-engineered for 480V/60Hz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My factory in Mexico uses 220V 3-phase 60Hz with no neutral—can KronTherm build MTCs, chillers, and granulators for it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. KronTherm routinely builds custom 220V/3P/60Hz Delta systems with upsized breakers, heavy-gauge copper busbars, 60Hz-trimmed pump impellers, 220V/60Hz compressors, and an internal 220V-to-24V DC control transformer so no external neutral wire is needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if two incoming phases are swapped (reverse phase sequence) when wiring a new chiller or MTC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Reverse rotation causes scroll/screw compressors to run backward (generating high noise, zero cooling, and rapid seizure within minutes), cuts centrifugal pump head by over 60%, and spins granulator rotors into the back of the bed knives. KronTherm machines include phase-sequence relays that block startup and flash an alarm until any two phase leads (L1/L2) are swapped."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../resources/industrial-voltage-frequency-export-guide.html" class="lang-switch-btn active" aria-current="page" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../zh/resources/industrial-voltage-frequency-export-guide.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 &amp; CE Certified Source Manufacturer · 48-Hour Global Spare Parts Dispatch</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Calculators</a>
+          <a href="../markets/mexico-latam.html">Export Markets</a>
+          <a href="../factory.html">Factory &amp; QA</a>
+          <a href="../resources/index.html">Technical Guides</a>
+          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from KronTherm." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>THERMAL &amp; AUXILIARY SYSTEMS</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Products</a>
+            <a href="../applications.html">Applications</a>
+            <a href="../factory.html">Factory &amp; QA</a>
+            <a href="../resources/index.html" class="active">Technical Guides</a>
+            <a href="../tools/mtc-power-calculator.html">Calculators</a>
+            <a href="../markets/mexico-latam.html">Export Markets</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Hi, I would like factory pricing and sizing advice from KronTherm." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary btn-sm">Request a Quote</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Products</a>
+          <a href="../applications.html">Applications</a>
+          <a href="../factory.html">Factory &amp; QA</a>
+          <a href="../resources/index.html">Technical Guides</a>
+          <a href="../tools/mtc-power-calculator.html">Calculators</a>
+          <a href="../markets/mexico-latam.html">Export Markets</a>
+          <a href="../contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Home</a> /
+      <a href="index.html">Technical Guides</a> /
+      <strong>Export Voltage &amp; Power Guide</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">GUIDE 15 · PLANT ENGINEERING</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Export Voltage &amp; Power Guide: 380V/50Hz vs. 440V/60Hz vs. 415V/50Hz for Plastics Auxiliaries</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">By KronTherm Thermal Engineering Team · Updated 2026 · 8 min read</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../assets/images/workshop-site2.webp" type="image/webp"><img src="../assets/images/workshop-site2.jpg" alt="Export Voltage &amp; Power Guide: 380V/50Hz vs. 440V/60Hz vs. 415V/50Hz for Plastics Auxiliaries" width="1376" height="768" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Quick Engineering Rule of Thumb</div>
+          <p>Never wire a 50Hz centrifugal pump or 380V immersion heater onto a 440V/60Hz or 480V/60Hz plant grid—pump shaft power surges by 73% at 60Hz and heater output spikes up to 60% by V² scaling. Always specify exact line voltage, frequency, and whether a Neutral wire exists before factory assembly.</p>
+        </div>
+
+      <h2>1. Global Industrial Three-Phase Power Standards by Export Region</h2>
+      <p>Chinese and European plastics auxiliary equipment is built by default for 380V–400V, 3-phase, 50Hz with a Neutral conductor (3P+N+PE). When importing mold temperature controllers, industrial chillers, or plastic granulators into North America, Latin America, Southeast Asia, the Middle East, or Commonwealth markets, assuming 'close enough' voltage compatibility is one of the costliest commissioning errors an engineering buyer can make.</p>
+      <p>Use the regional power matrix below to identify the exact electrical configuration needed on your purchase order before equipment leaves the factory floor.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Export Region / Key Markets</th><th>Industrial 3-Phase Voltage</th><th>Grid Freq</th><th>Wiring / Neutral</th><th>Required Auxiliary Customization</th></tr></thead><tbody>
+            <tr><td>China, EU, Vietnam, Thailand, Indonesia, Turkey</td><td>380V – 400V</td><td>50 Hz</td><td>3P + N + PE</td><td>Standard IEC / CE build (380V/220V control)</td></tr>
+            <tr><td>Malaysia, Singapore, India, Australia, UK, UAE</td><td>415V</td><td>50 Hz</td><td>3P + N + PE</td><td>415V-rated MTC heaters &amp; control transformer tap</td></tr>
+            <tr><td>USA, Canada, Mexico (modern plants)</td><td>460V – 480V</td><td>60 Hz</td><td>3P + PE (No Neutral)</td><td>60Hz motors/impellers, 480V heaters, internal step-down control XFMR, UL/CSA gear</td></tr>
+            <tr><td>Mexico (older), Colombia, Peru, Philippines, Saudi Arabia</td><td>440V or 220V (380V/60Hz KSA)</td><td>60 Hz</td><td>3P + PE (Delta)</td><td>60Hz trimmed pump impellers, 60Hz compressor, internal control XFMR, voltage-matched heaters</td></tr>
+            <tr><td>Taiwan, Japan (200V), Brazil (regional 220V/380V)</td><td>200V / 220V / 380V</td><td>60 Hz (East JP 50Hz)</td><td>3P + PE</td><td>Upsized cables, breakers &amp; SSRs (220V draws 1.73× the amps of 380V)</td></tr>
+          </tbody></table></div>
+      <h2>2. The Physics of Frequency Mismatch (50Hz Equipment on a 60Hz Grid)</h2>
+      <p>Induction motor synchronous speed obeys N = 120 × f / P, where f is frequency and P is pole count. Connecting a standard 50Hz 2-pole pump or granulator motor to a 60Hz power grid increases rotational speed by exactly +20% (from 2,900 RPM to 3,480 RPM). While many general-purpose 380V/50Hz motors can electrically tolerate 440V/60Hz because the V/Hz magnetic flux ratio remains nearly constant (380/50 = 7.6 vs. 440/60 = 7.33), the driven mechanical load tells a completely different story.</p>
+      <p>For centrifugal pumps (inside MTCs and chillers) and condenser fans, the Affinity Laws govern load growth: flow scales by 1.20×, pressure head scales by 1.20² = 1.44×, and shaft power spikes by the cube of speed—1.20³ = 1.728× (+73% power demand). Running a 50Hz-sized pump impeller on 60Hz instantly overloads the motor and trips the thermal relay within seconds unless the factory trims the impeller diameter or upsizes the motor frame.</p>
+      <ul><li>Chiller compressors: 60Hz raises displacement capacity and current draw by ~18%–20%; always specify genuine 60Hz compressor voltage codes (e.g., Copeland TF5/TF7/TFD) rather than forcing a 50Hz unit.</li><li>Plastic granulators: a +20% RPM jump raises blade tip speed, noise, and regrind dust unless the belt-drive pulley ratio is adjusted by 5/6.</li><li>Control coils and solenoids: 50Hz AC contactor coils and cooling solenoid valves run hot or chatter on 60Hz—specify dual-rated 50/60Hz coils or 24V DC control circuits.</li></ul>
+      <h2>3. Voltage Mismatch Physics: Why Heaters Fail Faster Than Motors</h2>
+      <p>Purely resistive loads—especially immersion heating tubes inside mold temperature controllers—obey Ohm's law: P = V² / R. Because power scales with the square of voltage, plugging a 380V MTC heater onto a 440V line increases heat output by (440/380)² = 1.34× (+34%), and onto a 480V line by (480/380)² = 1.60× (+60%). That sudden watt-density spike scorches thermal oil, trips circuit breakers, overheats solid-state relays, and ruptures heater sheaths within days.</p>
+      <p>Low-voltage 220V three-phase grids (widespread in Mexico, Colombia, Taiwan, and parts of Brazil) present the opposite hardware challenge: current scaling. Because three-phase current follows I = P / (√3 × V × cosφ), a 24 kW heater load draws 36.5 A at 380V, 31.5 A at 440V, and 63.0 A at 220V—requiring 73% larger copper conductors, bigger MCCB breakers, heavier contactors, and upsized cooling heat sinks on every SSR.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Grid Mismatch Scenario</th><th>MTC Heater Output Impact</th><th>Centrifugal Pump Power Impact</th><th>Immediate Commissioning Failure Mode</th></tr></thead><tbody>
+            <tr><td>380V/50Hz unit on 415V/50Hz grid</td><td>+19% power (V² scaling)</td><td>~0% mechanical load change</td><td>Shortened heater/SSR life; high 240V control voltage</td></tr>
+            <tr><td>380V/50Hz unit on 440V/60Hz grid</td><td>+34% power (over-wattage)</td><td>+73% shaft power (Affinity Law)</td><td>Immediate pump overload trip + heater/oil scorching</td></tr>
+            <tr><td>380V/50Hz unit on 480V/60Hz grid</td><td>+60% power (severe overload)</td><td>+73% shaft power + over-flux</td><td>Breaker trips, blown heaters, destroyed control board</td></tr>
+            <tr><td>480V/60Hz unit on 380V/50Hz grid</td><td>-37% power (slow heat-up)</td><td>-42% pump power (-31% head)</td><td>Laminar mold flow, sluggish startup, under-voltage trip</td></tr>
+          </tbody></table></div>
+      <h2>4. The Missing Neutral Trap (Delta 3P+PE vs. Wye 3P+N+PE)</h2>
+      <p>A remarkably common headache during overseas installation is the missing Neutral conductor. Standard 380V/50Hz plants in China, Europe, and Southeast Asia pull a 5-wire drop (L1, L2, L3, Neutral, PE) so auxiliaries can tap 220V line-to-neutral directly to power PID controllers, PLC modules, contactors, and solenoid valves.</p>
+      <p>In North America (480V), Mexico (440V/220V), Philippines (440V/220V), and many Saudi Arabian industrial zones, three-phase factory feeders are 4-wire Delta drops (L1, L2, L3, Ground ONLY—zero Neutral). Wiring a standard 3P+N auxiliary machine onto a Delta grid either leaves the control panel completely dead or creates a dangerous floating-neutral condition that fries the microprocessor the instant a solenoid energizes. Every KronTherm export unit built for 440V, 480V, 415V, or 220V Delta grids ships with an integrated industrial control step-down transformer (delivering clean isolated 24V DC or 110V/220V AC control power), plus a phase-sequence and phase-loss protection relay.</p>
+      <ul><li>Never bond the machine's Neutral terminal to Ground (PE) as a field workaround—it violates IEC/NEC safety codes, trips RCD/GFCI breakers, and energizes the chassis on a loose ground.</li><li>Always check phase rotation on startup: a built-in phase-sequence monitor prevents scroll/screw compressors and centrifugal pumps from running backward.</li><li>If plant voltage swings more than ±7% during heavy shift startups, specify a wide-tolerance industrial power supply and voltage-monitoring relay.</li></ul>
+      <h2>5. Pre-Order Electrical Checklist &amp; Cable/Breaker Sizing Rule</h2>
+      <p>Before finalizing an export purchase order, take 5 minutes with a calibrated multimeter at your main press busway during peak production load to confirm real-world electrical conditions. Use these quick three-phase Full Load Amp (FLA) rules of thumb to size feeder breakers and copper cabling cleanly: for resistive MTC heaters, multiply kW by 1.52 at 380V, 1.31 at 440V, 1.20 at 480V, or 2.62 at 220V; for inductive motor loads (chillers and granulators at cosφ ≈ 0.85, η ≈ 0.90), multiply kW by 2.00 at 380V, 1.72 at 440V, 1.58 at 480V, or 3.45 at 220V—then size main breakers at 1.25× FLA (or 1.5×–1.75× for high-inertia granulator direct-on-line starting).</p>
+      <ul><li>Specify exact nominal line-to-line voltage and grid frequency (e.g., '440V / 3-Phase / 60Hz / No Neutral') directly on the proforma invoice.</li><li>State maximum summer electrical-panel ambient temperature: above 40°C, derate circuit breakers and copper cables by 10%–15% and add panel cooling fans.</li><li>Confirm local certification needs upfront—CE (EU/global), UL508A / CSA components (North America), SASO/SABER (Saudi Arabia), or NOM (Mexico).</li><li>For granulators ≥ 15 kW (20 HP), specify Star-Delta (Y-Δ) or soft-starter panels to cut locked-rotor inrush current by 65% and protect weak plant transformers.</li></ul>
+
+        <h2 style="margin-top:42px;">Frequently Asked Questions</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Can I run a standard 380V/50Hz chiller or MTC on a 415V/50Hz grid in Malaysia, India, or Australia?</span><span class="faq-plus">+</span></summary><p>While 50Hz frequency matches, 415V is +9.2% above 380V—which pushes 380V immersion heaters to +19% over-wattage and raises line-to-neutral control voltage to 240V. Always request factory 415V-rated heating elements and a 415V control transformer tap; the upgrade costs almost nothing at manufacturing time and prevents premature heater and contactor burnout.</p></details>
+        <details class="faq-item"><summary><span>Can I just install an external step-down transformer to run a 380V/50Hz machine on a 480V/60Hz plant grid?</span><span class="faq-plus">+</span></summary><p>A transformer lowers voltage from 480V to 380V, but it does NOT change frequency—the output is still 60Hz. That means 50Hz centrifugal pumps will still spin 20% faster and draw 73% more shaft power, tripping overloads immediately, while 380V/60Hz motors suffer low magnetic flux and overheating. Always order equipment factory-engineered for 480V/60Hz.</p></details>
+        <details class="faq-item"><summary><span>My factory in Mexico uses 220V 3-phase 60Hz with no neutral—can KronTherm build MTCs, chillers, and granulators for it?</span><span class="faq-plus">+</span></summary><p>Yes. KronTherm routinely builds custom 220V/3P/60Hz Delta systems with upsized breakers, heavy-gauge copper busbars, 60Hz-trimmed pump impellers, 220V/60Hz compressors, and an internal 220V-to-24V DC control transformer so no external neutral wire is needed.</p></details>
+        <details class="faq-item"><summary><span>What happens if two incoming phases are swapped (reverse phase sequence) when wiring a new chiller or MTC?</span><span class="faq-plus">+</span></summary><p>Reverse rotation causes scroll/screw compressors to run backward (generating high noise, zero cooling, and rapid seizure within minutes), cuts centrifugal pump head by over 60%, and spins granulator rotors into the back of the bed knives. KronTherm machines include phase-sequence relays that block startup and flash an alarm until any two phase leads (L1/L2) are swapped.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Importing Auxiliaries for a 440V, 480V, 415V, or 220V Grid?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Share your destination country, plant voltage, frequency, and auxiliary kW/HP list for a custom-wired CE or UL-component factory quote.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Request Custom Voltage Quote" class="btn btn-primary btn-sm">Request Factory Quote →</button>
+            <a data-wa-msg="Hi KronTherm, I read Guide 15 (Export Voltage Guide) and need custom-voltage MTCs, chillers, or granulators built for our local power grid." class="btn btn-wa btn-sm">WhatsApp Engineer</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Products</span>
+            <h2 class="h2">Recommended Equipment for This Process</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">All 20 Models →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../assets/images/chiller-air.webp" type="image/webp"><img src="../assets/images/chiller-air.jpg" alt="KronTherm AC-T48 48°C high-ambient tropicalized air-cooled industrial chiller" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC-T48 Series · True T3 High-Ambient Duty</div>
+              <h3><a href="../products/tropical-48c-industrial-chiller.html">48°C Tropical Chiller (AC-T48 Series)</a></h3>
+              <p>True T3 tropicalized industrial chillers rated to 48°C ambient with R134a compressors and oversized epoxy-coated condensers that eliminate summer high-pressure trips.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAX AMBIENT: Up to 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: Low-Press R134a</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">From $180 USD</span>
+                <a href="../products/tropical-48c-industrial-chiller.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../assets/images/mtc-water.webp" type="image/webp"><img src="../assets/images/mtc-water.jpg" alt="KronTherm MT-W120 standard 120°C water mold temperature controller front view" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 SERIES · STANDARD WATER TYPE (UP TO 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C Water Type MTC (MT-W120)</a></h3>
+              <p>Closed-loop 120°C water mold temperature controller with ±0.1°C PID accuracy and SUS 304 piping for high-efficiency injection and blow molding.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MAX TEMP: 120°C</span><span class="submodel-chip">ACCURACY: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">From $200 USD</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/heavy-duty-plastic-crusher.html" class="submodel-stage">
+              <picture><source srcset="../assets/images/granulator-heavy.webp" type="image/webp"><img src="../assets/images/granulator-heavy.jpg" alt="KronTherm GR-H Series heavy-duty purging, pipe and lump plastic crusher" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">GR-H Series · Extreme-Torque Claw Rotor</div>
+              <h3><a href="../products/heavy-duty-plastic-crusher.html">Heavy-Duty Plastic Crusher (GR-H Series)</a></h3>
+              <p>High-torque 22 to 75 kW heavy-duty crushers with solid 42CrMo claw rotors and dual flywheels for thick pipes, solid purgings, and bulky lumps.</p>
+              <div class="submodel-meta"><span class="submodel-chip">MOTOR POWER: 22–75 kW</span><span class="submodel-chip">THROUGHPUT: 350–1500 kg/h</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="granulator">From $350 USD</span>
+                <a href="../products/heavy-duty-plastic-crusher.html" class="text-link">View Full Specs →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Technical Guides</span>
+            <h2 class="h2">Related Engineering Guides</h2>
+          </div>
+          <a href="index.html" class="text-link">All 16 Guides →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>INDUSTRIAL CHILLERS</span><span>GUIDE 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">Sizing Industrial Chillers for 45°C–48°C Workshops: Middle East, India &amp; Mexico Guide</a></h3>
+              <p>Prevent afternoon high-pressure trips in Middle East, India, and Mexico plants with 45°C–48°C chiller derating factors, R134a T3 specifications, and outdoor installation guidelines.</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">Read Full Guide →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>PLANT ENGINEERING</span><span>GUIDE 16</span></div>
+              <h3><a href="central-auxiliary-plant-layout-guide.html">Designing a Central Chiller, MTC &amp; Regrind System for 10–50 Molding Presses</a></h3>
+              <p>Architect an N+1 central chilled-water loop, buffer tank, reverse-return piping header, press-side MTC stations, and acoustic regrind room for 10–50 molding presses.</p>
+            </div>
+            <a href="central-auxiliary-plant-layout-guide.html" class="text-link">Read Full Guide →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>INDUSTRIAL CHILLERS</span><span>GUIDE 07</span></div>
+              <h3><a href="chiller-high-pressure-alarm-troubleshooting.html">Industrial Chiller High-Pressure, Flow &amp; Freeze Alarms: Root Causes &amp; Field Fixes</a></h3>
+              <p>Pinpoint and resolve industrial chiller high-pressure, low-flow, and evaporator anti-freeze alarms using refrigerant pressure baselines, condenser approach checks, and safe field repair procedures.</p>
+            </div>
+            <a href="chiller-high-pressure-alarm-troubleshooting.html" class="text-link">Read Full Guide →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Home</a> ·
+          <a href="../products/index.html">Products</a> ·
+          <a href="../resources/index.html">Technical Guides</a> ·
+          <a href="../applications.html">Applications</a> ·
+          <a href="../factory.html">Factory &amp; QA</a> ·
+          <a href="../contact.html">Contact</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Free Engineering Sizing Tools:</span>
+        <a href="../tools/mtc-power-calculator.html">MTC kW Power Calculator</a>
+        <a href="../tools/chiller-sizing-calculator.html">Chiller Sizing Calculator</a>
+        <span style="margin-left:8px;">Global Export Markets:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; LatAm</a>
+        <a href="../markets/middle-east.html">Middle East &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Southeast Asia</a>
+        <a href="../markets/india.html">India</a>
+        <a href="../markets/turkey.html">Türkiye</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../resources/industrial-voltage-frequency-export-guide.html" hreflang="en" data-footer-lang="en" class="active" aria-current="page">English</a>
+        <a href="../zh/resources/industrial-voltage-frequency-export-guide.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../es/resources/industrial-voltage-frequency-export-guide.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../vi/resources/industrial-voltage-frequency-export-guide.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../th/resources/industrial-voltage-frequency-export-guide.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../id/resources/industrial-voltage-frequency-export-guide.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../ms/resources/industrial-voltage-frequency-export-guide.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../hi/resources/industrial-voltage-frequency-export-guide.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../ar/resources/industrial-voltage-frequency-export-guide.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../tr/resources/industrial-voltage-frequency-export-guide.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Hi, I would like to talk to a KronTherm engineer about equipment sizing and pricing." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Ask an Engineer</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hi, I would like to talk to a KronTherm engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Factory Direct Quote" class="btn btn-primary">Request Quote</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Factory Direct Quote</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Request Factory Direct Quote</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Our applications engineer will respond within 1 business hour with specs and factory pricing.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Your Name *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Phone (with country code) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Work Email *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Specify model, kW/HP capacity, local voltage (e.g. 380V 50Hz / 440V 60Hz), and quantity..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Submit Inquiry for Factory Quote →</button>
+        </form>
+        <div class="modal-divider">Or Chat Directly on WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/js/site-config.js" defer></script>
+  <script src="../assets/js/i18n.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

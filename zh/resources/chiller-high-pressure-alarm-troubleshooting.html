@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <title>工业冷水机高压、水流与防冻报警快速修复指南 | KronTherm</title>
+  <meta name="description" content="结合 R410A/R134a 压力基准、冷凝逼近温差检测及现场排障流程，快速解决工业冷水机高压、水流不足及防冻报警。">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/workshop-site2.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="工业冷水机高压、水流与防冻报警快速修复指南 | KronTherm">
+  <meta property="og:description" content="结合 R410A/R134a 压力基准、冷凝逼近温差检测及现场排障流程，快速解决工业冷水机高压、水流不足及防冻报警。">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/zh/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="工业冷水机高压、水流与防冻报警快速修复指南 | KronTherm">
+  <meta name="twitter:description" content="结合 R410A/R134a 压力基准、冷凝逼近温差检测及现场排障流程，快速解决工业冷水机高压、水流不足及防冻报警。">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://jw689132-ship-it.github.io/mowenji/zh/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "技术指南",
+          "item": "https://jw689132-ship-it.github.io/mowenji/zh/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "冷水机高压、水流与防冻报警修复",
+          "item": "https://jw689132-ship-it.github.io/mowenji/zh/resources/chiller-high-pressure-alarm-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "工业冷水机高压、水流与防冻报警：根本原因与现场快速修复",
+      "description": "结合 R410A/R134a 压力基准、冷凝逼近温差检测及现场排障流程，快速解决工业冷水机高压、水流不足及防冻报警。",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg"
+      ],
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/zh/resources/chiller-high-pressure-alarm-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm 科隆热工机械有限公司",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么我的风冷冷水机只在每天下午 1 点到 4 点之间跳高压报警？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "午后是一天中环境温度最高时段，只要冷凝器翅片半堵、低矮雨棚下存在热风回流，或把常规 35°C R410A 冷水机用在 42°C 以上高温环境中，午后冷凝压力就会正好冲破高压开关限值。请先彻底深洗翅片并实测翅片表面真实进风温度。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何快速判断冷水机是缺冷媒还是冷凝器脏堵？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "冷凝器脏堵表现为排气高压显著偏高（高出基准 >20%），吸气低压正常或偏高，且供液管烫手；而缺冷媒表现为吸气低压偏低、排气压力偏低或正常、供液视液镜持续翻滚大量气泡且吸气过热度偏高（>10°C）。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "工业冷水机不加乙二醇，只用纯水能把出水温度设到 3°C 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "绝对不能。即使出口混合水温显示 3°C，板式蒸发器内部的局部冷媒蒸发温度已低至 -2°C 至 -4°C，极易在板片流道内迅速结冰撑裂。纯水工况务必将设定值保持在 ≥5°C–6°C；若需 0°C–4°C 低温运行，请按 25%–30% 比例加注缓蚀型乙二醇。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "一旦怀疑钎焊板式蒸发器冻裂并导致冷冻水漏进冷媒侧，第一步应该做什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "立刻拉闸切断总电源——绝对禁止再次尝试启动压缩机！迅速关闭冷冻水进出隔离阀并排空水路，随后请专业制冷技师检查水分是否已侵入压缩机油槽，再进行更换蒸发器、更换干燥过滤器及整套制冷系统深度抽真空脱水作业。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/chiller-high-pressure-alarm-troubleshooting.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/chiller-high-pressure-alarm-troubleshooting.html" class="lang-switch-btn active" aria-current="page" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 与 CE 认证源头制造商 · 48 小时全球备件速发</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+          <a href="../markets/mexico-latam.html">出口市场</a>
+          <a href="../factory.html">工厂与品控</a>
+          <a href="../resources/index.html">技术指南</a>
+          <a data-wa-msg="您好，我想咨询 KronTherm 设备的厂家报价与选型。" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>工业温控与塑机辅机系统</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">产品中心</a>
+            <a href="../applications.html">行业应用</a>
+            <a href="../factory.html">工厂与品控</a>
+            <a href="../resources/index.html" class="active">技术指南</a>
+            <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+            <a href="../markets/mexico-latam.html">出口市场</a>
+            <a href="../contact.html">联系我们</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="您好，我想咨询 KronTherm 设备的厂家报价与选型。" class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="工厂直供报价" class="btn btn-primary btn-sm">获取报价</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">产品中心</a>
+          <a href="../applications.html">行业应用</a>
+          <a href="../factory.html">工厂与品控</a>
+          <a href="../resources/index.html">技术指南</a>
+          <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+          <a href="../markets/mexico-latam.html">出口市场</a>
+          <a href="../contact.html">联系我们</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">首页</a> /
+      <a href="index.html">技术指南</a> /
+      <strong>冷水机高压、水流与防冻报警修复</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">技术指南 07 · 工业冷水机</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">工业冷水机高压、水流与防冻报警：根本原因与现场快速修复</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">KronTherm 热控工程团队编撰 · 2026 年更新 · 阅读约 7 分钟</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/workshop-site2.webp" type="image/webp"><img src="../../assets/images/workshop-site2.jpg" alt="工业冷水机高压、水流与防冻报警：根本原因与现场快速修复" width="1376" height="768" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">现场快速排障法则</div>
+          <p>夏季超过 60% 的冷水机高压（HP）跳机源于积灰堵塞的风冷翅片或结满钙镁水垢的水冷冷凝铜管——在彻底核查冷凝散热前，严禁盲目加氟或放氟。一旦触发低流量或防冻报警，须立即核实冷冻水流速与蒸发器进出水温差（正常 3°C–5°C），因为在断流状态下强行重启板式换热器，60 秒内就可能将其冻裂报废。</p>
+        </div>
+
+      <h2>1. 常见制冷剂正常工作压力基准（动手前先读压力表）</h2>
+      <p>每台工业冷水机均配备高压（排气）与低压（吸气）压力表，但缺乏经验的维修员常在冷凝风机电容损坏时误以为“缺氟”或盲目放冷媒。对照 7°C–10°C 冷冻水出水下的标准压力基准，即可瞬间分清是冷凝散热故障还是冷媒充注量/膨胀阀问题。</p>
+      <p>正常满载压力范围（35°C 环境空气或 32°C 冷却塔进水）：R410A 吸气 7.5–9.0 bar / 排气 24–29 bar（高压跳机约 39–41 bar）；R407C 吸气 4.5–5.8 bar / 排气 16–20 bar（高压跳机约 26–28 bar）；R134a 吸气 2.5–3.4 bar / 排气 10–13 bar（高压跳机约 18–20 bar）。若排气压力高出基准 20% 以上，同时吸气压力正常或略偏高，即铁证为冷凝器散热受阻。</p>
+      <ul><li>水冷冷凝器逼近温差核查：用压力表对应的饱和冷凝温度减去冷却水出水温度。健康逼近温差为 3°C–5°C；一旦大于 8°C，即证实壳管铜管内部严重结垢。</li><li>蒸发器温差 ΔT 核查：用冷冻水回水温度减去出水温度。正常 ΔT 为 3°C–5°C；若 ΔT &gt; 7°C，说明冷冻水流量严重不足，已濒临冻管风险。</li><li>干燥过滤器温差核查：手触或红外扫描供液管干燥过滤器两端。只要存在超过 2°C 的温降或外表面结霜，即证明过滤器脏堵导致蒸发器供液不足。</li></ul>
+      <h2>2. 工业冷水机六大核心报警诊断与修复总表</h2>
+      <p>按下方现场排障表排查工业冷水机六类核心停机报警，彻底规避压缩机卡缸与蒸发器冻裂风险。</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>冷水机报警代码</th><th>典型压力 / 温度特征</th><th>主要根本原因</th><th>经验证的现场修复步骤</th></tr></thead><tbody>
+            <tr><td>高压报警停机 (HP)</td><td>排气压力 &gt;28 bar（R407C）或 &gt;39 bar（R410A）；供液管烫手</td><td>风冷翅片积灰；风机停转或反转；水冷铜管结垢；热风回流；环温 &gt;42°C</td><td>反冲清洗风冷翅片；核查风机转向与启动电容；通炮除垢水冷管；留足 2 m 排风净距</td></tr>
+            <tr><td>冷冻水水流报警 (FLW)</td><td>水泵压力异常飙高或归零；蒸发器温差 ΔT &gt; 7°C</td><td>车间模具阀门全关且无旁通管；Y 型过滤器堵塞；水泵气蚀气堵；靶式水流开关卡死</td><td>开启旁通阀（加装压差旁通阀）；清洗 40 目滤网；泵壳排气；万用表测水流开关通断</td></tr>
+            <tr><td>防冻保护报警 (FRZ)</td><td>蒸发器出水跌破 3°C–4°C；压缩机吸气总管结冰结霜</td><td>纯水未加乙二醇却设定 &lt;5°C；水流量不足；出水 NTC 探头漂移；冷媒泄漏偏低</td><td>将纯水设定值提至 ≥6°C（或加 25%–35% 乙二醇）；恢复满流量；冰水校核 NTC 探头</td></tr>
+            <tr><td>低压报警停机 (LP)</td><td>吸气压力 &lt;3.5 bar（R407C）或 &lt;6.0 bar（R410A）；视液镜持续翻泡</td><td>制冷剂泄漏；干燥过滤器堵塞；热力膨胀阀（TXV）冰堵/卡死关闭；蒸发器严重结冰</td><td>充氮肥皂水检漏补焊；更换干燥过滤器；抽真空（&lt;500 微米）并按铭牌定量称重充注</td></tr>
+            <tr><td>压缩机过载保护 (COMP-OL)</td><td>运行电流超铭牌额定电流（FLA）115%；压缩机壳体过热</td><td>冷凝压力过高；电源欠压（&lt;-10%）；三相不平衡 &gt;2%；涡旋盘轴承磨损</td><td>优先消除高压故障源；带载复测 L1/L2/L3 电压；用兆欧表检测电机绕组绝缘（须 &gt;20 MΩ）</td></tr>
+            <tr><td>逆相 / 电压异常故障 (PH-ERR)</td><td>新机开机或厂区电压闪降后主机拒绝启动</td><td>三相进线相序接反；主保险丝熔断；电网严重欠压（380V 系统低于 342V）</td><td>首次装机对调任意两根相线；核实厂区电网稳压情况；必要时配置工业稳压器</td></tr>
+          </tbody></table></div>
+      <h2>3. 根治夏季反复出现的高压（HP）跳机</h2>
+      <p>许多整个冬天安稳运行的风冷冷水机，一到夏天环温突破 36°C 便每天下午 1 点准时跳高压。其中过半案例是因为油雾与塑料粉尘早已板结在 3–4 排铝翅片深处——表面看去挺干净，实际过风量已腰斩 40%。</p>
+      <p>水冷式冷水机的夏季高压跳机，则大多指向冷却水塔填料脏堵、水塔风机皮带打滑导致供水飙至 36°C+，或壳管冷凝器铜管结满碳酸钙硬垢。采用尼龙刷机械通炮或循环温和缓蚀型氨基磺酸/磷酸除垢剂，2–4 小时内即可令冷凝压力恢复如新。</p>
+      <ul><li>清洗风冷翅片应逆着正常气流方向由内向外冲洗，采用 20–40 bar 扇形水枪配合中性/弱碱性翅片清洗剂——严禁用 &gt;100 bar 高压水枪把铝翅片打倒压扁。</li><li>核对冷凝风机转向：顶吹式风机必须从侧面吸入空气经过翅片并将热风垂直向上吹出（贴一张纸条在进风网外即可确认吸风方向）。</li><li>保证安装净距：进风面至少预留 1.5–2.0 m 净空，顶部排风完全无遮挡，杜绝 50°C 热风回卷吸入进风口。</li></ul>
+      <h2>4. 严防低流量与结冰引发的蒸发器冻裂灾难</h2>
+      <p>钎焊板式换热器（BPHE）与壳管式蒸发器体积紧凑、换热高效，但对内部结冰零容忍。水结冰体积膨胀 9%，会直接撑裂不锈钢换热板片，使冷冻水在高压下瞬间倒灌进谷轮或汉钟压缩机曲轴箱——把一次价值 $20 的洗滤网拖成 $4,000+ 的大修惨案。</p>
+      <p>一拖多台注塑机的工厂在换班或换模时，操作员常会同时关闭多路模具分水阀。若管网未安装自动压差旁通阀（或未留有从供水总管回水箱的最小流量旁通支路），流经蒸发器的水量将骤降至近零，立即触发水流或防冻跳机。</p>
+      <ul><li>纯水冷水机设定温度绝不可低于 5°C；凡工艺需要 0°C 至 4°C 低温冷水（如高速 PET 瓶胚或化工反应釜），必须添加 20%–35% 含缓蚀剂丙二醇或乙二醇防冻液。</li><li>务必在每台板式蒸发器进口前端紧贴安装 40 目（400 微米）Y 型过滤器并每月清洗——一小片生料带或模具锈渣就足以堵死板间流道，导致换热器局部冻裂。</li><li>每年校验一次防冻温度探头：若 NTC 探头正漂移 +3°C，面板显示 6°C 时板换内部实际水温早已跌到 3°C 结冰临界点。</li></ul>
+      <h2>5. 瞬间报废压缩机的四大现场忌讳</h2>
+      <p>面对赶货交期压力，现场维修人员有时会走捷径让冷水机勉强再转 20 分钟，结果换来几天后压缩机彻底烧毁。每个班组都必须严格执行以下四条铁律。</p>
+      <ul><li>查明原因前绝不可连续复位高压、低压或防冻报警超过两次：在液击回液或缺油状态下强行反复启动，会永久拉伤涡旋盘与螺杆转子。</li><li>严禁气态补充 R407C 冷媒：R407C 属于三元非共沸混合制冷剂（R32/R125/R134a），泄漏后会发生组分分馏——必须倒置钢瓶液态充注，或彻底回收后重新定量充注全新冷媒。</li><li>生产期间严禁用导线短接水流保护开关：哪怕只误关一只阀门，60 秒内即可冻爆蒸发器。</li><li>打开制冷系统维修后绝不可省去深度抽真空步骤：残留空气作为不凝性气体会使排气压力永久偏高 3–5 bar，残留水分则生成氢氟酸腐蚀压缩机漆包线绕组。</li></ul>
+
+        <h2 style="margin-top:42px;">常见问题解答</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>为什么我的风冷冷水机只在每天下午 1 点到 4 点之间跳高压报警？</span><span class="faq-plus">+</span></summary><p>午后是一天中环境温度最高时段，只要冷凝器翅片半堵、低矮雨棚下存在热风回流，或把常规 35°C R410A 冷水机用在 42°C 以上高温环境中，午后冷凝压力就会正好冲破高压开关限值。请先彻底深洗翅片并实测翅片表面真实进风温度。</p></details>
+        <details class="faq-item"><summary><span>如何快速判断冷水机是缺冷媒还是冷凝器脏堵？</span><span class="faq-plus">+</span></summary><p>冷凝器脏堵表现为排气高压显著偏高（高出基准 &gt;20%），吸气低压正常或偏高，且供液管烫手；而缺冷媒表现为吸气低压偏低、排气压力偏低或正常、供液视液镜持续翻滚大量气泡且吸气过热度偏高（&gt;10°C）。</p></details>
+        <details class="faq-item"><summary><span>工业冷水机不加乙二醇，只用纯水能把出水温度设到 3°C 吗？</span><span class="faq-plus">+</span></summary><p>绝对不能。即使出口混合水温显示 3°C，板式蒸发器内部的局部冷媒蒸发温度已低至 -2°C 至 -4°C，极易在板片流道内迅速结冰撑裂。纯水工况务必将设定值保持在 ≥5°C–6°C；若需 0°C–4°C 低温运行，请按 25%–30% 比例加注缓蚀型乙二醇。</p></details>
+        <details class="faq-item"><summary><span>一旦怀疑钎焊板式蒸发器冻裂并导致冷冻水漏进冷媒侧，第一步应该做什么？</span><span class="faq-plus">+</span></summary><p>立刻拉闸切断总电源——绝对禁止再次尝试启动压缩机！迅速关闭冷冻水进出隔离阀并排空水路，随后请专业制冷技师检查水分是否已侵入压缩机油槽，再进行更换蒸发器、更换干燥过滤器及整套制冷系统深度抽真空脱水作业。</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">车间冷水机反复跳机停产？</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">通过 WhatsApp 将冷水机高低压表读数照片、报警代码及现场环温发给我们的工程师，获取快速根因诊断或热带高温升级选型建议。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="冷水机故障诊断与升级咨询" class="btn btn-primary btn-sm">获取工厂直供报价 →</button>
+            <a data-wa-msg="您好 KronTherm，我阅读了贵司的冷水机高压/水流/防冻报警指南，需要协助排查我厂冷水机反复报警的问题。" class="btn btn-wa btn-sm">WhatsApp 联系工程师</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">产品中心</span>
+            <h2 class="h2">本工艺推荐配套设备</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">全部 20 款机型 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="KronTherm AC 系列风冷箱式工业冷水机正面实景图" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC 系列 · 免水塔即插即用工艺冷却</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">风冷箱式冷水机 (AC 系列)</a></h3>
+              <p>即插即用型 3–60 HP 风冷箱式冷水机，采用谷轮涡旋压缩机及内置不锈钢保温水箱，无需安装外部冷却水塔。</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 3–60 HP</span><span class="submodel-chip">出水温度: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 美元起</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="KronTherm WC 系列水冷箱式工业冷水机外观实拍" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WC 系列 · 高 COP 可拆洗壳管冷凝器</div>
+              <h3><a href="../products/water-cooled-box-chiller.html">水冷箱式冷水机 (WC 系列)</a></h3>
+              <p>高效节能 5–80 HP 水冷箱式工业冷水机，搭载可拆洗壳管式冷凝器，专为安静室内注塑大厅与无尘洁净室制冷设计。</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 5–80 HP</span><span class="submodel-chip">出水温度: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 美元起</span>
+                <a href="../products/water-cooled-box-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/low-temp-glycol-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="KronTherm LT 系列低温乙二醇工艺冷水机实拍" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">LT 系列 · 零下乙二醇与盐水低温制冷</div>
+              <h3><a href="../products/low-temp-glycol-chiller.html">低温乙二醇冷水机 (LT 系列)</a></h3>
+              <p>零下低温乙二醇工艺冷水机，稳定输出 -15°C 至 5°C 低温载冷剂，配备耐腐蚀不锈钢蒸发器，专攻薄壁成型、化工反应釜及橡胶压延辊。</p>
+              <div class="submodel-meta"><span class="submodel-chip">出水温度: -15°C 至 +5°C</span><span class="submodel-chip">MEDIUM: 乙二醇 / 载冷盐水</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 美元起</span>
+                <a href="../products/low-temp-glycol-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">技术指南</span>
+            <h2 class="h2">相关工程技术指南</h2>
+          </div>
+          <a href="index.html" class="text-link">全部 16 篇指南 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">45°C–48°C 高温车间工业冷水机选型指南：中东、印度与墨西哥实战规范</a></h3>
+              <p>借助 45°C–48°C 高温冷量衰减系数、R134a T3 热带技术规格及户外安装最佳实践，彻底消除中东、印度及墨西哥工厂午后高压跳机难题。</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">阅读完整指南 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">风冷式与水冷式工业冷水机深度对比：5 年电费、水耗与总拥有成本 (TCO) 核算</a></h3>
+              <p>从 5 年运行电费、冷却水塔蒸发补水、药剂清洗维护成本及 40–60 HP 成本分水岭出发，全面量化对比风冷与水冷工业冷水机。</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">阅读完整指南 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 14</span></div>
+              <h3><a href="closed-loop-vs-open-loop-cooling-systems.html">塑料加工厂闭式冷冻水系统 vs. 开式冷却水塔深度选型指南</a></h3>
+              <p>围绕结垢风险、日常水耗、运行电费及黄金双回路工厂冷却架构，系统对比闭式工业冷水机与开式蒸发冷却水塔。</p>
+            </div>
+            <a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">阅读完整指南 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">首页</a> ·
+          <a href="../products/index.html">产品中心</a> ·
+          <a href="../resources/index.html">技术指南</a> ·
+          <a href="../applications.html">行业应用</a> ·
+          <a href="../factory.html">工厂与品控</a> ·
+          <a href="../contact.html">联系我们</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>免费工程选型计算工具:</span>
+        <a href="../tools/mtc-power-calculator.html">模温机加热功率 (kW) 计算器</a>
+        <a href="../tools/chiller-sizing-calculator.html">冷水机冷量选型计算器</a>
+        <span style="margin-left:8px;">全球出口服务市场:</span>
+        <a href="../markets/mexico-latam.html">墨西哥与拉美市场</a>
+        <a href="../markets/middle-east.html">中东与北非 (MENA)</a>
+        <a href="../markets/southeast-asia.html">东南亚市场</a>
+        <a href="../markets/india.html">印度市场</a>
+        <a href="../markets/turkey.html">土耳其市场</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh" class="active" aria-current="page">简体中文</a>
+        <a href="../../es/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="您好，我想咨询 KronTherm 工程师关于设备选型与报价。" class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>咨询工程师</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="您好，我想咨询 KronTherm 工程师关于设备选型与报价。" class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="工厂直供报价" class="btn btn-primary">获取报价</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">工厂直供报价</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">申请厂家直供报价</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">我们的应用工程师将在 1 个工作小时内回复您的选型与报价。</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="您的姓名 *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / 电话（含区号）*"></div>
+          <div class="field"><input type="email" name="email" placeholder="企业邮箱 *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="请注明设备型号、功率/匹数、当地电压（如 380V 50Hz / 440V 60Hz）及数量..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">提交询盘获取出厂报价 →</button>
+        </form>
+        <div class="modal-divider">或直接 WhatsApp 联系工程师</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

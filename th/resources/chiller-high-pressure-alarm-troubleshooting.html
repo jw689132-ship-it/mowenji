@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <title>วิธีแก้สัญญาณแจ้งเตือนแรงดันสูง น้ำไม่ไหล และกันน้ำแข็งเกาะของชิลเลอร์ | KronTherm</title>
+  <meta name="description" content="แก้ไขสัญญาณแจ้งเตือนแรงดันสูง (HP) อัตราไหลต่ำ และกันน้ำแข็งเกาะของชิลเลอร์อุตสาหกรรมอย่างรวดเร็ว ด้วยค่ามาตรฐานเกจ R410A/R134a การเช็ก ΔT คอนเดนเซอร์ และขั้นตอนซ่อมหน้างาน">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/th/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/workshop-site2.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="วิธีแก้สัญญาณแจ้งเตือนแรงดันสูง น้ำไม่ไหล และกันน้ำแข็งเกาะของชิลเลอร์ | KronTherm">
+  <meta property="og:description" content="แก้ไขสัญญาณแจ้งเตือนแรงดันสูง (HP) อัตราไหลต่ำ และกันน้ำแข็งเกาะของชิลเลอร์อุตสาหกรรมอย่างรวดเร็ว ด้วยค่ามาตรฐานเกจ R410A/R134a การเช็ก ΔT คอนเดนเซอร์ และขั้นตอนซ่อมหน้างาน">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/th/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="วิธีแก้สัญญาณแจ้งเตือนแรงดันสูง น้ำไม่ไหล และกันน้ำแข็งเกาะของชิลเลอร์ | KronTherm">
+  <meta name="twitter:description" content="แก้ไขสัญญาณแจ้งเตือนแรงดันสูง (HP) อัตราไหลต่ำ และกันน้ำแข็งเกาะของชิลเลอร์อุตสาหกรรมอย่างรวดเร็ว ด้วยค่ามาตรฐานเกจ R410A/R134a การเช็ก ΔT คอนเดนเซอร์ และขั้นตอนซ่อมหน้างาน">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "หน้าแรก",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "คู่มือทางเทคนิค",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "การแก้สัญญาณแจ้งเตือน HP, อัตราไหล และกันน้ำแข็งเกาะชิลเลอร์",
+          "item": "https://jw689132-ship-it.github.io/mowenji/th/resources/chiller-high-pressure-alarm-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "สัญญาณแจ้งเตือนแรงดันสูง อัตราไหล และกันน้ำแข็งเกาะของชิลเลอร์อุตสาหกรรม: สาเหตุหลักและวิธีแก้หน้างาน",
+      "description": "แก้ไขสัญญาณแจ้งเตือนแรงดันสูง (HP) อัตราไหลต่ำ และกันน้ำแข็งเกาะของชิลเลอร์อุตสาหกรรมอย่างรวดเร็ว ด้วยค่ามาตรฐานเกจ R410A/R134a การเช็ก ΔT คอนเดนเซอร์ และขั้นตอนซ่อมหน้างาน",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg"
+      ],
+      "inLanguage": "th",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/th/resources/chiller-high-pressure-alarm-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "เหตุใดชิลเลอร์ระบายความร้อนด้วยอากาศจึงตัดแจ้งเตือนแรงดันสูงเฉพาะช่วงบ่าย 13:00–16:00 น. เท่านั้น?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "อุณหภูมิแวดล้อมสูงสุดช่วงบ่ายจะดันแรงดันควบแน่นข้ามขีดจำกัดสวิตช์นิรภัยทันทีเมื่อคอยล์คอนเดนเซอร์มีฝุ่นอุดตันบางส่วน ลมร้อนวนกลับใต้หลังคาเตี้ย หรือชิลเลอร์ R410A พิกัด 35°C มาตรฐานต้องเดินเครื่องในอากาศร้อน 42°C+ ให้ล้างคอยล์ให้สะอาดลึกถึงด้านในก่อนแล้ววัดอุณหภูมิอากาศขาเข้าหน้าคอยล์"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "จะแยกได้อย่างไรว่าชิลเลอร์น้ำยาขาดหรือคอนเดนเซอร์สกปรก?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "คอนเดนเซอร์สกปรกจะให้แรงดันด้านส่งสูงมาก (>20% เหนือปกติ) ขณะที่แรงดันดูดปกติหรือสูงเล็กน้อยและท่อของเหลวร้อน ส่วนน้ำยาขาดจะให้แรงดันด้านดูดต่ำ แรงดันส่งต่ำถึงปกติ กระจกมองน้ำยามีฟองอากาศพุ่งต่อเนื่อง และค่าซูเปอร์ฮีตด้านดูดสูง (>10°C)"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "สามารถเดินชิลเลอร์อุตสาหกรรมที่ 3°C โดยใช้น้ำเปล่าไม่เติมไกลคอลได้หรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ไม่ได้ แม้ค่าน้ำขาออกเฉลี่ยจะอ่านได้ 3°C แต่อุณหภูมิการระเหยของสารทำความเย็นภายในแผ่นแลกเปลี่ยนจะต่ำถึง −2°C ถึง −4°C ทำให้เกิดน้ำแข็งเกาะในช่องแผ่นอย่างรวดเร็ว ให้คงค่าตั้งน้ำบริสุทธิ์ไว้ที่ ≥5°C–6°C หรือเติมไกลคอลผสมสารกันสนิม 25%–30% สำหรับการทำงานช่วง 0°C–4°C"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ควรทำอะไรทันทีหากอีวาโปเรเตอร์แบบแผ่นบัดกรีแข็งแตกจากน้ำแข็งและน้ำรั่วเข้าฝั่งสารทำความเย็น?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ตัดไฟหลักทันที ห้ามสตาร์ตคอมเพรสเซอร์เด็ดขาด ปิดวาล์วแยกท่อน้ำเย็น ถ่ายน้ำออกจากวงจร และเรียกช่างทำความเย็นมาประเมินว่าน้ำเข้าไปถึงอ่างน้ำมันคอมเพรสเซอร์หรือไม่ก่อนเปลี่ยนอีวาโปเรเตอร์ เปลี่ยนดรายเออร์ และแวคคัมไล่ความชื้นทั้งวงจร"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/chiller-high-pressure-alarm-troubleshooting.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/chiller-high-pressure-alarm-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">ผู้ผลิตต้นทางมาตรฐาน ISO 9001:2015 และ CE · จัดส่งอะไหล่ทั่วโลกภายใน 48 ชั่วโมง</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a>
+          <a data-wa-msg="สวัสดี ฉันต้องการขอราคาโรงงานและคำแนะนำในการเลือกขนาดเครื่องจาก KronTherm" class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>ระบบควบคุมอุณหภูมิและอุปกรณ์เสริมอุตสาหกรรม</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">ผลิตภัณฑ์</a>
+            <a href="../applications.html">การใช้งาน</a>
+            <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+            <a href="../resources/index.html" class="active">คู่มือทางเทคนิค</a>
+            <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+            <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+            <a href="../contact.html">ติดต่อเรา</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="สวัสดี ฉันต้องการขอราคาโรงงานและคำแนะนำในการเลือกขนาดเครื่องจาก KronTherm" class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="ใบเสนอราคาตรงจากโรงงาน" class="btn btn-primary btn-sm">ขอใบเสนอราคา</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">ผลิตภัณฑ์</a>
+          <a href="../applications.html">การใช้งาน</a>
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a>
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a>
+          <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณ</a>
+          <a href="../markets/mexico-latam.html">ตลาดส่งออก</a>
+          <a href="../contact.html">ติดต่อเรา</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">หน้าแรก</a> /
+      <a href="index.html">คู่มือทางเทคนิค</a> /
+      <strong>การแก้สัญญาณแจ้งเตือน HP, อัตราไหล และกันน้ำแข็งเกาะชิลเลอร์</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">คู่มือ 07 · เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">สัญญาณแจ้งเตือนแรงดันสูง อัตราไหล และกันน้ำแข็งเกาะของชิลเลอร์อุตสาหกรรม: สาเหตุหลักและวิธีแก้หน้างาน</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">โดยทีมวิศวกรรมความร้อน KronTherm · อัปเดตปี 2026 · ใช้เวลาอ่าน 7 นาที</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/workshop-site2.webp" type="image/webp"><img src="../../assets/images/workshop-site2.jpg" alt="สัญญาณแจ้งเตือนแรงดันสูง อัตราไหล และกันน้ำแข็งเกาะของชิลเลอร์อุตสาหกรรม: สาเหตุหลักและวิธีแก้หน้างาน" width="1376" height="768" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">หลักการแก้ปัญหาหน้างานฉบับย่อ</div>
+          <p>กว่า 60% ของอาการชิลเลอร์ตัดแรงดันสูง (HP) ช่วงฤดูร้อนเกิดจากครีบระบายอากาศอุดตันฝุ่นหรือท่อคอนเดนเซอร์ระบายด้วยน้ำเป็นตะกรันหินปูน ห้ามเติมหรือปล่อยน้ำยาแอร์ทิ้งก่อนตรวจการระบายความร้อนคอนเดนเซอร์เด็ดขาด และทุกครั้งที่เกิดสัญญาณเตือนอัตราไหลต่ำหรือกันน้ำแข็งเกาะ ให้ตรวจความเร็วการไหลน้ำเย็นและ ΔT อีวาโปเรเตอร์ (เป้าหมาย 3°C–5°C) ทันที เพราะการรีสตาร์ตเครื่องขณะแผ่นแลกเปลี่ยนความร้อนขาดน้ำอาจทำให้น้ำแข็งตัวและดันอีวาโปเรเตอร์แตกภายในเวลาไม่ถึง 60 วินาที</p>
+        </div>
+
+      <h2>1. เกณฑ์แรงดันสารทำความเย็นปกติ (เช็กเกจก่อนลงมือแก้ไขเสมอ)</h2>
+      <p>ชิลเลอร์อุตสาหกรรมทุกเครื่องมีเกจแรงดันสูง (ด้านส่ง) และเกจแรงดันต่ำ (ด้านดูด) แต่ช่างที่ไม่ชำนาญมักอ่านค่าแรงดันส่งสูงผิดว่า 'ต้องเติมน้ำยา' หรือปล่อยน้ำยาทิ้งทั้งที่จริงแล้วคาปาซิเตอร์พัดลมคอนเดนเซอร์เสีย การเทียบค่าเกจขณะเดินเครื่องกับค่ามาตรฐานที่น้ำเย็นขาออก 7°C–10°C จะแยกปัญหาการระบายความร้อนออกจากปัญหาปริมาณน้ำยาหรือวาล์วขยายตัวได้ทันที</p>
+      <p>ช่วงการทำงานปกติ (ที่อากาศแวดล้อม 35°C หรือน้ำเข้าจากคูลลิ่งทาวเวอร์ 32°C): R410A ด้านดูด 7.5–9.0 bar / ด้านส่ง 24–29 bar (ตัด HP ~39–41 bar); R407C ด้านดูด 4.5–5.8 bar / ด้านส่ง 16–20 bar (ตัด HP ~26–28 bar); R134a ด้านดูด 2.5–3.4 bar / ด้านส่ง 10–13 bar (ตัด HP ~18–20 bar) หากแรงดันส่งพุ่งเกินค่ามาตรฐาน &gt;20% ขณะที่แรงดันดูดปกติหรือสูงขึ้นเล็กน้อย ยืนยันได้ทันทีว่าเป็นปัญหาการระบายความร้อนที่คอนเดนเซอร์</p>
+      <ul><li>ตรวจค่า Approach คอนเดนเซอร์ (รุ่นระบายด้วยน้ำ): นำอุณหภูมิควบแน่นอิ่มตัว (อ่านจากสเกลเกจ) ลบด้วยอุณหภูมิน้ำคอนเดนเซอร์ขาออก ค่าที่สมบูรณ์คือ 3°C–5°C หากเกิน 8°C พิสูจน์ได้ว่าท่อคอนเดนเซอร์มีตะกรันหินปูนหนา</li><li>ตรวจค่า ΔT อีวาโปเรเตอร์: วัดอุณหภูมิน้ำเย็นขาเข้าลบขาออก ค่าปกติคือ 3°C–5°C หาก ΔT &gt; 7°C เตือนว่าอัตราการไหลน้ำเย็นต่ำและเสี่ยงน้ำแข็งเกาะทันที</li><li>ตรวจค่า ΔT ดรายเออร์กรองน้ำยา (Filter-Drier): แตะหรือยิง IR วัดทั้งสองฝั่งของดรายเออร์ท่อของเหลว หากอุณหภูมิต่างกัน &gt;2°C หรือมีน้ำแข็งเกาะ แสดงว่าดรายเออร์อุดตันทำให้อีวาโปเรเตอร์ขาดน้ำยา</li></ul>
+      <h2>2. ตารางวิเคราะห์และซ่อมแซมสัญญาณแจ้งเตือนชิลเลอร์หลัก</h2>
+      <p>ใช้ตารางตรวจสอบหน้างานนี้เพื่อวินิจฉัยสัญญาณเตือนตัดเครื่องหลัก 6 อาการของชิลเลอร์อุตสาหกรรม โดยไม่เสี่ยงต่อคอมเพรสเซอร์ล็อกตายหรืออีวาโปเรเตอร์แตกจากน้ำแข็ง</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>สัญญาณแจ้งเตือนชิลเลอร์</th><th>เบาะแสเกจ / อุณหภูมิที่พบบ่อย</th><th>สาเหตุหลัก</th><th>วิธีแก้ไขหน้างานที่ถูกต้อง</th></tr></thead><tbody>
+            <tr><td>ตัดแรงดันสูง (HP)</td><td>ด้านส่ง &gt;28 bar (R407C) หรือ &gt;39 bar (R410A); ท่อของเหลวร้อนจัด</td><td>ครีบระบายอากาศสกปรก; พัดลมเสีย/หมุนกลับทาง; ท่อคอนเดนเซอร์เป็นตะกรัน; ลมร้อนวนกลับ; แวดล้อม &gt;42°C</td><td>ล้างแผงคอยล์คอนเดนเซอร์; ตรวจทิศหมุนและคาปาซิเตอร์พัดลม; แปรงขัดล้างตะกรันท่อน้ำ; เคลียร์พื้นที่ระบายลม 2 m</td></tr>
+            <tr><td>เตือนอัตราการไหลน้ำเย็น (FLW)</td><td>แรงดันปั๊มสูงผิดปกติหรือเป็นศูนย์; ΔT อีวาโปเรเตอร์ &gt;7°C</td><td>วาล์วแม่พิมพ์ปิดหมดโดยไม่มีท่อบายพาส; ตัวกรอง Y-Strainer ตัน; ปั๊มมีลมค้าง; ใบพายสวิตช์ไหลค้าง</td><td>เปิดวาล์วบายพาส (ติดตั้งบายพาส DP); ล้างตะแกรง 40 เมช; ไล่ลมเรือนปั๊ม; วัดความต่อเนื่องสวิตช์อัตราการไหล</td></tr>
+            <tr><td>ป้องกันน้ำแข็งเกาะ (FRZ)</td><td>น้ำออกอีวาโปเรเตอร์ต่ำกว่า &lt;3°C–4°C; มีน้ำแข็งเกาะท่อดูด</td><td>ตั้งอุณหภูมิ &lt;5°C โดยไม่เติมไกลคอล; น้ำไหลน้อย; เซ็นเซอร์ NTC ขาออกเพี้ยน; น้ำยาน้อย</td><td>ปรับค่าตั้ง ≥6°C (หรือเติมไกลคอล 25%–35%); ฟื้นฟูอัตราการไหลน้ำเต็มที่; ทดสอบเซ็นเซอร์ NTC ในน้ำแข็ง</td></tr>
+            <tr><td>ตัดแรงดันต่ำ (LP)</td><td>ด้านดูด &lt;3.5 bar (R407C) หรือ &lt;6.0 bar (R410A); กระจกมองน้ำยามีฟอง</td><td>สารทำความเย็นรั่ว; ดรายเออร์อุดตัน; วาล์ว TXV ค้างปิด; น้ำแข็งเกาะหนาบนอีวาโปเรเตอร์</td><td>อัดไนโตรเจน/ฟองสบู่หาจุดรั่วและซ่อม; เปลี่ยนดรายเออร์; แวคคัม (&lt;500 ไมครอน) แล้วชั่งน้ำหนักเติมน้ำยา</td></tr>
+            <tr><td>คอมเพรสเซอร์โอเวอร์โหลด (COMP-OL)</td><td>กระแสทำงาน &gt;115% ของ FLA เนมเพลต; ตัวถังคอมเพรสเซอร์ร้อนจัด</td><td>แรงดันควบแน่นสูง; แรงดันไฟตก (&lt;-10%); เฟสไม่สมดุล &gt;2%; ลูกปืนสโครลสึกหรอ</td><td>แก้สาเหตุ HP ก่อน; วัดแรงดันไฟ L1/L2/L3 ขณะมีโหลด; ใช้เมกะโอห์มมิเตอร์วัดฉนวนขดลวด (&gt;20 MΩ)</td></tr>
+            <tr><td>ผิดพลาดเฟส / แรงดันไฟฟ้า (PH-ERR)</td><td>เครื่องไม่ยอมสตาร์ตตอนติดตั้งใหม่หรือหลังไฟตก</td><td>สลับลำดับ 3 เฟส; ฟิวส์ขาด; แรงดันไฟตก (&lt;342V บนระบบ 380V)</td><td>สลับสายเฟสขาเข้า 2 เส้นตอนติดตั้งครั้งแรก; ตรวจเสถียรภาพไฟโรงงาน; ติดตั้งสเตบิไลเซอร์คุมแรงดัน</td></tr>
+          </tbody></table></div>
+      <h2>3. การแก้ปัญหาการตัดแรงดันสูง (HP) เรื้อรังในฤดูร้อน</h2>
+      <p>ชิลเลอร์ระบายอากาศที่เดินเรียบมาตลอดฤดูหนาวมักเริ่มตัดทุกบ่ายโมงทันทีที่อากาศแวดล้อมพุ่งเกิน 36°C กว่าครึ่งของกรณีเหล่านี้เกิดจากละอองน้ำมันและฝุ่นพลาสติกที่อัดแน่นอยู่ลึกภายในครีบอะลูมิเนียมคอนเดนเซอร์หนา 3–4 แถว ซึ่งมองภายนอกดูเหมือนสะอาดแต่ปิดกั้นลมไปถึง 40%</p>
+      <p>สำหรับชิลเลอร์ระบายด้วยน้ำ อาการตัด HP ช่วงฤดูร้อนมักมาจากแผ่นฟิลเลอร์คูลลิ่งทาวเวอร์สกปรก สายพานพัดลมทาวเวอร์ลื่นจนน้ำคอนเดนเซอร์สูงเกิน 36°C+ หรือตะกรันแคลเซียมคาร์บอเนตจับในท่อทองแดงแบบเปลือกและท่อ การขัดล้างด้วยแปรงไนลอนหรือการหมุนเวียนน้ำยาล้างตะกรันกรดซัลฟามิก/ฟอสฟอริกผสมสารยับยั้งจะฟื้นฟูแรงดันควบแน่นเดิมได้ภายใน 2–4 ชั่วโมง</p>
+      <ul><li>ล้างครีบคอนเดนเซอร์จากด้านในออกด้านนอก (สวนทิศลมปกติ) ด้วยหัวฉีดสเปรย์พัดแรงดัน 20–40 bar และน้ำยาล้างคอยล์ด่างอ่อนที่ไม่กัดกร่อน ห้ามใช้เครื่องฉีดน้ำแรงดันเกิน 100 bar ที่จะพับครีบแบน</li><li>ตรวจทิศทางพัดลมคอนเดนเซอร์: พัดลมเป่าขึ้นด้านบนต้องดูดลมเข้าผ่านคอยล์ด้านข้างแล้วเป่าลมร้อนขึ้นแนวดิ่ง (ลองเอาแถบกระดาษอังหน้าตะแกรงเพื่อตรวจแรงดูด)</li><li>ยืนยันระยะเว้นขั้นต่ำ: ด้านดูดลมต้องโล่ง ≥1.5–2.0 m และด้านบนปล่อยลมต้องไร้สิ่งกีดขวาง เพื่อไม่ให้ลมร้อน 50°C วนกลับมาเข้าช่องดูด</li></ul>
+      <h2>4. การปกป้องอีวาโปเรเตอร์จากหายนะเรื่องน้ำไม่ไหลและน้ำแข็งแตก</h2>
+      <p>แผ่นแลกเปลี่ยนความร้อนแบบบัดกรีแข็ง (BPHE) และอีวาโปเรเตอร์แบบเปลือกและท่อให้ประสิทธิภาพความเย็นสูงและกะทัดรัด แต่ไม่ให้อภัยหากน้ำแข็งตัวภายใน เมื่อน้ำกลายเป็นน้ำแข็งจะขยายตัว 9% ดันแผ่นสเตนเลสภายในฉีกขาดและทำให้น้ำทะลักเข้าสู่วงจรสารทำความเย็นแรงดันสูงตรงเข้าห้องแครงก์เคสคอมเพรสเซอร์ Copeland หรือ Hanbell เปลี่ยนงานล้างตัวกรองราคา $20 ให้กลายเป็นค่าซ่อมใหญ่ $4,000+</p>
+      <p>เมื่อโรงงานต่อเครื่องฉีดหลายเครื่องเข้าชิลเลอร์ตัวเดียว พนักงานมักปิดวาล์วท่อร่วมแม่พิมพ์ช่วงเปลี่ยนกะหรือสลับแม่พิมพ์ หากไม่มีวาล์วบายพาสควบคุมความดันต่างอัตโนมัติ (หรือท่อบายพาสอัตราไหลขั้นต่ำจากท่อเมนจ่ายกลับเข้าถังพักน้ำชิลเลอร์) การไหลผ่านอีวาโปเรเตอร์จะตกเกือบเป็นศูนย์และกระตุ้นสัญญาณเตือนไหลต่ำ/กันน้ำแข็งเกาะ</p>
+      <ul><li>ห้ามตั้งอุณหภูมิชิลเลอร์น้ำบริสุทธิ์ต่ำกว่า 5°C สำหรับน้ำเย็น 0°C ถึง 4°C (เช่น หล่อเย็นพรีฟอร์ม PET เร็วหรือถังปฏิกรณ์เคมี) ต้องเติมโพรพิลีนหรือเอทิลีนไกลคอลผสมสารกันสนิม 20%–35%</li><li>ติดตั้งตัวกรอง Y-Strainer ขนาด 40 เมช (400 ไมครอน) หน้าอีวาโปเรเตอร์แบบแผ่นทุกตัวและถอดล้างทุกเดือน เพราะเศษเทปพันเกลียว PTFE หรือสนิมแม่พิมพ์เพียงชิ้นเดียวสามารถอุดตันช่องแผ่นและทำให้ครึ่งหนึ่งของแผ่นแลกเปลี่ยนเป็นน้ำแข็งได้</li><li>สอบเทียบโพรบกันน้ำแข็งเกาะทุกปี: เซ็นเซอร์ NTC ที่เพี้ยนสูงขึ้น +3°C จะแสดงผล 6°C ทั้งที่น้ำจริงในแผ่นเริ่มแข็งตัวแล้วที่ 3°C</li></ul>
+      <h2>5. ข้อผิดพลาดหน้างาน 4 ประการที่ทำลายคอมเพรสเซอร์อย่างถาวร</h2>
+      <p>ภายใต้ความกดดันด้านการผลิต ทีมซ่อมบำรุงอาจใช้ทางลัดเพื่อให้ชิลเลอร์เดินต่อได้อีก 20 นาทีแต่แลกกับมอเตอร์คอมเพรสเซอร์ไหม้ในอีกไม่กี่วันถัดมา ควรบังคับใช้กฎเหล็ก 4 ข้อนี้ทุกกะการทำงาน</p>
+      <ul><li>ห้ามกดรีเซ็ตสัญญาณเตือน HP, LP หรือ Freeze เกิน 2 ครั้งโดยไม่วิเคราะห์สาเหตุ: การสตาร์ตซ้ำภายใต้ภาวะน้ำยาเหลวไหลกลับหรือขาดน้ำมันหล่อลื่นจะขูดใบสโครลและโรเตอร์สกรูเสียหายถาวร</li><li>ห้ามเติมสารทำความเย็น R407C ในสถานะไอ: R407C เป็นสารผสม 3 ชนิด (R32/R125/R134a) ที่แยกสัดส่วนเมื่อเกิดการรั่ว ต้องคว่ำถังเติมในสถานะของเหลวเสมอ หรือดูดกู้ออกทั้งหมดแล้วชั่งน้ำหนักเติมน้ำยาใหม่</li><li>ห้ามจัมเปอร์ลัดวงจรสวิตช์ตรวจจับการไหลระหว่างการผลิต: วาล์วที่ถูกปิดโดยไม่ตั้งใจเพียงตัวเดียวจะทำให้อีวาโปเรเตอร์แข็งตัวระเบิดภายใน 60 วินาที</li><li>ห้ามข้ามขั้นตอนแวคคัมหลังเปิดวงจรสารทำความเย็น: อากาศที่ตกค้างจะกลายเป็นก๊าซไม่ควบแน่นซึ่งดันแรงดันส่งสูงขึ้นถาวร 3–5 bar ขณะที่ความชื้นจะทำปฏิกิริยาเกิดกรดไฮโดรฟลูออริกกัดกร่อนฉนวนขดลวดมอเตอร์คอมเพรสเซอร์</li></ul>
+
+        <h2 style="margin-top:42px;">คำถามที่พบบ่อย</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>เหตุใดชิลเลอร์ระบายความร้อนด้วยอากาศจึงตัดแจ้งเตือนแรงดันสูงเฉพาะช่วงบ่าย 13:00–16:00 น. เท่านั้น?</span><span class="faq-plus">+</span></summary><p>อุณหภูมิแวดล้อมสูงสุดช่วงบ่ายจะดันแรงดันควบแน่นข้ามขีดจำกัดสวิตช์นิรภัยทันทีเมื่อคอยล์คอนเดนเซอร์มีฝุ่นอุดตันบางส่วน ลมร้อนวนกลับใต้หลังคาเตี้ย หรือชิลเลอร์ R410A พิกัด 35°C มาตรฐานต้องเดินเครื่องในอากาศร้อน 42°C+ ให้ล้างคอยล์ให้สะอาดลึกถึงด้านในก่อนแล้ววัดอุณหภูมิอากาศขาเข้าหน้าคอยล์</p></details>
+        <details class="faq-item"><summary><span>จะแยกได้อย่างไรว่าชิลเลอร์น้ำยาขาดหรือคอนเดนเซอร์สกปรก?</span><span class="faq-plus">+</span></summary><p>คอนเดนเซอร์สกปรกจะให้แรงดันด้านส่งสูงมาก (&gt;20% เหนือปกติ) ขณะที่แรงดันดูดปกติหรือสูงเล็กน้อยและท่อของเหลวร้อน ส่วนน้ำยาขาดจะให้แรงดันด้านดูดต่ำ แรงดันส่งต่ำถึงปกติ กระจกมองน้ำยามีฟองอากาศพุ่งต่อเนื่อง และค่าซูเปอร์ฮีตด้านดูดสูง (&gt;10°C)</p></details>
+        <details class="faq-item"><summary><span>สามารถเดินชิลเลอร์อุตสาหกรรมที่ 3°C โดยใช้น้ำเปล่าไม่เติมไกลคอลได้หรือไม่?</span><span class="faq-plus">+</span></summary><p>ไม่ได้ แม้ค่าน้ำขาออกเฉลี่ยจะอ่านได้ 3°C แต่อุณหภูมิการระเหยของสารทำความเย็นภายในแผ่นแลกเปลี่ยนจะต่ำถึง −2°C ถึง −4°C ทำให้เกิดน้ำแข็งเกาะในช่องแผ่นอย่างรวดเร็ว ให้คงค่าตั้งน้ำบริสุทธิ์ไว้ที่ ≥5°C–6°C หรือเติมไกลคอลผสมสารกันสนิม 25%–30% สำหรับการทำงานช่วง 0°C–4°C</p></details>
+        <details class="faq-item"><summary><span>ควรทำอะไรทันทีหากอีวาโปเรเตอร์แบบแผ่นบัดกรีแข็งแตกจากน้ำแข็งและน้ำรั่วเข้าฝั่งสารทำความเย็น?</span><span class="faq-plus">+</span></summary><p>ตัดไฟหลักทันที ห้ามสตาร์ตคอมเพรสเซอร์เด็ดขาด ปิดวาล์วแยกท่อน้ำเย็น ถ่ายน้ำออกจากวงจร และเรียกช่างทำความเย็นมาประเมินว่าน้ำเข้าไปถึงอ่างน้ำมันคอมเพรสเซอร์หรือไม่ก่อนเปลี่ยนอีวาโปเรเตอร์ เปลี่ยนดรายเออร์ และแวคคัมไล่ความชื้นทั้งวงจร</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">กำลังเจอปัญหาชิลเลอร์ตัดการทำงานซ้ำๆ ในไลน์ผลิตหรือไม่?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">ส่งภาพถ่ายเกจวัดแรงดันชิลเลอร์ รหัสแจ้งเตือน และอุณหภูมิแวดล้อมให้วิศวกรของเราทาง WhatsApp เพื่อรับคำแนะนำแก้สาเหตุอย่างรวดเร็วหรือคำนวณอัปเกรดรุ่นเขตร้อน</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="ปรึกษาการวิเคราะห์อาการและการอัปเกรดชิลเลอร์" class="btn btn-primary btn-sm">ขอใบเสนอราคาจากโรงงาน →</button>
+            <a data-wa-msg="สวัสดี KronTherm ฉันได้อ่านคู่มือแก้สัญญาณเตือน HP/อัตราไหล/กันน้ำแข็งเกาะ และต้องการความช่วยเหลือในการวิเคราะห์ชิลเลอร์ที่ตัดเตือนซ้ำในโรงงานของเรา" class="btn btn-wa btn-sm">แชท WhatsApp กับวิศวกร</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">ผลิตภัณฑ์</span>
+            <h2 class="h2">เครื่องจักรที่แนะนำสำหรับกระบวนการนี้</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">ทั้งหมด 20 รุ่น →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="ภาพด้านหน้าเครื่องทำน้ำเย็นอุตสาหกรรมแบบกล่องระบายความร้อนด้วยอากาศ KronTherm AC Series" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC Series · ระบบหล่อเย็นพร้อมเสียบปลั๊กใช้งานทันที</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">ชิลเลอร์แบบกล่องระบายความร้อนด้วยอากาศ (AC Series)</a></h3>
+              <p>ชิลเลอร์แบบกล่องระบายความร้อนด้วยอากาศพร้อมใช้งานขนาด 3 ถึง 60 HP ใช้คอมเพรสเซอร์สโครล Copeland และถังสเตนเลสในตัวโดยไม่ต้องใช้คูลลิ่งทาวเวอร์</p>
+              <div class="submodel-meta"><span class="submodel-chip">กำลังการทำความเย็น: 3–60 HP</span><span class="submodel-chip">อุณหภูมิน้ำออก: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">เริ่มต้น $180 USD</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="เครื่องทำน้ำเย็นอุตสาหกรรมแบบกล่องระบายความร้อนด้วยน้ำ KronTherm WC Series" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WC Series · ค่า COP สูง คอนเดนเซอร์ถอดล้างได้</div>
+              <h3><a href="../products/water-cooled-box-chiller.html">ชิลเลอร์แบบกล่องระบายความร้อนด้วยน้ำ (WC Series)</a></h3>
+              <p>ชิลเลอร์แบบกล่องระบายความร้อนด้วยน้ำประสิทธิภาพสูงขนาด 5 ถึง 80 HP พร้อมคอนเดนเซอร์แบบเปลือกและท่อถอดล้างได้ สำหรับห้องฉีดในอาคารที่ต้องการความเงียบและห้องคลีนรูม</p>
+              <div class="submodel-meta"><span class="submodel-chip">กำลังการทำความเย็น: 5–80 HP</span><span class="submodel-chip">อุณหภูมิน้ำออก: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">เริ่มต้น $180 USD</span>
+                <a href="../products/water-cooled-box-chiller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/low-temp-glycol-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="เครื่องทำน้ำเย็นอุตสาหกรรมไกลคอลอุณหภูมิต่ำ KronTherm LT Series" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">LT Series · ระบบหล่อเย็นไกลคอลและน้ำเกลืออุณหภูมิติดลบ</div>
+              <h3><a href="../products/low-temp-glycol-chiller.html">ชิลเลอร์ไกลคอลอุณหภูมิต่ำ (LT Series)</a></h3>
+              <p>ชิลเลอร์ไกลคอลอุณหภูมิติดลบจ่ายสารหล่อเย็น -15°C ถึง 5°C พร้อมอีวาโปเรเตอร์สเตนเลสทนกัดกร่อน สำหรับการฉีดผนังบาง ถังปฏิกรณ์ และลูกกลิ้งยาง</p>
+              <div class="submodel-meta"><span class="submodel-chip">อุณหภูมิน้ำออก: -15°C ถึง +5°C</span><span class="submodel-chip">MEDIUM: ไกลคอล / น้ำเกลือ</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">เริ่มต้น $180 USD</span>
+                <a href="../products/low-temp-glycol-chiller.html" class="text-link">ดูสเปกทั้งหมด →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">คู่มือทางเทคนิค</span>
+            <h2 class="h2">คู่มือวิศวกรรมที่เกี่ยวข้อง</h2>
+          </div>
+          <a href="index.html" class="text-link">คู่มือทั้งหมด 16 บทความ →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">การคำนวณขนาดชิลเลอร์อุตสาหกรรมสำหรับโรงงาน 45°C–48°C: คู่มือตะวันออกกลาง อินเดีย และเม็กซิโก</a></h3>
+              <p>ป้องกันปัญหาตัดแรงดันสูงช่วงบ่ายในโรงงานตะวันออกกลาง อินเดีย และเม็กซิโก ด้วยค่าลดทอนกำลังชิลเลอร์ที่ 45°C–48°C สเปก T3 R134a และแนวทางติดตั้งกลางแจ้ง</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">ชิลเลอร์อุตสาหกรรมระบายความร้อนด้วยอากาศ เทียบกับ ระบายความร้อนด้วยน้ำ: เปรียบเทียบค่าไฟ ค่าน้ำ และ TCO 5 ปี</a></h3>
+              <p>เปรียบเทียบเครื่องทำน้ำเย็นอุตสาหกรรมแบบระบายความร้อนด้วยอากาศและระบายความร้อนด้วยน้ำตลอด 5 ปี ทั้งการใช้ไฟฟ้า การระเหยน้ำคูลลิ่งทาวเวอร์ ต้นทุนเคมีบำบัดน้ำ และจุดตัดความคุ้มค่า TCO ที่ 40–60 HP</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>เครื่องทำน้ำเย็นอุตสาหกรรม (ชิลเลอร์)</span><span>คู่มือ 14</span></div>
+              <h3><a href="closed-loop-vs-open-loop-cooling-systems.html">ระบบน้ำเย็นวงจรปิด เทียบกับ ระบบคูลลิ่งทาวเวอร์แบบเปิด สำหรับโรงงานพลาสติก</a></h3>
+              <p>เปรียบเทียบน้ำเย็นระบบปิดกับคูลลิ่งทาวเวอร์ระเหยแบบเปิดในด้านความเสี่ยงตะกรัน ปริมาณการใช้น้ำ ค่าไฟฟ้า และสถาปัตยกรรมโรงงานพลาสติกแบบสองวงจรที่ลงตัวที่สุด</p>
+            </div>
+            <a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">อ่านคู่มือฉบับเต็ม →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">หน้าแรก</a> ·
+          <a href="../products/index.html">ผลิตภัณฑ์</a> ·
+          <a href="../resources/index.html">คู่มือทางเทคนิค</a> ·
+          <a href="../applications.html">การใช้งาน</a> ·
+          <a href="../factory.html">โรงงานและการประกันคุณภาพ</a> ·
+          <a href="../contact.html">ติดต่อเรา</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>เครื่องมือคำนวณขนาดเครื่องจักรทางวิศวกรรมฟรี:</span>
+        <a href="../tools/mtc-power-calculator.html">เครื่องมือคำนวณกำลังไฟ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์</a>
+        <a href="../tools/chiller-sizing-calculator.html">เครื่องมือคำนวณขนาดชิลเลอร์</a>
+        <span style="margin-left:8px;">ตลาดส่งออกทั่วโลก:</span>
+        <a href="../markets/mexico-latam.html">เม็กซิโกและลาตินอเมริกา</a>
+        <a href="../markets/middle-east.html">ตะวันออกกลางและแอฟริกาเหนือ (MENA)</a>
+        <a href="../markets/southeast-asia.html">เอเชียตะวันออกเฉียงใต้</a>
+        <a href="../markets/india.html">อินเดีย</a>
+        <a href="../markets/turkey.html">ตุรกี</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="th" data-footer-lang="th" class="active" aria-current="page">ไทย</a>
+        <a href="../../id/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="สวัสดี ฉันต้องการปรึกษาวิศวกร KronTherm เรื่องการคำนวณขนาดเครื่องจักรและราคา" class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>ปรึกษาวิศวกร</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="สวัสดี ฉันต้องการปรึกษาวิศวกร KronTherm เรื่องการคำนวณขนาดเครื่องจักรและราคา" class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="ใบเสนอราคาตรงจากโรงงาน" class="btn btn-primary">ขอราคา</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">ใบเสนอราคาตรงจากโรงงาน</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">ขอใบเสนอราคาตรงจากโรงงาน</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">วิศวกรประยุกต์ของเราจะตอบกลับภายใน 1 ชั่วโมงทำการพร้อมสเปกและราคาโรงงาน</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="ชื่อของคุณ *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / เบอร์โทรศัพท์ (พร้อมรหัสประเทศ) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="อีเมลที่ทำงาน *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="ระบุรุ่น กำลัง kW/HP แรงดันไฟฟ้าท้องถิ่น (เช่น 380V 50Hz / 440V 60Hz) และจำนวน..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">ส่งคำขอใบเสนอราคาจากโรงงาน →</button>
+        </form>
+        <div class="modal-divider">หรือแชทโดยตรงทาง WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/th.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

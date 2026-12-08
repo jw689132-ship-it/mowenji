@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="KronTherm">
   <meta property="og:locale" content="id_ID">
@@ -92,7 +92,9 @@
           </div>
           <span class="topbar-slogan">Pustaka Teknis KronTherm · Panduan Teknik Praktis untuk Industri Pengolahan Plastik</span>
         </div>
-        <div class="topbar-links"><a data-wa-msg="Halo, saya memiliki pertanyaan teknis mengenai penentuan kapasitas peralatan bantu plastik." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Kalkulator</a>
+          <a href="../markets/mexico-latam.html">Pasar Ekspor</a><a data-wa-msg="Halo, saya memiliki pertanyaan teknis mengenai penentuan kapasitas peralatan bantu plastik." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a></div>
       </div>
     </div>
 
@@ -146,32 +148,148 @@
   <main>
     <section class="section">
       <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Panduan Teknis</span>
+            <h2 class="h2">Basis Pengetahuan Teknik (16 Panduan Teknis)</h2>
+            <p class="muted" style="margin-top:8px;">Rumus teknik praktis, perbandingan model, dan daftar periksa pemecahan masalah alarm yang ditulis untuk manajer pabrik dan pembeli peralatan.</p>
+          </div>
+        </div>
+        <div class="filter-bar" data-filter-group="guides">
+          <button type="button" class="filter-pill active" data-filter="all">Semua 16 Panduan</button>
+          <button type="button" class="filter-pill" data-filter="mtc">Kontrol Suhu Cetakan</button>
+          <button type="button" class="filter-pill" data-filter="chiller">Chiller Industri</button>
+          <button type="button" class="filter-pill" data-filter="granulator">Mesin Penghancur Plastik</button>
+          <button type="button" class="filter-pill" data-filter="plant">Teknik Pabrik</button>
+        </div>
         <div class="cases-grid" style="margin-top:0;">
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
             <div>
-              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>PANDUAN 01</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">Pengontrol Suhu Cetakan Tipe Air vs. Tipe Oli: Cara Memilih</a></h2>
-              <p>Bandingkan efisiensi perpindahan panas, batas suhu operasi (120°C / 180°C / 350°C), biaya perawatan, serta aplikasi resin yang ideal.</p>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>GUIDE 01</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="water-vs-oil-mtc-guide.html">Pengontrol Suhu Cetakan (MTC) Tipe Air vs. Tipe Oli: Cara Memilih</a></h2>
+              <p>Bandingkan efisiensi perpindahan panas, batas suhu operasi (120°C / 180°C / 350°C), biaya perawatan, dan aplikasi resin yang ideal.</p>
             </div>
             <div class="case-equip"><a href="water-vs-oil-mtc-guide.html" class="text-link">Baca Panduan Lengkap →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
             <div>
               <div class="case-top"><span>CHILLER INDUSTRI</span><span>PANDUAN 02</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/industrial-chiller.html#sizer">Rumus Perhitungan Kapasitas Chiller untuk Injection Molding</a></h2>
-              <p>Bagaimana daya jepit, berat shot, panas leleh resin, dan suhu ambien bengkel 45°C menentukan kebutuhan HP chiller Anda yang sebenarnya.</p>
+              <h2 class="h3" style="margin-top:14px;"><a href="injection-molding-chiller-sizing-formula.html">Rumus Perhitungan Tonase &amp; HP Chiller Injection Molding (Dengan Tabel 100T–1000T)</a></h2>
+              <p>Hitung tonase, kW, dan HP chiller injection molding yang tepat menggunakan rumus entalpi resin, faktor derating ambien, dan tabel pemilihan mesin cetak 100T–1000T terverifikasi.</p>
             </div>
-            <div class="case-equip"><a href="../products/industrial-chiller.html#sizer" class="text-link">Buka Kalkulator Chiller Interaktif →</a></div>
+            <div class="case-equip"><a href="injection-molding-chiller-sizing-formula.html" class="text-link">Baca Panduan Lengkap →</a></div>
           </article>
-
-          <article class="case-card">
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
             <div>
               <div class="case-top"><span>MESIN PENGHANCUR PLASTIK</span><span>PANDUAN 03</span></div>
-              <h2 class="h3" style="margin-top:14px;"><a href="../products/plastic-granulator.html">Memilih Geometri Rotor &amp; Pisau SKD-11 untuk Cacahan Minim Debu</a></h2>
-              <p>Kapan memilih rotor cakar bertingkat vs. pisau datar V-cut untuk sprue keras, botol blow molding, dan bongkahan purging ekstrusi.</p>
+              <h2 class="h3" style="margin-top:14px;"><a href="plastic-granulator-rotor-blade-selection.html">Memilih Geometri Rotor Mesin Penghancur &amp; Pisau SKD-11 untuk Regrind Plastik Rendah Debu</a></h2>
+              <p>Pilih geometri rotor mesin penghancur yang optimal, paduan pisau SKD-11 atau karbida, celah rotor, dan ukuran saringan untuk menghasilkan regrind seragam dengan debu di bawah 2%.</p>
             </div>
-            <div class="case-equip"><a href="../products/plastic-granulator.html" class="text-link">Lihat Spesifikasi Penghancur →</a></div>
+            <div class="case-equip"><a href="plastic-granulator-rotor-blade-selection.html" class="text-link">Baca Panduan Lengkap →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>PANDUAN 04</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-heating-power-calculation-guide.html">Cara Menghitung Daya Pemanasan Pengontrol Suhu Cetakan / MTC (Rumus kW &amp; Contoh)</a></h2>
+              <p>Kuasai rumus daya pemanasan pengontrol suhu cetakan lengkap dengan tabel berat cetakan, faktor kerugian termal, hitungan aliran pompa turbulen, serta contoh MTC air dan oli.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-heating-power-calculation-guide.html" class="text-link">Baca Panduan Lengkap →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>PANDUAN 05</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-common-alarms-troubleshooting.html">Daftar Periksa Pemecahan Masalah Lapangan &amp; Alarm Umum Pengontrol Suhu Cetakan (MTC)</a></h2>
+              <p>Atasi alarm umum pengontrol suhu cetakan—termasuk fase terbalik, tekanan pasokan rendah, suhu pemanas berlebih, dan osilasi suhu (hunting)—melalui pemeriksaan kelistrikan dan hidrolik sistematis di lapangan.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-common-alarms-troubleshooting.html" class="text-link">Baca Panduan Lengkap →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>CHILLER INDUSTRI</span><span>PANDUAN 06</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="air-cooled-vs-water-cooled-chiller-guide.html">Chiller Industri Berpendingin Udara vs. Berpendingin Air: Perbandingan Listrik, Air &amp; TCO 5 Tahun</a></h2>
+              <p>Bandingkan chiller industri berpendingin udara dan berpendingin air mencakup konsumsi listrik 5 tahun, penguapan air cooling tower, biaya kimia pengolahan air, dan titik impas TCO 40–60 HP.</p>
+            </div>
+            <div class="case-equip"><a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Baca Panduan Lengkap →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>CHILLER INDUSTRI</span><span>PANDUAN 07</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="chiller-high-pressure-alarm-troubleshooting.html">Alarm Tekanan Tinggi, Aliran &amp; Beku Chiller Industri: Akar Penyebab &amp; Perbaikan Lapangan</a></h2>
+              <p>Identifikasi dan selesaikan alarm tekanan tinggi, aliran rendah, dan anti-beku evaporator chiller industri memakai patokan tekanan refrigeran, cek pendekatan kondensor, dan prosedur perbaikan lapangan yang aman.</p>
+            </div>
+            <div class="case-equip"><a href="chiller-high-pressure-alarm-troubleshooting.html" class="text-link">Baca Panduan Lengkap →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>CHILLER INDUSTRI</span><span>PANDUAN 08</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="high-ambient-48c-chiller-guide.html">Menghitung Ukuran Chiller Industri untuk Bengkel 45°C–48°C: Panduan Timur Tengah, India &amp; Meksiko</a></h2>
+              <p>Cegah trip tekanan tinggi siang hari di pabrik Timur Tengah, India, dan Meksiko dengan faktor derating chiller 45°C–48°C, spesifikasi T3 R134a, dan pedoman instalasi outdoor.</p>
+            </div>
+            <div class="case-equip"><a href="high-ambient-48c-chiller-guide.html" class="text-link">Baca Panduan Lengkap →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>PANDUAN 09</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="die-casting-mold-temperature-control-guide.html">Panduan Pemanasan Awal Cetakan Die Casting Aluminium &amp; Seng &amp; Kontrol Oli Termal 350°C</a></h2>
+              <p>Optimalkan kualitas die casting / pengecoran tekan aluminium, seng, dan magnesium dengan pemanasan awal oli termal zona ganda 300°C–350°C, ekstraksi panas kondisi tunak, dan protokol keselamatan pompa penggerak magnetik.</p>
+            </div>
+            <div class="case-equip"><a href="die-casting-mold-temperature-control-guide.html" class="text-link">Baca Panduan Lengkap →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>PANDUAN 10</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="mtc-vs-chiller-injection-molding-guide.html">Pengontrol Suhu Cetakan (MTC) vs. Chiller Industri: Apakah Anda Membutuhkan Keduanya?</a></h2>
+              <p>Pelajari kapan mesin injection molding membutuhkan chiller saja, MTC saja, atau sirkuit gabungan air dingin-MTC untuk mengendalikan waktu siklus dan kualitas produk.</p>
+            </div>
+            <div class="case-equip"><a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">Baca Panduan Lengkap →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>PANDUAN 11</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="prevent-warping-sink-marks-mold-temperature.html">Bagaimana Kontrol Suhu Cetakan Presisi Menghilangkan Warping, Garis Alir &amp; Cacat Kilap</a></h2>
+              <p>Diagnosis bagaimana suhu dinding cetakan yang tidak stabil, aliran pendingin laminar, dan ΔT cavity-ke-core memicu warpage, sink mark, dan garis serat kaca pada cetak presisi.</p>
+            </div>
+            <div class="case-equip"><a href="prevent-warping-sink-marks-mold-temperature.html" class="text-link">Baca Panduan Lengkap →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="mtc">
+            <div>
+              <div class="case-top"><span>KONTROL SUHU CETAKAN</span><span>PANDUAN 12</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="thermal-oil-selection-carbon-prevention.html">Memilih Oli Perpindahan Panas untuk MTC 300°C–350°C &amp; Mencegah Penumpukan Karbon</a></h2>
+              <p>Pilih fluida termal mineral atau sintetis yang tepat bagi MTC oli 200°C–350°C dan terapkan aturan pendinginan, dehidrasi, serta pengujian oli teruji guna mencegah kerak karbon.</p>
+            </div>
+            <div class="case-equip"><a href="thermal-oil-selection-carbon-prevention.html" class="text-link">Baca Panduan Lengkap →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="granulator">
+            <div>
+              <div class="case-top"><span>MESIN PENGHANCUR PLASTIK</span><span>PANDUAN 13</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="granulator-blade-sharpening-gap-maintenance.html">Penyetelan Celah Pisau Mesin Penghancur Plastik, Jadwal Pengasahan &amp; Kontrol Debu</a></h2>
+              <p>Setel celah pisau rotor-ke-stator secara akurat menurut ketebalan resin, jadwalkan pengasahan basah sebelum debu melonjak, dan kendalikan debu regrind demi kualitas campuran biji murni yang konsisten.</p>
+            </div>
+            <div class="case-equip"><a href="granulator-blade-sharpening-gap-maintenance.html" class="text-link">Baca Panduan Lengkap →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="chiller">
+            <div>
+              <div class="case-top"><span>CHILLER INDUSTRI</span><span>PANDUAN 14</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="closed-loop-vs-open-loop-cooling-systems.html">Sistem Air Dingin Sirkuit Tertutup vs. Cooling Tower Terbuka untuk Pabrik Plastik</a></h2>
+              <p>Bandingkan air dingin sirkuit tertutup dan cooling tower evaporatif terbuka dari segi risiko kerak, pemakaian air, biaya listrik, dan arsitektur dua sirkuit optimal pabrik plastik.</p>
+            </div>
+            <div class="case-equip"><a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">Baca Panduan Lengkap →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>TEKNIK PABRIK</span><span>PANDUAN 15</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="industrial-voltage-frequency-export-guide.html">Panduan Tegangan &amp; Daya Ekspor: 380V/50Hz vs. 440V/60Hz vs. 415V/50Hz untuk Mesin Penunjang Plastik</a></h2>
+              <p>Pahami bagaimana hukum afinitas pompa 50Hz-ke-60Hz, beban pemanas kuadrat tegangan, dan jaringan Delta tanpa netral memengaruhi MTC, chiller, dan mesin penghancur plastik ekspor.</p>
+            </div>
+            <div class="case-equip"><a href="industrial-voltage-frequency-export-guide.html" class="text-link">Baca Panduan Lengkap →</a></div>
+          </article>
+          <article class="case-card" data-filter-item="guides" data-cat="plant">
+            <div>
+              <div class="case-top"><span>TEKNIK PABRIK</span><span>PANDUAN 16</span></div>
+              <h2 class="h3" style="margin-top:14px;"><a href="central-auxiliary-plant-layout-guide.html">Merancang Sistem Chiller Sentral, MTC &amp; Regrind untuk 10–50 Mesin Cetak Injeksi</a></h2>
+              <p>Rancang sirkuit air dingin sentral N+1, tangki penyangga, header pipa reverse-return, stasiun MTC samping mesin, dan ruang regrind akustik untuk 10–50 mesin cetak.</p>
+            </div>
+            <div class="case-equip"><a href="central-auxiliary-plant-layout-guide.html" class="text-link">Baca Panduan Lengkap →</a></div>
           </article>
         </div>
       </div>
@@ -185,6 +303,7 @@
         <span><a href="../index.html">Beranda</a> · <a href="../products/index.html">Produk</a> · <a href="../contact.html">Kontak</a></span>
       </div>
     
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;"><span>Alat Perhitungan Teknik Gratis:</span> <a href="../tools/mtc-power-calculator.html">Kalkulator Daya kW MTC</a> <a href="../tools/chiller-sizing-calculator.html">Kalkulator Kapasitas Chiller</a> <span style="margin-left:8px;">Pasar Ekspor Global:</span> <a href="../markets/mexico-latam.html">Meksiko &amp; Amerika Latin</a> <a href="../markets/middle-east.html">Timur Tengah &amp; MENA</a> <a href="../markets/southeast-asia.html">Asia Tenggara</a> <a href="../markets/india.html">India</a> <a href="../markets/turkey.html">Turki</a></div>
       <nav class="footer-langs" aria-label="Language versions">
         <a href="../../resources/" hreflang="en" data-footer-lang="en">English</a>
         <a href="../../zh/resources/" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>

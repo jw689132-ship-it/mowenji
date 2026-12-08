@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <title>Khắc phục lỗi Áp cao HP, Lưu lượng &amp; Chống đông Chiller | KronTherm</title>
+  <meta name="description" content="Sửa nhanh các lỗi áp suất cao, lưu lượng thấp và chống đông trên Chiller công nghiệp bằng bảng chuẩn áp suất R410A/R134a, kiểm tra ΔT bình ngưng và quy trình xử lý tại chỗ.">
+  <link rel="canonical" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://jw689132-ship-it.github.io/mowenji/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://jw689132-ship-it.github.io/mowenji/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jw689132-ship-it.github.io/mowenji/zh/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://jw689132-ship-it.github.io/mowenji/es/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://jw689132-ship-it.github.io/mowenji/vi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://jw689132-ship-it.github.io/mowenji/th/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://jw689132-ship-it.github.io/mowenji/id/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://jw689132-ship-it.github.io/mowenji/ms/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://jw689132-ship-it.github.io/mowenji/hi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://jw689132-ship-it.github.io/mowenji/ar/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://jw689132-ship-it.github.io/mowenji/tr/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/workshop-site2.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261207">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KronTherm">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="Khắc phục lỗi Áp cao HP, Lưu lượng &amp; Chống đông Chiller | KronTherm">
+  <meta property="og:description" content="Sửa nhanh các lỗi áp suất cao, lưu lượng thấp và chống đông trên Chiller công nghiệp bằng bảng chuẩn áp suất R410A/R134a, kiểm tra ΔT bình ngưng và quy trình xử lý tại chỗ.">
+  <meta property="og:url" content="https://jw689132-ship-it.github.io/mowenji/vi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <meta property="og:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Khắc phục lỗi Áp cao HP, Lưu lượng &amp; Chống đông Chiller | KronTherm">
+  <meta name="twitter:description" content="Sửa nhanh các lỗi áp suất cao, lưu lượng thấp và chống đông trên Chiller công nghiệp bằng bảng chuẩn áp suất R410A/R134a, kiểm tra ΔT bình ngưng và quy trình xử lý tại chỗ.">
+  <meta name="twitter:image" content="https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Trang chủ",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hướng dẫn kỹ thuật",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Xử lý lỗi Áp cao, Lưu lượng & Chống đông Chiller",
+          "item": "https://jw689132-ship-it.github.io/mowenji/vi/resources/chiller-high-pressure-alarm-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Lỗi Áp suất cao, Lưu lượng & Chống đông trên Chiller công nghiệp: Nguyên nhân gốc & Cách xử lý tại chỗ",
+      "description": "Sửa nhanh các lỗi áp suất cao, lưu lượng thấp và chống đông trên Chiller công nghiệp bằng bảng chuẩn áp suất R410A/R134a, kiểm tra ΔT bình ngưng và quy trình xử lý tại chỗ.",
+      "image": [
+        "https://jw689132-ship-it.github.io/mowenji/assets/images/workshop-site2.jpg"
+      ],
+      "inLanguage": "vi",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://jw689132-ship-it.github.io/mowenji/vi/resources/chiller-high-pressure-alarm-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "KronTherm Thermal Engineering Team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "KronTherm Machinery Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://jw689132-ship-it.github.io/mowenji/assets/images/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Tại sao Chiller giải nhiệt gió của tôi chỉ bị ngắt lỗi Áp suất cao vào khung giờ 13:00 đến 16:00?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nhiệt độ môi trường đỉnh buổi chiều đẩy áp suất ngưng tụ vượt đúng ngưỡng công tắc bảo vệ khi dàn ngưng đang bám bụi một phần, gió nóng xả bị quẩn dưới mái thấp, hoặc một máy Chiller R410A định mức 35°C đang phải chạy ở nhiệt độ ngoài trời >42°C. Hãy rửa sâu dàn ngưng trước tiên và đo nhiệt độ không khí ngay tại mặt cửa hút dàn."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Làm sao phân biệt Chiller bị thiếu gas lạnh với dàn ngưng bị bẩn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dàn ngưng bẩn tạo áp suất đẩy CAO (>20% trên chuẩn) đi kèm áp suất hút bình thường hoặc hơi cao và ống lỏng nóng rực. Thiếu gas lạnh tạo áp suất hút THẤP, áp suất đẩy thấp đến bình thường, bọt khí sủi liên tục qua kính xem gas đường lỏng và độ quá nhiệt hơi hút cao (>10°C)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tôi có thể chạy Chiller công nghiệp ở 3°C bằng nước sạch không pha glycol không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không. Ngay cả khi đồng hồ nước ra báo 3°C, nhiệt độ bay hơi cục bộ của môi chất lạnh bên trong bộ trao đổi nhiệt đã ở mức −2°C đến −4°C, nhanh chóng kết băng trong các rãnh tấm. Hãy giữ điểm đặt nước tinh khiết ở ≥5°C–6°C, hoặc pha 25%–30% glycol có chất ức chế cho dải 0°C–4°C."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cần làm gì ngay lập tức nếu dàn bay hơi tấm hàn đồng bị đóng băng và rò nước sang phía môi chất lạnh?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ngắt nguồn điện tổng ngay lập tức—tuyệt đối không khởi động lại máy nén. Đóng các van cô lập nước lạnh, xả cạn nước vòng tuần hoàn và gọi kỹ thuật viên điện lạnh kiểm tra xem nước đã tràn xuống các-te dầu máy nén hay chưa trước khi thay dàn bay hơi, thay phin lọc sấy và hút chân không khử ẩm toàn bộ mạch lạnh."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/chiller-high-pressure-alarm-troubleshooting.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+            <a href="../../zh/resources/chiller-high-pressure-alarm-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+          </div>
+          <span class="topbar-slogan">Nhà sản xuất gốc đạt chuẩn ISO 9001:2015 &amp; CE · Giao phụ tùng toàn cầu trong 48 giờ</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+          <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+          <a href="../factory.html">Nhà máy &amp; QA</a>
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a>
+          <a data-wa-msg="Chào KronTherm, tôi muốn nhận báo giá gốc nhà máy và tư vấn tính chọn công suất thiết bị." class="topbar-wa">WhatsApp: <span data-wa-display>+86 000 0000 0000</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/favicon.svg" alt="" class="brand-mark" width="36" height="36" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>KRONTHERM</span>
+            <span class="brand-tag" data-brand-tagline>HỆ THỐNG ĐIỀU NHIỆT &amp; PHỤ TRỢ</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">Sản phẩm</a>
+            <a href="../applications.html">Ứng dụng</a>
+            <a href="../factory.html">Nhà máy &amp; QA</a>
+            <a href="../resources/index.html" class="active">Hướng dẫn kỹ thuật</a>
+            <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+            <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+            <a href="../contact.html">Liên hệ</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="Chào KronTherm, tôi muốn nhận báo giá gốc nhà máy và tư vấn tính chọn công suất thiết bị." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="Báo giá trực tiếp nhà máy" class="btn btn-primary btn-sm">Yêu cầu báo giá</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">Sản phẩm</a>
+          <a href="../applications.html">Ứng dụng</a>
+          <a href="../factory.html">Nhà máy &amp; QA</a>
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a>
+          <a href="../tools/mtc-power-calculator.html">Công cụ tính toán</a>
+          <a href="../markets/mexico-latam.html">Thị trường xuất khẩu</a>
+          <a href="../contact.html">Liên hệ</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">Trang chủ</a> /
+      <a href="index.html">Hướng dẫn kỹ thuật</a> /
+      <strong>Xử lý lỗi Áp cao, Lưu lượng &amp; Chống đông Chiller</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">HƯỚNG DẪN 07 · CHILLER CÔNG NGHIỆP</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">Lỗi Áp suất cao, Lưu lượng &amp; Chống đông trên Chiller công nghiệp: Nguyên nhân gốc &amp; Cách xử lý tại chỗ</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">Bởi Đội ngũ Kỹ thuật Nhiệt KronTherm · Cập nhật 2026 · 7 phút đọc</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/workshop-site2.webp" type="image/webp"><img src="../../assets/images/workshop-site2.jpg" alt="Lỗi Áp suất cao, Lưu lượng &amp; Chống đông trên Chiller công nghiệp: Nguyên nhân gốc &amp; Cách xử lý tại chỗ" width="1376" height="768" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">Quy tắc chẩn đoán nhanh tại hiện trường</div>
+          <p>Hơn 60% lỗi ngắt áp suất cao (HP) mùa hè xuất phát từ dàn cánh nhôm giải nhiệt gió bị bám bụi hoặc ống bình ngưng giải nhiệt nước đóng cặn canxi—tuyệt đối không nạp thêm hay xả bớt gas lạnh trước khi kiểm tra khả năng thải nhiệt bình ngưng. Mỗi khi báo lỗi lưu lượng thấp hoặc chống đông, phải kiểm tra ngay vận tốc dòng nước lạnh và ΔT dàn bay hơi (mục tiêu 3°C–5°C), vì khởi động lại bộ trao đổi nhiệt dạng tấm khi thiếu nước có thể đóng băng làm nứt vỡ dàn bay hơi chỉ trong dưới 60 giây.</p>
+        </div>
+
+      <h2>1. Ngưỡng áp suất môi chất lạnh tiêu chuẩn (Đọc đồng hồ trước khi thao tác)</h2>
+      <p>Mọi máy Chiller công nghiệp đều trang bị đồng hồ áp suất cao (đầu đẩy) và áp suất thấp (đầu hút)—nhưng kỹ thuật viên thiếu kinh nghiệm thường hiểu nhầm áp suất đẩy cao là 'thiếu gas' hoặc xả bỏ gas mù quáng trong khi thực tế tụ quạt dàn ngưng đã hỏng. So sánh áp suất thực tế với ngưỡng chuẩn môi chất lạnh tại nước lạnh ra 7°C–10°C sẽ tách biệt ngay lỗi tản nhiệt dàn ngưng khỏi lỗi lượng gas hay van tiết lưu.</p>
+      <p>Ngưỡng vận hành bình thường (tại không khí 35°C hoặc nước tháp giải nhiệt vào 32°C): R410A chạy 7,5–9,0 bar hút / 24–29 bar đẩy (ngắt HP ~39–41 bar); R407C chạy 4,5–5,8 bar hút / 16–20 bar đẩy (ngắt HP ~26–28 bar); R134a chạy 2,5–3,4 bar hút / 10–13 bar đẩy (ngắt HP ~18–20 bar). Áp suất đẩy leo cao &gt;20% so với chuẩn trong khi áp hút bình thường hoặc hơi cao xác nhận lỗi thải nhiệt bình ngưng.</p>
+      <ul><li>Kiểm tra độ chênh ngưng tụ (Giải nhiệt nước): Lấy nhiệt độ ngưng tụ bão hòa (đọc trên thang chia đồng hồ) trừ nhiệt độ nước giải nhiệt ra. Mức chênh khỏe là 3°C–5°C; chênh quá 8°C khẳng định đóng cặn vôi nghiêm trọng trong ống bình ngưng.</li><li>Kiểm tra ΔT dàn bay hơi: Lấy nhiệt độ nước lạnh vào trừ nhiệt độ nước lạnh ra. ΔT chuẩn là 3°C–5°C; ΔT &gt; 7°C cảnh báo lưu lượng nước lạnh quá thấp và nguy cơ đóng băng cận kề.</li><li>Kiểm tra ΔT phin lọc sấy (Filter-Drier): Sờ tay hoặc bắn nhiệt hồng ngoại hai đầu phin lọc đường lỏng. Bất kỳ độ sụt nhiệt nào &gt;2°C hoặc có lớp sương giá đều báo hiệu phin lọc bị tắc làm đói gas dàn bay hơi.</li></ul>
+      <h2>2. Bảng tổng hợp Chẩn đoán &amp; Sửa chữa tại chỗ Cảnh báo Chiller</h2>
+      <p>Dùng bảng chẩn đoán tại xưởng này để xử lý sáu lỗi dừng máy cốt lõi của Chiller công nghiệp mà không gây rủi ro kẹt bó máy nén hay nổ đóng băng dàn bay hơi.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>Cảnh báo Chiller</th><th>Dấu hiệu Đồng hồ / Nhiệt độ điển hình</th><th>Nguyên nhân gốc chính</th><th>Cách khắc phục đã kiểm chứng</th></tr></thead><tbody>
+            <tr><td>Ngắt Áp suất cao (HP)</td><td>Áp đẩy &gt;28 bar (R407C) hoặc &gt;39 bar (R410A); đường ống lỏng rất nóng</td><td>Dàn cánh gió bẩn; quạt hỏng/quay ngược; ống bình ngưng đóng cặn; quẩn gió nóng; môi trường &gt;42°C</td><td>Rửa dàn ngưng; kiểm tra chiều quay quạt &amp; tụ điện; thông rửa cặn ống nước; chừa thoáng xả gió 2 m</td></tr>
+            <tr><td>Cảnh báo Lưu lượng nước lạnh (FLW)</td><td>Áp suất bơm rất cao hoặc bằng 0; ΔT dàn bay hơi &gt;7°C</td><td>Đóng hết van khuôn mà không có bypass; tắc lọc chữ Y; bơm bị e khí; kẹt lá đồng công tắc dòng chảy</td><td>Mở van nhánh rẽ (lắp van bypass chênh áp DP); rửa lọc 40-mesh; xả khí thân bơm; đo thông mạch công tắc dòng chảy</td></tr>
+            <tr><td>Bảo vệ Chống đóng băng (FRZ)</td><td>Nước ra dàn bay hơi tụt &lt;3°C–4°C; đóng băng trên ống góp hút</td><td>Cài điểm đặt &lt;5°C mà không pha glycol; hụt lưu lượng nước; sai cảm biến đầu ra NTC; thiếu gas</td><td>Nâng điểm đặt ≥6°C (hoặc pha 25%–35% glycol); khôi phục đủ lưu lượng nước; kiểm chuẩn cảm biến NTC trong nước đá</td></tr>
+            <tr><td>Ngắt Áp suất thấp (LP)</td><td>Áp hút &lt;3,5 bar (R407C) hoặc &lt;6,0 bar (R410A); kính xem gas sủi nhiều bọt</td><td>Rò rỉ môi chất lạnh; tắc phin lọc sấy; kẹt đóng van tiết lưu TXV; dàn bay hơi đóng băng dày</td><td>Thử kín bằng nitơ/xà phòng &amp; hàn khắc phục; thay phin lọc sấy; hút chân không (&lt;500 micron) &amp; cân nạp đúng lượng gas</td></tr>
+            <tr><td>Quá tải Máy nén (COMP-OL)</td><td>Dòng chạy &gt;115% dòng định mức FLA; vỏ máy nén rất nóng</td><td>Áp suất ngưng tụ cao; điện áp nguồn thấp (&lt;-10%); lệch pha &gt;2%; mòn bạc đạn xoắn ốc</td><td>Xử lý gốc lỗi HP trước; đo điện áp L1/L2/L3 khi mang tải; đo cách điện cuộn dây bằng mê-gôm kế (&gt;20 MΩ)</td></tr>
+            <tr><td>Lỗi Pha / Điện áp (PH-ERR)</td><td>Máy không chịu khởi động lúc lắp mới hoặc sau khi sụt áp lưới</td><td>Ngược thứ tự 3 pha; đứt cầu chì; sụt áp lưới (&lt;342V trên hệ 380V)</td><td>Đảo hai pha nguồn khi lắp đặt ban đầu; kiểm tra độ ổn định điện lưới; lắp bộ ổn áp</td></tr>
+          </tbody></table></div>
+      <h2>3. Xử lý triệt để lỗi Áp suất cao (HP) lặp lại vào mùa hè</h2>
+      <p>Những máy Chiller giải nhiệt gió chạy êm suốt mùa đông bỗng liên tục ngắt lỗi vào đúng 13:00 mỗi chiều khi nhiệt độ ngoài trời vượt 36°C. Hơn một nửa số ca này là do sương dầu và bụi nhựa kết nén sâu giữa 3–4 hàng cánh nhôm dàn ngưng—nhìn bên ngoài có vẻ sạch nhưng thực tế đã chặn mất 40% lưu lượng gió.</p>
+      <p>Trên Chiller giải nhiệt nước, lỗi HP mùa hè thường bắt nguồn từ tấm tản nhiệt (fill) tháp giải nhiệt bị nghẹt bẩn, dây curoa quạt tháp bị trượt khiến nước giải nhiệt vào nóng trên 36°C, hoặc cặn canxi cacbonat đóng lớp trong ống đồng bình ngưng ống chùm. Thông cọ cơ học bằng chổi nylon hoặc chạy tuần hoàn hóa chất tẩy cặn axit sulfamic/phosphoric có chất ức chế sẽ khôi phục áp suất ngưng tụ ban đầu chỉ trong 2–4 giờ.</p>
+      <ul><li>Xịt rửa cánh dàn ngưng giải nhiệt gió từ trong ra ngoài (ngược chiều gió hút) bằng vòi phun quạt 20–40 bar và dung dịch vệ sinh dàn kiềm nhẹ không ăn mòn—tuyệt đối không dùng máy xịt áp lực &gt;100 bar làm bẹp gãy cánh nhôm.</li><li>Kiểm tra chiều quay quạt dàn ngưng: quạt thổi đỉnh phải hút gió từ ngoài xuyên qua dàn bên hông và đẩy gió nóng thẳng đứng lên trời (đặt dải giấy trước lưới để kiểm tra lực hút).</li><li>Đảm bảo khoảng thoáng tối thiểu: ≥1,5–2,0 m ở các mặt hút gió và hoàn toàn thông thoáng phía trên cửa xả đỉnh để luồng khí xả nóng 50°C không bị quẩn ngược lại cửa hút.</li></ul>
+      <h2>4. Bảo vệ dàn bay hơi khỏi thảm họa thiếu dòng chảy &amp; nổ đóng băng</h2>
+      <p>Bộ trao đổi nhiệt tấm hàn đồng (BPHE) và dàn bay hơi ống chùm mang lại hiệu suất lạnh cao, nhỏ gọn nhưng hoàn toàn không dung thứ cho tình trạng đóng băng nước bên trong. Nước giãn nở 9% khi đóng băng, làm rách vách inox bên trong và đẩy nước áp lực cao tràn ngược vào mạch môi chất lạnh chui thẳng xuống các-te dầu máy nén Copeland hoặc Hanbell—biến một thao tác rửa lọc $20 thành ca đại tu tốn hơn $4.000.</p>
+      <p>Khi một máy Chiller cấp lạnh cho nhiều máy ép, công nhân thường khóa hết bộ chia nước khuôn lúc đổi ca hoặc thay khuôn. Nếu không có van bypass tự động theo chênh áp (hoặc tuyến hồi lưu lượng tối thiểu từ ống góp cấp về bồn đệm Chiller), lưu lượng qua dàn bay hơi sẽ tụt về gần 0 và lập tức gây lỗi lưu lượng/đóng băng.</p>
+      <ul><li>Không bao giờ cài điểm đặt Chiller nước thường dưới 5°C; muốn chạy nước lạnh từ 0°C đến 4°C (như làm mát nhanh phôi PET hoặc bồn phản ứng hóa chất), phải pha 20%–35% propylene hoặc ethylene glycol có chất ức chế ăn mòn.</li><li>Lắp lọc chữ Y 40-mesh (400-micron) ngay sát đầu vào mọi dàn bay hơi tấm và kiểm tra hàng tháng—chỉ một mẩu băng tan PTFE hay vảy gỉ khuôn cũng đủ làm tắc rãnh tấm và gây đóng băng một nửa bộ trao đổi nhiệt.</li><li>Hiệu chuẩn cảm biến chống đóng băng hàng năm: cảm biến NTC bị trôi dương +3°C sẽ báo màn hình 6°C trong khi nước thực tế trong các khe tấm đã bắt đầu đóng băng ở 3°C.</li></ul>
+      <h2>5. Bốn sai lầm tại xưởng phá hủy vĩnh viễn máy nén</h2>
+      <p>Dưới áp lực tiến độ sản xuất, đội bảo trì đôi khi xử lý tắt để Chiller chạy tạm 20 phút nhưng phải trả giá bằng việc cháy cuộn dây máy nén chỉ vài ngày sau đó. Hãy quán triệt bốn nguyên tắc sắt đá sau trên mọi ca làm việc.</p>
+      <ul><li>Không bao giờ nhấn reset lỗi HP, LP hoặc Chống đông quá hai lần mà không tìm nguyên nhân: khởi động lặp đi lặp lại trong tình trạng ngập lỏng (liquid floodback) hoặc thiếu dầu sẽ cào xước vĩnh viễn đĩa xoắn ốc và cặp trục vít.</li><li>Không bao giờ nạp bổ sung R407C ở thể hơi: R407C là hỗn hợp đồng sôi không đẳng phí 3 thành phần (R32/R125/R134a) bị phân tách tỷ lệ khi rò rỉ—luôn úp ngược bình nạp ở thể lỏng, hoặc xả thu hồi toàn bộ rồi cân nạp gas mới.</li><li>Không bao giờ câu dây đấu tắt công tắc dòng chảy khi đang sản xuất: chỉ một van bị khóa nhầm sẽ làm đóng băng nổ vỡ bộ trao đổi nhiệt trong vòng 60 giây.</li><li>Không bao giờ bỏ qua bước hút chân không sau khi mở mạch lạnh: không khí còn sót đóng vai trò khí không ngưng làm áp suất đẩy tăng vĩnh viễn 3–5 bar, còn hơi ẩm kết hợp tạo axit flohydric ăn mòn lớp men cách điện cuộn dây máy nén.</li></ul>
+
+        <h2 style="margin-top:42px;">Câu hỏi thường gặp</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>Tại sao Chiller giải nhiệt gió của tôi chỉ bị ngắt lỗi Áp suất cao vào khung giờ 13:00 đến 16:00?</span><span class="faq-plus">+</span></summary><p>Nhiệt độ môi trường đỉnh buổi chiều đẩy áp suất ngưng tụ vượt đúng ngưỡng công tắc bảo vệ khi dàn ngưng đang bám bụi một phần, gió nóng xả bị quẩn dưới mái thấp, hoặc một máy Chiller R410A định mức 35°C đang phải chạy ở nhiệt độ ngoài trời &gt;42°C. Hãy rửa sâu dàn ngưng trước tiên và đo nhiệt độ không khí ngay tại mặt cửa hút dàn.</p></details>
+        <details class="faq-item"><summary><span>Làm sao phân biệt Chiller bị thiếu gas lạnh với dàn ngưng bị bẩn?</span><span class="faq-plus">+</span></summary><p>Dàn ngưng bẩn tạo áp suất đẩy CAO (&gt;20% trên chuẩn) đi kèm áp suất hút bình thường hoặc hơi cao và ống lỏng nóng rực. Thiếu gas lạnh tạo áp suất hút THẤP, áp suất đẩy thấp đến bình thường, bọt khí sủi liên tục qua kính xem gas đường lỏng và độ quá nhiệt hơi hút cao (&gt;10°C).</p></details>
+        <details class="faq-item"><summary><span>Tôi có thể chạy Chiller công nghiệp ở 3°C bằng nước sạch không pha glycol không?</span><span class="faq-plus">+</span></summary><p>Không. Ngay cả khi đồng hồ nước ra báo 3°C, nhiệt độ bay hơi cục bộ của môi chất lạnh bên trong bộ trao đổi nhiệt đã ở mức −2°C đến −4°C, nhanh chóng kết băng trong các rãnh tấm. Hãy giữ điểm đặt nước tinh khiết ở ≥5°C–6°C, hoặc pha 25%–30% glycol có chất ức chế cho dải 0°C–4°C.</p></details>
+        <details class="faq-item"><summary><span>Cần làm gì ngay lập tức nếu dàn bay hơi tấm hàn đồng bị đóng băng và rò nước sang phía môi chất lạnh?</span><span class="faq-plus">+</span></summary><p>Ngắt nguồn điện tổng ngay lập tức—tuyệt đối không khởi động lại máy nén. Đóng các van cô lập nước lạnh, xả cạn nước vòng tuần hoàn và gọi kỹ thuật viên điện lạnh kiểm tra xem nước đã tràn xuống các-te dầu máy nén hay chưa trước khi thay dàn bay hơi, thay phin lọc sấy và hút chân không khử ẩm toàn bộ mạch lạnh.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">Dây chuyền của bạn liên tục bị ngắt lỗi Chiller?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">Gửi ảnh chụp đồng hồ áp suất Chiller, mã lỗi và nhiệt độ môi trường qua WhatsApp cho kỹ sư của chúng tôi để nhận hướng dẫn xử lý tận gốc hoặc tư vấn nâng cấp dòng nhiệt đới hóa.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="Tư vấn Chẩn đoán &amp; Nâng cấp Chiller" class="btn btn-primary btn-sm">Yêu cầu báo giá gốc nhà máy →</button>
+            <a data-wa-msg="Chào KronTherm, tôi đã đọc hướng dẫn xử lý lỗi HP/Lưu lượng/Chống đông Chiller của bạn và cần hỗ trợ chẩn đoán lỗi Chiller lặp lại tại nhà máy." class="btn btn-wa btn-sm">Kỹ sư WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Sản phẩm</span>
+            <h2 class="h2">Thiết bị khuyên dùng cho quy trình này</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">Tất cả 20 Model →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp" type="image/webp"><img src="../../assets/images/chiller-air.jpg" alt="Góc nhìn chính diện Chiller công nghiệp giải nhiệt gió dạng hộp KronTherm dòng AC" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Dòng AC · Làm mát quy trình kiểu Cắm-và-Chạy</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">Chiller giải nhiệt gió dạng hộp (Dòng AC)</a></h3>
+              <p>Chiller giải nhiệt gió dạng hộp kiểu cắm-và-chạy từ 3 đến 60 HP sử dụng máy nén xoắn ốc Copeland và bồn inox tích hợp, không cần tháp giải nhiệt.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CÔNG SUẤT: 3–60 HP</span><span class="submodel-chip">NHIỆT ĐỘ NƯỚC RA: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Từ $180 USD</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="Máy làm lạnh nước công nghiệp giải nhiệt nước dạng hộp KronTherm dòng WC" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Dòng WC · Bình ngưng COP cao dễ vệ sinh</div>
+              <h3><a href="../products/water-cooled-box-chiller.html">Chiller giải nhiệt nước dạng hộp (Dòng WC)</a></h3>
+              <p>Chiller giải nhiệt nước dạng hộp hiệu suất cao từ 5 đến 80 HP với bình ngưng ống chùm dễ vệ sinh cho xưởng ép phun trong nhà yên tĩnh và phòng sạch.</p>
+              <div class="submodel-meta"><span class="submodel-chip">CÔNG SUẤT: 5–80 HP</span><span class="submodel-chip">NHIỆT ĐỘ NƯỚC RA: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Từ $180 USD</span>
+                <a href="../products/water-cooled-box-chiller.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/low-temp-glycol-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp" type="image/webp"><img src="../../assets/images/chiller-blue.jpg" alt="Chiller quy trình glycol nhiệt độ thấp KronTherm dòng LT" width="1200" height="896" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">Dòng LT · Làm lạnh dung dịch muối &amp; Glycol âm độ</div>
+              <h3><a href="../products/low-temp-glycol-chiller.html">Chiller Glycol nhiệt độ thấp (Dòng LT)</a></h3>
+              <p>Chiller quy trình glycol âm độ cung cấp dung dịch tải lạnh -15°C đến 5°C với dàn bay hơi inox chống ăn mòn cho ép phun thành mỏng, bồn phản ứng và trục cán cao su.</p>
+              <div class="submodel-meta"><span class="submodel-chip">NHIỆT ĐỘ NƯỚC RA: -15°C đến +5°C</span><span class="submodel-chip">MEDIUM: Glycol / Dung dịch muối</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">Từ $180 USD</span>
+                <a href="../products/low-temp-glycol-chiller.html" class="text-link">Xem đầy đủ thông số →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Hướng dẫn kỹ thuật</span>
+            <h2 class="h2">Tài liệu hướng dẫn kỹ thuật liên quan</h2>
+          </div>
+          <a href="index.html" class="text-link">Tất cả 16 hướng dẫn →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLER CÔNG NGHIỆP</span><span>HƯỚNG DẪN 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">Tính chọn Chiller công nghiệp cho nhà xưởng 45°C–48°C: Cẩm nang cho Trung Đông, Ấn Độ &amp; Mexico</a></h3>
+              <p>Ngăn chặn lỗi ngắt áp suất cao buổi chiều tại các nhà máy Trung Đông, Ấn Độ và Mexico bằng hệ số suy giảm công suất 45°C–48°C, tiêu chuẩn R134a T3 và hướng dẫn lắp đặt ngoài trời.</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLER CÔNG NGHIỆP</span><span>HƯỚNG DẪN 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">Chiller công nghiệp giải nhiệt gió so với giải nhiệt nước: So sánh Điện năng, Nước &amp; Tổng chi phí sở hữu (TCO) 5 năm</a></h3>
+              <p>So sánh Chiller công nghiệp giải nhiệt gió và giải nhiệt nước qua tiêu thụ điện 5 năm, lượng nước bay hơi tháp giải nhiệt, chi phí hóa chất xử lý và điểm giao cắt TCO 40–60 HP.</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>CHILLER CÔNG NGHIỆP</span><span>HƯỚNG DẪN 14</span></div>
+              <h3><a href="closed-loop-vs-open-loop-cooling-systems.html">Hệ thống Nước lạnh Mạch kín so với Tháp Giải nhiệt Hở cho Nhà máy Nhựa</a></h3>
+              <p>So sánh nước lạnh mạch kín và tháp giải nhiệt bay hơi hở về nguy cơ đóng cặn, tiêu thụ nước, chi phí điện năng và kiến trúc hai vòng làm mát tối ưu cho nhà máy nhựa.</p>
+            </div>
+            <a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">Đọc toàn bộ hướng dẫn →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>KRONTHERM</span> Machinery Co., Ltd.</span>
+        <span>
+          <a href="../index.html">Trang chủ</a> ·
+          <a href="../products/index.html">Sản phẩm</a> ·
+          <a href="../resources/index.html">Hướng dẫn kỹ thuật</a> ·
+          <a href="../applications.html">Ứng dụng</a> ·
+          <a href="../factory.html">Nhà máy &amp; QA</a> ·
+          <a href="../contact.html">Liên hệ</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Công cụ tính chọn kỹ thuật miễn phí:</span>
+        <a href="../tools/mtc-power-calculator.html">Công cụ tính công suất kW máy điều khiển nhiệt độ khuôn</a>
+        <a href="../tools/chiller-sizing-calculator.html">Công cụ tính chọn công suất Chiller</a>
+        <span style="margin-left:8px;">Thị trường xuất khẩu toàn cầu:</span>
+        <a href="../markets/mexico-latam.html">Mexico &amp; Mỹ Latinh</a>
+        <a href="../markets/middle-east.html">Trung Đông &amp; MENA</a>
+        <a href="../markets/southeast-asia.html">Đông Nam Á</a>
+        <a href="../markets/india.html">Ấn Độ</a>
+        <a href="../markets/turkey.html">Thổ Nhĩ Kỳ</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../zh/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../es/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="vi" data-footer-lang="vi" class="active" aria-current="page">Tiếng Việt</a>
+        <a href="../../th/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a data-wa-msg="Chào KronTherm, tôi muốn trao đổi với kỹ sư về tính chọn công suất và báo giá thiết bị." class="float-wa" aria-label="Chat on WhatsApp">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+    <span>Hỏi kỹ sư tư vấn</span>
+  </a>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Chào KronTherm, tôi muốn trao đổi với kỹ sư về tính chọn công suất và báo giá thiết bị." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="Báo giá trực tiếp nhà máy" class="btn btn-primary">Nhận báo giá</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">Báo giá trực tiếp nhà máy</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">Yêu cầu báo giá trực tiếp từ nhà máy</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">Kỹ sư ứng dụng của chúng tôi sẽ phản hồi trong vòng 1 giờ làm việc kèm thông số kỹ thuật và giá xuất xưởng.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="Họ và tên *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / Số điện thoại (kèm mã quốc gia) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="Email công việc *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="Nêu rõ model, công suất kW/HP, điện áp địa phương (ví dụ: 380V 50Hz / 440V 60Hz) và số lượng..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">Gửi yêu cầu nhận báo giá nhà máy →</button>
+        </form>
+        <div class="modal-divider">Hoặc trao đổi trực tiếp qua WhatsApp</div>
+        <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js" defer></script>
+  <script src="../../assets/js/locales/vi.js" defer></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>
