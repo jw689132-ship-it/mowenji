@@ -1,0 +1,39 @@
+/**
+ * ============================================================================
+ * KRONTHERM 网站全局配置文件 (改这里即可同步更新全站基础信息)
+ * ============================================================================
+ * 上线前只需要把下面标有【请替换】的字段改成你工厂的真实信息即可。
+ */
+window.SITE_CONFIG = {
+  // 1. 品牌信息【可按需替换为你的真实厂名】
+  brandName: "KRONTHERM",
+  brandTagline: "THERMAL & AUXILIARY SYSTEMS",
+  companyLegalName: "KronTherm Machinery Co., Ltd.",
+  foundedYear: 2005,
+
+  // 2. 联系方式【请替换为你的真实联系方式】
+  // WhatsApp 纯数字（含国家码，不加 + 和空格，例如中国手机号写 8613800138000）
+  whatsappNumber: "8600000000000",
+  whatsappDisplay: "+86 000 0000 0000",
+  email: "sales@krontherm.com",
+  address: "No. 108 Industrial Park, Ningbo, Zhejiang, China",
+  websiteUrl: "https://www.krontherm.com",
+
+  // 3. 询盘表单接收接口【上线前请替换】
+  // 推荐去 https://formspree.io 注册免费表单，把得到的 URL 填在这里，例如：
+  // "https://formspree.io/f/xxxxxxxx"
+  // 留空时网站会自动工作在本地演示模式（提交后提示成功并打印到控制台）
+  formEndpoint: "",
+
+  // 4. 广告与统计代码 ID【投放前填入即可自动激活】
+  tracking: {
+    ga4Id: "",            // 例如: "G-XXXXXXXXXX"
+    googleAdsId: "",      // 例如: "AW-XXXXXXXXXX"
+    googleAdsLeadLabel: "", // 例如: "AW-XXXXXXXXXX/xxxxxxxx"
+    metaPixelId: "",      // 例如: "123456789012345"
+    tiktokPixelId: ""     // 例如: "CXXXXXXXXXXXXXXXXX"
+  },
+
+  // 5. 电子样本 / 价格表 PDF 下载链接【准备好后填入真实链接】
+  catalogPdfUrl: ""
+};
