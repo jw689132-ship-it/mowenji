@@ -23,7 +23,7 @@ window.SITE_CONFIG = {
   email: "sales@boyuan-cooling.com",
   address: "5F, Building 2, No. 9 Kechuang Avenue, Lilin Town, Zhongkai High-tech Zone, Huizhou, Guangdong, China",
   addressZh: "广东省惠州市仲恺高新区沥林镇科创大道9号（2号厂房）5楼",
-  websiteUrl: "https://jw689132-ship-it.github.io/mowenji",
+  websiteUrl: "https://moldtempsys.com",
 
   // 2.5 产品参考起价占位【后续拿到供应商报价后直接修改这里的数字即可】
   prices: {

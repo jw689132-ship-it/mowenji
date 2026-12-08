@@ -1,24 +1,14 @@
 User-agent: *
 Allow: /
 Disallow: /lp/
-Disallow: /mowenji/lp/
 Disallow: /zh/lp/
-Disallow: /mowenji/zh/lp/
 Disallow: /es/lp/
-Disallow: /mowenji/es/lp/
 Disallow: /vi/lp/
-Disallow: /mowenji/vi/lp/
 Disallow: /th/lp/
-Disallow: /mowenji/th/lp/
 Disallow: /id/lp/
-Disallow: /mowenji/id/lp/
 Disallow: /ms/lp/
-Disallow: /mowenji/ms/lp/
 Disallow: /hi/lp/
-Disallow: /mowenji/hi/lp/
 Disallow: /ar/lp/
-Disallow: /mowenji/ar/lp/
 Disallow: /tr/lp/
-Disallow: /mowenji/tr/lp/
 
-Sitemap: https://jw689132-ship-it.github.io/mowenji/sitemap.xml
+Sitemap: https://moldtempsys.com/sitemap.xml
