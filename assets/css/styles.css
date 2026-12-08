@@ -2801,27 +2801,42 @@ html[dir="rtl"] .pc-float-qr-pop {
   gap: 5px;
   padding: 2px 8px;
   margin-bottom: 6px;
-  background: rgba(7, 193, 96, 0.14);
-  color: #07C160;
+  background: rgba(234, 88, 12, 0.12);
+  color: var(--cta);
   font-size: 0.7rem;
   font-weight: 700;
   border-radius: 2px;
 }
 .section--navy .wechat-badge {
-  background: rgba(7, 193, 96, 0.22);
-  color: #86EFAC;
+  background: rgba(234, 88, 12, 0.22);
+  color: #FDBA74;
 }
 
 /* ---------- Chinese WeChat-Primary Buttons & Large QR Panel ---------- */
 .btn-wechat {
-  background: #07C160;
+  background: var(--cta);
   color: #FFFFFF;
-  border: 1px solid #07C160;
+  border: 1px solid var(--cta);
 }
 .btn-wechat:hover {
-  background: #06AD56;
-  border-color: #06AD56;
+  background: var(--cta-hover);
+  border-color: var(--cta-hover);
   color: #FFFFFF;
+}
+.tool-actions .btn-wechat {
+  flex: 1;
+}
+html[lang^="zh"] .topbar-wa {
+  color: #FDBA74;
+}
+html[lang^="zh"] .mobile-bar a[href^="tel:"] {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #FFFFFF;
+}
+html[lang^="zh"] .mobile-bar a[href^="tel:"]:hover {
+  background: var(--navy-mid);
+  border-color: var(--navy-mid);
 }
 .wechat-panel-card {
   background: #FFFFFF;
@@ -2868,7 +2883,7 @@ html[dir="rtl"] .pc-float-qr-pop {
   font-weight: 700;
 }
 .wechat-panel-tel a {
-  color: #07C160;
+  color: var(--cta);
   text-decoration: none;
 }
 @media (max-width: 640px) {
@@ -2899,7 +2914,7 @@ html[dir="rtl"] .pc-float-qr-pop {
   justify-content: center;
   gap: 6px;
   padding: 8px 10px;
-  background: #07C160;
+  background: var(--cta);
   color: #FFFFFF;
   font-size: 0.78rem;
   font-weight: 700;
@@ -2941,7 +2956,7 @@ html[dir="rtl"] .pc-float-qr-pop {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 600;
-  color: #07C160;
+  color: var(--cta);
   text-decoration: none;
 }
 @media (max-width: 768px) {
