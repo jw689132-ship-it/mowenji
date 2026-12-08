@@ -152,6 +152,18 @@
     });
     document.querySelectorAll("[data-address-display]").forEach((el) => { el.textContent = address; });
 
+    if (CFG.prices) {
+      const sym = CFG.prices.symbol || "$";
+      document.querySelectorAll("[data-price-val]").forEach((el) => {
+        const key = el.getAttribute("data-price-val");
+        const val = CFG.prices[key];
+        if (val !== undefined && val !== null && val !== "") {
+          const num = Number(val);
+          el.textContent = Number.isFinite(num) ? `${sym}${num.toLocaleString("en-US")}` : `${sym}${val}`;
+        }
+      });
+    }
+
     document.querySelectorAll("[data-wa-msg]").forEach((link) => {
       const msg = link.getAttribute("data-wa-msg");
       link.setAttribute("href", buildWhatsAppUrl(msg));

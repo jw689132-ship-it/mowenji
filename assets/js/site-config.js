@@ -22,6 +22,15 @@ window.SITE_CONFIG = {
   addressZh: "中国浙江省宁波市工业园区 108 号",
   websiteUrl: "https://jw689132-ship-it.github.io/mowenji",
 
+  // 2.5 产品参考起价占位【后续拿到供应商报价后直接修改这里的数字即可】
+  prices: {
+    currency: "USD",
+    symbol: "$",
+    mtc: 200,          // 模温机参考起价（美元）
+    chiller: 180,      // 工业冷水机参考起价（美元）
+    granulator: 350    // 塑料粉碎机 / 破碎机参考起价（美元）
+  },
+
   // 3. 询盘表单接收接口【上线前请替换】
   // 推荐去 https://formspree.io 注册免费表单，把得到的 URL 填在这里，例如：
   // "https://formspree.io/f/xxxxxxxx"
