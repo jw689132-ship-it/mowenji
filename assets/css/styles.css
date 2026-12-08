@@ -2032,6 +2032,297 @@ html[dir="rtl"] .guide-takeaway {
   border-color: var(--navy);
 }
 
+/* ---------- FB High-Converting LP & Real Workshop Video/Photo Showcase ---------- */
+.lp-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 6px 12px;
+  background: rgba(16,185,129,0.14);
+  border: 1px solid rgba(16,185,129,0.38);
+  color: #A7F3D0;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22C55E;
+  box-shadow: 0 0 0 3px rgba(34,197,94,0.28);
+  display: inline-block;
+  flex-shrink: 0;
+}
+.lp-hero-img-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.lp-hero-img-caption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.76rem;
+  color: #CBD5E1;
+  text-align: center;
+}
+
+.guarantee-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+.guarantee-card {
+  background: var(--white);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--cta);
+  padding: 20px;
+}
+.guarantee-icon {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFF7ED;
+  color: var(--cta);
+  font-weight: 800;
+  font-size: 1rem;
+  border: 1px solid #FED7AA;
+}
+.guarantee-card h3 {
+  margin-top: 12px;
+  font-size: 0.96rem;
+  color: var(--navy);
+}
+.guarantee-card p {
+  margin-top: 6px;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+.comp-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 20px;
+}
+.comp-box {
+  background: var(--white);
+  border: 1px solid var(--rule);
+  padding: 16px 18px;
+}
+.comp-box span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.comp-box strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.94rem;
+  color: var(--navy);
+}
+
+/* Real Workshop Video Showcase */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 24px;
+}
+.video-card {
+  background: var(--white);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.video-stage {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #06172C;
+  overflow: hidden;
+}
+.video-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.82;
+  transition: transform 0.35s ease, opacity 0.25s ease;
+}
+.video-card:hover .video-stage img {
+  transform: scale(1.03);
+  opacity: 0.92;
+}
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(180deg, rgba(8,30,56,0.18) 0%, rgba(8,30,56,0.68) 100%);
+  border: 0;
+  width: 100%;
+  color: #FFFFFF;
+  cursor: pointer;
+}
+.video-play-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--cta);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(234,88,12,0.45);
+  transition: transform 0.2s ease;
+}
+.video-overlay:hover .video-play-btn { transform: scale(1.08); }
+.video-play-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 5px 12px;
+  background: rgba(8,30,56,0.78);
+  border: 1px solid rgba(255,255,255,0.22);
+}
+.video-body {
+  padding: 18px 20px;
+}
+.video-tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--cta);
+  letter-spacing: 0.05em;
+}
+.video-body h3 {
+  margin-top: 6px;
+  font-size: 1.02rem;
+  color: var(--navy);
+}
+.video-body p {
+  margin-top: 6px;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+/* 6-Slot Real Workshop & Shipment Photo Gallery */
+.workshop-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 24px;
+}
+.workshop-photo-card {
+  background: var(--white);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.workshop-photo-stage {
+  position: relative;
+  height: 200px;
+  background: #081E38;
+  overflow: hidden;
+}
+.workshop-photo-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.workshop-photo-card:hover .workshop-photo-stage img { transform: scale(1.04); }
+.workshop-photo-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 9px;
+  background: rgba(8,30,56,0.86);
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+html[dir="rtl"] .workshop-photo-tag { left: auto; right: 10px; }
+.workshop-photo-body {
+  padding: 16px 18px;
+}
+.workshop-photo-body h3 {
+  font-size: 0.96rem;
+  color: var(--navy);
+}
+.workshop-photo-body p {
+  margin-top: 6px;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+/* Live Engineer Contact Card */
+.engineer-card {
+  margin-top: 20px;
+  padding: 16px 18px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.16);
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.engineer-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #EA580C 0%, #3B82F6 100%);
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid rgba(255,255,255,0.35);
+}
+.engineer-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #86EFAC;
+}
+.engineer-name {
+  margin-top: 3px;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+.engineer-role {
+  font-size: 0.76rem;
+  color: #94A3B8;
+}
+.engineer-tip {
+  margin-top: 8px;
+  font-size: 0.82rem;
+  color: #E2E8F0;
+  line-height: 1.5;
+}
+
 /* ---------- Responsive Breakpoints ---------- */
 @media (max-width: 1024px) {
   .main-nav { display: none; }
@@ -2044,6 +2335,10 @@ html[dir="rtl"] .guide-takeaway {
   .pd-grid,
   .lp-hero-grid,
   .calc-layout { grid-template-columns: 1fr; }
+  .lp-hero-img-wrap { order: -1; }
+  .lp-hero { padding: 24px 0 36px; }
+  .lp-hero-img { padding: 12px; }
+  .lp-hero-img img { max-height: 210px; }
   .calc-result-card { position: static; }
   .hero-content { padding: 48px 0; }
   .hero-media { border-left: 0; border-top: 1px solid var(--rule-dark); min-height: 300px; }
@@ -2052,8 +2347,12 @@ html[dir="rtl"] .guide-takeaway {
   .cases-grid,
   .submodel-grid,
   .related-grid,
-  .app-list-grid { grid-template-columns: repeat(2, 1fr); }
-  .market-specs-grid { grid-template-columns: repeat(2, 1fr); }
+  .app-list-grid,
+  .video-grid,
+  .workshop-gallery { grid-template-columns: repeat(2, 1fr); }
+  .market-specs-grid,
+  .guarantee-grid,
+  .comp-grid { grid-template-columns: repeat(2, 1fr); }
   .app-grid { grid-template-columns: repeat(3, 1fr); }
   .kpi-grid { grid-template-columns: repeat(2, 1fr); }
   .kpi-cell { border-bottom: 1px solid var(--rule); }
@@ -2067,10 +2366,13 @@ html[dir="rtl"] .guide-takeaway {
   .topbar-inner { padding: 6px 0; flex-wrap: nowrap; gap: 10px; }
   .topbar-links a:not(.topbar-wa) { display: none; }
   .header-inner { min-height: 60px; gap: 12px; }
-  .header-actions .btn-wa { display: none; }
+  .header-actions .btn-wa,
+  .lp-header .btn-wa { display: none; }
   .lp-header-left { gap: 10px; }
   .lp-header .brand-name { font-size: 0.92rem; }
-  .section { padding: 52px 0; }
+  .lp-hero-img img { max-height: 175px; }
+  .lp-hero h1 { font-size: 1.55rem; }
+  .section { padding: 48px 0; }
   .choice-grid-4,
   .choice-grid-2,
   .form-grid,
@@ -2082,7 +2384,11 @@ html[dir="rtl"] .guide-takeaway {
   .app-list-grid,
   .calc-field-row,
   .calc-kpi-grid,
-  .market-specs-grid { grid-template-columns: 1fr; }
+  .market-specs-grid,
+  .guarantee-grid,
+  .comp-grid,
+  .video-grid,
+  .workshop-gallery { grid-template-columns: 1fr; }
   .catalog-grid,
   .cases-grid { grid-template-columns: 1fr; }
   .app-grid { grid-template-columns: repeat(2, 1fr); }

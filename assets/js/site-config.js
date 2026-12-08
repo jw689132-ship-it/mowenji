@@ -31,6 +31,15 @@ window.SITE_CONFIG = {
     granulator: 350    // 塑料粉碎机 / 破碎机参考起价（美元）
   },
 
+  // 2.6 车间实拍视频配置【拍好后填入 YouTube 嵌入链接或上传 MP4 路径，例如 "assets/videos/mtc-demo.mp4"】
+  // 留空时页面自动展示高清车间实拍封面 + 一键预约 WhatsApp 实时视频验机弹窗
+  videos: {
+    mtcDemo: "",         // 模温机 180°C/350°C 通电升温拷机实拍视频
+    chillerDemo: "",     // 工业冷水机满载制冷与 48°C 冷凝实拍视频
+    granulatorDemo: "",  // 塑料粉碎机水口/胶头实测破碎视频
+    factoryTour: ""      // 机内 SUS304 管路、电器柜布线与木箱装柜发货实拍视频
+  },
+
   // 3. 询盘表单接收接口【上线前请替换】
   // 推荐去 https://formspree.io 注册免费表单，把得到的 URL 填在这里，例如：
   // "https://formspree.io/f/xxxxxxxx"

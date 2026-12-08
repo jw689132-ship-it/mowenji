@@ -412,6 +412,12 @@
       return;
     }
 
+    // 4.5 Never auto-redirect paid ad clicks (fbclid/gclid/ttclid/utm_source) landing on /lp/ pages so ad attribution & mobile speed stay instant
+    if (PAGE_REL.startsWith("lp/") && (params.has("fbclid") || params.has("gclid") || params.has("ttclid") || params.has("utm_source"))) {
+      renderSwitcherUI();
+      return;
+    }
+
     // 5. First-time visitor landing on default English root -> auto-detect by IP & route to static regional folder
     const detected = await detectCountryByIP();
     state.country = detected.country;

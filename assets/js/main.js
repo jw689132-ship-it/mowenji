@@ -620,6 +620,76 @@
     });
   }
 
+  /* ---------- 12. Real Workshop Video Slots & LP Quick-Model Selector ---------- */
+  function toEmbedUrl(raw) {
+    if (!raw) return null;
+    const s = String(raw).trim();
+    if (/youtube\.com\/watch\?v=([^&]+)/i.test(s)) {
+      return `https://www.youtube.com/embed/${RegExp.$1}?autoplay=1&rel=0`;
+    }
+    if (/youtu\.be\/([^?]+)/i.test(s)) {
+      return `https://www.youtube.com/embed/${RegExp.$1}?autoplay=1&rel=0`;
+    }
+    if (/youtube\.com\/embed\//i.test(s) || /player\.vimeo\.com/i.test(s)) return s;
+    return null;
+  }
+
+  function initWorkshopVideos() {
+    const videos = CFG.videos || {};
+    const rootMeta = document.querySelector('meta[name="kt-root"]');
+    const siteRoot = rootMeta ? (rootMeta.getAttribute("content") || "") : "";
+
+    document.querySelectorAll("[data-video-slot]").forEach((card) => {
+      const key = card.getAttribute("data-video-slot");
+      const mediaUrl = videos[key] || "";
+      const stage = card.querySelector(".video-stage");
+      const btn = card.querySelector("[data-play-slot]");
+      if (!btn || !stage) return;
+
+      btn.addEventListener("click", () => {
+        if (mediaUrl) {
+          const embed = toEmbedUrl(mediaUrl);
+          if (embed) {
+            stage.innerHTML = `<iframe src="${embed}" title="KronTherm Workshop Video" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:0;"></iframe>`;
+            return;
+          }
+          const src = /^https?:\/\//i.test(mediaUrl) ? mediaUrl : (siteRoot + mediaUrl.replace(/^\/+/, ""));
+          stage.innerHTML = `<video src="${src}" controls autoplay playsinline style="width:100%;height:100%;object-fit:cover;background:#000;"></video>`;
+          return;
+        }
+        const vModal = document.getElementById("videoModal");
+        if (vModal) vModal.classList.add("open");
+      });
+    });
+  }
+
+  function initLpQuickModels() {
+    document.querySelectorAll("[data-lp-model]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const model = btn.getAttribute("data-lp-model");
+        const form = document.getElementById("lp-form");
+        if (form) {
+          const prodInput = form.querySelector("input[name='product']");
+          if (prodInput && model) prodInput.value = model;
+          const sel = form.querySelector("select[name='message']");
+          if (sel && model) {
+            let opt = Array.from(sel.options).find((o) => o.value === model);
+            if (!opt) {
+              opt = document.createElement("option");
+              opt.value = model;
+              opt.textContent = model;
+              sel.insertBefore(opt, sel.firstChild);
+            }
+            sel.value = model;
+          }
+          form.scrollIntoView({ behavior: "smooth", block: "start" });
+          const nameInput = form.querySelector("input[name='name']");
+          if (nameInput) setTimeout(() => nameInput.focus(), 450);
+        }
+      });
+    });
+  }
+
   /* ---------- Init ---------- */
   function boot() {
     initTrackingScripts();
@@ -631,6 +701,8 @@
     initApplications();
     initGallery();
     initFilterTabs();
+    initWorkshopVideos();
+    initLpQuickModels();
     initModals();
     bindForms(document);
   }
