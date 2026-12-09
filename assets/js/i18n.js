@@ -111,7 +111,7 @@
   }
 
   function mapCountryToLang(code) {
-    if (!code) return "en";
+    if (!code) return ROOT_LANG;
     return COUNTRY_TO_LANG[String(code).toUpperCase()] || "en";
   }
 
@@ -147,50 +147,99 @@
         return { country: null, lang: base, source: "browser" };
       }
     }
-    return { country: null, lang: "en", source: "default" };
+    return { country: null, lang: ROOT_LANG, source: "default" };
   }
 
-  async function fetchJsonWithTimeout(url, timeoutMs) {
-    const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
-    const timer = ctrl ? setTimeout(() => ctrl.abort(), timeoutMs) : null;
-    try {
-      const res = await fetch(url, { signal: ctrl ? ctrl.signal : undefined, cache: "no-store" });
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      return await res.json();
-    } finally {
-      if (timer) clearTimeout(timer);
-    }
+  function fetchProvider(p, timeoutMs, sharedControllers) {
+    return new Promise((resolve, reject) => {
+      const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+      if (ctrl) sharedControllers.push(ctrl);
+      const timer = setTimeout(() => {
+        if (ctrl) try { ctrl.abort(); } catch (_) {}
+        reject(new Error("timeout"));
+      }, timeoutMs);
+
+      fetch(p.url, { signal: ctrl ? ctrl.signal : undefined, cache: "no-store" })
+        .then((res) => {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return p.text ? res.text() : res.json();
+        })
+        .then((data) => {
+          const cc = p.parse(data);
+          if (cc && /^[A-Za-z]{2}$/.test(cc)) {
+            const upper = cc.toUpperCase();
+            if (upper !== "XX" && upper !== "T1") {
+              clearTimeout(timer);
+              resolve(upper);
+              return;
+            }
+          }
+          throw new Error("invalid cc");
+        })
+        .catch((err) => {
+          clearTimeout(timer);
+          reject(err);
+        });
+    });
+  }
+
+  function raceFirstCountry(providers, timeoutMs) {
+    return new Promise((resolve) => {
+      let settled = false;
+      let pending = providers.length;
+      const controllers = [];
+
+      providers.forEach((p) => {
+        fetchProvider(p, timeoutMs, controllers).then(
+          (cc) => {
+            if (settled) return;
+            settled = true;
+            controllers.forEach((c) => { try { c.abort(); } catch (_) {} });
+            resolve(cc);
+          },
+          () => {
+            pending -= 1;
+            if (!settled && pending <= 0) {
+              settled = true;
+              resolve(null);
+            }
+          }
+        );
+      });
+    });
   }
 
   async function detectCountryByIP() {
     const cached = safeGet(sessionStorage, "kt_geo_country");
-    if (cached) {
+    if (cached && /^[A-Za-z]{2}$/.test(cached)) {
       return { country: cached, lang: mapCountryToLang(cached), source: "ip-cache" };
     }
 
     const providers = [
+      {
+        url: "https://www.cloudflare.com/cdn-cgi/trace",
+        text: true,
+        parse: (t) => {
+          const m = typeof t === "string" && t.match(/^loc=([A-Za-z]{2})$/m);
+          return m ? m[1] : null;
+        }
+      },
       { url: "https://api.country.is/", parse: (d) => d && d.country },
       { url: "https://get.geojs.io/v1/ip/country.json", parse: (d) => d && d.country },
       { url: "https://ipwho.is/?fields=success,country_code", parse: (d) => d && d.success !== false && d.country_code }
     ];
 
-    for (const p of providers) {
-      try {
-        const data = await fetchJsonWithTimeout(p.url, 2200);
-        const cc = p.parse(data);
-        if (cc && /^[A-Za-z]{2}$/.test(cc)) {
-          const upper = cc.toUpperCase();
-          safeSet(sessionStorage, "kt_geo_country", upper);
-          return { country: upper, lang: mapCountryToLang(upper), source: "ip" };
-        }
-      } catch (_) {}
+    const cc = await raceFirstCountry(providers, 2500);
+    if (cc) {
+      safeSet(sessionStorage, "kt_geo_country", cc);
+      return { country: cc, lang: mapCountryToLang(cc), source: "ip" };
     }
 
     return detectFallbackGeo();
   }
 
-  function selectLanguage(targetLang, isManual) {
-    if (!VALID_LANGS.has(targetLang)) targetLang = "en";
+  function selectLanguage(targetLang, isManual, useReplace) {
+    if (!VALID_LANGS.has(targetLang)) targetLang = ROOT_LANG;
     if (isManual) {
       safeSet(localStorage, "kt_lang_manual", targetLang);
     }
@@ -198,7 +247,12 @@
       renderSwitcherUI();
       return;
     }
-    window.location.href = buildLangUrl(targetLang);
+    const nextUrl = buildLangUrl(targetLang);
+    if (useReplace) {
+      window.location.replace(nextUrl);
+    } else {
+      window.location.href = nextUrl;
+    }
   }
 
   function renderSwitcherUI() {
@@ -387,6 +441,15 @@
       if (lc === "auto") {
         safeRemove(localStorage, "kt_lang_manual");
         safeRemove(sessionStorage, "kt_geo_country");
+        const detectedAuto = await detectCountryByIP();
+        state.country = detectedAuto.country;
+        state.source = detectedAuto.source;
+        if (detectedAuto.lang && detectedAuto.lang !== PAGE_LANG) {
+          selectLanguage(detectedAuto.lang, false, true);
+          return;
+        }
+        renderSwitcherUI();
+        return;
       } else if (VALID_LANGS.has(lc)) {
         safeSet(localStorage, "kt_lang_manual", lc);
         if (lc !== PAGE_LANG) {
@@ -398,13 +461,37 @@
       }
     }
 
-    // 3. Respect manual language choice or stay on the requested static language URL (root / defaults to Chinese)
+    // 3. Respect manual language choice
     const manual = safeGet(localStorage, "kt_lang_manual");
-    state.country = safeGet(sessionStorage, "kt_geo_country");
     if (manual && VALID_LANGS.has(manual)) {
+      state.country = safeGet(sessionStorage, "kt_geo_country");
       state.source = "manual";
+      renderSwitcherUI();
+      return;
     }
-    renderSwitcherUI();
+
+    // 4. Direct visit to any non-root localized folder (/en/, /vi/, /es/, /ar/, etc.) stays on that SEO page
+    if (PAGE_LANG !== ROOT_LANG) {
+      state.country = safeGet(sessionStorage, "kt_geo_country");
+      renderSwitcherUI();
+      return;
+    }
+
+    // 4.5 Never auto-redirect paid ad clicks (fbclid/gclid/gbraid/wbraid/ttclid/utm_source) so ad attribution stays instant
+    if (params.has("fbclid") || params.has("gclid") || params.has("gbraid") || params.has("wbraid") || params.has("ttclid") || params.has("utm_source")) {
+      renderSwitcherUI();
+      return;
+    }
+
+    // 5. Visitor landing on root (default Chinese) -> auto-detect region by IP (4-provider parallel race) & route to regional language
+    const detected = await detectCountryByIP();
+    state.country = detected.country;
+    state.source = detected.source;
+    if (detected.lang && detected.lang !== PAGE_LANG) {
+      selectLanguage(detected.lang, false, true);
+    } else {
+      renderSwitcherUI();
+    }
   }
 
   window.KT_I18N = {
