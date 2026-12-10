@@ -1,5 +1,5 @@
 /**
- * KronTherm SEO-Friendly Geo-IP Language Router & Top-Left 10-Language Switcher
+ * BoYuan SEO-Friendly Geo-IP Language Router & Top-Left 10-Language Switcher
  * - All 10 languages have dedicated static SEO URLs (/, /zh/, /es/, /vi/, /th/, /id/, /ms/, /hi/, /ar/, /tr/)
  * - Crawlers (Googlebot, Bingbot, Lighthouse, OG scrapers) are NEVER redirected
  * - Real visitors landing on / are automatically routed to their regional static language via IP (with TZ/browser fallback)

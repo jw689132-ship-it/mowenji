@@ -1,5 +1,5 @@
 /**
- * KronTherm Standalone Interactive Engineering Calculators
+ * BoYuan Standalone Interactive Engineering Calculators
  * - MTC Heating Power (kW) & Flow Calculator (tools/mtc-power-calculator.html)
  * - Upgraded Chiller HP / Tonnage / Ambient-Derating Calculator (tools/chiller-sizing-calculator.html)
  * Reads localized labels from #ktCalcConfig JSON embedded in each static localized page.
@@ -87,7 +87,7 @@
       const quoteTxt = tpl(L.quoteTpl || "{model} ({series}) — {weight}kg mold, {t1}°C→{t2}°C in {mins} min", {
         model: modelCode, series: picked.name, weight: m, t1, t2, mins
       });
-      const waTxt = tpl(L.waTpl || "Hi, I calculated my MTC sizing on KronTherm: {quote}. Please send specs and factory price.", {
+      const waTxt = tpl(L.waTpl || "Hi, I calculated my MTC sizing on BoYuan: {quote}. Please send specs and factory price.", {
         quote: quoteTxt
       });
 
@@ -205,7 +205,7 @@
       const quoteTxt = tpl(L.quoteTpl || "{model} ({series}) — {input}, {amb}°C ambient, {out}°C outlet", {
         model: modelCode, series: picked.name, input: summaryInput, amb, out: outT
       });
-      const waTxt = tpl(L.waTpl || "Hi, I sized an industrial chiller on KronTherm: {quote}. Please send specs and factory quote.", {
+      const waTxt = tpl(L.waTpl || "Hi, I sized an industrial chiller on BoYuan: {quote}. Please send specs and factory quote.", {
         quote: quoteTxt
       });
 

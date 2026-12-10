@@ -1,0 +1,17 @@
+{
+  "name": "BoYuan Refrigeration Equipment | 博远制冷设备",
+  "short_name": "BoYuan 博远",
+  "description": "Source manufacturer of mold temperature controllers, industrial chillers, and plastic granulators in Huizhou, China.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#081E38",
+  "icons": [
+    {
+      "src": "/assets/images/logo.png?v=2",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

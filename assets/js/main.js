@@ -1,5 +1,5 @@
 /**
- * KronTherm Core Frontend Logic (10-Language Static SEO Edition)
+ * BoYuan Core Frontend Logic (10-Language Static SEO Edition)
  * - Auto-loads GA4 / Google Ads / Meta Pixel / TikTok Pixel when configured in SITE_CONFIG
  * - Hydrates centralized brand & contact info from SITE_CONFIG + active static locale
  * - Captures UTM / gclid / ttclid ad parameters into sessionStorage
@@ -632,7 +632,7 @@
             });
             if (!res.ok) throw new Error("Form submit failed");
           } else {
-            console.info("[KronTherm Lead Demo]", payload);
+            console.info("[BoYuan Lead Demo]", payload);
           }
 
           trackConversion("generate_lead", data.product || window.location.pathname);
@@ -723,7 +723,7 @@
         if (mediaUrl) {
           const embed = toEmbedUrl(mediaUrl);
           if (embed) {
-            stage.innerHTML = `<iframe src="${embed}" title="KronTherm Workshop Video" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:0;"></iframe>`;
+            stage.innerHTML = `<iframe src="${embed}" title="BoYuan Workshop Video" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:0;"></iframe>`;
             return;
           }
           const src = /^https?:\/\//i.test(mediaUrl) ? mediaUrl : (siteRoot + mediaUrl.replace(/^\/+/, ""));
