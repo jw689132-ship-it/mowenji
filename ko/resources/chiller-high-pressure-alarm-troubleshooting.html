@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <title>산업용 칠러 고압(HP)·유량·동파 알람 해결 가이드 | BoYuan</title>
+  <meta name="description" content="R410A/R134a 압력 기준치, 응축기 ΔT 점검 및 현장 수리 절차를 통해 산업용 칠러의 고압, 저유량, 동파 알람을 신속하게 해결하십시오.">
+  <link rel="canonical" href="https://moldtempsys.com/ko/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://moldtempsys.com/en/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://moldtempsys.com/en/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="ko" href="https://moldtempsys.com/ko/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://moldtempsys.com/es/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://moldtempsys.com/vi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://moldtempsys.com/th/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://moldtempsys.com/id/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://moldtempsys.com/ms/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://moldtempsys.com/hi/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://moldtempsys.com/ar/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://moldtempsys.com/tr/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../../assets/images/logo.png?v=2" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png?v=2">
+  <link rel="manifest" href="../../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/workshop-site2.webp?v=20261210" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261217">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="BoYuan">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="산업용 칠러 고압(HP)·유량·동파 알람 해결 가이드 | BoYuan">
+  <meta property="og:description" content="R410A/R134a 압력 기준치, 응축기 ΔT 점검 및 현장 수리 절차를 통해 산업용 칠러의 고압, 저유량, 동파 알람을 신속하게 해결하십시오.">
+  <meta property="og:url" content="https://moldtempsys.com/ko/resources/chiller-high-pressure-alarm-troubleshooting.html">
+  <meta property="og:image" content="https://moldtempsys.com/assets/images/workshop-site2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="896">
+  <meta property="og:image:alt" content="산업용 칠러 고압(HP)·유량·동파 알람 해결 가이드 | BoYuan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="산업용 칠러 고압(HP)·유량·동파 알람 해결 가이드 | BoYuan">
+  <meta name="twitter:description" content="R410A/R134a 압력 기준치, 응축기 ΔT 점검 및 현장 수리 절차를 통해 산업용 칠러의 고압, 저유량, 동파 알람을 신속하게 해결하십시오.">
+  <meta name="twitter:image" content="https://moldtempsys.com/assets/images/workshop-site2.jpg">
+  <meta name="twitter:image:alt" content="산업용 칠러 고압(HP)·유량·동파 알람 해결 가이드 | BoYuan">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://moldtempsys.com/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "기술 가이드",
+          "item": "https://moldtempsys.com/ko/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "칠러 고압·유량·동파 알람 해결",
+          "item": "https://moldtempsys.com/ko/resources/chiller-high-pressure-alarm-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "산업용 칠러 고압·유량·동파 알람: 근본 원인 및 현장 조치 가이드",
+      "description": "R410A/R134a 압력 기준치, 응축기 ΔT 점검 및 현장 수리 절차를 통해 산업용 칠러의 고압, 저유량, 동파 알람을 신속하게 해결하십시오.",
+      "image": [
+        "https://moldtempsys.com/assets/images/workshop-site2.jpg"
+      ],
+      "inLanguage": "ko",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-10",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://moldtempsys.com/ko/resources/chiller-high-pressure-alarm-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "BoYuan Thermal Engineering Team",
+        "url": "https://moldtempsys.com/ko/factory.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://moldtempsys.com/#organization",
+        "name": "BoYuan Refrigeration Equipment Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://moldtempsys.com/assets/images/logo.png",
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "공랭식 칠러가 왜 오후 1시에서 4시 사이에만 고압(HP) 트립이 발생하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "오후 피크 시간대의 높은 외기 온도는 응축기 코일에 먼지가 부분적으로 쌓여 있거나, 낮은 지붕 아래에서 배기 열풍이 재순환되거나, 표준 35°C 사양의 R410A 칠러를 42°C 이상의 고온 환경에서 가동할 때 응축 압력을 안전 스위치 한계치 이상으로 밀어 올립니다. 먼저 코일을 깊숙이 세척하고 코일 전면의 흡입 공기 온도를 측정하십시오."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "칠러의 냉매 부족과 응축기 오염을 어떻게 구분할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "응축기가 오염된 경우 흡입 압력은 정상이거나 약간 높으면서 토출 압력이 크게 상승(정상 대비 20% 초과)하고 액관이 뜨겁습니다. 반면 냉매가 부족하면 흡입 압력이 낮고 토출 압력도 낮거나 정상 수준이며, 액관 사이트 글라스에 연속적인 기포가 보이고 흡입 과열도가 높게(>10°C) 나타납니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "글리콜 없이 일반 물만으로 산업용 칠러를 3°C로 운전해도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "안 됩니다. 출수 온도 표시가 3°C라 하더라도 열교환기 내부의 국부 냉매 증발 온도는 −2°C에서 −4°C에 달해 판형 유로 내부에 급속히 얼음이 형성됩니다. 순수 물 운전 시 설정 온도는 5°C–6°C 이상으로 유지하고, 0°C–4°C 운전 시에는 부식 억제제가 포함된 글리콜을 25%–30% 투입하십시오."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "브레이징 판형 증발기가 동파되어 냉매 측으로 물이 유입되었다면 즉시 무엇을 점검해야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "즉시 주전원을 차단하고 절대 압축기를 재기동하지 마십시오. 냉수 차단 밸브를 잠그고 수배관의 물을 배수한 뒤, 냉동 전문 기술자를 불러 물이 압축기 오일 섬프까지 유입되었는지 확인한 후 증발기와 필터 드라이어를 교체하고 전체 사이클을 진공 탈수 처리해야 합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/chiller-high-pressure-alarm-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+            <a href="../../en/resources/chiller-high-pressure-alarm-troubleshooting.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 및 CE 인증 원천 제조사 · 48시간 글로벌 예비부품 발송</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="topbar-wa">WhatsApp: <span data-wa-display>+86 158 1831 3531</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/logo.png?v=2" alt="BoYuan Logo" class="brand-mark" width="38" height="38" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>BOYUAN</span>
+            <span class="brand-tag" data-brand-tagline>산업용 냉동 및 금형온도조절 시스템</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">제품 소개</a>
+            <a href="../applications.html">적용 분야</a>
+            <a href="../factory.html">공장 및 품질보증</a>
+            <a href="../resources/index.html" class="active">기술 가이드</a>
+            <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+            <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+            <a href="../contact.html">문의하기</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary btn-sm">견적 요청하기</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">제품 소개</a>
+          <a href="../applications.html">적용 분야</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../contact.html">문의하기</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">홈</a> /
+      <a href="index.html">기술 가이드</a> /
+      <strong>칠러 고압·유량·동파 알람 해결</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">가이드 07 · 산업용 칠러</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">산업용 칠러 고압·유량·동파 알람: 근본 원인 및 현장 조치 가이드</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">BoYuan 열제어 엔지니어링 팀 작성 · 2026년 업데이트 · 읽는 시간 7분</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/workshop-site2.webp?v=20261210" type="image/webp"><img src="../../assets/images/workshop-site2.jpg?v=20261210" alt="산업용 칠러 고압·유량·동파 알람: 근본 원인 및 현장 조치 가이드" width="1200" height="896" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">신속 현장 점검 원칙</div>
+          <p>여름철 칠러 고압(HP) 트립의 60% 이상은 먼지가 쌓인 공랭식 핀이나 탄산칼슘 스케일이 낀 수랭식 응축기 튜브에서 비롯되므로, 응축기 열방출 상태를 확인하기 전에 절대로 냉매를 보충하거나 방출하지 마십시오. 저유량 또는 동파 방지 알람이 발생할 때마다 즉시 냉수 유속과 증발기 온도차(ΔT, 목표 3°C–5°C)를 확인해야 합니다. 유량이 부족한 판형 열교환기를 그대로 재가동하면 60초 이내에 증발기가 동결·파열될 수 있습니다.</p>
+        </div>
+
+      <h2>1. 정상 냉매 압력 기준치 (조치 전 압력계 우선 확인)</h2>
+      <p>모든 산업용 칠러에는 고압(토출) 및 저압(흡입) 압력계가 장착되어 있지만, 비숙련 작업자는 높은 토출 압력을 '냉매 부족'으로 오인하거나 응축기 팬 커패시터 고장 시 무턱대고 냉매를 빼내는 실수를 자주 범합니다. 출수 온도(LWT) 7°C–10°C 조건에서 실시간 게이지 압력을 표준 냉매 기준치와 비교하면 열방출 불량과 냉매 충전량 또는 팽창밸브 고장을 즉시 구분할 수 있습니다.</p>
+      <p>정상 운전 범위(외기 35°C 또는 냉각탑 입수 32°C 기준): R410A는 흡입 7.5–9.0 bar / 토출 24–29 bar(고압 트립 약 39–41 bar), R407C는 흡입 4.5–5.8 bar / 토출 16–20 bar(고압 트립 약 26–28 bar), R134a는 흡입 2.5–3.4 bar / 토출 10–13 bar(고압 트립 약 18–20 bar)입니다. 흡입 압력은 정상이거나 약간 높은 상태에서 토출 압력만 기준치 대비 20% 이상 상승한다면 응축기 열방출 불량이 확실합니다.</p>
+      <ul><li>응축기 어프로치 점검 (수랭식): 압력계 눈금에서 읽은 포화 응축 온도에서 응축기 출수 온도를 뺍니다. 정상 어프로치 온도차는 3°C–5°C이며, 8°C를 초과하면 응축기 튜브 내부에 심각한 석회질 스케일이 축적되었음을 의미합니다.</li><li>증발기 ΔT 점검: 냉수 입수 온도에서 출수 온도를 뺀 값을 측정합니다. 정상 ΔT는 3°C–5°C이며, ΔT가 7°C를 초과하면 냉수 유량 부족과 임박한 동파 위험을 나타냅니다.</li><li>필터 드라이어 ΔT 점검: 액관 필터 드라이어의 양단을 손으로 만지거나 적외선 온도계로 측정합니다. 2°C 이상의 온도 강하나 성에가 감지되면 드라이어 막힘으로 증발기에 냉매가 제대로 공급되지 않는 상태입니다.</li></ul>
+      <h2>2. 산업용 칠러 알람 종합 진단 및 현장 수리표</h2>
+      <p>이 현장 트러블슈팅 매트릭스를 활용하여 압축기 소착이나 증발기 동파 위험 없이 산업용 칠러의 6대 핵심 정지 알람을 진단하십시오.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>칠러 알람</th><th>대표 압력계 / 온도 징후</th><th>주요 근본 원인</th><th>검증된 현장 조치</th></tr></thead><tbody>
+            <tr><td>고압 트립 (HP)</td><td>토출 압력 &gt;28 bar (R407C) 또는 &gt;39 bar (R410A), 액관 과열</td><td>오염된 공랭 핀, 팬 고장/역회전, 스케일이 낀 응축기 튜브, 열풍 재순환, 외기 &gt;42°C</td><td>응축기 코일 세척, 팬 회전 방향 및 커패시터 점검, 수랭 튜브 브러시 스케일 제거, 2 m 배기 공간 확보</td></tr>
+            <tr><td>냉수 유량 알람 (FLW)</td><td>펌프 압력 과다 상승 또는 0 bar, 증발기 ΔT &gt;7°C</td><td>바이패스 없이 모든 금형 밸브 잠김, Y형 스트레이너 막힘, 펌프 에어록, 패들 스위치 고착</td><td>바이패스 밸브 개방(차압 바이패스 설치), 40메시 스트레이너 청소, 펌프 케이싱 에어 빼기, 유량 스위치 통전 점검</td></tr>
+            <tr><td>동파 방지 보호 (FRZ)</td><td>증발기 출수 온도 &lt;3°C–4°C 하락, 흡입 헤더 착빙</td><td>글리콜 없이 설정 온도 &lt;5°C 입력, 냉수 유량 부족, 출수 NTC 센서 고장, 냉매 부족</td><td>설정 온도 ≥6°C로 상향(또는 25%–35% 글리콜 첨가), 정상 냉수 유량 복구, 얼음물에서 NTC 센서 정확도 검증</td></tr>
+            <tr><td>저압 트립 (LP)</td><td>흡입 압력 &lt;3.5 bar (R407C) 또는 &lt;6.0 bar (R410A), 사이트 글라스 기포 발생</td><td>냉매 누설, 필터 드라이어 막힘, 팽창밸브(TXV) 닫힘 고착, 증발기 심한 착빙</td><td>질소/비눗물 누설 검사 및 보수, 필터 드라이어 교체, 진공 작업(&lt;500마이크론) 후 냉매 정량 충전</td></tr>
+            <tr><td>압축기 과부하 (COMP-OL)</td><td>운전 전류 &gt;명판 정격 전류(FLA)의 115%, 압축기 외함 과열</td><td>높은 응축 압력, 공급 전압 저하(&lt;-10%), 상 불평형 &gt;2%, 스크롤 베어링 마모</td><td>고압(HP) 근본 원인 우선 해결, 부하 상태에서 L1/L2/L3 전압 측정, 권선 절연저항(메거) 측정 (&gt;20 MΩ)</td></tr>
+            <tr><td>역상 / 전압 이상 (PH-ERR)</td><td>초기 시운전 시 또는 전력망 전압 강하 후 기동 불가</td><td>3상 상순 역전, 퓨즈 단선, 전력망 저전압(380V 계통 기준 &lt;342V)</td><td>초기 설치 시 인입 2상 결선 맞교환, 전원 전압 안정성 확인, 전압 안정기(AVR) 설치</td></tr>
+          </tbody></table></div>
+      <h2>3. 만성적인 여름철 고압(HP) 트립 해결 방법</h2>
+      <p>겨울 내내 문제없이 가동되던 공랭식 칠러가 외기 온도가 36°C를 넘어서자마자 매일 오후 1시에 트립되는 경우가 흔합니다. 이 중 절반 이상은 유분 미스트와 플라스틱 분진이 3–4열 알루미늄 응축기 핀 깊숙이 뭉쳐 겉보기에는 깨끗해 보여도 실제 풍량을 40% 이상 감소시켰기 때문입니다.</p>
+      <p>수랭식 칠러의 여름철 고압 트립은 주로 냉각탑 충진재 오염, 36°C 이상의 고온 냉각수를 공급하는 냉각탑 팬 벨트 슬립, 또는 쉘앤튜브 동관 내부에 쌓인 탄산칼슘 스케일이 원인입니다. 나일론 브러시 기계식 세관이나 부식 억제제가 첨가된 설파민산/인산계 스케일 제거제 순환 세척을 실시하면 2–4시간 내에 원래의 응축 압력으로 회복됩니다.</p>
+      <ul><li>공랭식 핀은 20–40 bar 부채꼴 분사 노즐과 비부식성 알칼리 코일 세정제를 사용해 정상 기류 반대 방향(안쪽에서 바깥쪽)으로 세척하십시오. 100 bar 이상의 고압 세척기는 핀을 찌그러뜨리므로 절대 사용하지 마십시오.</li><li>응축기 팬 회전 방향을 점검하십시오. 상부 토출형 팬은 측면 코일을 통해 공기를 안으로 흡입하고 열풍을 수직 상방으로 배출해야 합니다(그릴에 종이 조각을 대어 흡입 여부를 확인하십시오).</li><li>최소 이격 거리를 확보하십시오. 공기 흡입 측면에 최소 1.5–2.0 m 이상의 공간을 두고 상부 배기 방향을 완전히 개방하여 50°C 열풍이 흡입 측으로 재순환되지 않도록 해야 합니다.</li></ul>
+      <h2>4. 유량 부족 및 동파 참사로부터 증발기 보호하기</h2>
+      <p>브레이징 판형 열교환기(BPHE)와 쉘앤튜브 증발기는 콤팩트하고 고효율의 냉각 성능을 제공하지만, 내부에 물이 얼면 치명적인 손상을 입습니다. 물은 동결 시 부피가 9% 팽창하여 내부 스테인리스 판을 파열시키며, 고압 냉매 계통을 통해 물이 Copeland 또는 Hanbell 압축기 크랭크케이스로 직접 유입되어 $20짜리 스트레이너 청소를 $4,000 이상의 오버홀 수리로 키우게 됩니다.</p>
+      <p>단일 칠러에 여러 대의 성형기를 연결해 운영하는 공장에서는 교대 근무 전환이나 금형 교체 시 작업자가 금형 매니폴드를 자주 잠급니다. 자동 차압 바이패스 밸브(또는 공급 헤더에서 칠러 버퍼 탱크로 돌아가는 최소 유량 바이패스 라인)가 없으면 증발기를 통과하는 유량이 거의 0으로 떨어져 유량·동파 알람이 발생합니다.</p>
+      <ul><li>순수 물을 사용하는 칠러의 설정 온도는 절대 5°C 미만으로 낮추지 마십시오. 고속 PET 프리폼 냉각이나 화학 반응기 등 0°C–4°C 냉수가 필요한 경우에는 부식 억제제가 첨가된 프로필렌 또는 에틸렌 글리콜을 20%–35% 농도로 투입해야 합니다.</li><li>모든 판형 증발기 바로 전단에 40메시(400마이크론) Y형 스트레이너를 설치하고 매월 점검하십시오. PTFE 테이프 조각이나 금형 녹 찌꺼기 하나만으로도 판형 유로가 막혀 열교환기 절반이 동결될 수 있습니다.</li><li>동파 방지 온도 센서를 매년 교정하십시오. NTC 센서가 +3°C 높게 드리프트되면 화면에는 6°C로 표시되지만 실제 열교환기 내부 수온은 이미 3°C 이하로 떨어져 결빙이 시작됩니다.</li></ul>
+      <h2>5. 압축기를 영구적으로 파손시키는 4가지 현장 실수</h2>
+      <p>생산 납기 압박 속에서 정비팀이 칠러를 20분만 임시로 돌리기 위해 편법을 썼다가 며칠 뒤 압축기 모터 소손으로 이어지는 사례가 적지 않습니다. 모든 교대조에 아래 4가지 엄격한 현장 수칙을 적용하십시오.</p>
+      <ul><li>원인 진단 없이 고압(HP), 저압(LP), 동파 알람을 2회 이상 리셋하지 마십시오. 액백(액체 냉매 유입)이나 윤활유 부족 상태에서 반복 기동하면 스크롤 베인과 스크류 로터에 영구적인 손상이 발생합니다.</li><li>R407C 냉매를 기체 상태로 보충하지 마십시오. R407C는 누설 시 조성 분리가 일어나는 3성분 비공비 혼합 냉매(R32/R125/R134a)이므로, 반드시 용기를 거꾸로 세워 액체 상태로 충전하거나 기존 냉매를 전량 회수한 뒤 신품 냉매를 정량 충전해야 합니다.</li><li>생산 중 유량 스위치를 점퍼선으로 강제 단락(바이패스)하지 마십시오. 실수로 밸브 하나만 잠겨도 60초 이내에 열교환기가 동결 파열됩니다.</li><li>냉동 사이클을 개방한 후 진공 작업을 절대 생략하지 마십시오. 잔류 공기는 불응축 가스로 작용해 토출 압력을 영구적으로 3–5 bar 상승시키며, 수분은 불화수소산을 형성해 압축기 모터 권선을 부식시킵니다.</li></ul>
+
+        <h2 style="margin-top:42px;">자주 묻는 질문</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>공랭식 칠러가 왜 오후 1시에서 4시 사이에만 고압(HP) 트립이 발생하나요?</span><span class="faq-plus">+</span></summary><p>오후 피크 시간대의 높은 외기 온도는 응축기 코일에 먼지가 부분적으로 쌓여 있거나, 낮은 지붕 아래에서 배기 열풍이 재순환되거나, 표준 35°C 사양의 R410A 칠러를 42°C 이상의 고온 환경에서 가동할 때 응축 압력을 안전 스위치 한계치 이상으로 밀어 올립니다. 먼저 코일을 깊숙이 세척하고 코일 전면의 흡입 공기 온도를 측정하십시오.</p></details>
+        <details class="faq-item"><summary><span>칠러의 냉매 부족과 응축기 오염을 어떻게 구분할 수 있나요?</span><span class="faq-plus">+</span></summary><p>응축기가 오염된 경우 흡입 압력은 정상이거나 약간 높으면서 토출 압력이 크게 상승(정상 대비 20% 초과)하고 액관이 뜨겁습니다. 반면 냉매가 부족하면 흡입 압력이 낮고 토출 압력도 낮거나 정상 수준이며, 액관 사이트 글라스에 연속적인 기포가 보이고 흡입 과열도가 높게(&gt;10°C) 나타납니다.</p></details>
+        <details class="faq-item"><summary><span>글리콜 없이 일반 물만으로 산업용 칠러를 3°C로 운전해도 되나요?</span><span class="faq-plus">+</span></summary><p>안 됩니다. 출수 온도 표시가 3°C라 하더라도 열교환기 내부의 국부 냉매 증발 온도는 −2°C에서 −4°C에 달해 판형 유로 내부에 급속히 얼음이 형성됩니다. 순수 물 운전 시 설정 온도는 5°C–6°C 이상으로 유지하고, 0°C–4°C 운전 시에는 부식 억제제가 포함된 글리콜을 25%–30% 투입하십시오.</p></details>
+        <details class="faq-item"><summary><span>브레이징 판형 증발기가 동파되어 냉매 측으로 물이 유입되었다면 즉시 무엇을 점검해야 하나요?</span><span class="faq-plus">+</span></summary><p>즉시 주전원을 차단하고 절대 압축기를 재기동하지 마십시오. 냉수 차단 밸브를 잠그고 수배관의 물을 배수한 뒤, 냉동 전문 기술자를 불러 물이 압축기 오일 섬프까지 유입되었는지 확인한 후 증발기와 필터 드라이어를 교체하고 전체 사이클을 진공 탈수 처리해야 합니다.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">생산 라인에서 칠러 트립이 반복되고 있나요?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">WhatsApp으로 칠러 압력계 사진, 알람 코드, 주위 온도를 보내주시면 당사 엔지니어가 신속한 원인 진단 또는 열대 기후 대응 업그레이드 용량 산정을 지원해 드립니다.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="칠러 고장 진단 및 업그레이드 상담" class="btn btn-primary btn-sm">공장 직거래 견적 요청 →</button>
+            <a data-wa-msg="안녕하세요 BoYuan 담당자님, 칠러 고압(HP)/유량/동파 알람 가이드를 읽고 저희 공장에서 반복 발생하는 칠러 알람 진단에 대해 문의드립니다." class="btn btn-wa btn-sm">WhatsApp 엔지니어 상담</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">제품 소개</span>
+            <h2 class="h2">본 공정 권장 설비</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">전체 20종 모델 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp?v=20261210" type="image/webp"><img src="../../assets/images/chiller-air.jpg?v=20261210" alt="BoYuan AC 시리즈 공랭식 박스형 산업용 칠러 정면도" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC 시리즈 · 즉시 설치·가동형 공정 냉각</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">공랭식 박스형 칠러 (AC 시리즈)</a></h3>
+              <p>Copeland 스크롤 압축기와 내장 스테인리스 탱크를 갖춰 별도의 냉각탑 없이 즉시 설치·가동할 수 있는 3–60 HP 공랭식 박스형 칠러입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">용량: 3–60 HP</span><span class="submodel-chip">출수 온도: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 USD~</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp?v=20261210" type="image/webp"><img src="../../assets/images/chiller-blue.jpg?v=20261210" alt="BoYuan WC 시리즈 수랭식 박스형 산업용 칠러" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WC 시리즈 · 고효율(고COP) 세척형 응축기</div>
+              <h3><a href="../products/water-cooled-box-chiller.html">수랭식 박스형 칠러 (WC 시리즈)</a></h3>
+              <p>저소음 실내 사출 현장과 클린룸 냉각을 위해 세척 가능한 쉘 앤 튜브 응축기를 탑재한 5–80 HP 고효율 수랭식 박스형 칠러입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">용량: 5–80 HP</span><span class="submodel-chip">출수 온도: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 USD~</span>
+                <a href="../products/water-cooled-box-chiller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/low-temp-glycol-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-blue.webp?v=20261210" type="image/webp"><img src="../../assets/images/chiller-blue.jpg?v=20261210" alt="BoYuan LT 시리즈 저온 글리콜 공정 칠러" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">LT 시리즈 · 영하 브라인 및 글리콜 냉각</div>
+              <h3><a href="../products/low-temp-glycol-chiller.html">저온 글리콜 칠러 (LT 시리즈)</a></h3>
+              <p>박육 사출 성형, 화학 반응기 및 고무 롤 냉각을 위해 내부식성 스테인리스 증발기로 -15°C~5°C의 저온 브라인을 공급하는 영하 저온 글리콜 공정 칠러입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">출수 온도: -15°C~+5°C</span><span class="submodel-chip">MEDIUM: 글리콜 / 브라인</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 USD~</span>
+                <a href="../products/low-temp-glycol-chiller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">기술 가이드</span>
+            <h2 class="h2">관련 엔지니어링 가이드</h2>
+          </div>
+          <a href="index.html" class="text-link">전체 16개 가이드 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>산업용 칠러</span><span>가이드 08</span></div>
+              <h3><a href="high-ambient-48c-chiller-guide.html">45°C–48°C 고온 작업장용 산업용 칠러 용량 산정: 중동·인도·멕시코 가이드</a></h3>
+              <p>45°C–48°C 칠러 능력 저감(디레이팅) 계수, R134a T3 사양 및 옥외 설치 지침을 통해 중동, 인도, 멕시코 공장의 오후 시간대 고압 트립을 예방하십시오.</p>
+            </div>
+            <a href="high-ambient-48c-chiller-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>산업용 칠러</span><span>가이드 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">공랭식 vs. 수랭식 산업용 칠러: 5년 전력비, 용수비 및 총소유비용(TCO) 비교</a></h3>
+              <p>공랭식과 수랭식 산업용 칠러를 5년 소비전력, 냉각탑 증발 수량, 수처리 약품 비용 및 40–60 HP TCO 역전 구간 기준으로 정밀 비교합니다.</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>산업용 칠러</span><span>가이드 14</span></div>
+              <h3><a href="closed-loop-vs-open-loop-cooling-systems.html">플라스틱 공장을 위한 밀폐형 냉수 시스템 vs 개방형 냉각탑 시스템</a></h3>
+              <p>밀폐형 냉수 시스템과 개방형 증발식 냉각탑의 스케일 위험, 용수 사용량, 전력 비용 및 플라스틱 공장 최적 2중 루프 구조를 비교 분석합니다.</p>
+            </div>
+            <a href="closed-loop-vs-open-loop-cooling-systems.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>BOYUAN</span> Refrigeration Equipment Co., Ltd.</span>
+        <span>
+          <a href="../index.html">홈</a> ·
+          <a href="../products/index.html">제품 소개</a> ·
+          <a href="../resources/index.html">기술 가이드</a> ·
+          <a href="../applications.html">적용 분야</a> ·
+          <a href="../factory.html">공장 및 품질보증</a> ·
+          <a href="../contact.html">문의하기</a> ·
+          <a href="../privacy.html">개인정보 처리방침 및 약관</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Email: <a data-email-display href="mailto:lyl312849@gmail.com">lyl312849@gmail.com</a></span>
+        <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer">LINE (ID: <span data-line-id>ZYuceMzYcw</span>)</a>
+        <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer">Zalo (<span data-zalo-name>Lý Ngọc Linh</span> · ID: <span data-zalo-id>1nq85luob3xya</span>)</a>
+        <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>무료 엔지니어링 용량 계산 도구:</span>
+        <a href="../tools/mtc-power-calculator.html">금형온도조절기 kW 용량 계산기</a>
+        <a href="../tools/chiller-sizing-calculator.html">칠러 용량 선정 계산기</a>
+        <span style="margin-left:8px;">글로벌 수출 시장:</span>
+        <a href="../markets/mexico-latam.html">멕시코 및 중남미</a>
+        <a href="../markets/middle-east.html">중동 및 북아프리카(MENA)</a>
+        <a href="../markets/southeast-asia.html">동남아시아</a>
+        <a href="../markets/india.html">인도</a>
+        <a href="../markets/turkey.html">튀르키예</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../en/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../ko/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="ko" data-footer-lang="ko" class="active" aria-current="page">한국어</a>
+        <a href="../../es/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/chiller-high-pressure-alarm-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+    <aside class="intl-float-dock" aria-label="Direct Instant Messaging & Facebook">
+    <div class="intl-float-item">
+      <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="intl-float-btn intl-float-btn--wa" aria-label="Chat on WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>WhatsApp</span></a>
+    </div>
+    <div class="intl-float-item">
+      <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--line" aria-label="Add on LINE"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.4 10.6C19.4 6.9 15.8 4 11.4 4S3.4 6.9 3.4 10.6c0 3.3 2.9 6 6.8 6.5.3.1.6.2.7.5.1.2 0 .6 0 .8l-.1.7c0 .2-.2.8.7.4 1-.4 5.2-3 7.1-5.2 1.3-1.4 1.8-2.6 1.8-3.7Z"/></svg><span>LINE QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="LINE QR Code">
+        <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="BoYuan LINE QR Code" width="640" height="640" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">LINE QR 스캔</div>
+        <div class="intl-qr-pop-sub">ID: <span data-line-id>ZYuceMzYcw</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--zalo" aria-label="Chat on Zalo"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.9 1.5 5.5 3.8 7.2L4.9 22l3.8-1.6c1 .3 2.1.5 3.3.5 5.5 0 10-4.1 10-9.2S17.5 2 12 2Zm-3.6 7.5h4.3v1.1l-2.7 3.3h2.8V15H8.3v-1.1l2.7-3.3H8.4V9.5Zm7.2 5.5c-1.5 0-2.6-1-2.6-2.6s1.1-2.6 2.6-2.6 2.6 1 2.6 2.6-1.1 2.6-2.6 2.6Z"/></svg><span>Zalo QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="Zalo QR Code">
+        <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="BoYuan Zalo QR Code - Lý Ngọc Linh" width="640" height="975" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">Zalo · <span data-zalo-name>Lý Ngọc Linh</span></div>
+        <div class="intl-qr-pop-sub">ID: <span data-zalo-id>1nq85luob3xya</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--fb" aria-label="Visit Official Facebook Page"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg><span>Facebook</span></a>
+    </div>
+  </aside>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary">견적 요청</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">공장 직출고 견적</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">공장 직출고 견적 요청</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">담당 응용 엔지니어가 영업시간 기준 1시간 이내에 기술 사양서와 공장 직출고 견적을 회신해 드립니다.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="성함 *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / 연락처 (국가번호 포함) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="회사 이메일 *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="희망 모델, 용량(kW/HP), 현지 전압(예: 380V 60Hz / 220V 60Hz / 440V 60Hz) 및 수량을 입력해 주세요..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">공장 직출고 견적 문의 제출 →</button>
+        </form>
+        <div class="modal-divider">또는 WhatsApp으로 바로 상담</div>
+        <div class="modal-social-row">
+          <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">WhatsApp</a>
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-sm">LINE</a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="btn btn-zalo btn-sm">Zalo</a>
+          <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn btn-fb btn-sm">Facebook</a>
+        </div>
+        <div class="modal-qr-strip">
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="LINE QR" width="640" height="640" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>LINE QR</strong><span>ID: <span data-line-id>ZYuceMzYcw</span></span></div>
+          </a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="Zalo QR" width="640" height="975" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>Zalo · <span data-zalo-name>Lý Ngọc Linh</span></strong><span>ID: <span data-zalo-id>1nq85luob3xya</span></span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js?v=20261217" defer></script>
+  <script src="../../assets/js/locales/ko.js" defer></script>
+  <script src="../../assets/js/i18n.js?v=20261217" defer></script>
+  <script src="../../assets/js/main.js?v=20261217" defer></script>
+</body>
+</html>

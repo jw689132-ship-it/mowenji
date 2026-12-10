@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/prevent-warping-sink-marks-mold-temperature.html">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <title>금형 온도 제어로 변형(휨) 및 싱크 마크 방지 | BoYuan</title>
+  <meta name="description" content="±0.1°C PID 금형 온도 제어, ΔT ≤ 2°C 유지 및 난류 유동을 통해 사출성형의 변형(휨), 싱크 마크(수축 자국), 플로우 마크 및 유리섬유 노출 자국(파이버 스트릭)을 근본적으로 해소하는 방법을 안내합니다.">
+  <link rel="canonical" href="https://moldtempsys.com/ko/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="x-default" href="https://moldtempsys.com/en/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="en" href="https://moldtempsys.com/en/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="ko" href="https://moldtempsys.com/ko/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="es" href="https://moldtempsys.com/es/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="vi" href="https://moldtempsys.com/vi/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="th" href="https://moldtempsys.com/th/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="id" href="https://moldtempsys.com/id/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="ms" href="https://moldtempsys.com/ms/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="hi" href="https://moldtempsys.com/hi/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="ar" href="https://moldtempsys.com/ar/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="alternate" hreflang="tr" href="https://moldtempsys.com/tr/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../../assets/images/logo.png?v=2" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png?v=2">
+  <link rel="manifest" href="../../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-studio.webp?v=20261210" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261217">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="BoYuan">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="금형 온도 제어로 변형(휨) 및 싱크 마크 방지 | BoYuan">
+  <meta property="og:description" content="±0.1°C PID 금형 온도 제어, ΔT ≤ 2°C 유지 및 난류 유동을 통해 사출성형의 변형(휨), 싱크 마크(수축 자국), 플로우 마크 및 유리섬유 노출 자국(파이버 스트릭)을 근본적으로 해소하는 방법을 안내합니다.">
+  <meta property="og:url" content="https://moldtempsys.com/ko/resources/prevent-warping-sink-marks-mold-temperature.html">
+  <meta property="og:image" content="https://moldtempsys.com/assets/images/mtc-studio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="금형 온도 제어로 변형(휨) 및 싱크 마크 방지 | BoYuan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="금형 온도 제어로 변형(휨) 및 싱크 마크 방지 | BoYuan">
+  <meta name="twitter:description" content="±0.1°C PID 금형 온도 제어, ΔT ≤ 2°C 유지 및 난류 유동을 통해 사출성형의 변형(휨), 싱크 마크(수축 자국), 플로우 마크 및 유리섬유 노출 자국(파이버 스트릭)을 근본적으로 해소하는 방법을 안내합니다.">
+  <meta name="twitter:image" content="https://moldtempsys.com/assets/images/mtc-studio.jpg">
+  <meta name="twitter:image:alt" content="금형 온도 제어로 변형(휨) 및 싱크 마크 방지 | BoYuan">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://moldtempsys.com/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "기술 가이드",
+          "item": "https://moldtempsys.com/ko/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "변형(휨) 및 표면 불량 방지",
+          "item": "https://moldtempsys.com/ko/resources/prevent-warping-sink-marks-mold-temperature.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "정밀 금형 온도 제어로 변형(휨), 플로우 마크 및 광택 불량을 해소하는 방법",
+      "description": "±0.1°C PID 금형 온도 제어, ΔT ≤ 2°C 유지 및 난류 유동을 통해 사출성형의 변형(휨), 싱크 마크(수축 자국), 플로우 마크 및 유리섬유 노출 자국(파이버 스트릭)을 근본적으로 해소하는 방법을 안내합니다.",
+      "image": [
+        "https://moldtempsys.com/assets/images/mtc-studio.jpg"
+      ],
+      "inLanguage": "ko",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-10",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://moldtempsys.com/ko/resources/prevent-warping-sink-marks-mold-temperature.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "BoYuan Thermal Engineering Team",
+        "url": "https://moldtempsys.com/ko/factory.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://moldtempsys.com/#organization",
+        "name": "BoYuan Refrigeration Equipment Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://moldtempsys.com/assets/images/logo.png",
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "실린더 용융 수지 온도를 높였는데도 PA66-GF30 성형품에 백색 유리섬유 노출 자국(파이버 스트릭)이 나타나는 이유는 무엇입니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "실린더 용융 온도를 높이면 금형 벽면의 급속 표층 고화는 해결되지 않은 채 나일론 수지의 점도만 열화됩니다. 금형강이 80°C 미만이면 수지 매트릭스가 매끄러운 수지 표층을 형성하기 전에 유리섬유가 표면에 먼저 고화됩니다. 180°C 가압 수식 금형온도조절기로 금형 벽면 온도를 95°C–115°C까지 높이면 유리섬유 노출이 즉각 해소됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "싱크 마크(수축 자국)를 없애려면 금형 온도를 높여야 합니까, 낮춰야 합니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "근본 원인에 따라 다릅니다. 게이트가 고화된 뒤에도 두꺼운 리브나 보스 내부가 용융 상태로 남아 싱크 마크(수축 자국)가 발생한다면, 배플·동합금 인서트와 고유량 난류 냉각수로 해당 국부 핫스팟을 집중 냉각해야 합니다. 반대로 금형이 지나치게 차가워 보압이 수축을 보상하기 전에 게이트가 조기 고화되는 경우에는 금형 온도를 5°C–10°C 높여 보압 유효 시간을 늘려야 싱크 마크가 제거됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "금형 냉각수로가 실제로 난류 상태에서 운전 중인지 어떻게 확인할 수 있습니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "전체 헤더 유량이 아니라 유량계 매니폴드를 사용해 개별 분기 회로마다 체적 유량(L/min)을 측정한 뒤, 수로 직경과 수온별 기준값(예: Ø8 mm 기준 60°C에서 2.4 L/min 이상, 15°C에서 5.7 L/min 이상)과 비교하십시오. 동시에 공급-환수 ΔT가 2°C–3°C 이하로 유지되는지 확인하십시오."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "캐비티와 코어 간 온도차가 어느 정도일 때 눈에 띄는 변형(휨)이 발생합니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "평판 패널이나 치수 공차가 엄격한 반결정성 수지 부품(PA, POM, PP, PBT)에서는 고정측과 가동측 사이에 의도치 않은 4°C–6°C의 온도 편차만 생겨도 측정 가능한 수준의 휨이 발생합니다. ±0.1°C PID 제어 듀얼 존 금형온도조절기를 사용하면 양측 온도차를 1°C 이내로 균일화하거나 정확한 역휨 보정 오프셋을 설정할 수 있습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/prevent-warping-sink-marks-mold-temperature.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+            <a href="../../en/resources/prevent-warping-sink-marks-mold-temperature.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 및 CE 인증 원천 제조사 · 48시간 글로벌 예비부품 발송</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="topbar-wa">WhatsApp: <span data-wa-display>+86 158 1831 3531</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/logo.png?v=2" alt="BoYuan Logo" class="brand-mark" width="38" height="38" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>BOYUAN</span>
+            <span class="brand-tag" data-brand-tagline>산업용 냉동 및 금형온도조절 시스템</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">제품 소개</a>
+            <a href="../applications.html">적용 분야</a>
+            <a href="../factory.html">공장 및 품질보증</a>
+            <a href="../resources/index.html" class="active">기술 가이드</a>
+            <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+            <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+            <a href="../contact.html">문의하기</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary btn-sm">견적 요청하기</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">제품 소개</a>
+          <a href="../applications.html">적용 분야</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../contact.html">문의하기</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">홈</a> /
+      <a href="index.html">기술 가이드</a> /
+      <strong>변형(휨) 및 표면 불량 방지</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">가이드 11 · 금형 온도 제어</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">정밀 금형 온도 제어로 변형(휨), 플로우 마크 및 광택 불량을 해소하는 방법</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">BoYuan 열제어 엔지니어링 팀 작성 · 2026년 업데이트 · 읽는 시간 7분</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-studio.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-studio.jpg?v=20261210" alt="정밀 금형 온도 제어로 변형(휨), 플로우 마크 및 광택 불량을 해소하는 방법" width="1200" height="900" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">엔지니어링 간이 산정 기준</div>
+          <p>고화층 수축을 균일하게 유지하려면 모든 병렬 냉각 회로에서 냉각수 공급-환수 간 ΔT를 2.0°C 이하로 억제하고 난류(레이놀즈 수 Re ≥ 4,000)를 유지하십시오. 유리섬유 강화 나일론, PBT 또는 광학용 PC를 성형할 때는 ±0.1°C PID 가압 수식 금형온도조절기와 캐비티/코어 듀얼 존 밸런싱을 반드시 조합하십시오.</p>
+        </div>
+
+      <h2>1. 금형 벽면 온도, 고화층 및 수축의 물리적 메커니즘</h2>
+      <p>용융 수지가 금형 캐비티로 유입되는 순간, 상대적으로 차가운 금형강과 접촉한 수지는 얇은 '고화층(스킨층)'을 형성하며 고화되고 고온의 용융체는 중심 코어부를 통해 계속 유동합니다. 금형 벽면 온도가 너무 낮거나 단순 On/Off 온도 제어로 인해 ±3°C에서 ±5°C까지 요동치면 샷마다 고화층 두께가 달라집니다. 고화층이 두꺼워지면 유효 유동 단면이 좁아져 캐비티 충전 압력이 15–25% 급등하고 성형품 내부에 비대칭 분자 전단 응력이 잔류하게 됩니다.</p>
+      <p>열 민감도는 고분자 결정 구조에 따라 크게 달라집니다. 비정질 수지(ABS, PC, PMMA, PS)는 수축률이 낮으며(0.4–0.7%), 금형이 지나치게 차가울 경우 높은 배향 잔류 응력, 표면 전사성 저하 및 용제 크랙을 보입니다. 반면 반결정성 수지(PP, PE, PA6, PA66, POM, PBT)는 냉각 과정에서 고분자 사슬이 조밀한 결정으로 접히기 때문에 수축률이 매우 높습니다(1.2–2.5%). 예를 들어 PA66 하우징 한쪽에 15°C의 핫스팟이 존재하면 해당 부위의 국부 결정화도와 수축률이 커져 부품 전체가 평탄도를 잃고 휘어집니다.</p>
+      <ul><li>교정된 접촉식 열전대로 실제 캐비티 금형강 온도를 측정하십시오. MTC 표시 온도는 핫스팟 금형 표면보다 4°C–10°C 낮게 표시되는 경우가 많습니다.</li><li>치수 공차가 엄격하거나 외관 품질이 중요한 금형에는 기계식 서모스탯 제어기(±3°C 히스테리시스)를 SSR 구동 ±0.1°C PID 금형온도조절기로 교체하십시오.</li><li>설정 온도를 변경한 뒤에는 3차원 측정기(CMM)나 검사 지그로 치수를 측정하기 전에 최소 15–20 사이클의 열 안정화 시간을 확보하십시오.</li></ul>
+      <h2>2. 성형 불량별 열적 근본 원인 진단 매트릭스</h2>
+      <p>사출 속도 프로파일을 전면 수정하거나 버(플래시)가 발생하기 직전까지 보압을 높이기 전에, 먼저 불량 원인이 금형 벽면 온도나 냉각수 불균형에 있는지 확인하십시오. 만성적인 변형(휨), 광택 편차 및 유리섬유 노출 불량의 60% 이상은 금형 온도와 냉각수로 ΔT를 규격 범위 내로 맞추는 것만으로 해소됩니다.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>성형 불량 유형</th><th>열적 근본 원인</th><th>목표 온도 조정 방향</th><th>권장 금형온도조절기 / 유량 개선책</th></tr></thead><tbody>
+            <tr><td>변형(휨) 및 굽힘</td><td>캐비티-코어 간 5°C 초과 온도 편차 또는 불균일한 냉각수로 인한 비대칭 수축</td><td>캐비티/코어 ΔT를 1–2°C 이내로 균형화하거나, 형상 보정을 위해 의도적으로 5–15°C 오프셋 적용</td><td>듀얼 존 금형온도조절기 + 병렬 매니폴드 유량 밸런싱</td></tr>
+            <tr><td>싱크 마크(수축 자국) 및 내부 기포(보이드)</td><td>두꺼운 리브/보스 부위의 국부 핫스팟으로 중심부 고화 지연, 또는 보압 완료 전 차가운 게이트의 조기 고화</td><td>배플/버블러로 리브 핫스팟 집중 냉각; 게이트부 온도를 5–10°C 높여 보압 유효 시간 연장</td><td>고양정 수식 금형온도조절기(4–6 bar) + 형상 적응형/배플 인서트</td></tr>
+            <tr><td>플로우 마크 및 타이거 스트라이프</td><td>차가운 캐비티 벽면이 충전 중 전진하는 용융 선단을 주기적으로 고화시킴</td><td>유동 선단의 유동성을 유지하도록 금형 벽면 온도를 10°C–20°C 상향(예: ABS 45°C → 65°C)</td><td>±0.1°C PID 제어 120°C 수식 금형온도조절기</td></tr>
+            <tr><td>유리섬유 노출 자국(파이버 스트릭) (PA66-GF / PBT-GF)</td><td>80°C 미만 금형에서 수지 표층이 금형강에 밀착되기 전에 유리섬유가 벽면에 먼저 고화됨</td><td>수지가 유리섬유 주변을 매끄럽게 감싸도록 금형 표면을 90°C–115°C로 상향</td><td>180°C 가압 수식 금형온도조절기(간접 냉각식)</td></tr>
+            <tr><td>육안 웰드라인 / 웰드 강도 저하</td><td>핀/홀 후방에서 합류하기 전에 두 용융 선단이 분자 얽힘 온도 아래로 냉각됨</td><td>합류부의 표층 고화를 늦추기 위해 캐비티 금형 온도를 15°C–25°C 상향</td><td>고온 수식 금형온도조절기 또는 국부 가열 회로</td></tr>
+            <tr><td>광택 편차 / 무광 얼룩</td><td>스케일이 쌓인 수로, 에어 포켓 또는 층류 구간으로 인한 국부 저온부</td><td>부식(텍스처)/경면 전체의 금형강 온도 균일도를 ±2°C 이내로 회복</td><td>냉각수로 스케일 제거 + 난류 유동(Re ≥ 4,000) 검증</td></tr>
+          </tbody></table></div>
+      <h2>3. 설정 온도 자체보다 냉각수 ΔT가 더 중요한 이유</h2>
+      <p>금형온도조절기를 80°C로 설정했더라도 냉각수가 금형에 80°C로 들어가 88°C로 환수된다면(ΔT = 8°C) 품질을 전혀 보장할 수 없습니다. 냉각 회로를 따라 발생하는 8°C의 온도 구배는 직렬 회로의 마지막 캐비티나 500 mm 자동차 트림 베젤의 말단부가 입구 측보다 훨씬 느리게 냉각된다는 뜻이며, 매 사이클마다 비대칭 내부 응력이 축적됩니다. 정밀 엔지니어링 부품, 의료용 하우징 및 광학 렌즈에서는 공급-환수 ΔT를 최대 2.0°C 이하로 제한해야 합니다(일반 산업용 부품은 최대 3.5°C 이하).</p>
+      <p>필요 체적 유량은 Q (L/min) = [P_heat (kW) × 60] / (ρ × Cp × ΔT) 식을 따르며, 물의 경우 Q (L/min) ≈ 14.3 × P_heat (kW) / ΔT (°C)로 간략화됩니다. 10 kW의 수지 발열량을 엄격한 2.0°C ΔT로 제거하려면 71.5 L/min의 냉각수 순환이 필요하며, 이는 느슨한 4.0°C ΔT 기준 유량의 두 배입니다. 용량이 부족한 MTC 펌프를 사용하면 높은 ΔT가 불가피해져 다캐비티 금형 전반에 치수 편차가 발생합니다.</p>
+      <ul><li>모든 매니폴드 회로에 공급/환수 온도 센서가 통합된 인라인 디지털 유량계를 설치하여 실시간 유량(L/min)과 ΔT를 모니터링하십시오.</li><li>첫 굴곡부부터 말단까지 ΔT가 누적되는 긴 직렬 냉각 회로는 유압 길이가 동일한 병렬 매니폴드 회로로 분할하십시오.</li><li>원터치 퀵 커플러를 점검하십시오. 일반 체크밸브 내장형 6 mm(1/4") 커플러는 펌프 양정을 1.5–2.5 bar까지 소모할 수 있으므로, 밸브 없는 풀보어 10 mm 또는 13 mm 피팅으로 교체하십시오.</li></ul>
+      <h2>4. 냉각수로 내부 난류 유동(Re ≥ 4,000) 확보 방법</h2>
+      <p>금형강 냉각수로 내부의 열전달 효율은 유체가 정체된 열 경계층이 관벽을 단열하는 매끄러운 층류(레이놀즈 수 Re &lt; 2,300)에서 금형강의 열을 지속적으로 긁어내는 난류(Re ≥ 4,000)로 전환될 때 3배에서 5배까지 급증합니다. 물은 온도가 올라갈수록 점도가 급격히 낮아지므로(동점도: 15°C에서 1.14 mm²/s, 60°C에서 단 0.47 mm²/s), 온수는 냉수 대비 절반 이하의 유량으로도 난류에 도달합니다. 이는 150°C 이하에서 높은 점도로 인해 층류에 머물기 쉬운 열매체유 대비 가압 수식 금형온도조절기가 지닌 핵심적인 강점입니다.</p>
+      <p>금형온도조절기 펌프와 매니폴드 분기 밸브를 선정할 때는 레이놀즈 수(Re) 공식 Re = (v × D) / ν를 적용하거나 아래의 회로당 최소 난류 유량표를 참조하십시오.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>금형 냉각수로 직경</th><th>15°C 냉각수 최소 난류 유량 (Re=4,000)</th><th>60°C 온수 최소 난류 유량 (Re=4,000)</th><th>90°C 고온수 최소 난류 유량 (Re=4,000)</th></tr></thead><tbody>
+            <tr><td>Ø 6 mm</td><td>4.3 L/min</td><td>1.8 L/min</td><td>1.3 L/min</td></tr>
+            <tr><td>Ø 8 mm</td><td>5.7 L/min</td><td>2.4 L/min</td><td>1.7 L/min</td></tr>
+            <tr><td>Ø 10 mm</td><td>7.2 L/min</td><td>3.0 L/min</td><td>2.1 L/min</td></tr>
+            <tr><td>Ø 12 mm</td><td>8.6 L/min</td><td>3.6 L/min</td><td>2.5 L/min</td></tr>
+            <tr><td>Ø 14 mm</td><td>10.0 L/min</td><td>4.2 L/min</td><td>2.9 L/min</td></tr>
+          </tbody></table></div>
+      <h2>5. 듀얼 존 온도차 제어 및 부압식 누수 방지 운전</h2>
+      <p>균일한 온도 유지가 기본이지만, 깊은 박스, U자형 브래킷 또는 두께 편차가 큰 전자부품 커버와 같은 특정 형상은 구조적으로 고온의 내부 코어 측으로 안쪽 수축이 발생합니다. 이때 엔지니어는 듀얼 존 금형온도조절기를 활용해 캐비티 85°C, 코어 70°C(또는 그 반대)처럼 의도적인 비대칭 온도차를 부여함으로써 금형 재가공 없이도 0.3–1.2 mm의 형상 휨을 보정합니다. 하나의 컴팩트 캐비닛에 두 개의 독립 PID 루프를 통합하면 설치 면적을 절감하고 성형 조건표 관리도 간소화됩니다.</p>
+      <p>20°C와 120°C 사이의 반복 열 피로는 O-링, 미세 균열이 생긴 냉각 배플 및 마모된 인서트 씰을 손상시킵니다. 고가의 광학 또는 의료용 금형에서 양산 도중 미세 누수가 발생하면, 부압식 금형온도조절기로 전환해 순환 압력을 양압 압송(+3 bar)에서 제어된 진공 흡인(-0.2 ~ -0.5 bar)으로 반전시켜 냉각수를 깔끔하게 흡인 순환할 수 있습니다. 이를 통해 파팅라인 녹 얼룩이나 긴급 금형 하형 없이 납기 내 생산을 완료할 수 있습니다.</p>
+      <ul><li>모든 사출기 성형 조건표에 캐비티 및 코어의 정확한 설정 온도, 회로별 최소 유량(L/min) 및 허용 ΔT를 명시해 관리하십시오.</li><li>난류(레이놀즈 수) 조건을 유지하기 위해 250,000–500,000 사이클마다 부식방지제가 첨가된 유기산으로 금형 냉각수로를 점검하고 스케일을 제거하십시오.</li><li>균열이나 미세 누수가 발생한 다캐비티 금형을 긴급 대응해 고객 납기를 지킬 수 있도록 금형 관리실에 이동식 부압식 금형온도조절기를 최소 1대 상비하십시오.</li></ul>
+
+        <h2 style="margin-top:42px;">자주 묻는 질문</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>실린더 용융 수지 온도를 높였는데도 PA66-GF30 성형품에 백색 유리섬유 노출 자국(파이버 스트릭)이 나타나는 이유는 무엇입니까?</span><span class="faq-plus">+</span></summary><p>실린더 용융 온도를 높이면 금형 벽면의 급속 표층 고화는 해결되지 않은 채 나일론 수지의 점도만 열화됩니다. 금형강이 80°C 미만이면 수지 매트릭스가 매끄러운 수지 표층을 형성하기 전에 유리섬유가 표면에 먼저 고화됩니다. 180°C 가압 수식 금형온도조절기로 금형 벽면 온도를 95°C–115°C까지 높이면 유리섬유 노출이 즉각 해소됩니다.</p></details>
+        <details class="faq-item"><summary><span>싱크 마크(수축 자국)를 없애려면 금형 온도를 높여야 합니까, 낮춰야 합니까?</span><span class="faq-plus">+</span></summary><p>근본 원인에 따라 다릅니다. 게이트가 고화된 뒤에도 두꺼운 리브나 보스 내부가 용융 상태로 남아 싱크 마크(수축 자국)가 발생한다면, 배플·동합금 인서트와 고유량 난류 냉각수로 해당 국부 핫스팟을 집중 냉각해야 합니다. 반대로 금형이 지나치게 차가워 보압이 수축을 보상하기 전에 게이트가 조기 고화되는 경우에는 금형 온도를 5°C–10°C 높여 보압 유효 시간을 늘려야 싱크 마크가 제거됩니다.</p></details>
+        <details class="faq-item"><summary><span>금형 냉각수로가 실제로 난류 상태에서 운전 중인지 어떻게 확인할 수 있습니까?</span><span class="faq-plus">+</span></summary><p>전체 헤더 유량이 아니라 유량계 매니폴드를 사용해 개별 분기 회로마다 체적 유량(L/min)을 측정한 뒤, 수로 직경과 수온별 기준값(예: Ø8 mm 기준 60°C에서 2.4 L/min 이상, 15°C에서 5.7 L/min 이상)과 비교하십시오. 동시에 공급-환수 ΔT가 2°C–3°C 이하로 유지되는지 확인하십시오.</p></details>
+        <details class="faq-item"><summary><span>캐비티와 코어 간 온도차가 어느 정도일 때 눈에 띄는 변형(휨)이 발생합니까?</span><span class="faq-plus">+</span></summary><p>평판 패널이나 치수 공차가 엄격한 반결정성 수지 부품(PA, POM, PP, PBT)에서는 고정측과 가동측 사이에 의도치 않은 4°C–6°C의 온도 편차만 생겨도 측정 가능한 수준의 휨이 발생합니다. ±0.1°C PID 제어 듀얼 존 금형온도조절기를 사용하면 양측 온도차를 1°C 이내로 균일화하거나 정확한 역휨 보정 오프셋을 설정할 수 있습니다.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">반복되는 변형(휨)이나 표면 불량으로 어려움을 겪고 계십니까?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">수지 그레이드, 살두께, 현재 금형 온도 및 불량 내용을 보내주시면 무료 열 순환 루프 검토와 정밀 금형온도조절기 용량 선정을 지원해 드립니다.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="열 불량 진단 문의" class="btn btn-primary btn-sm">공장 직거래 견적 요청 →</button>
+            <a data-wa-msg="안녕하세요 BoYuan 담당자님, 금형 온도 불량에 관한 가이드 11을 읽고 변형(휨)과 표면 자국을 해결하기 위한 ±0.1°C PID 또는 듀얼 존 금형온도조절기 선정 상담을 요청드립니다." class="btn btn-wa btn-sm">WhatsApp 엔지니어 상담</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">제품 소개</span>
+            <h2 class="h2">본 공정 권장 설비</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">전체 20종 모델 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-studio.jpg?v=20261210" alt="BoYuan MT-W180 180°C 가압 고온 수식 금형온도조절기" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W180 시리즈 · 가압 수식 (최대 180°C)</div>
+              <h3><a href="../products/high-temp-water-mtc-180c.html">180°C 고온 수식 금형온도조절기 (MT-W180)</a></h3>
+              <p>청결한 고온 엔지니어링 플라스틱 성형을 위해 무실 마그네틱 드라이브 펌프와 간접 브레이징 판형 냉각을 적용한 180°C 가압 폐회로 수식 금형온도조절기입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">최고 온도: 180°C</span><span class="submodel-chip">PRESSURE: 최대 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD~</span>
+                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-dual.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-dual.jpg?v=20261210" alt="BoYuan MT-2Z 듀얼 존 독립형 금형온도조절기 전면 패널" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-2Z 시리즈 · 독립형 듀얼 회로</div>
+              <h3><a href="../products/dual-zone-mold-temperature-controller.html">듀얼 존 독립형 금형온도조절기 (MT-2Z)</a></h3>
+              <p>단일 캐비닛 내에 ±0.1°C 정밀도의 독립 PID 제어 회로 2개를 탑재하여 캐비티, 코어 또는 핫러너 온도를 개별 제어하는 공간 절약형 듀얼 존 금형온도조절기입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2개 독립 회로</span><span class="submodel-chip">제어 정밀도: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD~</span>
+                <a href="../products/dual-zone-mold-temperature-controller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-water.jpg?v=20261210" alt="BoYuan MT-NP 부압식 누수방지 수온식 금형온도조절기" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-NP 시리즈 · 진공 흡입 누수방지 수온식 금형온도조절기</div>
+              <h3><a href="../products/negative-pressure-mold-temperature-controller.html">부압식 금형온도조절기 (MT-NP)</a></h3>
+              <p>균열이 생기거나 마모된 금형에 진공 부압으로 물을 흡입 순환시켜 외부 누수와 생산 중단을 방지하는 듀얼 모드 부압식 누수방지 금형온도조절기입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">부압 모드: 최대 95°C</span><span class="submodel-chip">정압 모드: 최대 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD~</span>
+                <a href="../products/negative-pressure-mold-temperature-controller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">기술 가이드</span>
+            <h2 class="h2">관련 엔지니어링 가이드</h2>
+          </div>
+          <a href="index.html" class="text-link">전체 16개 가이드 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>금형 온도 제어</span><span>가이드 10</span></div>
+              <h3><a href="mtc-vs-chiller-injection-molding-guide.html">금형온도조절기 vs. 산업용 칠러: 둘 다 필요할까요?</a></h3>
+              <p>사출 성형기에서 사이클 타임과 성형품 품질을 최적화하기 위해 칠러 단독, 금형온도조절기 단독, 또는 칠러 냉수 연계 금형온도조절기 루프가 각각 언제 필요한지 알아보십시오.</p>
+            </div>
+            <a href="mtc-vs-chiller-injection-molding-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>금형 온도 제어</span><span>가이드 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">금형온도조절기 가열 출력(kW) 계산 방법 (공식 및 예제)</a></h3>
+              <p>금형 중량별 조견표, 열손실 계수, 난류 펌프 유량 계산식, 수식·유식 실전 예제를 통해 금형온도조절기 가열 출력 산출법을 완벽히 익히십시오.</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>금형 온도 제어</span><span>가이드 05</span></div>
+              <h3><a href="mtc-common-alarms-troubleshooting.html">금형온도조절기 주요 알람 및 현장 트러블슈팅 체크리스트</a></h3>
+              <p>역상, 급수 저압, 히터 과열, 온도 헌팅 등 주요 금형온도조절기 알람을 체계적인 전기·유압 현장 점검 절차로 신속하게 해결하십시오.</p>
+            </div>
+            <a href="mtc-common-alarms-troubleshooting.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>BOYUAN</span> Refrigeration Equipment Co., Ltd.</span>
+        <span>
+          <a href="../index.html">홈</a> ·
+          <a href="../products/index.html">제품 소개</a> ·
+          <a href="../resources/index.html">기술 가이드</a> ·
+          <a href="../applications.html">적용 분야</a> ·
+          <a href="../factory.html">공장 및 품질보증</a> ·
+          <a href="../contact.html">문의하기</a> ·
+          <a href="../privacy.html">개인정보 처리방침 및 약관</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Email: <a data-email-display href="mailto:lyl312849@gmail.com">lyl312849@gmail.com</a></span>
+        <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer">LINE (ID: <span data-line-id>ZYuceMzYcw</span>)</a>
+        <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer">Zalo (<span data-zalo-name>Lý Ngọc Linh</span> · ID: <span data-zalo-id>1nq85luob3xya</span>)</a>
+        <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>무료 엔지니어링 용량 계산 도구:</span>
+        <a href="../tools/mtc-power-calculator.html">금형온도조절기 kW 용량 계산기</a>
+        <a href="../tools/chiller-sizing-calculator.html">칠러 용량 선정 계산기</a>
+        <span style="margin-left:8px;">글로벌 수출 시장:</span>
+        <a href="../markets/mexico-latam.html">멕시코 및 중남미</a>
+        <a href="../markets/middle-east.html">중동 및 북아프리카(MENA)</a>
+        <a href="../markets/southeast-asia.html">동남아시아</a>
+        <a href="../markets/india.html">인도</a>
+        <a href="../markets/turkey.html">튀르키예</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../en/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../ko/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="ko" data-footer-lang="ko" class="active" aria-current="page">한국어</a>
+        <a href="../../es/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/prevent-warping-sink-marks-mold-temperature.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+    <aside class="intl-float-dock" aria-label="Direct Instant Messaging & Facebook">
+    <div class="intl-float-item">
+      <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="intl-float-btn intl-float-btn--wa" aria-label="Chat on WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>WhatsApp</span></a>
+    </div>
+    <div class="intl-float-item">
+      <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--line" aria-label="Add on LINE"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.4 10.6C19.4 6.9 15.8 4 11.4 4S3.4 6.9 3.4 10.6c0 3.3 2.9 6 6.8 6.5.3.1.6.2.7.5.1.2 0 .6 0 .8l-.1.7c0 .2-.2.8.7.4 1-.4 5.2-3 7.1-5.2 1.3-1.4 1.8-2.6 1.8-3.7Z"/></svg><span>LINE QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="LINE QR Code">
+        <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="BoYuan LINE QR Code" width="640" height="640" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">LINE QR 스캔</div>
+        <div class="intl-qr-pop-sub">ID: <span data-line-id>ZYuceMzYcw</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--zalo" aria-label="Chat on Zalo"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.9 1.5 5.5 3.8 7.2L4.9 22l3.8-1.6c1 .3 2.1.5 3.3.5 5.5 0 10-4.1 10-9.2S17.5 2 12 2Zm-3.6 7.5h4.3v1.1l-2.7 3.3h2.8V15H8.3v-1.1l2.7-3.3H8.4V9.5Zm7.2 5.5c-1.5 0-2.6-1-2.6-2.6s1.1-2.6 2.6-2.6 2.6 1 2.6 2.6-1.1 2.6-2.6 2.6Z"/></svg><span>Zalo QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="Zalo QR Code">
+        <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="BoYuan Zalo QR Code - Lý Ngọc Linh" width="640" height="975" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">Zalo · <span data-zalo-name>Lý Ngọc Linh</span></div>
+        <div class="intl-qr-pop-sub">ID: <span data-zalo-id>1nq85luob3xya</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--fb" aria-label="Visit Official Facebook Page"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg><span>Facebook</span></a>
+    </div>
+  </aside>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary">견적 요청</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">공장 직출고 견적</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">공장 직출고 견적 요청</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">담당 응용 엔지니어가 영업시간 기준 1시간 이내에 기술 사양서와 공장 직출고 견적을 회신해 드립니다.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="성함 *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / 연락처 (국가번호 포함) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="회사 이메일 *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="희망 모델, 용량(kW/HP), 현지 전압(예: 380V 60Hz / 220V 60Hz / 440V 60Hz) 및 수량을 입력해 주세요..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">공장 직출고 견적 문의 제출 →</button>
+        </form>
+        <div class="modal-divider">또는 WhatsApp으로 바로 상담</div>
+        <div class="modal-social-row">
+          <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">WhatsApp</a>
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-sm">LINE</a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="btn btn-zalo btn-sm">Zalo</a>
+          <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn btn-fb btn-sm">Facebook</a>
+        </div>
+        <div class="modal-qr-strip">
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="LINE QR" width="640" height="640" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>LINE QR</strong><span>ID: <span data-line-id>ZYuceMzYcw</span></span></div>
+          </a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="Zalo QR" width="640" height="975" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>Zalo · <span data-zalo-name>Lý Ngọc Linh</span></strong><span>ID: <span data-zalo-id>1nq85luob3xya</span></span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js?v=20261217" defer></script>
+  <script src="../../assets/js/locales/ko.js" defer></script>
+  <script src="../../assets/js/i18n.js?v=20261217" defer></script>
+  <script src="../../assets/js/main.js?v=20261217" defer></script>
+</body>
+</html>

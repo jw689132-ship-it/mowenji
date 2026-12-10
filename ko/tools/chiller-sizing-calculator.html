@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="tools/chiller-sizing-calculator.html">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <title>산업용 칠러 마력(HP) 및 냉동톤(RT) 계산기 | BoYuan</title>
+  <meta name="description" content="시간당 플라스틱 처리량(kg/h) 또는 사출기 톤수 기준으로 산업용 칠러 용량(HP, kW, RT)을 산출하며, 45°C–48°C 열대 고온 환경 감쇄 보정을 자동 반영합니다.">
+  <link rel="canonical" href="https://moldtempsys.com/ko/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://moldtempsys.com/en/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://moldtempsys.com/en/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="ko" href="https://moldtempsys.com/ko/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="es" href="https://moldtempsys.com/es/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="vi" href="https://moldtempsys.com/vi/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="th" href="https://moldtempsys.com/th/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="id" href="https://moldtempsys.com/id/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="ms" href="https://moldtempsys.com/ms/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="hi" href="https://moldtempsys.com/hi/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="ar" href="https://moldtempsys.com/ar/tools/chiller-sizing-calculator.html">
+  <link rel="alternate" hreflang="tr" href="https://moldtempsys.com/tr/tools/chiller-sizing-calculator.html">
+  <link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../../assets/images/logo.png?v=2" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png?v=2">
+  <link rel="manifest" href="../../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261217">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BoYuan">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="산업용 칠러 마력(HP) 및 냉동톤(RT) 계산기 | BoYuan">
+  <meta property="og:description" content="시간당 플라스틱 처리량(kg/h) 또는 사출기 톤수 기준으로 산업용 칠러 용량(HP, kW, RT)을 산출하며, 45°C–48°C 열대 고온 환경 감쇄 보정을 자동 반영합니다.">
+  <meta property="og:url" content="https://moldtempsys.com/ko/tools/chiller-sizing-calculator.html">
+  <meta property="og:image" content="https://moldtempsys.com/assets/images/chiller-air.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="산업용 칠러 마력(HP) 및 냉동톤(RT) 계산기 | BoYuan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="산업용 칠러 마력(HP) 및 냉동톤(RT) 계산기 | BoYuan">
+  <meta name="twitter:description" content="시간당 플라스틱 처리량(kg/h) 또는 사출기 톤수 기준으로 산업용 칠러 용량(HP, kW, RT)을 산출하며, 45°C–48°C 열대 고온 환경 감쇄 보정을 자동 반영합니다.">
+  <meta name="twitter:image" content="https://moldtempsys.com/assets/images/chiller-air.jpg">
+  <meta name="twitter:image:alt" content="산업용 칠러 마력(HP) 및 냉동톤(RT) 계산기 | BoYuan">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://moldtempsys.com/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "용량 계산기",
+          "item": "https://moldtempsys.com/ko/tools/chiller-sizing-calculator.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "산업용 칠러 마력(HP) 및 냉동톤(RT) 용량 계산기",
+      "description": "시간당 플라스틱 처리량(kg/h) 또는 사출기 톤수 기준으로 산업용 칠러 용량(HP, kW, RT)을 산출하며, 45°C–48°C 열대 고온 환경 감쇄 보정을 자동 반영합니다.",
+      "url": "https://moldtempsys.com/ko/tools/chiller-sizing-calculator.html",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "ko",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "시간당 플라스틱 처리량(kg/h) 기준이 사출기 형체력(톤수) 기준보다 더 정확한 이유는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "같은 250톤 사출기라도 공정에 따라 냉각 부하가 크게 달라집니다. 예를 들어 6초 사이클로 고속 생산하는 박육 PP 용기 금형은 45초 사이클로 생산하는 후육 ABS 자동차 베젤보다 시간당 고엔탈피 수지 처리량이 훨씬 많습니다. 따라서 사출 중량과 사이클 타임을 알고 계신 경우 처리량 모드(kg/h)로 정밀 산출하시고, 초기 공장 기획 단계에서는 톤수 모드를 참고하시는 것이 좋습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "주위온도 45°C–48°C의 여름철 공장에서 표준 35°C 사양 칠러를 가동하면 어떤 문제가 생기나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "고온 환경에서 응축기 방열 면적이 부족하면 냉매 응축열을 제때 배출하지 못해 토출 압력이 급상승하고, 결국 한낮 생산 피크 시간대에 고압 스위치(HP Trip)가 작동해 압축기가 정지하게 됩니다. 정지 전에도 실효 냉동능력이 20% 이상 떨어져 금형 냉각수 온도가 상승하고 사이클 타임이 길어집니다. 대용량 응축기를 적용한 AC-T48 열대 고온형 칠러를 선택하면 여름철 가동 중단을 원천 방지할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "중앙 스크류 칠러 1대와 기계옆 박스형 칠러 여러 대 중 어떤 구성이 유리한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사출기 1–4대 규모이거나 공정별 요구 냉각수 온도가 서로 다른 경우(예: 블로우 성형 5°C, 일반 사출 12°C)에는 단일 장애 지점(SPOF) 위험이 없는 모듈형 AC/WC 박스형 칠러(3–60 HP)가 유리합니다. 반면 사출기 6대 이상을 공통 냉각수 헤더로 24시간 연속 가동하는 공장에서는 예비 펌프를 조합한 중앙 WCS 또는 ACS 스크류 칠러(40–200 HP)가 냉동톤당 전력비(kWh/RT)와 설치 면적 면에서 훨씬 경제적입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "냉각수 출수 온도를 5°C로 운전할 때 에틸렌/프로필렌 글리콜(부동액)을 반드시 넣어야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "5°C 안정 출수 운전 시 순환 유량이 끊기지 않고 동파 방지 스위치가 장착된 표준 쉘앤튜브 또는 탱크 코일식 칠러라면 연수 처리된 일반 냉각수로도 안전하게 운전할 수 있습니다. 다만 PET 프리폼 고속 냉각이나 블로우 성형을 위해 5°C 미만(0°C ~ −15°C)의 저온 출수가 필요한 경우에는 20%–35% 농도의 글리콜 혼합액과 BoYuan LT 시리즈 저온 칠러를 적용해야 합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../tools/chiller-sizing-calculator.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+            <a href="../../en/tools/chiller-sizing-calculator.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 및 CE 인증 원천 제조사 · 48시간 글로벌 예비부품 발송</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="topbar-wa">WhatsApp: <span data-wa-display>+86 158 1831 3531</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/logo.png?v=2" alt="BoYuan Logo" class="brand-mark" width="38" height="38" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>BOYUAN</span>
+            <span class="brand-tag" data-brand-tagline>산업용 냉동 및 금형온도조절 시스템</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">제품 소개</a>
+            <a href="../applications.html">적용 분야</a>
+            <a href="../factory.html">공장 및 품질보증</a>
+            <a href="../resources/index.html">기술 가이드</a>
+            <a href="../tools/mtc-power-calculator.html" class="active">용량 계산기</a>
+            <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+            <a href="../contact.html">문의하기</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary btn-sm">견적 요청하기</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">제품 소개</a>
+          <a href="../applications.html">적용 분야</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../contact.html">문의하기</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">홈</a> /
+      <strong>산업용 칠러 용량 계산기</strong>
+    </div>
+  </div>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="kicker kicker--light">무료 엔지니어링 도구 · 공정 냉각</span>
+      <h1 class="h1">산업용 칠러 마력(HP) 및 냉동톤(RT) 용량 계산기</h1>
+      <p>시간당 플라스틱 처리량(kg/h) 또는 사출성형기 형체력(톤)을 기준으로 필요한 산업용 칠러의 마력(HP), 냉동능력(kW), 냉동톤(RT) 및 냉각수 순환 유량을 산출합니다. 내장된 감쇄 계수가 40°C–48°C 여름철 고온 작업장 환경과 5°C 저온 출수 조건의 냉동능력 저하를 자동으로 보정합니다.</p>
+      <div class="market-links-strip" style="margin-top:18px;">
+        <a href="mtc-power-calculator.html" class="market-link-chip">금형온도조절기 kW 용량 계산기</a>
+        <a href="chiller-sizing-calculator.html" class="market-link-chip active">칠러 용량 선정 계산기</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section section--surface">
+      <div class="container">
+        <div class="calc-layout">
+          <form id="chillerCalcForm" class="calc-card" onsubmit="return false;">
+            <h2 class="h3" style="margin-bottom:16px;">냉각 부하 및 공장 주위환경 조건 설정</h2>
+            <div class="calc-mode-tabs">
+              <button type="button" class="calc-mode-btn active" data-calc-mode="throughput">플라스틱 시간당 처리량 기준 (kg/h)</button>
+              <button type="button" class="calc-mode-btn" data-calc-mode="tonnage">사출기 형체력(톤수) 기준 (T)</button>
+            </div>
+            <div id="chModeThroughput">
+              <div class="calc-field">
+                <label for="chResin">주력 가공 플라스틱 수지</label>
+                <select id="chResin">
+                  <option value="pp_pe">PP / HDPE / LDPE (고엔탈피 약 520 kJ/kg)</option>
+                  <option value="pa_pom">PA (나일론) / POM / PBT (약 480 kJ/kg)</option>
+                  <option value="pc_pmma">PC / PMMA / 광학 수지 (약 390 kJ/kg)</option>
+                  <option value="pet_pvc">PET / PVC / 블로우 성형 (약 360 kJ/kg)</option>
+                  <option value="abs_ps">ABS / PS / HIPS (약 340 kJ/kg)</option>
+                </select>
+              </div>
+              <div class="calc-field">
+                <label for="chKgHr">시간당 플라스틱 처리량 (kg/h)</label>
+                <input id="chKgHr" type="number" min="10" max="5000" step="10" value="180">
+              </div>
+            </div>
+            <div id="chModeTonnage" class="hidden">
+              <div class="calc-field-row">
+                <div class="calc-field">
+                  <label for="chPressTon">사출기 1대당 형체력 (톤)</label>
+                  <input id="chPressTon" type="number" min="30" max="3000" step="10" value="350">
+                </div>
+                <div class="calc-field">
+                  <label for="chPressQty">연결할 사출기 대수</label>
+                  <input id="chPressQty" type="number" min="1" max="50" step="1" value="4">
+                </div>
+              </div>
+            </div>
+            <div class="calc-field">
+              <label for="chAmbient">여름철 작업장 최고 주위온도</label>
+              <select id="chAmbient">
+                <option value="35">35°C 표준 온대 기후</option>
+                <option value="40">40°C 고온 작업장</option>
+                <option value="45" selected>45°C 혹서기 여름 (동남아 / 멕시코)</option>
+                <option value="48">48°C 극한 열대 기후 (중동 / 인도)</option>
+              </select>
+            </div>
+            <div class="calc-field-row">
+              <div class="calc-field">
+                <label for="chCoolingType">응축기 냉각 방식</label>
+                <select id="chCoolingType">
+                  <option value="air">공랭식 (냉각탑 불필요)</option>
+                  <option value="water">수랭식 (냉각탑 연계)</option>
+                </select>
+              </div>
+              <div class="calc-field">
+                <label for="chOutletTemp">목표 냉각수 출수 온도</label>
+                <select id="chOutletTemp">
+                  <option value="5">5°C 저온 고속 사이클 / 블로우 성형</option>
+                  <option value="10" selected>10°C 표준 사출 금형 냉각</option>
+                  <option value="15">15°C 유압 오일 및 일반 공정 냉각</option>
+                </select>
+              </div>
+            </div>
+          </form>
+
+          <div class="calc-result-card">
+            <span class="kicker kicker--light">추천 칠러 사양 산출 결과</span>
+            <h3 id="resChSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">AC-T48 Series</h3>
+            <div class="calc-kpi-grid">
+              <div class="calc-kpi"><span>추천 칠러 용량 규격</span><strong id="resChHp">15 HP</strong></div>
+              <div class="calc-kpi"><span>필요 냉동 능력</span><strong id="resChKw">40.6 kW</strong></div>
+              <div class="calc-kpi"><span>냉동톤 (RT)</span><strong id="resChRt">11.5 RT</strong></div>
+              <div class="calc-kpi"><span>냉각수 순환 유량</span><strong id="resChFlow">7.0 m³/h</strong></div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
+              <button id="resChQuote" type="button" data-quote="Chiller Custom Sizing" class="btn btn-primary">정밀 견적 요청하기 →</button>
+              <a id="resChWa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa">산출 결과 WhatsApp 전송</a>
+              <a id="resChLink" href="../products/tropical-48c-industrial-chiller.html" class="btn btn-ghost-dark">추천 시리즈 자세히 보기 →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container article-wrap article-body">
+        <h2 style="margin-top:0;">칠러 용량 산출 방법론 및 고온 환경 감쇄 보정 기준</h2>
+        <p>처리량 모드에서는 수지 냉각 열량으로부터 냉각 부하를 직접 산출합니다: Q_load (kW) = (ṁ × Δh) / 3,600. 여기서 ṁ은 시간당 플라스틱 처리량(kg/h), Δh는 용융 사출부터 취출까지의 수지 엔탈피 변화량(비결정성 ABS/PS 약 340 kJ/kg ~ 반결정성 PP/HDPE 약 520 kJ/kg)입니다. 사출기 톤수 모드에서는 수지 종류와 연결 대수를 가중 반영한 업계 표준 형체력 열부하 계수를 적용하며, 유압 오일 쿨러, 배관 열손실 및 순환 펌프 발열을 고려해 20%의 엔지니어링 여유율을 추가합니다.</p>
+        <p>일반 칠러의 정격 냉동능력은 주위온도 35°C, 냉각수 출수온도 7°C–12°C 기준으로 표기됩니다. 동남아시아, 멕시코, 인도, 중동 등 여름철 공장 주위온도가 45°C–48°C까지 상승하면 응축 압력이 급상승해 실효 냉동능력이 15%–25% 저하되며, 5°C 저온 출수 운전 시 증발기 용량이 추가로 약 15% 감소합니다. 본 계산기는 주위온도와 출수온도 감쇄를 모두 자동 보정하여 표준 AC/WC 박스형 칠러, 중앙 스크류 칠러 또는 BoYuan AC-T48 열대 고온형 모델을 최적으로 매칭해 드립니다.</p>
+        <p style="margin-top:18px;"><a href="mtc-power-calculator.html" class="text-link">금형온도조절기 kW 용량 계산기 →</a></p>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">자주 묻는 질문</span>
+            <h2 class="h2">구매 및 엔지니어링 FAQ</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span>시간당 플라스틱 처리량(kg/h) 기준이 사출기 형체력(톤수) 기준보다 더 정확한 이유는 무엇인가요?</span><span class="faq-plus">+</span></summary>
+            <p>같은 250톤 사출기라도 공정에 따라 냉각 부하가 크게 달라집니다. 예를 들어 6초 사이클로 고속 생산하는 박육 PP 용기 금형은 45초 사이클로 생산하는 후육 ABS 자동차 베젤보다 시간당 고엔탈피 수지 처리량이 훨씬 많습니다. 따라서 사출 중량과 사이클 타임을 알고 계신 경우 처리량 모드(kg/h)로 정밀 산출하시고, 초기 공장 기획 단계에서는 톤수 모드를 참고하시는 것이 좋습니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>주위온도 45°C–48°C의 여름철 공장에서 표준 35°C 사양 칠러를 가동하면 어떤 문제가 생기나요?</span><span class="faq-plus">+</span></summary>
+            <p>고온 환경에서 응축기 방열 면적이 부족하면 냉매 응축열을 제때 배출하지 못해 토출 압력이 급상승하고, 결국 한낮 생산 피크 시간대에 고압 스위치(HP Trip)가 작동해 압축기가 정지하게 됩니다. 정지 전에도 실효 냉동능력이 20% 이상 떨어져 금형 냉각수 온도가 상승하고 사이클 타임이 길어집니다. 대용량 응축기를 적용한 AC-T48 열대 고온형 칠러를 선택하면 여름철 가동 중단을 원천 방지할 수 있습니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>중앙 스크류 칠러 1대와 기계옆 박스형 칠러 여러 대 중 어떤 구성이 유리한가요?</span><span class="faq-plus">+</span></summary>
+            <p>사출기 1–4대 규모이거나 공정별 요구 냉각수 온도가 서로 다른 경우(예: 블로우 성형 5°C, 일반 사출 12°C)에는 단일 장애 지점(SPOF) 위험이 없는 모듈형 AC/WC 박스형 칠러(3–60 HP)가 유리합니다. 반면 사출기 6대 이상을 공통 냉각수 헤더로 24시간 연속 가동하는 공장에서는 예비 펌프를 조합한 중앙 WCS 또는 ACS 스크류 칠러(40–200 HP)가 냉동톤당 전력비(kWh/RT)와 설치 면적 면에서 훨씬 경제적입니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>냉각수 출수 온도를 5°C로 운전할 때 에틸렌/프로필렌 글리콜(부동액)을 반드시 넣어야 하나요?</span><span class="faq-plus">+</span></summary>
+            <p>5°C 안정 출수 운전 시 순환 유량이 끊기지 않고 동파 방지 스위치가 장착된 표준 쉘앤튜브 또는 탱크 코일식 칠러라면 연수 처리된 일반 냉각수로도 안전하게 운전할 수 있습니다. 다만 PET 프리폼 고속 냉각이나 블로우 성형을 위해 5°C 미만(0°C ~ −15°C)의 저온 출수가 필요한 경우에는 20%–35% 농도의 글리콜 혼합액과 BoYuan LT 시리즈 저온 칠러를 적용해야 합니다.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">제품 소개</span>
+            <h2 class="h2">본 공정 권장 설비</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">전체 20종 모델 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp?v=20261210" type="image/webp"><img src="../../assets/images/chiller-air.jpg?v=20261210" alt="BoYuan AC 시리즈 공랭식 박스형 산업용 칠러 정면도" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC 시리즈 · 즉시 설치·가동형 공정 냉각</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">공랭식 박스형 칠러 (AC 시리즈)</a></h3>
+              <p>Copeland 스크롤 압축기와 내장 스테인리스 탱크를 갖춰 별도의 냉각탑 없이 즉시 설치·가동할 수 있는 3–60 HP 공랭식 박스형 칠러입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">용량: 3–60 HP</span><span class="submodel-chip">출수 온도: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 USD~</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-screw-air.webp?v=20261210" type="image/webp"><img src="../../assets/images/chiller-screw-air.jpg?v=20261210" alt="BoYuan AC-T48 48°C 고온·열대기후 대응 공랭식 산업용 칠러" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC-T48 시리즈 · 정격 T3 고온 외기 전용 사양</div>
+              <h3><a href="../products/tropical-48c-industrial-chiller.html">48°C 열대기후 대응 칠러 (AC-T48 시리즈)</a></h3>
+              <p>R134a 압축기와 대용량 에폭시 코팅 응축기를 적용해 외기 48°C까지 정격 운전하며 하절기 고압 트립을 원천 차단하는 정격 T3 열대기후 대응 산업용 칠러입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">최대 외기 온도: 최대 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: 저압형 R134a</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 USD~</span>
+                <a href="../products/tropical-48c-industrial-chiller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-screw-water.webp?v=20261210" type="image/webp"><img src="../../assets/images/chiller-screw-water.jpg?v=20261210" alt="BoYuan WCS 시리즈 중앙 수랭식 트윈 스크류 칠러" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WCS 시리즈 · 대용량 중앙 냉각 플랜트</div>
+              <h3><a href="../products/water-cooled-screw-chiller.html">수랭식 스크류 칠러 (WCS 시리즈)</a></h3>
+              <p>Hanbell 또는 Bitzer 압축기와 Siemens PLC 제어를 탑재하여 공장 전체의 24시간 연속 냉각을 지원하는 40–200 HP 중앙 수랭식 트윈 스크류 칠러입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">용량: 40–200 HP</span><span class="submodel-chip">냉각 부하: 135–675 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 USD~</span>
+                <a href="../products/water-cooled-screw-chiller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">기술 가이드</span>
+            <h2 class="h2">관련 엔지니어링 가이드</h2>
+          </div>
+          <a href="../resources/index.html" class="text-link">전체 16개 가이드 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>산업용 칠러</span><span>가이드 02</span></div>
+              <h3><a href="../resources/injection-molding-chiller-sizing-formula.html">사출 성형 칠러 냉동톤(RT) 및 HP 용량 산정 공식 (100T–1000T 선정표 포함)</a></h3>
+              <p>수지 엔탈피 공식, 외기 온도 디레이팅(능력 저하) 계수 및 검증된 100T–1000T 사출기 선정표를 바탕으로 사출 성형 칠러의 정확한 RT, kW, HP 용량을 계산합니다.</p>
+            </div>
+            <a href="../resources/injection-molding-chiller-sizing-formula.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>산업용 칠러</span><span>가이드 08</span></div>
+              <h3><a href="../resources/high-ambient-48c-chiller-guide.html">45°C–48°C 고온 작업장용 산업용 칠러 용량 산정: 중동·인도·멕시코 가이드</a></h3>
+              <p>45°C–48°C 칠러 능력 저감(디레이팅) 계수, R134a T3 사양 및 옥외 설치 지침을 통해 중동, 인도, 멕시코 공장의 오후 시간대 고압 트립을 예방하십시오.</p>
+            </div>
+            <a href="../resources/high-ambient-48c-chiller-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>산업용 칠러</span><span>가이드 06</span></div>
+              <h3><a href="../resources/air-cooled-vs-water-cooled-chiller-guide.html">공랭식 vs. 수랭식 산업용 칠러: 5년 전력비, 용수비 및 총소유비용(TCO) 비교</a></h3>
+              <p>공랭식과 수랭식 산업용 칠러를 5년 소비전력, 냉각탑 증발 수량, 수처리 약품 비용 및 40–60 HP TCO 역전 구간 기준으로 정밀 비교합니다.</p>
+            </div>
+            <a href="../resources/air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — {input}, 주위온도 {amb}°C, 출수온도 {out}°C", "waTpl": "안녕하세요. BoYuan 계산기로 산업용 칠러 용량을 산출했습니다: {quote}. 상세 기술 사양서와 공장 직출고 견적을 요청드립니다.", "series": {"ac_box": {"name": "AC 시리즈 공랭식 박스형 칠러", "href": "../products/air-cooled-box-chiller.html", "code": "AC"}, "wc_box": {"name": "WC 시리즈 수랭식 박스형 칠러", "href": "../products/water-cooled-box-chiller.html", "code": "WC"}, "ac_screw": {"name": "ACS 시리즈 옥외 공랭식 스크류 칠러", "href": "../products/air-cooled-screw-chiller.html", "code": "ACS"}, "wc_screw": {"name": "WCS 시리즈 중앙 수랭식 스크류 칠러", "href": "../products/water-cooled-screw-chiller.html", "code": "WCS"}, "ac_t48": {"name": "AC-T48 열대 48°C 고온 대응 칠러", "href": "../products/tropical-48c-industrial-chiller.html", "code": "AC-T48"}, "lt_glycol": {"name": "LT 시리즈 저온 브라인(글리콜) 칠러", "href": "../products/low-temp-glycol-chiller.html", "code": "LT"}}}</script>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>BOYUAN</span> Refrigeration Equipment Co., Ltd.</span>
+        <span>
+          <a href="../index.html">홈</a> ·
+          <a href="../products/index.html">제품 소개</a> ·
+          <a href="../resources/index.html">기술 가이드</a> ·
+          <a href="../applications.html">적용 분야</a> ·
+          <a href="../factory.html">공장 및 품질보증</a> ·
+          <a href="../contact.html">문의하기</a> ·
+          <a href="../privacy.html">개인정보 처리방침 및 약관</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Email: <a data-email-display href="mailto:lyl312849@gmail.com">lyl312849@gmail.com</a></span>
+        <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer">LINE (ID: <span data-line-id>ZYuceMzYcw</span>)</a>
+        <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer">Zalo (<span data-zalo-name>Lý Ngọc Linh</span> · ID: <span data-zalo-id>1nq85luob3xya</span>)</a>
+        <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>무료 엔지니어링 용량 계산 도구:</span>
+        <a href="../tools/mtc-power-calculator.html">금형온도조절기 kW 용량 계산기</a>
+        <a href="../tools/chiller-sizing-calculator.html">칠러 용량 선정 계산기</a>
+        <span style="margin-left:8px;">글로벌 수출 시장:</span>
+        <a href="../markets/mexico-latam.html">멕시코 및 중남미</a>
+        <a href="../markets/middle-east.html">중동 및 북아프리카(MENA)</a>
+        <a href="../markets/southeast-asia.html">동남아시아</a>
+        <a href="../markets/india.html">인도</a>
+        <a href="../markets/turkey.html">튀르키예</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../tools/chiller-sizing-calculator.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../en/tools/chiller-sizing-calculator.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../ko/tools/chiller-sizing-calculator.html" hreflang="ko" data-footer-lang="ko" class="active" aria-current="page">한국어</a>
+        <a href="../../es/tools/chiller-sizing-calculator.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/tools/chiller-sizing-calculator.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/tools/chiller-sizing-calculator.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/tools/chiller-sizing-calculator.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/tools/chiller-sizing-calculator.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/tools/chiller-sizing-calculator.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/tools/chiller-sizing-calculator.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/tools/chiller-sizing-calculator.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+    <aside class="intl-float-dock" aria-label="Direct Instant Messaging & Facebook">
+    <div class="intl-float-item">
+      <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="intl-float-btn intl-float-btn--wa" aria-label="Chat on WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>WhatsApp</span></a>
+    </div>
+    <div class="intl-float-item">
+      <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--line" aria-label="Add on LINE"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.4 10.6C19.4 6.9 15.8 4 11.4 4S3.4 6.9 3.4 10.6c0 3.3 2.9 6 6.8 6.5.3.1.6.2.7.5.1.2 0 .6 0 .8l-.1.7c0 .2-.2.8.7.4 1-.4 5.2-3 7.1-5.2 1.3-1.4 1.8-2.6 1.8-3.7Z"/></svg><span>LINE QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="LINE QR Code">
+        <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="BoYuan LINE QR Code" width="640" height="640" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">LINE QR 스캔</div>
+        <div class="intl-qr-pop-sub">ID: <span data-line-id>ZYuceMzYcw</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--zalo" aria-label="Chat on Zalo"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.9 1.5 5.5 3.8 7.2L4.9 22l3.8-1.6c1 .3 2.1.5 3.3.5 5.5 0 10-4.1 10-9.2S17.5 2 12 2Zm-3.6 7.5h4.3v1.1l-2.7 3.3h2.8V15H8.3v-1.1l2.7-3.3H8.4V9.5Zm7.2 5.5c-1.5 0-2.6-1-2.6-2.6s1.1-2.6 2.6-2.6 2.6 1 2.6 2.6-1.1 2.6-2.6 2.6Z"/></svg><span>Zalo QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="Zalo QR Code">
+        <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="BoYuan Zalo QR Code - Lý Ngọc Linh" width="640" height="975" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">Zalo · <span data-zalo-name>Lý Ngọc Linh</span></div>
+        <div class="intl-qr-pop-sub">ID: <span data-zalo-id>1nq85luob3xya</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--fb" aria-label="Visit Official Facebook Page"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg><span>Facebook</span></a>
+    </div>
+  </aside>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary">견적 요청</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">공장 직출고 견적</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">공장 직출고 견적 요청</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">담당 응용 엔지니어가 영업시간 기준 1시간 이내에 기술 사양서와 공장 직출고 견적을 회신해 드립니다.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="성함 *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / 연락처 (국가번호 포함) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="회사 이메일 *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="희망 모델, 용량(kW/HP), 현지 전압(예: 380V 60Hz / 220V 60Hz / 440V 60Hz) 및 수량을 입력해 주세요..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">공장 직출고 견적 문의 제출 →</button>
+        </form>
+        <div class="modal-divider">또는 WhatsApp으로 바로 상담</div>
+        <div class="modal-social-row">
+          <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">WhatsApp</a>
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-sm">LINE</a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="btn btn-zalo btn-sm">Zalo</a>
+          <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn btn-fb btn-sm">Facebook</a>
+        </div>
+        <div class="modal-qr-strip">
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="LINE QR" width="640" height="640" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>LINE QR</strong><span>ID: <span data-line-id>ZYuceMzYcw</span></span></div>
+          </a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="Zalo QR" width="640" height="975" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>Zalo · <span data-zalo-name>Lý Ngọc Linh</span></strong><span>ID: <span data-zalo-id>1nq85luob3xya</span></span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js?v=20261217" defer></script>
+  <script src="../../assets/js/locales/ko.js" defer></script>
+  <script src="../../assets/js/i18n.js?v=20261217" defer></script>
+  <script src="../../assets/js/main.js?v=20261217" defer></script>
+  <script src="../../assets/js/calculators.js" defer></script>
+</body>
+</html>

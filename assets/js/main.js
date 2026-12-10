@@ -16,7 +16,13 @@
     brandTaglineZh: "专业制冷 · 全球智造 · 定制护航",
     whatsappNumber: "8615818313531",
     whatsappDisplay: "+86 158 1831 3531",
-    email: "sales@boyuan-cooling.com",
+    facebookUrl: "https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr",
+    lineUrl: "https://line.me/ti/p/ZYuceMzYcw",
+    lineId: "ZYuceMzYcw",
+    zaloUrl: "https://zaloapp.com/qr/p/1nq85luob3xya?src=qr",
+    zaloName: "Lý Ngọc Linh",
+    zaloId: "1nq85luob3xya",
+    email: "lyl312849@gmail.com",
     address: "5F, Building 2, No. 9 Kechuang Avenue, Lilin Town, Zhongkai High-tech Zone, Huizhou, Guangdong, China",
     addressZh: "广东省惠州市仲恺高新区沥林镇科创大道9号（2号厂房）5楼",
     formEndpoint: "",
@@ -148,10 +154,12 @@
       }
     }
     if (typeof window.fbq === "function") {
-      window.fbq("track", (eventType === "whatsapp_click" || eventType === "messenger_click") ? "Contact" : "Lead", { content_name: detail });
+      const isContactEvt = ["whatsapp_click", "messenger_click", "line_click", "zalo_click", "facebook_click"].includes(eventType);
+      window.fbq("track", isContactEvt ? "Contact" : "Lead", { content_name: detail });
     }
     if (typeof window.ttq === "object" && typeof window.ttq.track === "function") {
-      window.ttq.track((eventType === "whatsapp_click" || eventType === "messenger_click") ? "Contact" : "SubmitForm", { content_name: detail });
+      const isContactEvt = ["whatsapp_click", "messenger_click", "line_click", "zalo_click", "facebook_click"].includes(eventType);
+      window.ttq.track(isContactEvt ? "Contact" : "SubmitForm", { content_name: detail });
     }
   }
 
@@ -191,6 +199,9 @@
       if (el.tagName === "A") el.href = "mailto:" + CFG.email;
     });
     document.querySelectorAll("[data-address-display]").forEach((el) => { el.textContent = address; });
+    document.querySelectorAll("[data-line-id]").forEach((el) => { if (CFG.lineId) el.textContent = CFG.lineId; });
+    document.querySelectorAll("[data-zalo-name]").forEach((el) => { if (CFG.zaloName) el.textContent = CFG.zaloName; });
+    document.querySelectorAll("[data-zalo-id]").forEach((el) => { if (CFG.zaloId) el.textContent = CFG.zaloId; });
 
     if (CFG.prices) {
       const sym = CFG.prices.symbol || "$";
@@ -215,8 +226,41 @@
       }
     });
 
+    document.querySelectorAll("[data-line-link]").forEach((link) => {
+      const lUrl = (CFG.lineUrl || "https://line.me/ti/p/ZYuceMzYcw").trim();
+      link.setAttribute("href", lUrl);
+      link.setAttribute("target", "_blank");
+      link.setAttribute("rel", "noopener noreferrer");
+      if (link.dataset.lineBound !== "1") {
+        link.dataset.lineBound = "1";
+        link.addEventListener("click", () => trackConversion("line_click", document.title || "line"));
+      }
+    });
+
+    document.querySelectorAll("[data-zalo-link]").forEach((link) => {
+      const zUrl = (CFG.zaloUrl || "https://zaloapp.com/qr/p/1nq85luob3xya?src=qr").trim();
+      link.setAttribute("href", zUrl);
+      link.setAttribute("target", "_blank");
+      link.setAttribute("rel", "noopener noreferrer");
+      if (link.dataset.zaloBound !== "1") {
+        link.dataset.zaloBound = "1";
+        link.addEventListener("click", () => trackConversion("zalo_click", document.title || "zalo"));
+      }
+    });
+
+    document.querySelectorAll("[data-fb-link]").forEach((link) => {
+      const fUrl = (CFG.facebookUrl || "https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr").trim();
+      link.setAttribute("href", fUrl);
+      link.setAttribute("target", "_blank");
+      link.setAttribute("rel", "noopener noreferrer");
+      if (link.dataset.fbBound !== "1") {
+        link.dataset.fbBound = "1";
+        link.addEventListener("click", () => trackConversion("facebook_click", document.title || "facebook"));
+      }
+    });
+
     document.querySelectorAll("[data-messenger-link]").forEach((link) => {
-      const mUrl = (CFG.messengerUrl || "").trim();
+      const mUrl = (CFG.messengerUrl || CFG.facebookUrl || "").trim();
       if (mUrl) {
         link.setAttribute("href", mUrl);
         link.setAttribute("target", "_blank");

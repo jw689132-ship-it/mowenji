@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <title>밀폐형 칠러 vs 개방형 냉각탑 | BoYuan</title>
+  <meta name="description" content="플라스틱 공장을 위한 밀폐형 냉수 시스템과 개방형 냉각탑 비교: 스케일 영향, 용수 손실, kW/RT 전력 비용 및 2중 루프(투-루프) 설계 가이드입니다.">
+  <link rel="canonical" href="https://moldtempsys.com/ko/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <link rel="alternate" hreflang="x-default" href="https://moldtempsys.com/en/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <link rel="alternate" hreflang="en" href="https://moldtempsys.com/en/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <link rel="alternate" hreflang="ko" href="https://moldtempsys.com/ko/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <link rel="alternate" hreflang="es" href="https://moldtempsys.com/es/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <link rel="alternate" hreflang="vi" href="https://moldtempsys.com/vi/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <link rel="alternate" hreflang="th" href="https://moldtempsys.com/th/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <link rel="alternate" hreflang="id" href="https://moldtempsys.com/id/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <link rel="alternate" hreflang="ms" href="https://moldtempsys.com/ms/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <link rel="alternate" hreflang="hi" href="https://moldtempsys.com/hi/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <link rel="alternate" hreflang="ar" href="https://moldtempsys.com/ar/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <link rel="alternate" hreflang="tr" href="https://moldtempsys.com/tr/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../../assets/images/logo.png?v=2" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png?v=2">
+  <link rel="manifest" href="../../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/chiller-blue.webp?v=20261210" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261217">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="BoYuan">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="밀폐형 칠러 vs 개방형 냉각탑 | BoYuan">
+  <meta property="og:description" content="플라스틱 공장을 위한 밀폐형 냉수 시스템과 개방형 냉각탑 비교: 스케일 영향, 용수 손실, kW/RT 전력 비용 및 2중 루프(투-루프) 설계 가이드입니다.">
+  <meta property="og:url" content="https://moldtempsys.com/ko/resources/closed-loop-vs-open-loop-cooling-systems.html">
+  <meta property="og:image" content="https://moldtempsys.com/assets/images/chiller-blue.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="밀폐형 칠러 vs 개방형 냉각탑 | BoYuan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="밀폐형 칠러 vs 개방형 냉각탑 | BoYuan">
+  <meta name="twitter:description" content="플라스틱 공장을 위한 밀폐형 냉수 시스템과 개방형 냉각탑 비교: 스케일 영향, 용수 손실, kW/RT 전력 비용 및 2중 루프(투-루프) 설계 가이드입니다.">
+  <meta name="twitter:image" content="https://moldtempsys.com/assets/images/chiller-blue.jpg">
+  <meta name="twitter:image:alt" content="밀폐형 칠러 vs 개방형 냉각탑 | BoYuan">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://moldtempsys.com/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "기술 가이드",
+          "item": "https://moldtempsys.com/ko/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "밀폐형 vs 개방형 냉각",
+          "item": "https://moldtempsys.com/ko/resources/closed-loop-vs-open-loop-cooling-systems.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "플라스틱 공장을 위한 밀폐형 냉수 시스템 vs 개방형 냉각탑 시스템",
+      "description": "플라스틱 공장을 위한 밀폐형 냉수 시스템과 개방형 냉각탑 비교: 스케일 영향, 용수 손실, kW/RT 전력 비용 및 2중 루프(투-루프) 설계 가이드입니다.",
+      "image": [
+        "https://moldtempsys.com/assets/images/chiller-blue.jpg"
+      ],
+      "inLanguage": "ko",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-10",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://moldtempsys.com/ko/resources/closed-loop-vs-open-loop-cooling-systems.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "BoYuan Thermal Engineering Team",
+        "url": "https://moldtempsys.com/ko/factory.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://moldtempsys.com/#organization",
+        "name": "BoYuan Refrigeration Equipment Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://moldtempsys.com/assets/images/logo.png",
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "전력 절감을 위해 개방형 냉각탑 용수를 사출 금형에 직접 통과시켜도 됩니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "냉각 유로가 넓고(> 12 mm) 엄격한 화학 수처리가 유지되는 비정밀 후육 범용 제품에 한해서만 가능합니다. 정밀 금형이나 고온다습한 여름철(냉각탑 수온이 32°C–35°C까지 상승)에 개방형 냉각탑 용수를 직접 사용하면 사이클 타임 불균일, 칼슘 스케일, 바이오필름 막힘이 발생하여 칠러 전력 절감액보다 훨씬 큰 생산 손실을 초래합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "냉각탑 팬이 정상 작동하는데도 매년 여름 수랭식 칠러에서 고압 트립이 발생하는 이유는 무엇입니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "먼저 두 가지 원인을 점검하십시오. 첫째는 응축기 튜브 스케일(1 mm 미네랄 층만으로도 응축 온도가 6°C–8°C 상승)이고, 둘째는 높은 냉각탑 어프로치 온도(노즐 막힘, PVC 충진재 오염 또는 냉각탑 용량 부족으로 출구 수온이 34°C–36°C를 초과하는 현상)입니다. 응축기 출구 수온과 냉매 응축 온도의 차이를 측정해 보십시오. 4°C–5°C를 초과하면 튜브 오염을 의미하므로 기계식 브러싱 또는 스케일 제거 세정이 필요합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "개방형 냉각탑은 밀폐형 공랭식 칠러에 비해 용수를 얼마나 더 소비합니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "밀폐형 공랭식 칠러는 초기 충수 이후 사실상 용수 소비량이 없습니다. 반면 연속 가동되는 100 RT(351 kW) 개방형 냉각탑은 24시간마다 10–14 m³의 용수가 증발하며 스케일 방지를 위한 블리드/블로우다운 3–5 m³가 추가되어 연간 약 4,500–6,500 m³의 용수를 소비합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "산업용 칠러와 금형온도조절기(MTC)에서 브레이징 판형 열교환기 누수를 방지하기 위한 수질 기준은 무엇입니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SUS 304 전열판 기준으로 염소 이온 농도를 반드시 50 ppm 미만으로 관리하고(염소 농도가 더 높을 경우 SUS 316L 또는 무동(Copper-free) 판형으로 업그레이드), pH는 7.5–8.5, 총 경도는 CaCO3 기준 100 ppm 미만으로 연수 처리하십시오. 또한 연마성 모래 입자가 좁은 전열판 요철 유로에 끼지 않도록 전단에 40–50 μm 스트레이너를 설치하십시오."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/closed-loop-vs-open-loop-cooling-systems.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+            <a href="../../en/resources/closed-loop-vs-open-loop-cooling-systems.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 및 CE 인증 원천 제조사 · 48시간 글로벌 예비부품 발송</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="topbar-wa">WhatsApp: <span data-wa-display>+86 158 1831 3531</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/logo.png?v=2" alt="BoYuan Logo" class="brand-mark" width="38" height="38" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>BOYUAN</span>
+            <span class="brand-tag" data-brand-tagline>산업용 냉동 및 금형온도조절 시스템</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">제품 소개</a>
+            <a href="../applications.html">적용 분야</a>
+            <a href="../factory.html">공장 및 품질보증</a>
+            <a href="../resources/index.html" class="active">기술 가이드</a>
+            <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+            <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+            <a href="../contact.html">문의하기</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary btn-sm">견적 요청하기</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">제품 소개</a>
+          <a href="../applications.html">적용 분야</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../contact.html">문의하기</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">홈</a> /
+      <a href="index.html">기술 가이드</a> /
+      <strong>밀폐형 vs 개방형 냉각</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">가이드 14 · 산업용 칠러</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">플라스틱 공장을 위한 밀폐형 냉수 시스템 vs 개방형 냉각탑 시스템</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">BoYuan 열제어 엔지니어링 팀 작성 · 2026년 업데이트 · 읽는 시간 7분</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/chiller-blue.webp?v=20261210" type="image/webp"><img src="../../assets/images/chiller-blue.jpg?v=20261210" alt="플라스틱 공장을 위한 밀폐형 냉수 시스템 vs 개방형 냉각탑 시스템" width="1200" height="900" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">엔지니어링 간이 산정 기준</div>
+          <p>미처리 개방형 냉각탑 용수를 정밀 금형 냉각 유로에 직접 순환시키지 마십시오. 칼슘 스케일이 단 1.0 mm만 쌓여도 유로 단면적이 44% 감소하고 성형 사이클 타임이 15–25% 늘어납니다. 공장 냉각 계통을 두 개의 루프로 분리하여 금형에는 밀폐형 냉수(8°C–15°C)를, 사출기 유압 장치와 응축기에는 냉각탑 또는 건식 쿨러(드라이 쿨러) 순환수(28°C–34°C)를 공급하십시오.</p>
+        </div>
+
+      <h2>1. 개방형 증발식 냉각탑 vs 밀폐형 냉수 시스템</h2>
+      <p>모든 플라스틱 공장은 저온 금형 냉각(일반적으로 7°C–20°C)과 중온 설비 냉각(유압 오일 쿨러, 배럴 피드 스로트 및 칠러 응축기, 28°C–35°C)이라는 두 가지 서로 다른 열 구역에서 열을 방출해야 합니다. 개방형 냉각탑은 가열된 공정수를 PVC 충진재 위로 분사하여 외기 기류와 접촉시킴으로써 열을 방출하며, 6°C ΔT당 순환 유량의 약 1.5%–2.0%를 증발시킵니다. 증발 냉각 원리에 의존하므로 출구 수온은 외기 습구 온도 + 3°C–5°C 수준까지만 낮출 수 있어 고온다습한 여름철에는 공급 수온이 31°C–34°C까지 상승합니다.</p>
+      <p>밀폐형 냉수 시스템은 산업용 칠러를 구동원으로 하여 2.5–4.5 bar로 가압된 밀폐 배관망 내부에 방청·수처리된 청정수(또는 글리콜 수용액)를 순환시킵니다. 실외 습도나 45°C에 달하는 여름철 폭염과 무관하게 공급 수온을 7°C–15°C로 일정하게 유지하며, 증발에 따른 용수 손실이 없고 대기 중 분진, 낙엽, 조류(이끼) 등에 전혀 노출되지 않습니다.</p>
+      <ul><li>개방형 냉각탑은 30°C 이상의 방열 조건에서 낮은 kW/RT 소비전력으로 우수한 효율을 발휘하며, 팬 및 펌프 소비전력이 냉동톤(RT)당 0.12–0.20 kW에 불과합니다.</li><li>밀폐형 칠러는 공랭식·수랭식 응축 방식에 따라 0.75–1.15 kW/RT의 전력을 소비하지만, 어떠한 냉각탑으로도 구현할 수 없는 연중 외기 온도 이하의 저온 냉각을 제공합니다.</li><li>하이브리드 밀폐형 냉각탑이나 단열식 건식 쿨러(드라이 쿨러)는 내부 공정수를 밀폐 코일 안에 보호하면서 외부 공기 및 분무수를 이용해 냉각합니다.</li></ul>
+      <h2>2. 플랜트 엔지니어링 항목별 비교</h2>
+      <p>잘못된 냉각 구조를 선택하면 불필요하게 전력 요금이 급증하거나(예: 45°C 유압유 냉각에 기계식 칠러 사용), 미네랄 스케일과 생물학적 오염(바이오 파울링)으로 고가의 사출 금형이 손상됩니다. 아래의 수명주기 엔지니어링 기준에 따라 세 가지 핵심 산업용 냉각 구조를 비교해 보십시오.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>엔지니어링 기준</th><th>밀폐형 공정용 칠러</th><th>개방형 냉각탑</th><th>밀폐형 냉각탑 / 건식 쿨러(드라이 쿨러)</th></tr></thead><tbody>
+            <tr><td>공급 수온</td><td>5°C – 20°C (연중 일정)</td><td>습구 온도 + 4°C (하절기 28°C – 35°C)</td><td>습구 + 6°C (밀폐 증발식) / 건구(DB) + 6°C (건식)</td></tr>
+            <tr><td>금형 내 스케일 및 바이오필름 위험</td><td>거의 없음 (밀폐 수처리 루프)</td><td>심각함 (증발로 미네랄 농축 + 조류 번식)</td><td>거의 없음 (내부 공정 루프 밀폐)</td></tr>
+            <tr><td>보급수량 (100 RT 부하 기준)</td><td>연속 소비량 없음</td><td>13 – 19 m³/일 (증발 + 블로우다운)</td><td>0 m³/일 (건식) / 8 – 12 m³/일 (단열식)</td></tr>
+            <tr><td>소비전력 (kW / RT)</td><td>0.75 – 0.90 (수랭식) / 0.95 – 1.25 (공랭식)</td><td>0.12 – 0.20 kW / RT</td><td>0.18 – 0.30 kW / RT</td></tr>
+            <tr><td>플라스틱 공장 최적 적용 부하</td><td>금형, 사이징 탱크, 금형온도조절기(MTC) 냉각 포트</td><td>사출기 유압 장치, 피드 스로트, 칠러 응축기</td><td>청정 유압 루프 및 온화한 기후의 프리쿨링</td></tr>
+          </tbody></table></div>
+      <h2>3. 오염(파울링)의 숨겨진 비용: 1 mm 스케일이 사이클 타임을 망치는 원리</h2>
+      <p>비용 절감을 중시하는 많은 공장이 개방형 냉각탑 용수를 사출 금형이나 금형온도조절기(MTC) 냉각 포트에 직접 연결한 뒤, 매년 여름마다 사이클 타임이 길어지는 원인을 찾지 못해 어려움을 겪습니다. 개방형 냉각탑은 순수한 H2O만 지속적으로 증발시키므로 엄격한 자동 블로우다운과 약품 투입을 유지하지 않으면 용존 칼슘, 마그네슘, 실리카가 급속히 농축됩니다. 탄산칼슘 스케일의 열전도율은 불과 0.8–2.2 W/m·K로, P20 금형강의 45 W/m·K에 비해 현저히 낮습니다.</p>
+      <p>표준 8 mm 금형 냉각 유로에 반경 방향으로 석회 스케일이 단 1.0 mm만 고착되어도 유효 내경이 6 mm로 축소되어 유로 단면적이 44% 줄어듭니다. 이로 인해 유로가 난류 영역을 벗어나고 전체 열저항이 크게 증가하여 성형 사이클 타임이 15%–25% 길어집니다. 수랭식 칠러의 셸 앤 튜브(Shell-and-Tube) 응축기 내부에서도 동일한 1.0 mm 스케일 층이 응축 온도를 5°C–8°C 상승시켜 압축기 소비전력을 12%–18% 증가시키고 여름철 고압 경보를 유발합니다.</p>
+      <ul><li>연간 냉각탑 보급수 비용을 산정해 보십시오. 24시간 연중 가동되는 100 RT(351 kW) 개방형 냉각탑은 하루 약 10–14 m³의 증발량과 3–5 m³의 블로우다운이 발생하여 연간 5,000 m³ 이상의 용수와 연간 $3,000–$8,000의 살균제 및 스케일 방지제 비용이 소요됩니다.</li><li>개방형 냉각탑의 이물질로부터 브레이징 판형 열교환기(BPHE)를 보호하십시오. 2 mm의 좁은 전열판 유로는 40메시 스트레이너와 청정 밀폐 루프로 격리하지 않으면 빠르게 막힙니다.</li><li>지하수 경도가 CaCO3 기준 350–400 ppm을 초과하거나 수도 요금이 높은 지역에서는 옥외형 공랭식 스크류 칠러가 수랭식 칠러+냉각탑 구성보다 5년 총소유비용(TCO) 측면에서 더 유리한 경우가 많습니다.</li></ul>
+      <h2>4. 플라스틱 공장을 위한 최적의 2중 루프(투-루프) 냉각 구조</h2>
+      <p>선진 사출 성형, 압출 및 블로우 성형 공장은 결코 단일 냉각 루프에 의존하지 않습니다. 각 공정의 정확한 온도 요구 조건에 맞춰 부하를 두 개의 전용 순환 루프로 분리함으로써 정밀 금형을 스케일에 노출시키지 않으면서도 증발식 또는 건식 냉각의 에너지 절감 효과를 극대화합니다.</p>
+      <p>루프 A는 8°C–15°C 밀폐형 냉수 루프로 사출 금형, 블로우 성형 금형, 압출 진공 사이징 탱크 및 금형온도조절기(MTC) 간접 냉각 열교환기를 담당합니다. 루프 B는 28°C–34°C 개방형 냉각탑 또는 밀폐형 건식 쿨러(드라이 쿨러) 루프로 사출기 유압 오일 쿨러, 사출 배럴 피드 스로트, 공기압축기 및 수랭식 칠러 응축기를 담당합니다. 현지 냉각탑 용수의 경도가 높거나 분진이 많은 경우, 개방형 냉각탑과 유압 루프 사이에 가스켓형 스테인리스 판형 열교환기(PHE)를 설치하여 세정이 용이한 PHE에만 오염수가 통과하도록 분리하십시오.</p>
+      <ul><li>45°C 유압 오일 쿨러를 10°C 칠러 루프에 절대 연결하지 마십시오. 기계식 냉동으로 유압 장치를 냉각하면 냉각탑이나 건식 쿨러(드라이 쿨러) 대비 4배에서 5배나 많은 전력을 낭비하게 됩니다.</li><li>개방형 냉각탑에 자동 전기전도도(TDS) 블로우다운 밸브를 추가하여 농축 배수(Cycles of Concentration)를 3.5–5.0 범위로 자동 유지하십시오.</li><li>동절기 외기 온도가 10°C 이하로 내려가는 기후에서는 건식 쿨러(드라이 쿨러)에 프리쿨링 판형 열교환기를 추가하여 연간 3–5개월간 칠러 압축기 가동을 바이패스할 수 있습니다.</li></ul>
+      <h2>5. 밀폐형 냉수 루프 및 개방형 냉각탑 수질 관리 기준</h2>
+      <p>밀폐형 냉수 루프라도 SUS 304/316 브레이징 판형 증발기, 주철 펌프 케이싱 및 탄소강 헤더를 갈바닉 부식이나 염소 이온 공식(피팅 부식)으로부터 보호하려면 초기 수질 처리와 정기적인 점검이 필요합니다. 시운전 시와 이후 분기마다 아래의 엔지니어링 기준치에 따라 수질을 검증하십시오.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>수질 관리 항목</th><th>밀폐형 냉수 / MTC 순환수</th><th>개방형 냉각탑 용수</th><th>기준 이탈 시 주요 위험</th></tr></thead><tbody>
+            <tr><td>pH 값 (25°C 기준)</td><td>7.5 – 8.5</td><td>7.0 – 8.5</td><td>산성 부식 (&lt; 6.8) 또는 급격한 CaCO3 스케일 생성 (&gt; 8.8)</td></tr>
+            <tr><td>총 경도 (CaCO3 기준)</td><td>&lt; 100 ppm (연수 처리)</td><td>&lt; 200 ppm</td><td>금형 냉각 유로 및 응축기 튜브 내부 석회 스케일 축적</td></tr>
+            <tr><td>염소 이온 (Cl⁻)</td><td>&lt; 50 ppm (SUS 304) / &lt; 150 ppm (SUS 316)</td><td>&lt; 150 ppm</td><td>판형 증발기의 응력 부식 공식(피팅) 및 천공</td></tr>
+            <tr><td>전기전도도</td><td>&lt; 500 μS/cm</td><td>&lt; 1,500 μS/cm</td><td>높은 용존 고형물로 인한 갈바닉 부식 가속</td></tr>
+            <tr><td>부유물질(SS) / 여과 기준</td><td>&lt; 10 ppm (50 μm 사이드 스트림 여과)</td><td>&lt; 25 ppm (모래/백 필터)</td><td>MTC 솔레노이드 밸브, 판형 열교환기 유로 및 유량계 막힘</td></tr>
+          </tbody></table></div>
+
+        <h2 style="margin-top:42px;">자주 묻는 질문</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>전력 절감을 위해 개방형 냉각탑 용수를 사출 금형에 직접 통과시켜도 됩니까?</span><span class="faq-plus">+</span></summary><p>냉각 유로가 넓고(&gt; 12 mm) 엄격한 화학 수처리가 유지되는 비정밀 후육 범용 제품에 한해서만 가능합니다. 정밀 금형이나 고온다습한 여름철(냉각탑 수온이 32°C–35°C까지 상승)에 개방형 냉각탑 용수를 직접 사용하면 사이클 타임 불균일, 칼슘 스케일, 바이오필름 막힘이 발생하여 칠러 전력 절감액보다 훨씬 큰 생산 손실을 초래합니다.</p></details>
+        <details class="faq-item"><summary><span>냉각탑 팬이 정상 작동하는데도 매년 여름 수랭식 칠러에서 고압 트립이 발생하는 이유는 무엇입니까?</span><span class="faq-plus">+</span></summary><p>먼저 두 가지 원인을 점검하십시오. 첫째는 응축기 튜브 스케일(1 mm 미네랄 층만으로도 응축 온도가 6°C–8°C 상승)이고, 둘째는 높은 냉각탑 어프로치 온도(노즐 막힘, PVC 충진재 오염 또는 냉각탑 용량 부족으로 출구 수온이 34°C–36°C를 초과하는 현상)입니다. 응축기 출구 수온과 냉매 응축 온도의 차이를 측정해 보십시오. 4°C–5°C를 초과하면 튜브 오염을 의미하므로 기계식 브러싱 또는 스케일 제거 세정이 필요합니다.</p></details>
+        <details class="faq-item"><summary><span>개방형 냉각탑은 밀폐형 공랭식 칠러에 비해 용수를 얼마나 더 소비합니까?</span><span class="faq-plus">+</span></summary><p>밀폐형 공랭식 칠러는 초기 충수 이후 사실상 용수 소비량이 없습니다. 반면 연속 가동되는 100 RT(351 kW) 개방형 냉각탑은 24시간마다 10–14 m³의 용수가 증발하며 스케일 방지를 위한 블리드/블로우다운 3–5 m³가 추가되어 연간 약 4,500–6,500 m³의 용수를 소비합니다.</p></details>
+        <details class="faq-item"><summary><span>산업용 칠러와 금형온도조절기(MTC)에서 브레이징 판형 열교환기 누수를 방지하기 위한 수질 기준은 무엇입니까?</span><span class="faq-plus">+</span></summary><p>SUS 304 전열판 기준으로 염소 이온 농도를 반드시 50 ppm 미만으로 관리하고(염소 농도가 더 높을 경우 SUS 316L 또는 무동(Copper-free) 판형으로 업그레이드), pH는 7.5–8.5, 총 경도는 CaCO3 기준 100 ppm 미만으로 연수 처리하십시오. 또한 연마성 모래 입자가 좁은 전열판 요철 유로에 끼지 않도록 전단에 40–50 μm 스트레이너를 설치하십시오.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">칠러 또는 냉각탑 업그레이드를 계획하고 계십니까?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">사출기 보유 목록, 하절기 습구 온도 및 현지 용수 경도를 보내주시면 당사 엔지니어가 에너지 절감형 2중 루프 냉각 제안서를 설계해 드립니다.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="냉각 루프 제안서 요청" class="btn btn-primary btn-sm">공장 직거래 견적 요청 →</button>
+            <a data-wa-msg="안녕하세요 BoYuan 담당자님, 밀폐형 vs 개방형 냉각 시스템에 관한 가이드 14를 읽었으며 당사 공장의 냉수 루프 및 냉각탑 루프 설계에 엔지니어링 지원을 요청드립니다." class="btn btn-wa btn-sm">WhatsApp 엔지니어 상담</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">제품 소개</span>
+            <h2 class="h2">본 공정 권장 설비</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">전체 20종 모델 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-screw-water.webp?v=20261210" type="image/webp"><img src="../../assets/images/chiller-screw-water.jpg?v=20261210" alt="BoYuan WCS 시리즈 중앙 수랭식 트윈 스크류 칠러" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WCS 시리즈 · 대용량 중앙 냉각 플랜트</div>
+              <h3><a href="../products/water-cooled-screw-chiller.html">수랭식 스크류 칠러 (WCS 시리즈)</a></h3>
+              <p>Hanbell 또는 Bitzer 압축기와 Siemens PLC 제어를 탑재하여 공장 전체의 24시간 연속 냉각을 지원하는 40–200 HP 중앙 수랭식 트윈 스크류 칠러입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">용량: 40–200 HP</span><span class="submodel-chip">냉각 부하: 135–675 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 USD~</span>
+                <a href="../products/water-cooled-screw-chiller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/air-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-screw-air.webp?v=20261210" type="image/webp"><img src="../../assets/images/chiller-screw-air.jpg?v=20261210" alt="BoYuan ACS 시리즈 옥외용 공랭식 트윈 스크류 산업용 칠러" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">ACS 시리즈 · 냉각탑 불필요 옥외형 중앙 냉각 설비</div>
+              <h3><a href="../products/air-cooled-screw-chiller.html">공랭식 스크류 칠러 (ACS 시리즈)</a></h3>
+              <p>플라스틱 및 산업 플랜트의 냉각탑 없는 중앙 냉각수 순환 계통을 위해 설계된 30–160 HP 내후성 옥외용 공랭식 트윈 스크류 칠러입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">용량: 30–160 HP</span><span class="submodel-chip">냉각 부하: 90–475 kW</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 USD~</span>
+                <a href="../products/air-cooled-screw-chiller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/tropical-48c-industrial-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-screw-air.webp?v=20261210" type="image/webp"><img src="../../assets/images/chiller-screw-air.jpg?v=20261210" alt="BoYuan AC-T48 48°C 고온·열대기후 대응 공랭식 산업용 칠러" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC-T48 시리즈 · 정격 T3 고온 외기 전용 사양</div>
+              <h3><a href="../products/tropical-48c-industrial-chiller.html">48°C 열대기후 대응 칠러 (AC-T48 시리즈)</a></h3>
+              <p>R134a 압축기와 대용량 에폭시 코팅 응축기를 적용해 외기 48°C까지 정격 운전하며 하절기 고압 트립을 원천 차단하는 정격 T3 열대기후 대응 산업용 칠러입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">최대 외기 온도: 최대 48°C (T3)</span><span class="submodel-chip">REFRIGERANT: 저압형 R134a</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 USD~</span>
+                <a href="../products/tropical-48c-industrial-chiller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">기술 가이드</span>
+            <h2 class="h2">관련 엔지니어링 가이드</h2>
+          </div>
+          <a href="index.html" class="text-link">전체 16개 가이드 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>산업용 칠러</span><span>가이드 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">공랭식 vs. 수랭식 산업용 칠러: 5년 전력비, 용수비 및 총소유비용(TCO) 비교</a></h3>
+              <p>공랭식과 수랭식 산업용 칠러를 5년 소비전력, 냉각탑 증발 수량, 수처리 약품 비용 및 40–60 HP TCO 역전 구간 기준으로 정밀 비교합니다.</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>산업용 칠러</span><span>가이드 07</span></div>
+              <h3><a href="chiller-high-pressure-alarm-troubleshooting.html">산업용 칠러 고압·유량·동파 알람: 근본 원인 및 현장 조치 가이드</a></h3>
+              <p>냉매 압력 기준치, 응축기 어프로치 점검 및 안전한 현장 수리 절차를 활용해 산업용 칠러의 고압, 저유량 및 증발기 동파 방지 알람을 정확히 진단하고 해결하십시오.</p>
+            </div>
+            <a href="chiller-high-pressure-alarm-troubleshooting.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>플랜트 엔지니어링</span><span>가이드 16</span></div>
+              <h3><a href="central-auxiliary-plant-layout-guide.html">10–50대 사출 성형 공장을 위한 중앙 칠러, MTC 및 분쇄 재생 시스템 설계</a></h3>
+              <p>10–50대 사출기 규모를 대상으로 N+1 중앙 냉수 루프, 버퍼 탱크, 역환수 배관 헤더, 사출기별 MTC 스테이션 및 방음 분쇄실 아키텍처를 설계하십시오.</p>
+            </div>
+            <a href="central-auxiliary-plant-layout-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>BOYUAN</span> Refrigeration Equipment Co., Ltd.</span>
+        <span>
+          <a href="../index.html">홈</a> ·
+          <a href="../products/index.html">제품 소개</a> ·
+          <a href="../resources/index.html">기술 가이드</a> ·
+          <a href="../applications.html">적용 분야</a> ·
+          <a href="../factory.html">공장 및 품질보증</a> ·
+          <a href="../contact.html">문의하기</a> ·
+          <a href="../privacy.html">개인정보 처리방침 및 약관</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Email: <a data-email-display href="mailto:lyl312849@gmail.com">lyl312849@gmail.com</a></span>
+        <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer">LINE (ID: <span data-line-id>ZYuceMzYcw</span>)</a>
+        <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer">Zalo (<span data-zalo-name>Lý Ngọc Linh</span> · ID: <span data-zalo-id>1nq85luob3xya</span>)</a>
+        <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>무료 엔지니어링 용량 계산 도구:</span>
+        <a href="../tools/mtc-power-calculator.html">금형온도조절기 kW 용량 계산기</a>
+        <a href="../tools/chiller-sizing-calculator.html">칠러 용량 선정 계산기</a>
+        <span style="margin-left:8px;">글로벌 수출 시장:</span>
+        <a href="../markets/mexico-latam.html">멕시코 및 중남미</a>
+        <a href="../markets/middle-east.html">중동 및 북아프리카(MENA)</a>
+        <a href="../markets/southeast-asia.html">동남아시아</a>
+        <a href="../markets/india.html">인도</a>
+        <a href="../markets/turkey.html">튀르키예</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/closed-loop-vs-open-loop-cooling-systems.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../en/resources/closed-loop-vs-open-loop-cooling-systems.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../ko/resources/closed-loop-vs-open-loop-cooling-systems.html" hreflang="ko" data-footer-lang="ko" class="active" aria-current="page">한국어</a>
+        <a href="../../es/resources/closed-loop-vs-open-loop-cooling-systems.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/closed-loop-vs-open-loop-cooling-systems.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/closed-loop-vs-open-loop-cooling-systems.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/closed-loop-vs-open-loop-cooling-systems.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/closed-loop-vs-open-loop-cooling-systems.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/closed-loop-vs-open-loop-cooling-systems.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/closed-loop-vs-open-loop-cooling-systems.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/closed-loop-vs-open-loop-cooling-systems.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+    <aside class="intl-float-dock" aria-label="Direct Instant Messaging & Facebook">
+    <div class="intl-float-item">
+      <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="intl-float-btn intl-float-btn--wa" aria-label="Chat on WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>WhatsApp</span></a>
+    </div>
+    <div class="intl-float-item">
+      <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--line" aria-label="Add on LINE"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.4 10.6C19.4 6.9 15.8 4 11.4 4S3.4 6.9 3.4 10.6c0 3.3 2.9 6 6.8 6.5.3.1.6.2.7.5.1.2 0 .6 0 .8l-.1.7c0 .2-.2.8.7.4 1-.4 5.2-3 7.1-5.2 1.3-1.4 1.8-2.6 1.8-3.7Z"/></svg><span>LINE QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="LINE QR Code">
+        <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="BoYuan LINE QR Code" width="640" height="640" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">LINE QR 스캔</div>
+        <div class="intl-qr-pop-sub">ID: <span data-line-id>ZYuceMzYcw</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--zalo" aria-label="Chat on Zalo"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.9 1.5 5.5 3.8 7.2L4.9 22l3.8-1.6c1 .3 2.1.5 3.3.5 5.5 0 10-4.1 10-9.2S17.5 2 12 2Zm-3.6 7.5h4.3v1.1l-2.7 3.3h2.8V15H8.3v-1.1l2.7-3.3H8.4V9.5Zm7.2 5.5c-1.5 0-2.6-1-2.6-2.6s1.1-2.6 2.6-2.6 2.6 1 2.6 2.6-1.1 2.6-2.6 2.6Z"/></svg><span>Zalo QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="Zalo QR Code">
+        <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="BoYuan Zalo QR Code - Lý Ngọc Linh" width="640" height="975" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">Zalo · <span data-zalo-name>Lý Ngọc Linh</span></div>
+        <div class="intl-qr-pop-sub">ID: <span data-zalo-id>1nq85luob3xya</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--fb" aria-label="Visit Official Facebook Page"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg><span>Facebook</span></a>
+    </div>
+  </aside>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary">견적 요청</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">공장 직출고 견적</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">공장 직출고 견적 요청</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">담당 응용 엔지니어가 영업시간 기준 1시간 이내에 기술 사양서와 공장 직출고 견적을 회신해 드립니다.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="성함 *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / 연락처 (국가번호 포함) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="회사 이메일 *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="희망 모델, 용량(kW/HP), 현지 전압(예: 380V 60Hz / 220V 60Hz / 440V 60Hz) 및 수량을 입력해 주세요..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">공장 직출고 견적 문의 제출 →</button>
+        </form>
+        <div class="modal-divider">또는 WhatsApp으로 바로 상담</div>
+        <div class="modal-social-row">
+          <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">WhatsApp</a>
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-sm">LINE</a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="btn btn-zalo btn-sm">Zalo</a>
+          <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn btn-fb btn-sm">Facebook</a>
+        </div>
+        <div class="modal-qr-strip">
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="LINE QR" width="640" height="640" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>LINE QR</strong><span>ID: <span data-line-id>ZYuceMzYcw</span></span></div>
+          </a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="Zalo QR" width="640" height="975" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>Zalo · <span data-zalo-name>Lý Ngọc Linh</span></strong><span>ID: <span data-zalo-id>1nq85luob3xya</span></span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js?v=20261217" defer></script>
+  <script src="../../assets/js/locales/ko.js" defer></script>
+  <script src="../../assets/js/i18n.js?v=20261217" defer></script>
+  <script src="../../assets/js/main.js?v=20261217" defer></script>
+</body>
+</html>

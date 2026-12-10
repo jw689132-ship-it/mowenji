@@ -15,6 +15,7 @@
   const LANGUAGES = [
     { code: "zh", htmlLang: "zh-CN", short: "中文", nativeName: "简体中文", region: "中国 / 华语区", dir: "ltr" },
     { code: "en", htmlLang: "en", short: "EN", nativeName: "English", region: "Global / SG / PH", dir: "ltr" },
+    { code: "ko", htmlLang: "ko", short: "KO", nativeName: "한국어", region: "대한민국 · Korea", dir: "ltr" },
     { code: "es", htmlLang: "es", short: "ES", nativeName: "Español", region: "México / LatAm", dir: "ltr" },
     { code: "vi", htmlLang: "vi", short: "VI", nativeName: "Tiếng Việt", region: "Việt Nam · SEA", dir: "ltr" },
     { code: "th", htmlLang: "th", short: "TH", nativeName: "ไทย", region: "ประเทศไทย · SEA", dir: "ltr" },
@@ -29,6 +30,7 @@
 
   const COUNTRY_TO_LANG = {
     CN: "zh", HK: "zh", MO: "zh", TW: "zh",
+    KR: "ko",
     VN: "vi",
     TH: "th",
     ID: "id", BN: "id",
@@ -47,6 +49,7 @@
 
   const COUNTRY_NAMES = {
     CN: "China", HK: "Hong Kong", MO: "Macau", TW: "Taiwan",
+    KR: "South Korea",
     VN: "Vietnam", TH: "Thailand", ID: "Indonesia", MY: "Malaysia", SG: "Singapore", PH: "Philippines",
     MX: "Mexico", AR: "Argentina", CL: "Chile", CO: "Colombia", PE: "Peru", ES: "Spain",
     IN: "India",
@@ -58,6 +61,7 @@
   const TZ_TO_COUNTRY = {
     "Asia/Shanghai": "CN", "Asia/Chongqing": "CN", "Asia/Harbin": "CN", "Asia/Urumqi": "CN",
     "Asia/Hong_Kong": "HK", "Asia/Macau": "MO", "Asia/Taipei": "TW",
+    "Asia/Seoul": "KR",
     "Asia/Ho_Chi_Minh": "VN", "Asia/Saigon": "VN",
     "Asia/Bangkok": "TH",
     "Asia/Jakarta": "ID", "Asia/Makassar": "ID", "Asia/Jayapura": "ID", "Asia/Pontianak": "ID",

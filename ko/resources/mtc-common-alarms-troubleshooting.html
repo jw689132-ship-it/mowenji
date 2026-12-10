@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-common-alarms-troubleshooting.html">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <title>금형온도조절기 알람 현장 점검 가이드 | BoYuan</title>
+  <meta name="description" content="BoYuan의 현장 트러블슈팅 점검표로 역상, 저압, 펌프 과부하, 과열, 승온 지연 등 MTC 알람을 신속하게 진단하십시오.">
+  <link rel="canonical" href="https://moldtempsys.com/ko/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="x-default" href="https://moldtempsys.com/en/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="en" href="https://moldtempsys.com/en/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ko" href="https://moldtempsys.com/ko/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="es" href="https://moldtempsys.com/es/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="vi" href="https://moldtempsys.com/vi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="th" href="https://moldtempsys.com/th/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="id" href="https://moldtempsys.com/id/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ms" href="https://moldtempsys.com/ms/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="hi" href="https://moldtempsys.com/hi/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="ar" href="https://moldtempsys.com/ar/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="alternate" hreflang="tr" href="https://moldtempsys.com/tr/resources/mtc-common-alarms-troubleshooting.html">
+  <link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../../assets/images/logo.png?v=2" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png?v=2">
+  <link rel="manifest" href="../../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-water.webp?v=20261210" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261217">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="BoYuan">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="금형온도조절기 알람 현장 점검 가이드 | BoYuan">
+  <meta property="og:description" content="BoYuan의 현장 트러블슈팅 점검표로 역상, 저압, 펌프 과부하, 과열, 승온 지연 등 MTC 알람을 신속하게 진단하십시오.">
+  <meta property="og:url" content="https://moldtempsys.com/ko/resources/mtc-common-alarms-troubleshooting.html">
+  <meta property="og:image" content="https://moldtempsys.com/assets/images/mtc-water.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="금형온도조절기 알람 현장 점검 가이드 | BoYuan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="금형온도조절기 알람 현장 점검 가이드 | BoYuan">
+  <meta name="twitter:description" content="BoYuan의 현장 트러블슈팅 점검표로 역상, 저압, 펌프 과부하, 과열, 승온 지연 등 MTC 알람을 신속하게 진단하십시오.">
+  <meta name="twitter:image" content="https://moldtempsys.com/assets/images/mtc-water.jpg">
+  <meta name="twitter:image:alt" content="금형온도조절기 알람 현장 점검 가이드 | BoYuan">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://moldtempsys.com/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "기술 가이드",
+          "item": "https://moldtempsys.com/ko/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MTC 주요 알람 트러블슈팅",
+          "item": "https://moldtempsys.com/ko/resources/mtc-common-alarms-troubleshooting.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "금형온도조절기 주요 알람 및 현장 트러블슈팅 체크리스트",
+      "description": "BoYuan의 현장 트러블슈팅 점검표로 역상, 저압, 펌프 과부하, 과열, 승온 지연 등 MTC 알람을 신속하게 진단하십시오.",
+      "image": [
+        "https://moldtempsys.com/assets/images/mtc-water.jpg"
+      ],
+      "inLanguage": "ko",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-10",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://moldtempsys.com/ko/resources/mtc-common-alarms-troubleshooting.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "BoYuan Thermal Engineering Team",
+        "url": "https://moldtempsys.com/ko/factory.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://moldtempsys.com/#organization",
+        "name": "BoYuan Refrigeration Equipment Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://moldtempsys.com/assets/images/logo.png",
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "화면 표시 온도는 정상인데 수식 MTC에서 고온(OH) 알람이 계속 트립되는 이유는 무엇입니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "대개 에어 포켓이나 금형 유로 막힘으로 히터 배럴 내부에서 국부 정체 비등이 발생했거나, PID 출력이 꺼진 뒤에도 단락된 무접점 릴레이(SSR)가 히터에 계속 전원을 인가하고 있기 때문입니다. 수동 EGO 안전 서모스탯을 리셋하기 전에 PID 출력 OFF 상태에서 히터 상전류를 측정하고 원활한 회수 유량을 확인하십시오."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MTC가 75°C까지는 빠르게 오르다가 멈추고 95°C 설정 온도에 도달하지 못합니다. 원인이 무엇입니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "먼저 가열 중 냉각 드레인 배관을 확인하십시오. 스케일 알갱이가 냉각 솔레노이드 다이어프램에 끼어 미세하게 열려 있으면 냉수가 계속 유입되어 최고 온도가 제한됩니다. 둘째, 히터 3상 전류를 모두 클램프 측정하십시오. 히터 1상이 단선되면 12 kW 장비가 8 kW로 떨어져 고온 구간 금형 열손실을 이기지 못합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "유식 MTC가 정확히 105°C 부근에서 심하게 덜컹거리는 소음을 내며 압력이 떨어지는 이유는 무엇입니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "열매체유 내부에 혼입된 수분이나 수압 테스트 후 금형 유로에 남은 잔류수가 비등하면서 발생하는 전형적인 증기 캐비테이션 현상입니다. 에어 벤트/배기 밸브를 살짝 연 상태로 105°C–115°C에서 수분이 모두 증발하고 압력이 안정될 때까지 유지하십시오. 또한 유식 MTC를 연결하기 전에는 반드시 압축 공기로 금형 내부 수분을 완전히 불어내야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "120°C 또는 180°C 수식 MTC에 일반 수돗물을 사용해도 됩니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "처리되지 않은 경수 수돗물은 3–6개월 만에 히터 시스와 판형 열교환기에 단열성 탄산칼슘 스케일을 형성하며, 특히 90°C 이상에서는 스케일 생성이 기하급수적으로 가속됩니다. SUS 304 배관과 솔레노이드 밸브 보호를 위해 연수(<50–100 ppm CaCO₃) 또는 부식방지제가 첨가된 밀폐 순환 처리수를 사용하십시오."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+            <a href="../../en/resources/mtc-common-alarms-troubleshooting.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 및 CE 인증 원천 제조사 · 48시간 글로벌 예비부품 발송</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="topbar-wa">WhatsApp: <span data-wa-display>+86 158 1831 3531</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/logo.png?v=2" alt="BoYuan Logo" class="brand-mark" width="38" height="38" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>BOYUAN</span>
+            <span class="brand-tag" data-brand-tagline>산업용 냉동 및 금형온도조절 시스템</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">제품 소개</a>
+            <a href="../applications.html">적용 분야</a>
+            <a href="../factory.html">공장 및 품질보증</a>
+            <a href="../resources/index.html" class="active">기술 가이드</a>
+            <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+            <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+            <a href="../contact.html">문의하기</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary btn-sm">견적 요청하기</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">제품 소개</a>
+          <a href="../applications.html">적용 분야</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../contact.html">문의하기</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">홈</a> /
+      <a href="index.html">기술 가이드</a> /
+      <strong>MTC 주요 알람 트러블슈팅</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">가이드 05 · 금형 온도 제어</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">금형온도조절기 주요 알람 및 현장 트러블슈팅 체크리스트</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">BoYuan 열제어 엔지니어링 팀 작성 · 2026년 업데이트 · 읽는 시간 7분</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-water.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-water.jpg?v=20261210" alt="금형온도조절기 주요 알람 및 현장 트러블슈팅 체크리스트" width="1200" height="900" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">신속 현장 점검 원칙</div>
+          <p>금형온도조절기 알람의 75% 이상은 Y-스트레이너 막힘 또는 금형 밸브 잠김으로 인한 유량 부족, 2.0 bar 미만의 급수 압력, 미세하게 열린 상태로 고착된 냉각 솔레노이드 밸브, 느슨해진 3상 히터 단자 등 단 4가지 현장 요인에서 비롯됩니다. 절대로 안전 인터록을 우회하거나 과열 트립을 반복 리셋하지 말고, 클램프 미터·압력계·회수 라인 ΔT 점검으로 5–10분 내에 전기 또는 유압 근본 원인을 분리해 내십시오.</p>
+        </div>
+
+      <h2>1. 7포인트 MTC 안전 인터록 시스템이 공장을 보호하는 원리</h2>
+      <p>Schneider/Omron 전장 부품을 채택한 산업용 금형온도조절기는 상순(역상), 급수 압력/유면 레벨, 펌프 열동 과부하, 기계식 과열 차단(EGO 모세관 서모스탯), PID 상한 알람, 릴리프 밸브 과압, 비상 정지 등 7포인트 안전 인터록 회로를 통합합니다. 모든 트립 보호 기능은 치명적인 히터 공운전(드라이 파이어링), 펌프 씰 소손, 증기 분출, 열매체유 발화를 방지하기 위해 작동합니다.</p>
+      <p>작업 중 MTC가 정지하면 담당자는 주전원을 껐다 켜기 전에 반드시 정확한 알람 표시등을 기록하고, 전면 패널 시스템 압력계와 공급·회수 온도를 모두 확인해야 합니다. 활성 고장을 맹목적으로 리셋하면 진단 단서가 사라지며, 히터 배럴에 에어가 찬 상태라면 15초 만에 히터 소자가 소손·융착될 수 있습니다.</p>
+      <ul><li>먼저 유압 기본 사항을 확인하십시오: 금형 공급/회수 볼밸브가 완전히 열려 있고 시스템 압력이 2.0–4.5 bar(수식) 또는 1.5–3.5 bar(유식) 범위인지 점검합니다.</li><li>절대로 압력 스위치, 플로트 스위치, EGO 상한 서모스탯을 점퍼(단락) 처리하지 마십시오. 12 kW 튜브 히터가 공운전되면 수초 만에 스테인리스 시스가 파손됩니다.</li><li>가압 수식(&gt;95°C) 또는 열매체유(&gt;80°C) 유니온이나 스트레이너를 분해하기 전에는 반드시 자동 냉각 사이클을 가동해 60°C 이하로 식히고 배관 잔압을 완전히 제거하십시오.</li></ul>
+      <h2>2. MTC 주요 알람 진단 및 현장 조치 마스터 매트릭스</h2>
+      <p>아래 현장 진단표를 활용하여 수식 및 유식 MTC에서 가장 빈번한 7가지 알람의 핵심 원인과 검증된 조치 방법을 즉시 확인하십시오.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>알람 / 증상</th><th>주요 근본 원인</th><th>신속 현장 확인법</th><th>조치 방법</th></tr></thead><tbody>
+            <tr><td>역상 / 결상 (REV)</td><td>설치 시 3상 전원 상순 오결선, 메인 퓨즈 단선, L1/L2/L3 단자 느슨함</td><td>L1-L2, L2-L3, L1-L3 선간 전압 측정(±5% 이내 평형 유지 필수)</td><td>주전원 차단(LOTO) 후 인입 3상 중 임의의 2개 상선 맞바꿈(PE 접지선 절대 건드리지 말 것), 단자 재체결</td></tr>
+            <tr><td>저수압 / 저유압 또는 레벨 부족 (LOW-P)</td><td>급수 압력 1.5 bar 미만, 급수 밸브 잠김, Y-스트레이너 막힘, 플로트 스위치 이하 오일 누유</td><td>입구 급수 압력계(목표 2–4 bar) 및 오일 팽창 탱크 유면계 확인</td><td>급수 밸브 개방, 40메쉬 Y-스트레이너 청소, 잔류 에어 배기 또는 동일 규격 열매체유 보충</td></tr>
+            <tr><td>펌프 과부하 트립 (PUMP-OL)</td><td>금형 유로 막힘(배압 &gt;6 bar), 스케일로 인한 축봉(샤프트 씰) 고착, 열동 릴레이 설정 이탈</td><td>클램프 미터로 펌프 운전 전류를 측정하여 모터 명판 정격 전류(FLA)와 비교</td><td>막힌 금형 유로 세척, 퀵 커플러 점검, 임펠러 확인, 냉각 후 과부하 릴레이 리셋</td></tr>
+            <tr><td>과열 / EGO 상한 차단 (OH)</td><td>전자접촉기 융착 또는 SSR 단락 고착, 히터 내부 에어 포켓, 냉각수 유량 단절</td><td>PID 가열 LED가 꺼진 상태에서 히터 배선을 클램프 측정 — 전류가 흐르면 SSR/접촉기 단락 확정</td><td>고장 SSR/접촉기 교체, 에어 퍼지, 냉각수 유량 확인 후 EGO 스위치 수동 리셋</td></tr>
+            <tr><td>승온 지연 / 설정 온도 미달</td><td>냉각 솔레노이드 밸브 누수로 온수 드레인 유출, 히터 1상 단선, 형판 단열판 미설치</td><td>가열 중 냉각 드레인 배관 촉수 또는 적외선 온도계 측정 — 뜨거우면 솔레노이드 시트 누수</td><td>냉각 솔레노이드 다이어프램/시트 분해 및 스케일 제거, 히터 3상 전체 저항 측정</td></tr>
+            <tr><td>온도 헌팅 (±2°C ~ ±5°C)</td><td>판형 열교환기 스케일 부착, 냉각수 입구 온도 &gt;35°C, 과도한 급수 압력(&gt;6 bar), PID 파라미터 불량</td><td>성형 사이클 중 냉각수 입구 온도 및 공급-회수 ΔT 기록</td><td>열교환기 세관(스케일 제거), 3 bar 감압 밸브 설치, 부하 상태에서 PID 오토튜닝(AT) 실행</td></tr>
+            <tr><td>오일 압력 떨림 / 캐비테이션 소음</td><td>열매체유 내 수분 혼입으로 100°C 부근 비등 발생, 흡입 스트레이너 막힘</td><td>100°C–120°C 구간에서 펌프의 자갈 구르는 듯한 소음 및 압력계 바늘 떨림 확인</td><td>증기가 완전히 빠질 때까지 105°C–115°C 탈수 배기 사이클 운전, 열화된 열매체유 교체</td></tr>
+          </tbody></table></div>
+      <h2>3. 대부분 고장을 해결하는 3가지 5분 현장 계측 테스트</h2>
+      <p>예비 부품을 주문하거나 설비를 라인에서 철거하기 전에 아래 세 가지 신속 계측 점검을 실시하십시오. 이 세 가지 테스트만으로 전기적 결함과 유압·금형측 유로 막힘을 거의 100% 정확도로 구분할 수 있습니다.</p>
+      <p>첫째, 3상 히터 클램프 전류 테스트를 실시합니다. 평형 380V 3상 히터의 정상 선전류는 I = (P_kW × 1,000) ÷ (1.732 × 380) ≈ kW당 1.52 A입니다(예: 12 kW 히터는 상당 약 18.2 A, 480V에서는 kW × 1.20 A). 특정 상에서 0 A가 측정되면 히터 퓨즈 단선, 접촉기 접점 소손 또는 히터 소자 단선을 즉시 확인할 수 있습니다.</p>
+      <ul><li>냉각 드레인 촉수 / 적외선 온도 점검: MTC가 가열 중일 때 냉각 배수 배관은 반드시 상온을 유지해야 합니다. 배수관이 따뜻하다면 냉각 솔레노이드 밸브가 고온 루프로 냉수를 누설하고 있다는 증거이며, 이는 전체 '가열 약함' 민원의 약 30%를 차지합니다.</li><li>공급-회수 ΔT 점검: 접촉식 온도계로 금형 매니폴드 입구와 출구 배관을 측정합니다. 정상 루프는 ΔT가 1°C–3°C이며, ΔT가 6°C를 초과하면 꺾인 호스, 과소 규격 퀵 커플러 또는 금형 내부 석회 스케일로 인한 심각한 유량 부족을 의미합니다.</li><li>SSR 단락 점검: 무접점 릴레이(SSR)는 개방(단선)보다 단락(상시 도통) 상태로 고장 나는 경우가 더 많습니다. PID 출력 램프가 꺼져 있는데도 온도가 설정값을 넘어 계속 상승한다면 즉시 히터 상전류를 측정하고 주전원을 차단하여 과열 트립을 방지하십시오.</li></ul>
+      <h2>4. 금형측 유로 막힘 vs. MTC 자체 고장 판별법</h2>
+      <p>실제 막힘은 금형 내부나 연결 호스에 있는데도 현장 작업자가 금형온도조절기 고장으로 오인하는 경우가 매우 많습니다. 바이패스 루프 테스트를 이용하면 60초 만에 MTC 자체 고장과 금형측 저항을 명확히 구분할 수 있습니다.</p>
+      <p>장비를 50°C 이하로 냉각한 뒤 금형 호스를 분리하고, 깨끗하고 짧은 고온용 점퍼 호스로 MTC 공급 포트와 회수 포트를 직접 연결하십시오. 펌프를 재가동했을 때 시스템 압력이 2.0–3.0 bar로 안정되고 펌프 전류가 명판 정격으로 돌아오며 승온이 매끄럽게 설정값을 추종한다면 MTC는 정상이며, 원인은 스케일이 낀 금형 유로, 고장 난 체크밸브형 퀵 커플러 또는 눌린 호스에 있습니다.</p>
+      <ul><li>고압 표시(&gt;5.5 bar) + 큰 회수 ΔT = 막힌 금형 유로 또는 노후 고무 호스 내부 라이너 박리·폐색.</li><li>저압 표시(&lt;1.0 bar) + 기포 소음 = 흡입측 에어 누입, 마모된 펌프 메커니컬 씰 또는 팽창 탱크 수위/유면 부족.</li><li>금형 녹 가루가 솔레노이드 밸브와 판형 열교환기를 오염시키지 않도록 MTC 직전 회수 포트에 100마이크론 스테인리스 Y-스트레이너를 상시 설치하십시오.</li></ul>
+      <h2>5. MTC 비계획 정지를 80% 줄이는 예방 정비 일정</h2>
+      <p>경수의 칼슘 스케일과 느슨해진 전기 단자가 비계획 MTC 고장의 대다수를 차지합니다. 주간·월간·반기 주기로 단 15분짜리 예방 점검 체크리스트를 실행하면 히터, 펌프 씰, 솔레노이드 밸브 수명을 5–8년 이상으로 연장할 수 있습니다.</p>
+      <ul><li>주간 점검: 입구 및 회수 Y-스트레이너 망 청소, 냉간 시 팽창 탱크 유면 확인(유식 모델), 정상 운전 중 압력계 안정성 점검.</li><li>월간 점검: SSR 방열판 핀 및 제어반 냉각팬 필터 먼지 에어 블로우, 호스 부풀음·누수 육안 점검, 3상 히터 접촉기 단자 나사 재체결(열부하 반복으로 구리 러그가 서서히 풀림).</li><li>분기 점검(수식 MTC): 보충수 경도가 100 ppm CaCO₃를 초과하는 경우 약산성 부식억제 유기 스케일 제거제로 판형 열교환기와 솔레노이드 밸브 세관.</li><li>반기 점검(유식 MTC): 열매체유 100 mL 샘플 채취 후 색상·점도·탄화 슬러지 검사, 자동 냉각 정지 인터록 정상 작동 검증.</li></ul>
+
+        <h2 style="margin-top:42px;">자주 묻는 질문</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>화면 표시 온도는 정상인데 수식 MTC에서 고온(OH) 알람이 계속 트립되는 이유는 무엇입니까?</span><span class="faq-plus">+</span></summary><p>대개 에어 포켓이나 금형 유로 막힘으로 히터 배럴 내부에서 국부 정체 비등이 발생했거나, PID 출력이 꺼진 뒤에도 단락된 무접점 릴레이(SSR)가 히터에 계속 전원을 인가하고 있기 때문입니다. 수동 EGO 안전 서모스탯을 리셋하기 전에 PID 출력 OFF 상태에서 히터 상전류를 측정하고 원활한 회수 유량을 확인하십시오.</p></details>
+        <details class="faq-item"><summary><span>MTC가 75°C까지는 빠르게 오르다가 멈추고 95°C 설정 온도에 도달하지 못합니다. 원인이 무엇입니까?</span><span class="faq-plus">+</span></summary><p>먼저 가열 중 냉각 드레인 배관을 확인하십시오. 스케일 알갱이가 냉각 솔레노이드 다이어프램에 끼어 미세하게 열려 있으면 냉수가 계속 유입되어 최고 온도가 제한됩니다. 둘째, 히터 3상 전류를 모두 클램프 측정하십시오. 히터 1상이 단선되면 12 kW 장비가 8 kW로 떨어져 고온 구간 금형 열손실을 이기지 못합니다.</p></details>
+        <details class="faq-item"><summary><span>유식 MTC가 정확히 105°C 부근에서 심하게 덜컹거리는 소음을 내며 압력이 떨어지는 이유는 무엇입니까?</span><span class="faq-plus">+</span></summary><p>열매체유 내부에 혼입된 수분이나 수압 테스트 후 금형 유로에 남은 잔류수가 비등하면서 발생하는 전형적인 증기 캐비테이션 현상입니다. 에어 벤트/배기 밸브를 살짝 연 상태로 105°C–115°C에서 수분이 모두 증발하고 압력이 안정될 때까지 유지하십시오. 또한 유식 MTC를 연결하기 전에는 반드시 압축 공기로 금형 내부 수분을 완전히 불어내야 합니다.</p></details>
+        <details class="faq-item"><summary><span>120°C 또는 180°C 수식 MTC에 일반 수돗물을 사용해도 됩니까?</span><span class="faq-plus">+</span></summary><p>처리되지 않은 경수 수돗물은 3–6개월 만에 히터 시스와 판형 열교환기에 단열성 탄산칼슘 스케일을 형성하며, 특히 90°C 이상에서는 스케일 생성이 기하급수적으로 가속됩니다. SUS 304 배관과 솔레노이드 밸브 보호를 위해 연수(&lt;50–100 ppm CaCO₃) 또는 부식방지제가 첨가된 밀폐 순환 처리수를 사용하십시오.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">MTC 고장이 해결되지 않거나 예비 부품이 필요하신가요?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">알람 코드, 압력계 수치, 명판 사진을 WhatsApp으로 보내주시면 서비스 엔지니어가 신속한 원격 진단을 지원하며 OEM 펌프, SSR, 히터를 48시간 내에 발송해 드립니다.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="MTC 기술 지원 및 예비 부품 문의" class="btn btn-primary btn-sm">공장 직거래 견적 요청 →</button>
+            <a data-wa-msg="안녕하세요 BoYuan 담당자님, MTC 알람 트러블슈팅 가이드를 읽고 당사 금형온도조절기의 고장 진단 또는 교체 부품 문의를 드립니다." class="btn btn-wa btn-sm">WhatsApp 엔지니어 상담</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">제품 소개</span>
+            <h2 class="h2">본 공정 권장 설비</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">전체 20종 모델 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-water.jpg?v=20261210" alt="BoYuan MT-W120 표준 120°C 수식 금형온도조절기 정면 모습" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 시리즈 · 표준 수식 (최대 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C 수식 금형온도조절기 (MT-W120)</a></h3>
+              <p>고효율 사출 및 블로우 성형을 위해 ±0.1°C PID 정밀 제어와 SUS 304 배관을 적용한 폐회로 120°C 수식 금형온도조절기입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">최고 온도: 120°C</span><span class="submodel-chip">제어 정밀도: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD~</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/oil-mold-temperature-controller-200c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-water.jpg?v=20261210" alt="BoYuan MT-O200 200°C 유식 금형온도조절기 캐비닛" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-O200 시리즈 · 표준 열매체유 방식 (최대 200°C)</div>
+              <h3><a href="../products/oil-mold-temperature-controller-200c.html">200°C 유식 금형온도조절기 (MT-O200)</a></h3>
+              <p>고무, 열경화성 수지 및 엔지니어링 플라스틱 금형을 위해 간접 쉘 앤 튜브 냉각과 SUS 304 배관을 채택한 저압 200°C 유식 금형온도조절기입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">최고 온도: 200°C</span><span class="submodel-chip">제어 정밀도: ±0.5°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD~</span>
+                <a href="../products/oil-mold-temperature-controller-200c.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/negative-pressure-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-water.jpg?v=20261210" alt="BoYuan MT-NP 부압식 누수방지 수온식 금형온도조절기" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-NP 시리즈 · 진공 흡입 누수방지 수온식 금형온도조절기</div>
+              <h3><a href="../products/negative-pressure-mold-temperature-controller.html">부압식 금형온도조절기 (MT-NP)</a></h3>
+              <p>균열이 생기거나 마모된 금형에 진공 부압으로 물을 흡입 순환시켜 외부 누수와 생산 중단을 방지하는 듀얼 모드 부압식 누수방지 금형온도조절기입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">부압 모드: 최대 95°C</span><span class="submodel-chip">정압 모드: 최대 120°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD~</span>
+                <a href="../products/negative-pressure-mold-temperature-controller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">기술 가이드</span>
+            <h2 class="h2">관련 엔지니어링 가이드</h2>
+          </div>
+          <a href="index.html" class="text-link">전체 16개 가이드 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>금형 온도 제어</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">수식 vs. 유식 금형온도조절기: 올바른 선정 방법</a></h3>
+              <p>열전달 효율, 운전 온도 한계(120°C / 180°C / 350°C), 유지보수 비용 및 수지별 최적 적용 분야를 비교 분석합니다.</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>금형 온도 제어</span><span>가이드 12</span></div>
+              <h3><a href="thermal-oil-selection-carbon-prevention.html">300°C–350°C 유식 금형온도조절기용 열매체유 선정 및 탄화물 축적 방지 가이드</a></h3>
+              <p>200°C–350°C 유식 금형온도조절기에 적합한 광유계 또는 합성계 열매체유를 선정하고, 검증된 냉각 정지, 탈수 및 오일 분석 수칙을 적용해 탄화(코킹)를 예방하십시오.</p>
+            </div>
+            <a href="thermal-oil-selection-carbon-prevention.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>금형 온도 제어</span><span>가이드 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">금형온도조절기 가열 출력(kW) 계산 방법 (공식 및 예제)</a></h3>
+              <p>금형 중량별 조견표, 열손실 계수, 난류 펌프 유량 계산식, 수식·유식 실전 예제를 통해 금형온도조절기 가열 출력 산출법을 완벽히 익히십시오.</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>BOYUAN</span> Refrigeration Equipment Co., Ltd.</span>
+        <span>
+          <a href="../index.html">홈</a> ·
+          <a href="../products/index.html">제품 소개</a> ·
+          <a href="../resources/index.html">기술 가이드</a> ·
+          <a href="../applications.html">적용 분야</a> ·
+          <a href="../factory.html">공장 및 품질보증</a> ·
+          <a href="../contact.html">문의하기</a> ·
+          <a href="../privacy.html">개인정보 처리방침 및 약관</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Email: <a data-email-display href="mailto:lyl312849@gmail.com">lyl312849@gmail.com</a></span>
+        <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer">LINE (ID: <span data-line-id>ZYuceMzYcw</span>)</a>
+        <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer">Zalo (<span data-zalo-name>Lý Ngọc Linh</span> · ID: <span data-zalo-id>1nq85luob3xya</span>)</a>
+        <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>무료 엔지니어링 용량 계산 도구:</span>
+        <a href="../tools/mtc-power-calculator.html">금형온도조절기 kW 용량 계산기</a>
+        <a href="../tools/chiller-sizing-calculator.html">칠러 용량 선정 계산기</a>
+        <span style="margin-left:8px;">글로벌 수출 시장:</span>
+        <a href="../markets/mexico-latam.html">멕시코 및 중남미</a>
+        <a href="../markets/middle-east.html">중동 및 북아프리카(MENA)</a>
+        <a href="../markets/southeast-asia.html">동남아시아</a>
+        <a href="../markets/india.html">인도</a>
+        <a href="../markets/turkey.html">튀르키예</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-common-alarms-troubleshooting.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../en/resources/mtc-common-alarms-troubleshooting.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../ko/resources/mtc-common-alarms-troubleshooting.html" hreflang="ko" data-footer-lang="ko" class="active" aria-current="page">한국어</a>
+        <a href="../../es/resources/mtc-common-alarms-troubleshooting.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-common-alarms-troubleshooting.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-common-alarms-troubleshooting.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/mtc-common-alarms-troubleshooting.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-common-alarms-troubleshooting.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-common-alarms-troubleshooting.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-common-alarms-troubleshooting.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-common-alarms-troubleshooting.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+    <aside class="intl-float-dock" aria-label="Direct Instant Messaging & Facebook">
+    <div class="intl-float-item">
+      <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="intl-float-btn intl-float-btn--wa" aria-label="Chat on WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>WhatsApp</span></a>
+    </div>
+    <div class="intl-float-item">
+      <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--line" aria-label="Add on LINE"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.4 10.6C19.4 6.9 15.8 4 11.4 4S3.4 6.9 3.4 10.6c0 3.3 2.9 6 6.8 6.5.3.1.6.2.7.5.1.2 0 .6 0 .8l-.1.7c0 .2-.2.8.7.4 1-.4 5.2-3 7.1-5.2 1.3-1.4 1.8-2.6 1.8-3.7Z"/></svg><span>LINE QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="LINE QR Code">
+        <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="BoYuan LINE QR Code" width="640" height="640" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">LINE QR 스캔</div>
+        <div class="intl-qr-pop-sub">ID: <span data-line-id>ZYuceMzYcw</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--zalo" aria-label="Chat on Zalo"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.9 1.5 5.5 3.8 7.2L4.9 22l3.8-1.6c1 .3 2.1.5 3.3.5 5.5 0 10-4.1 10-9.2S17.5 2 12 2Zm-3.6 7.5h4.3v1.1l-2.7 3.3h2.8V15H8.3v-1.1l2.7-3.3H8.4V9.5Zm7.2 5.5c-1.5 0-2.6-1-2.6-2.6s1.1-2.6 2.6-2.6 2.6 1 2.6 2.6-1.1 2.6-2.6 2.6Z"/></svg><span>Zalo QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="Zalo QR Code">
+        <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="BoYuan Zalo QR Code - Lý Ngọc Linh" width="640" height="975" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">Zalo · <span data-zalo-name>Lý Ngọc Linh</span></div>
+        <div class="intl-qr-pop-sub">ID: <span data-zalo-id>1nq85luob3xya</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--fb" aria-label="Visit Official Facebook Page"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg><span>Facebook</span></a>
+    </div>
+  </aside>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary">견적 요청</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">공장 직출고 견적</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">공장 직출고 견적 요청</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">담당 응용 엔지니어가 영업시간 기준 1시간 이내에 기술 사양서와 공장 직출고 견적을 회신해 드립니다.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="성함 *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / 연락처 (국가번호 포함) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="회사 이메일 *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="희망 모델, 용량(kW/HP), 현지 전압(예: 380V 60Hz / 220V 60Hz / 440V 60Hz) 및 수량을 입력해 주세요..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">공장 직출고 견적 문의 제출 →</button>
+        </form>
+        <div class="modal-divider">또는 WhatsApp으로 바로 상담</div>
+        <div class="modal-social-row">
+          <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">WhatsApp</a>
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-sm">LINE</a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="btn btn-zalo btn-sm">Zalo</a>
+          <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn btn-fb btn-sm">Facebook</a>
+        </div>
+        <div class="modal-qr-strip">
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="LINE QR" width="640" height="640" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>LINE QR</strong><span>ID: <span data-line-id>ZYuceMzYcw</span></span></div>
+          </a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="Zalo QR" width="640" height="975" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>Zalo · <span data-zalo-name>Lý Ngọc Linh</span></strong><span>ID: <span data-zalo-id>1nq85luob3xya</span></span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js?v=20261217" defer></script>
+  <script src="../../assets/js/locales/ko.js" defer></script>
+  <script src="../../assets/js/i18n.js?v=20261217" defer></script>
+  <script src="../../assets/js/main.js?v=20261217" defer></script>
+</body>
+</html>

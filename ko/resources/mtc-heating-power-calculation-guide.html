@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-heating-power-calculation-guide.html">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <title>금형온도조절기 가열 출력(kW) 계산 공식 및 실전 예제 | BoYuan</title>
+  <meta name="description" content="금형 중량 공식, 열손실 계수, 수식 및 유식 금형온도조절기 실전 계산 예제를 통해 가열 출력(kW)과 순환 펌프 유량을 산출하는 방법을 안내합니다.">
+  <link rel="canonical" href="https://moldtempsys.com/ko/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://moldtempsys.com/en/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="en" href="https://moldtempsys.com/en/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://moldtempsys.com/ko/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="es" href="https://moldtempsys.com/es/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="vi" href="https://moldtempsys.com/vi/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="th" href="https://moldtempsys.com/th/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="id" href="https://moldtempsys.com/id/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="ms" href="https://moldtempsys.com/ms/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="hi" href="https://moldtempsys.com/hi/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="ar" href="https://moldtempsys.com/ar/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="alternate" hreflang="tr" href="https://moldtempsys.com/tr/resources/mtc-heating-power-calculation-guide.html">
+  <link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../../assets/images/logo.png?v=2" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png?v=2">
+  <link rel="manifest" href="../../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/mtc-studio.webp?v=20261210" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261217">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="BoYuan">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="금형온도조절기 가열 출력(kW) 계산 공식 및 실전 예제 | BoYuan">
+  <meta property="og:description" content="금형 중량 공식, 열손실 계수, 수식 및 유식 금형온도조절기 실전 계산 예제를 통해 가열 출력(kW)과 순환 펌프 유량을 산출하는 방법을 안내합니다.">
+  <meta property="og:url" content="https://moldtempsys.com/ko/resources/mtc-heating-power-calculation-guide.html">
+  <meta property="og:image" content="https://moldtempsys.com/assets/images/mtc-studio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="금형온도조절기 가열 출력(kW) 계산 공식 및 실전 예제 | BoYuan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="금형온도조절기 가열 출력(kW) 계산 공식 및 실전 예제 | BoYuan">
+  <meta name="twitter:description" content="금형 중량 공식, 열손실 계수, 수식 및 유식 금형온도조절기 실전 계산 예제를 통해 가열 출력(kW)과 순환 펌프 유량을 산출하는 방법을 안내합니다.">
+  <meta name="twitter:image" content="https://moldtempsys.com/assets/images/mtc-studio.jpg">
+  <meta name="twitter:image:alt" content="금형온도조절기 가열 출력(kW) 계산 공식 및 실전 예제 | BoYuan">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://moldtempsys.com/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "기술 가이드",
+          "item": "https://moldtempsys.com/ko/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "금형온도조절기 가열 출력(kW) 계산",
+          "item": "https://moldtempsys.com/ko/resources/mtc-heating-power-calculation-guide.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "금형온도조절기 가열 출력(kW) 계산 방법 (공식 및 예제)",
+      "description": "금형 중량 공식, 열손실 계수, 수식 및 유식 금형온도조절기 실전 계산 예제를 통해 가열 출력(kW)과 순환 펌프 유량을 산출하는 방법을 안내합니다.",
+      "image": [
+        "https://moldtempsys.com/assets/images/mtc-studio.jpg"
+      ],
+      "inLanguage": "ko",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-10",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://moldtempsys.com/ko/resources/mtc-heating-power-calculation-guide.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "BoYuan Thermal Engineering Team",
+        "url": "https://moldtempsys.com/ko/factory.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://moldtempsys.com/#organization",
+        "name": "BoYuan Refrigeration Equipment Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://moldtempsys.com/assets/images/logo.png",
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "사출성형기 형체력(톤수)만으로 MTC 용량을 선정해도 괜찮습니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "톤수는 대략적인 참고치만 제공합니다(80°C 수식 기준 통상 100T–200T는 6 kW, 250T–450T는 9–12 kW, 500T–800T는 18–24 kW). 예를 들어 450T 사출기에 1,500 kg 대형 금형을 장착해 140°C PA66을 성형하려면 일반 톤수 추정치의 3배인 36–48 kW가 필요하므로 반드시 실제 금형 중량과 목표 온도를 확인해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "18 kW MTC의 승온 시간이 계산값보다 2배나 오래 걸리는 이유는 무엇입니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "가장 흔한 세 가지 원인은 형판 단열판 미설치(히터 출력의 최대 40%가 차가운 사출기 형판으로 전도 손실), 냉각 솔레노이드 밸브 미세 누수로 인한 냉수 지속 유입, 또는 3상 히터 중 1상 단선으로 실제 출력이 18 kW에서 12 kW로 저하된 경우입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "36 kW MTC는 하루 종일 연속으로 36 kW 전력을 소비합니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 최대 36 kW 소비는 아침 초기 30–60분 예열 구간에서만 발생합니다. 금형이 운전 온도에 도달하면 PID 무접점 릴레이(SSR)가 가열 출력을 15%–30% 수준(수지 열량만으로 금형 온도가 유지될 때는 0%)으로 펄스 제어하므로 교대 근무 평균 소비전력은 매우 낮게 유지됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "대용량 싱글 존 1대 대신 듀얼 존 MTC를 지정해야 하는 시점은 언제입니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이형성이나 변형 제어를 위해 코어측과 캐비티측 금형 온도를 다르게 설정해야 할 때, 금형 중량이 1,200 kg을 초과할 때, 또는 전체 냉각 회로가 8–10개를 넘어 단일 펌프로는 과도한 압력 손실이 발생할 때 듀얼 존 MTC를 지정하십시오."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-heating-power-calculation-guide.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+            <a href="../../en/resources/mtc-heating-power-calculation-guide.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 및 CE 인증 원천 제조사 · 48시간 글로벌 예비부품 발송</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="topbar-wa">WhatsApp: <span data-wa-display>+86 158 1831 3531</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/logo.png?v=2" alt="BoYuan Logo" class="brand-mark" width="38" height="38" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>BOYUAN</span>
+            <span class="brand-tag" data-brand-tagline>산업용 냉동 및 금형온도조절 시스템</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">제품 소개</a>
+            <a href="../applications.html">적용 분야</a>
+            <a href="../factory.html">공장 및 품질보증</a>
+            <a href="../resources/index.html" class="active">기술 가이드</a>
+            <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+            <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+            <a href="../contact.html">문의하기</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary btn-sm">견적 요청하기</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">제품 소개</a>
+          <a href="../applications.html">적용 분야</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../contact.html">문의하기</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">홈</a> /
+      <a href="index.html">기술 가이드</a> /
+      <strong>금형온도조절기 가열 출력(kW) 계산</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">가이드 04 · 금형 온도 제어</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">금형온도조절기 가열 출력(kW) 계산 방법 (공식 및 예제)</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">BoYuan 열제어 엔지니어링 팀 작성 · 2026년 업데이트 · 읽는 시간 7분</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/mtc-studio.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-studio.jpg?v=20261210" alt="금형온도조절기 가열 출력(kW) 계산 방법 (공식 및 예제)" width="1200" height="900" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">엔지니어링 간이 산정 기준</div>
+          <p>금형온도조절기 히터 출력(kW)은 초기 냉간 승온 시간에 의해 결정되며, P (kW) = [금형 중량(kg) × 0.46 × (목표 온도 − 주위 온도) × 안전 계수] ÷ (3,600 × 승온 시간(h))로 계산합니다. 단열판이 적용된 100°C 미만 수식 금형은 안전 계수 1.35, 180°C 이하 가압 수식은 1.45, 200°C–300°C 유식 금형은 1.60–1.75를 적용한 뒤, 펌프 유량이 ΔT ≤ 3°C 조건에서 난류 순환(Re &gt; 4,000)을 유지하는지 검증하십시오.</p>
+        </div>
+
+      <h2>1. 금형 가열 출력 공식 상세 해설</h2>
+      <p>금형온도조절기(MTC) 용량을 과소 선정하면 아침 초기 금형 예열 시간이 30분에서 2시간 이상으로 늘어나 첫 양품 생산 전까지 인건비와 사출기 가동 시간을 낭비하게 됩니다. 반대로 다단 SSR 제어 없이 용량을 과대 선정하면 공장 최대 전력 수요가 치솟고 소형 금형에서 온도 오버슈트가 발생합니다.</p>
+      <p>핵심 가열 출력 공식: P (kW) = [W × Cp × (T2 − T1) × S] ÷ (3,600 × t). 여기서 W는 금형 전체 강재 중량(kg), Cp는 P20/H13 공구강의 비열(0.46 kJ/kg·°C, 0.11 kcal/kg·°C와 동등), T1은 초기 냉간 주위 금형 온도(°C), T2는 목표 운전 온도(°C), t는 희망 승온 시간(시간 단위, 예: 0.5 h = 30분, 0.75 h = 45분), S는 열손실 및 열매체 현열을 합산한 안전 계수입니다.</p>
+      <ul><li>kcal 단위 교차 검증식: P (kW) = [W (kg) × 0.11 × (T2 − T1) × S] ÷ (860 × t)로 계산해도 0.1% 오차 이내의 동일한 결과가 산출됩니다.</li><li>금형 취부판과 사출기 형판 사이에 10–15 mm 단열판을 장착한 100°C 미만 금형에는 S = 1.30–1.35를 적용합니다.</li><li>100°C–180°C 가압 수식 금형에는 복사·대류 열손실 증가 및 배관 가열분을 반영해 S = 1.45–1.50을 적용합니다.</li><li>200°C–320°C 열매체유(유식) 금형은 온도가 높아질수록 비단열 형판 전도와 표면 복사 손실이 급증하므로 S = 1.60–1.75를 적용합니다.</li></ul>
+      <h2>2. 실전 계산 예제: 수식 금형온도조절기 vs. 고온 유식 금형온도조절기</h2>
+      <p>예제 A — PC 자동차 렌즈 금형용 120°C 수식 금형온도조절기: 1,200 kg H13 강재 금형을 단열판 적용 상태(S = 1.35)에서 T1 = 25°C부터 T2 = 95°C(ΔT = 70°C)까지 t = 0.5시간(30분) 만에 승온해야 합니다. 계산: P = (1,200 × 0.46 × 70 × 1.35) ÷ (3,600 × 0.5) = 52,164 ÷ 1,800 = 28.98 kW. 선정: 30 kW 또는 36 kW 수식 금형온도조절기를 선택하며, 고정측과 가동측을 독립 제어할 수 있는 18 kW + 18 kW 듀얼 존 사양이 더욱 이상적입니다. 예열 시간을 45분(t = 0.75 h)으로 허용할 수 있다면 필요 출력은 19.3 kW로 낮아져 24 kW 모델로도 충분합니다.</p>
+      <p>예제 B — PEEK / 다이캐스팅 금형용 300°C 유식 금형온도조절기: 800 kg H13 금형을 T1 = 25°C에서 T2 = 220°C(ΔT = 195°C)로 가열합니다. H13 공구강의 열충격 균열을 방지하기 위해 승온 시간을 t = 1.0시간(약 3.25°C/분)으로 제한하고 S = 1.60을 적용합니다. 계산: P = (800 × 0.46 × 195 × 1.60) ÷ (3,600 × 1.0) = 114,816 ÷ 3,600 = 31.89 kW. 선정: 정상 운전 상태에서 유지 전력을 자동으로 6–9 kW 수준으로 조절하는 PID 무접점 릴레이(SSR) 제어 방식의 36 kW 300°C 유식 금형온도조절기를 지정하십시오.</p>
+      <ul><li>200°C 이상 운전하는 H13 강재 금형을 상온에서 설정 온도까지 45–60분 미만으로 급가열하지 마십시오. 5°C/분을 초과하는 열구배는 표면 미세 균열을 가속화합니다.</li><li>양쪽 금형 형판에 반드시 단열판(유리섬유-에폭시 또는 페놀 적층판, 두께 10–15 mm)을 장착하십시오. 사출기 형판으로 빠져나가는 정상 상태 열손실을 35%–50% 줄여줍니다.</li><li>깊은 리브나 광학 렌즈 등 코어와 캐비티 온도 차가 10°C를 넘는 듀얼 존 금형에서는 대형 히터 1대를 볼밸브로 교축 제어하는 대신, 총 kW를 두 개의 독립 존으로 분할하십시오.</li></ul>
+      <h2>3. 금형 중량별 권장 금형온도조절기 가열 출력 조견표</h2>
+      <p>아래 기준표는 주위 온도 25°C 출발 조건에서 kW 계산 공식을 BoYuan 표준 가열 등급(6, 9, 12, 18, 24, 36, 48, 72 kW)으로 직접 환산한 것입니다. 수식 항목은 45분 승온 기준이며, 240°C 유식 항목은 H13 강재 보호를 위해 60분 완만 승온(2,500 kg 금형은 90분)을 기준으로 산출되었습니다.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>금형 총 중량</th><th>80°C 수식 MTC (45분)</th><th>140°C 가압 수식 (45분)</th><th>240°C 유식 MTC (60분)</th><th>권장 구성</th></tr></thead><tbody>
+            <tr><td>300 kg</td><td>6 kW (계산값 3.8 kW)</td><td>9–12 kW (계산값 8.5 kW)</td><td>18 kW (계산값 13.6 kW)</td><td>싱글 존 콤팩트 MTC</td></tr>
+            <tr><td>600 kg</td><td>9 kW (계산값 7.6 kW)</td><td>18 kW (계산값 17.0 kW)</td><td>30–36 kW (계산값 27.2 kW)</td><td>싱글 존 또는 2×9 kW 듀얼 존</td></tr>
+            <tr><td>1,000 kg</td><td>12–18 kW (계산값 12.7 kW)</td><td>30–36 kW (계산값 28.4 kW)</td><td>48 kW (계산값 45.3 kW)</td><td>싱글 존 또는 2×18 kW 듀얼 존</td></tr>
+            <tr><td>1,500 kg</td><td>24 kW (계산값 19.0 kW)</td><td>48 kW (계산값 42.6 kW)</td><td>72 kW (계산값 68.0 kW)</td><td>듀얼 존 2×24 kW / 2×36 kW</td></tr>
+            <tr><td>2,500 kg</td><td>36 kW (계산값 31.6 kW)</td><td>72 kW (또는 2×36 kW)</td><td>2×48 kW (90분 승온)</td><td>듀얼 존 고유량 MTC</td></tr>
+          </tbody></table></div>
+      <h2>4. 순환 펌프 용량 선정: kW만으로는 사양의 절반에 불과한 이유</h2>
+      <p>36 kW 히터에 약한 순환 펌프를 조합하면 정격 열에너지를 금형 강재로 제대로 전달할 수 없습니다. 히터 배럴 내부에 열이 축적되어 고온 상한 안전 서모스탯이 트립되는 동안, 금형 반대편 끝단은 여전히 8°C나 낮은 상태로 남게 됩니다. 펌프 유량은 금형 냉각 유로 내부에서 난류(레이놀즈 수 Re &gt; 4,000)를 유지하고 공급-회수 온도 차(ΔT)를 1°C–3°C 이내로 억제하도록 선정해야 합니다.</p>
+      <p>필요 유량 공식: 유량(L/min) = (Q_kW × 60) ÷ (Cp_fluid × ρ × ΔT). 물(Cp = 4.186 kJ/kg·K, ρ = 1.0 kg/L)의 경우 14.33 × Q_kW ÷ ΔT로 단순화됩니다. 200°C 열매체유(Cp ≈ 2.2 kJ/kg·K, ρ ≈ 0.80 kg/L)는 체적 열용량이 물의 절반 미만이어서, 동일한 ΔT 조건에서 같은 kW의 열량을 전달·제거하려면 유식 MTC가 수식 MTC보다 약 2.4배 높은 펌프 유량(L/min)을 필요로 합니다.</p>
+      <ul><li>수식 유로 목표 유속: 직경 8–12 mm 가공 금형 냉각 유로 내에서 0.8–1.2 m/s를 유지하면 Re &gt; 4,000의 난류 열전달이 보장됩니다.</li><li>유식 유로 목표 유속: 오일의 높은 점도를 극복하고 유로 벽면의 정체 유막 과열을 방지하기 위해 1.5–2.5 m/s를 확보하십시오.</li><li>무양정 개방 토출량이 아닌 실제 운전 양정(통상 3.0–5.0 bar)에서의 펌프 성능 곡선을 확인하십시오. 최대 유량 60 L/min 정격 펌프라도 유로 저항이 큰 10회로 컨포멀 냉각 금형에서는 실제 25 L/min밖에 토출하지 못할 수 있습니다.</li></ul>
+      <h2>5. 정상 상태 냉각 능력을 간과하지 마십시오</h2>
+      <p>사출 성형과 다이캐스팅에서 MTC는 가동 전 금형을 예열하지만, 연속 생산이 시작되면 용융 수지나 용탕이 금형으로 유입시키는 열량이 대기 중 방열량보다 큰 경우가 많습니다. 정상 운전 시 MTC의 PID 제어기는 주로 냉각 모드로 전환되어, 직접 냉각 방식(120°C 수식)에서는 냉각수를 직접 분사하고 간접 냉각 방식(180°C 가압 수식 및 350°C 유식)에서는 스테인리스 브레이징 판형 또는 쉘 앤 튜브 열교환기를 통해 열을 제거합니다.</p>
+      <p>MTC 냉각 열교환기 용량이 금형으로 유입되는 순 플라스틱 발열 부하를 충분히 상회하는지(간접식 모델 기준 통상 정격 히터 kW의 1.5배–2.5배) 확인하고, 20°C–30°C의 깨끗한 냉각수를 2–4 bar로 공급하여 PID 루프가 매 샷마다 캐비티 온도를 ±0.1°C–±0.5°C 이내로 유지하도록 하십시오.</p>
+      <ul><li>직접 냉각(표준 120°C 수식 MTC)은 냉수 또는 냉각탑 용수를 가압 순환 루프에 직접 주입하므로 냉각 응답 속도가 가장 빠릅니다. 스케일 방지를 위해 연수(&lt;100 ppm CaCO₃)를 사용하십시오.</li><li>간접 냉각(판형 또는 튜브형 열교환기)은 내부 금형 순환 루프를 완전히 밀폐·청정 상태로 유지해 복잡한 컨포멀 금형 유로 내 스케일 축적을 방지합니다.</li><li>핫러너 PET나 후육 PA66을 고속 대량 생산하는 공장이라면 공급사에 시간당 수지 처리량(kg/h)을 알려 히터 kW와 함께 MTC 냉각 열교환기 용량도 상향 설계하도록 요청하십시오.</li></ul>
+
+        <h2 style="margin-top:42px;">자주 묻는 질문</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>사출성형기 형체력(톤수)만으로 MTC 용량을 선정해도 괜찮습니까?</span><span class="faq-plus">+</span></summary><p>톤수는 대략적인 참고치만 제공합니다(80°C 수식 기준 통상 100T–200T는 6 kW, 250T–450T는 9–12 kW, 500T–800T는 18–24 kW). 예를 들어 450T 사출기에 1,500 kg 대형 금형을 장착해 140°C PA66을 성형하려면 일반 톤수 추정치의 3배인 36–48 kW가 필요하므로 반드시 실제 금형 중량과 목표 온도를 확인해야 합니다.</p></details>
+        <details class="faq-item"><summary><span>18 kW MTC의 승온 시간이 계산값보다 2배나 오래 걸리는 이유는 무엇입니까?</span><span class="faq-plus">+</span></summary><p>가장 흔한 세 가지 원인은 형판 단열판 미설치(히터 출력의 최대 40%가 차가운 사출기 형판으로 전도 손실), 냉각 솔레노이드 밸브 미세 누수로 인한 냉수 지속 유입, 또는 3상 히터 중 1상 단선으로 실제 출력이 18 kW에서 12 kW로 저하된 경우입니다.</p></details>
+        <details class="faq-item"><summary><span>36 kW MTC는 하루 종일 연속으로 36 kW 전력을 소비합니까?</span><span class="faq-plus">+</span></summary><p>아닙니다. 최대 36 kW 소비는 아침 초기 30–60분 예열 구간에서만 발생합니다. 금형이 운전 온도에 도달하면 PID 무접점 릴레이(SSR)가 가열 출력을 15%–30% 수준(수지 열량만으로 금형 온도가 유지될 때는 0%)으로 펄스 제어하므로 교대 근무 평균 소비전력은 매우 낮게 유지됩니다.</p></details>
+        <details class="faq-item"><summary><span>대용량 싱글 존 1대 대신 듀얼 존 MTC를 지정해야 하는 시점은 언제입니까?</span><span class="faq-plus">+</span></summary><p>이형성이나 변형 제어를 위해 코어측과 캐비티측 금형 온도를 다르게 설정해야 할 때, 금형 중량이 1,200 kg을 초과할 때, 또는 전체 냉각 회로가 8–10개를 넘어 단일 펌프로는 과도한 압력 손실이 발생할 때 듀얼 존 MTC를 지정하십시오.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">정확한 kW 및 펌프 유량 계산이 필요하신가요?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">금형 중량, 수지 종류, 목표 금형 온도 및 희망 승온 시간을 보내주시면 BoYuan 엔지니어가 수식 또는 유식 금형온도조절기 사양을 무료로 산출해 드립니다.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="금형온도조절기 가열 용량 산정 및 견적" class="btn btn-primary btn-sm">공장 직거래 견적 요청 →</button>
+            <a data-wa-msg="안녕하세요 BoYuan 담당자님, 금형온도조절기 가열 출력 계산 가이드를 읽고 당사 금형에 맞는 정확한 kW와 펌프 유량 선정을 문의드립니다." class="btn btn-wa btn-sm">WhatsApp 엔지니어 상담</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">제품 소개</span>
+            <h2 class="h2">본 공정 권장 설비</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">전체 20종 모델 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-water.jpg?v=20261210" alt="BoYuan MT-W120 표준 120°C 수식 금형온도조절기 정면 모습" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 시리즈 · 표준 수식 (최대 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C 수식 금형온도조절기 (MT-W120)</a></h3>
+              <p>고효율 사출 및 블로우 성형을 위해 ±0.1°C PID 정밀 제어와 SUS 304 배관을 적용한 폐회로 120°C 수식 금형온도조절기입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">최고 온도: 120°C</span><span class="submodel-chip">제어 정밀도: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD~</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/high-temp-water-mtc-180c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-studio.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-studio.jpg?v=20261210" alt="BoYuan MT-W180 180°C 가압 고온 수식 금형온도조절기" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W180 시리즈 · 가압 수식 (최대 180°C)</div>
+              <h3><a href="../products/high-temp-water-mtc-180c.html">180°C 고온 수식 금형온도조절기 (MT-W180)</a></h3>
+              <p>청결한 고온 엔지니어링 플라스틱 성형을 위해 무실 마그네틱 드라이브 펌프와 간접 브레이징 판형 냉각을 적용한 180°C 가압 폐회로 수식 금형온도조절기입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">최고 온도: 180°C</span><span class="submodel-chip">PRESSURE: 최대 12 bar</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD~</span>
+                <a href="../products/high-temp-water-mtc-180c.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-dual.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-dual.jpg?v=20261210" alt="BoYuan MT-2Z 듀얼 존 독립형 금형온도조절기 전면 패널" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-2Z 시리즈 · 독립형 듀얼 회로</div>
+              <h3><a href="../products/dual-zone-mold-temperature-controller.html">듀얼 존 독립형 금형온도조절기 (MT-2Z)</a></h3>
+              <p>단일 캐비닛 내에 ±0.1°C 정밀도의 독립 PID 제어 회로 2개를 탑재하여 캐비티, 코어 또는 핫러너 온도를 개별 제어하는 공간 절약형 듀얼 존 금형온도조절기입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2개 독립 회로</span><span class="submodel-chip">제어 정밀도: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD~</span>
+                <a href="../products/dual-zone-mold-temperature-controller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">기술 가이드</span>
+            <h2 class="h2">관련 엔지니어링 가이드</h2>
+          </div>
+          <a href="index.html" class="text-link">전체 16개 가이드 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>금형 온도 제어</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">수식 vs. 유식 금형온도조절기: 올바른 선정 방법</a></h3>
+              <p>열전달 효율, 운전 온도 한계(120°C / 180°C / 350°C), 유지보수 비용 및 수지별 최적 적용 분야를 비교 분석합니다.</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>금형 온도 제어</span><span>가이드 09</span></div>
+              <h3><a href="die-casting-mold-temperature-control-guide.html">알루미늄·아연 다이캐스팅 금형 예열 및 350°C 열매체유 제어 가이드</a></h3>
+              <p>300°C–350°C 듀얼 존 열매체유 예열, 정상 가동 시 열제거 및 마그네틱 드라이브 펌프 안전 수칙으로 알루미늄, 아연 및 마그네슘 다이캐스팅 품질을 최적화하십시오.</p>
+            </div>
+            <a href="die-casting-mold-temperature-control-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>금형 온도 제어</span><span>가이드 11</span></div>
+              <h3><a href="prevent-warping-sink-marks-mold-temperature.html">정밀 금형 온도 제어로 변형(휨), 플로우 마크 및 광택 불량을 해소하는 방법</a></h3>
+              <p>불안정한 금형 벽면 온도, 냉각수 층류 유동 및 캐비티-코어 간 온도차(ΔT)가 정밀 사출성형에서 변형(휨), 싱크 마크(수축 자국), 유리섬유 노출 자국(파이버 스트릭)을 유발하는 원인을 진단합니다.</p>
+            </div>
+            <a href="prevent-warping-sink-marks-mold-temperature.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>BOYUAN</span> Refrigeration Equipment Co., Ltd.</span>
+        <span>
+          <a href="../index.html">홈</a> ·
+          <a href="../products/index.html">제품 소개</a> ·
+          <a href="../resources/index.html">기술 가이드</a> ·
+          <a href="../applications.html">적용 분야</a> ·
+          <a href="../factory.html">공장 및 품질보증</a> ·
+          <a href="../contact.html">문의하기</a> ·
+          <a href="../privacy.html">개인정보 처리방침 및 약관</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Email: <a data-email-display href="mailto:lyl312849@gmail.com">lyl312849@gmail.com</a></span>
+        <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer">LINE (ID: <span data-line-id>ZYuceMzYcw</span>)</a>
+        <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer">Zalo (<span data-zalo-name>Lý Ngọc Linh</span> · ID: <span data-zalo-id>1nq85luob3xya</span>)</a>
+        <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>무료 엔지니어링 용량 계산 도구:</span>
+        <a href="../tools/mtc-power-calculator.html">금형온도조절기 kW 용량 계산기</a>
+        <a href="../tools/chiller-sizing-calculator.html">칠러 용량 선정 계산기</a>
+        <span style="margin-left:8px;">글로벌 수출 시장:</span>
+        <a href="../markets/mexico-latam.html">멕시코 및 중남미</a>
+        <a href="../markets/middle-east.html">중동 및 북아프리카(MENA)</a>
+        <a href="../markets/southeast-asia.html">동남아시아</a>
+        <a href="../markets/india.html">인도</a>
+        <a href="../markets/turkey.html">튀르키예</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-heating-power-calculation-guide.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../en/resources/mtc-heating-power-calculation-guide.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../ko/resources/mtc-heating-power-calculation-guide.html" hreflang="ko" data-footer-lang="ko" class="active" aria-current="page">한국어</a>
+        <a href="../../es/resources/mtc-heating-power-calculation-guide.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-heating-power-calculation-guide.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-heating-power-calculation-guide.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/mtc-heating-power-calculation-guide.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-heating-power-calculation-guide.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-heating-power-calculation-guide.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-heating-power-calculation-guide.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-heating-power-calculation-guide.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+    <aside class="intl-float-dock" aria-label="Direct Instant Messaging & Facebook">
+    <div class="intl-float-item">
+      <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="intl-float-btn intl-float-btn--wa" aria-label="Chat on WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>WhatsApp</span></a>
+    </div>
+    <div class="intl-float-item">
+      <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--line" aria-label="Add on LINE"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.4 10.6C19.4 6.9 15.8 4 11.4 4S3.4 6.9 3.4 10.6c0 3.3 2.9 6 6.8 6.5.3.1.6.2.7.5.1.2 0 .6 0 .8l-.1.7c0 .2-.2.8.7.4 1-.4 5.2-3 7.1-5.2 1.3-1.4 1.8-2.6 1.8-3.7Z"/></svg><span>LINE QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="LINE QR Code">
+        <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="BoYuan LINE QR Code" width="640" height="640" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">LINE QR 스캔</div>
+        <div class="intl-qr-pop-sub">ID: <span data-line-id>ZYuceMzYcw</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--zalo" aria-label="Chat on Zalo"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.9 1.5 5.5 3.8 7.2L4.9 22l3.8-1.6c1 .3 2.1.5 3.3.5 5.5 0 10-4.1 10-9.2S17.5 2 12 2Zm-3.6 7.5h4.3v1.1l-2.7 3.3h2.8V15H8.3v-1.1l2.7-3.3H8.4V9.5Zm7.2 5.5c-1.5 0-2.6-1-2.6-2.6s1.1-2.6 2.6-2.6 2.6 1 2.6 2.6-1.1 2.6-2.6 2.6Z"/></svg><span>Zalo QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="Zalo QR Code">
+        <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="BoYuan Zalo QR Code - Lý Ngọc Linh" width="640" height="975" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">Zalo · <span data-zalo-name>Lý Ngọc Linh</span></div>
+        <div class="intl-qr-pop-sub">ID: <span data-zalo-id>1nq85luob3xya</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--fb" aria-label="Visit Official Facebook Page"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg><span>Facebook</span></a>
+    </div>
+  </aside>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary">견적 요청</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">공장 직출고 견적</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">공장 직출고 견적 요청</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">담당 응용 엔지니어가 영업시간 기준 1시간 이내에 기술 사양서와 공장 직출고 견적을 회신해 드립니다.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="성함 *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / 연락처 (국가번호 포함) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="회사 이메일 *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="희망 모델, 용량(kW/HP), 현지 전압(예: 380V 60Hz / 220V 60Hz / 440V 60Hz) 및 수량을 입력해 주세요..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">공장 직출고 견적 문의 제출 →</button>
+        </form>
+        <div class="modal-divider">또는 WhatsApp으로 바로 상담</div>
+        <div class="modal-social-row">
+          <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">WhatsApp</a>
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-sm">LINE</a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="btn btn-zalo btn-sm">Zalo</a>
+          <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn btn-fb btn-sm">Facebook</a>
+        </div>
+        <div class="modal-qr-strip">
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="LINE QR" width="640" height="640" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>LINE QR</strong><span>ID: <span data-line-id>ZYuceMzYcw</span></span></div>
+          </a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="Zalo QR" width="640" height="975" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>Zalo · <span data-zalo-name>Lý Ngọc Linh</span></strong><span>ID: <span data-zalo-id>1nq85luob3xya</span></span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js?v=20261217" defer></script>
+  <script src="../../assets/js/locales/ko.js" defer></script>
+  <script src="../../assets/js/i18n.js?v=20261217" defer></script>
+  <script src="../../assets/js/main.js?v=20261217" defer></script>
+</body>
+</html>

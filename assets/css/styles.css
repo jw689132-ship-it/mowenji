@@ -2964,3 +2964,288 @@ html[lang^="zh"] .mobile-bar a[href^="tel:"]:hover {
     display: none;
   }
 }
+
+/* ---------- International Multi-Channel Social Buttons (LINE / Zalo / Facebook) ---------- */
+.btn-line {
+  background: #06C755;
+  color: #FFFFFF;
+  border: 1px solid #06C755;
+}
+.btn-line:hover {
+  background: #05B34C;
+  border-color: #05B34C;
+  color: #FFFFFF;
+}
+.btn-zalo {
+  background: #0068FF;
+  color: #FFFFFF;
+  border: 1px solid #0068FF;
+}
+.btn-zalo:hover {
+  background: #0056D6;
+  border-color: #0056D6;
+  color: #FFFFFF;
+}
+.btn-fb {
+  background: #1877F2;
+  color: #FFFFFF;
+  border: 1px solid #1877F2;
+}
+.btn-fb:hover {
+  background: #1464CC;
+  border-color: #1464CC;
+  color: #FFFFFF;
+}
+
+/* ---------- International PC Right-Side Floating Social Dock (WhatsApp + LINE QR + Zalo QR + Facebook) ---------- */
+.intl-float-dock {
+  position: fixed;
+  right: 18px;
+  bottom: 24px;
+  z-index: 950;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+html[dir="rtl"] .intl-float-dock {
+  right: auto;
+  left: 18px;
+  align-items: flex-start;
+}
+.intl-float-item {
+  position: relative;
+}
+.intl-float-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 112px;
+  justify-content: flex-start;
+  padding: 9px 14px;
+  border-radius: 999px;
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  box-shadow: 0 8px 22px rgba(8, 30, 56, 0.22);
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+.intl-float-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  color: #FFFFFF;
+}
+.intl-float-btn--wa { background: #16A34A; }
+.intl-float-btn--line { background: #06C755; }
+.intl-float-btn--zalo { background: #0068FF; }
+.intl-float-btn--fb { background: #1877F2; }
+
+.intl-qr-pop {
+  position: absolute;
+  right: calc(100% + 12px);
+  bottom: 0;
+  width: 188px;
+  padding: 12px 12px 10px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  box-shadow: 0 16px 38px rgba(8, 30, 56, 0.24);
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(8px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
+  pointer-events: none;
+}
+html[dir="rtl"] .intl-qr-pop {
+  right: auto;
+  left: calc(100% + 12px);
+  transform: translateX(-8px);
+}
+.intl-float-item:hover .intl-qr-pop,
+.intl-float-item:focus-within .intl-qr-pop {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+.intl-qr-pop img {
+  width: 158px;
+  height: auto;
+  margin: 0 auto 7px;
+  border-radius: 4px;
+  display: block;
+}
+.intl-qr-pop-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.3;
+}
+.intl-qr-pop-sub {
+  margin-top: 2px;
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  word-break: break-all;
+}
+@media (max-width: 768px) {
+  .intl-float-dock {
+    display: none;
+  }
+}
+
+/* ---------- Contact & LP Inline LINE QR + Zalo QR + Facebook Cards ---------- */
+.intl-social-showcase {
+  margin-top: 18px;
+  padding: 20px;
+  background: #FFFFFF;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
+.section--navy .intl-social-showcase {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+.section--navy .intl-social-showcase .kicker {
+  color: #93C5FD;
+}
+.section--navy .intl-social-showcase .h3 {
+  color: #FFFFFF;
+}
+.intl-social-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+.intl-qr-card {
+  background: var(--surface-alt);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 14px 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.section--navy .intl-qr-card {
+  background: #FFFFFF;
+  border-color: #E2E8F0;
+  color: var(--ink);
+}
+.intl-qr-card-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+.intl-qr-card-badge--line { background: #06C755; }
+.intl-qr-card-badge--zalo { background: #0068FF; }
+.intl-qr-card-img {
+  width: 148px;
+  max-width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  padding: 6px;
+}
+.intl-qr-card-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 3px;
+}
+.intl-qr-card-meta {
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  line-height: 1.4;
+}
+.intl-qr-card-meta strong {
+  display: block;
+  color: var(--navy);
+  font-size: 0.8rem;
+}
+.intl-fb-strip {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.section--navy .intl-fb-strip {
+  border-top-color: rgba(255, 255, 255, 0.16);
+}
+.intl-fb-strip-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+.section--navy .intl-fb-strip-label {
+  color: #FFFFFF;
+}
+
+/* ---------- Quote Modal Multi-Channel Social Bar & Mini QRs ---------- */
+.modal-social-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+.modal-qr-strip {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+.modal-qr-mini {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 8px;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  background: var(--surface-alt);
+  text-decoration: none;
+  text-align: left;
+}
+.modal-qr-mini img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  padding: 2px;
+  border: 1px solid #E2E8F0;
+  border-radius: 4px;
+  flex-shrink: 0;
+  background: #FFFFFF;
+}
+.modal-qr-mini-txt {
+  font-size: 0.7rem;
+  line-height: 1.35;
+  color: var(--ink-muted);
+  min-width: 0;
+}
+.modal-qr-mini-txt strong {
+  display: block;
+  color: var(--navy);
+  font-size: 0.75rem;
+}
+@media (max-width: 480px) {
+  .intl-social-grid,
+  .modal-qr-strip {
+    grid-template-columns: 1fr;
+  }
+}

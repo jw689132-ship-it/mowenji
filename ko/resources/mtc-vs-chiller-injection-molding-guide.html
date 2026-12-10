@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../../">
+  <meta name="kt-page" content="resources/mtc-vs-chiller-injection-molding-guide.html">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <title>금형온도조절기(MTC) vs. 산업용 칠러: 둘 다 필요할까요? | BoYuan</title>
+  <meta name="description" content="사출 성형용 금형온도조절기와 산업용 칠러를 비교합니다: 온도 범위, 수지별 기준, 배관 구성 및 듀얼 루프 용량 산정.">
+  <link rel="canonical" href="https://moldtempsys.com/ko/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://moldtempsys.com/en/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="en" href="https://moldtempsys.com/en/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://moldtempsys.com/ko/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="es" href="https://moldtempsys.com/es/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="vi" href="https://moldtempsys.com/vi/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="th" href="https://moldtempsys.com/th/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="id" href="https://moldtempsys.com/id/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="ms" href="https://moldtempsys.com/ms/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="hi" href="https://moldtempsys.com/hi/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="ar" href="https://moldtempsys.com/ar/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="alternate" hreflang="tr" href="https://moldtempsys.com/tr/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <link rel="icon" href="../../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../../assets/images/logo.png?v=2" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/images/logo.png?v=2">
+  <link rel="manifest" href="../../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/images/app-injection.webp?v=20261210" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261217">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="BoYuan">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="금형온도조절기(MTC) vs. 산업용 칠러: 둘 다 필요할까요? | BoYuan">
+  <meta property="og:description" content="사출 성형용 금형온도조절기와 산업용 칠러를 비교합니다: 온도 범위, 수지별 기준, 배관 구성 및 듀얼 루프 용량 산정.">
+  <meta property="og:url" content="https://moldtempsys.com/ko/resources/mtc-vs-chiller-injection-molding-guide.html">
+  <meta property="og:image" content="https://moldtempsys.com/assets/images/app-injection.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="805">
+  <meta property="og:image:alt" content="금형온도조절기(MTC) vs. 산업용 칠러: 둘 다 필요할까요? | BoYuan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="금형온도조절기(MTC) vs. 산업용 칠러: 둘 다 필요할까요? | BoYuan">
+  <meta name="twitter:description" content="사출 성형용 금형온도조절기와 산업용 칠러를 비교합니다: 온도 범위, 수지별 기준, 배관 구성 및 듀얼 루프 용량 산정.">
+  <meta name="twitter:image" content="https://moldtempsys.com/assets/images/app-injection.jpg">
+  <meta name="twitter:image:alt" content="금형온도조절기(MTC) vs. 산업용 칠러: 둘 다 필요할까요? | BoYuan">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://moldtempsys.com/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "기술 가이드",
+          "item": "https://moldtempsys.com/ko/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "금형온도조절기(MTC) vs. 산업용 칠러",
+          "item": "https://moldtempsys.com/ko/resources/mtc-vs-chiller-injection-molding-guide.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "금형온도조절기 vs. 산업용 칠러: 둘 다 필요할까요?",
+      "description": "사출 성형용 금형온도조절기와 산업용 칠러를 비교합니다: 온도 범위, 수지별 기준, 배관 구성 및 듀얼 루프 용량 산정.",
+      "image": [
+        "https://moldtempsys.com/assets/images/app-injection.jpg"
+      ],
+      "inLanguage": "ko",
+      "datePublished": "2026-04-10",
+      "dateModified": "2026-12-10",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://moldtempsys.com/ko/resources/mtc-vs-chiller-injection-molding-guide.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "BoYuan Thermal Engineering Team",
+        "url": "https://moldtempsys.com/ko/factory.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://moldtempsys.com/#organization",
+        "name": "BoYuan Refrigeration Equipment Co., Ltd.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://moldtempsys.com/assets/images/logo.png",
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "금형온도조절기를 구매하는 대신 산업용 칠러를 60°C로 설정해 사용할 수 있습니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "불가능합니다. 표준 산업용 칠러는 출수 온도 5°C–35°C 범위로 설계되어 있으며, 35°C–40°C 이상의 온수를 증발기에 통과시키면 흡입 압력이 과도하게 상승하여 압축기 과부하 보호 장치가 작동(트립)합니다. 또한 칠러에는 가동 초기에 금형강을 예열할 전기 히터가 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "120°C 수식 금형온도조절기에도 냉각수 유입구에 칠러를 연결해야 합니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "대부분의 연속 성형 공정에서는 필요합니다. 폐루프 칠러(12°C–15°C) 또는 청정 냉각탑 순환수(<30°C)를 MTC 냉각 포트에 공급해야 합니다. 금형이 설정 온도에 도달한 뒤에는 매 샷마다 용융 수지가 지속적으로 열을 가하므로, 2–4 bar 차압의 냉각수 공급이 없으면 금형온도조절기가 사출열을 제거하지 못해 온도가 계속 상승합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "박육 PP 또는 PET 금형에 냉수를 사용할 때 금형 결로를 어떻게 방지합니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "작업장의 주위 온도와 상대습도로 이슬점을 계산하십시오(예: 30°C, 70% RH일 때 이슬점은 23.9°C). 금형 냉각수 온도를 이슬점보다 최소 3°C 이상 높게 유지하거나, 고속 사이클을 위해 8°C–12°C 냉수가 필수적인 경우에는 타이바 주변에 데시칸트식 금형 제습기 후드를 설치해 국부 이슬점을 4°C 이하로 낮추십시오."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "12 kW 금형온도조절기를 중앙 칠러에 연결하면 칠러 용량 계산 시 12 kW를 그대로 더해야 합니까?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 금형온도조절기의 12 kW 히터는 주로 생산 시작 전 차가운 금형강을 예열할 때 사용되며, 정상 양산 중에는 히터가 대부분 꺼진 상태에서 냉각 밸브가 용융 수지의 투입열을 배출합니다. 따라서 MTC 히터 정격 용량이 아니라 사출기의 플라스틱 발열 부하(통상 처리 수지 kg/h당 0.35–0.55 kW)를 합산해야 합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../../resources/mtc-vs-chiller-injection-molding-guide.html" class="lang-switch-btn" data-lang-link="zh" hreflang="zh-CN">中文</a>
+            <a href="../../en/resources/mtc-vs-chiller-injection-molding-guide.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 및 CE 인증 원천 제조사 · 48시간 글로벌 예비부품 발송</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="topbar-wa">WhatsApp: <span data-wa-display>+86 158 1831 3531</span></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../index.html" class="brand">
+          <img src="../../assets/images/logo.png?v=2" alt="BoYuan Logo" class="brand-mark" width="38" height="38" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>BOYUAN</span>
+            <span class="brand-tag" data-brand-tagline>산업용 냉동 및 금형온도조절 시스템</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/index.html">제품 소개</a>
+            <a href="../applications.html">적용 분야</a>
+            <a href="../factory.html">공장 및 품질보증</a>
+            <a href="../resources/index.html" class="active">기술 가이드</a>
+            <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+            <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+            <a href="../contact.html">문의하기</a>
+        </nav>
+        <div class="header-actions">
+          <a data-wa-msg="안녕하세요. BoYuan 설비의 공장 직출고 단가와 사양 선정 상담을 요청드립니다." class="btn btn-wa btn-sm">WhatsApp</a>
+          <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary btn-sm">견적 요청하기</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/index.html">제품 소개</a>
+          <a href="../applications.html">적용 분야</a>
+          <a href="../factory.html">공장 및 품질보증</a>
+          <a href="../resources/index.html">기술 가이드</a>
+          <a href="../tools/mtc-power-calculator.html">용량 계산기</a>
+          <a href="../markets/mexico-latam.html">글로벌 수출 시장</a>
+          <a href="../contact.html">문의하기</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../index.html">홈</a> /
+      <a href="index.html">기술 가이드</a> /
+      <strong>금형온도조절기(MTC) vs. 산업용 칠러</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">가이드 10 · 금형 온도 제어</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">금형온도조절기 vs. 산업용 칠러: 둘 다 필요할까요?</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">BoYuan 열제어 엔지니어링 팀 작성 · 2026년 업데이트 · 읽는 시간 7분</p>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../../assets/images/app-injection.webp?v=20261210" type="image/webp"><img src="../../assets/images/app-injection.jpg?v=20261210" alt="금형온도조절기 vs. 산업용 칠러: 둘 다 필요할까요?" width="1200" height="805" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">엔지니어링 간이 산정 기준</div>
+          <p>산업용 칠러 단독 사용은 표면 잔류 응력이 크게 문제되지 않고 10°C–25°C 금형 온도로 운전하는 박육 범용 수지에 한해 적합합니다. 55°C–140°C의 금형 벽면 온도가 요구되는 엔지니어링 플라스틱(ABS, PC, PA, POM, PBT) 성형에는 냉각수 입구에 12°C–15°C 칠러 냉수를 공급받는 정밀 금형온도조절기를 사용하십시오.</p>
+        </div>
+
+      <h2>1. 핵심 기능 차이: 급속 열 제거 vs. 정밀 온도 안정화</h2>
+      <p>산업용 칠러와 금형온도조절기(MTC)는 사출성형 열역학에서 서로 다른 두 영역을 담당합니다. 칠러는 압축기, 응축기, 팽창밸브 및 증발기를 사용해 저온(일반적으로 출수 온도 5°C–20°C)에서 대량의 열을 제거하도록 설계된 냉동식 히트 싱크입니다. 칠러의 핵심 임무는 강력한 냉각 능력으로 수지 고화 시간을 단축하는 것입니다.</p>
+      <p>금형온도조절기는 금형강을 정밀한 고온 범위(수식 30°C–180°C, 열매체유 식 최대 350°C)에서 ±0.1°C PID 정밀도로 유지하도록 설계된 폐루프 열 안정화 장치입니다. 전기 투입식 히터, 난류(Re &gt; 4,000)를 강제 형성하는 고양정 순환 펌프, 그리고 용융 수지의 열에너지로 금형 온도가 설정값을 초과할 때마다 잉여 사출열을 배출하는 비례 냉각 솔레노이드 밸브 또는 간접 열교환기로 구성됩니다.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>엔지니어링 항목</th><th>산업용 칠러 단독 사용</th><th>수식 / 유식 금형온도조절기 단독</th><th>칠러 + 금형온도조절기 연동 루프</th></tr></thead><tbody>
+            <tr><td>운전 온도 범위</td><td>5°C – 20°C (글리콜 적용 시 최저 -25°C)</td><td>30°C – 180°C (수식) / 350°C (유식)</td><td>능동 냉각원 연계로 30°C – 350°C 안정 유지</td></tr>
+            <tr><td>온도 제어 정밀도</td><td>±1.0°C – ±2.0°C (압축기 단수 제어)</td><td>±0.1°C – ±0.5°C PID (냉각수 온도가 충분히 낮을 경우)</td><td>계절별 외기 변화와 무관하게 ±0.1°C PID 안정 유지</td></tr>
+            <tr><td>주요 기능</td><td>최대 열 제거 및 고속 사이클</td><td>금형 예열 및 고온 캐비티 벽면 온도 안정 유지</td><td>신속한 가동 초기 승온 + 대용량 발열 제거</td></tr>
+            <tr><td>결로 발생 위험</td><td>주위 이슬점 이하에서 높음</td><td>이슬점 이상에서 없음</td><td>금형 표면 결로 없음 (냉수는 MTC 열교환기 내부만 순환)</td></tr>
+            <tr><td>적합 적용 분야</td><td>박육 PP/PE 패키징, PET 프리폼, 병뚜껑(캡)</td><td>소량 사출 고무, 냉각탑 급수 연동 다이캐스팅</td><td>ABS, PC, PA6/PA66-GF, POM, PBT, 광학 및 의료용 부품</td></tr>
+          </tbody></table></div>
+      <h2>2. 산업용 칠러만으로 충분한 경우와 한계가 발생하는 영역</h2>
+      <p>칠러 매니폴드에서 금형으로 냉수를 직접 공급하는 방식은 PP 식품 용기, HDPE 병뚜껑, PS 일회용 식기, PET 프리폼처럼 살두께가 0.4–1.5 mm이고 사이클 타임이 제품 원가를 좌우하는 대량 생산 박육 범용 제품에 이상적입니다. 이러한 공정에서는 냉각수 온도를 1°C 낮출 때마다 냉각 시간이 약 1.5–2.5% 단축되며, 생산 개시 전 금형 예열이 필요하지 않습니다.</p>
+      <p>그러나 10°C–15°C의 냉수를 비정질 수지나 엔지니어링 플라스틱 금형에 직접 배관하면 심각한 성형 불량이 발생합니다. 첫째, 금형강 온도가 작업장 이슬점 아래로 내려가면(예: 주위 온도 32°C, 상대습도 75% RH에서 이슬점은 27.0°C) 캐비티 표면에 수분이 응결되어 수분 자국(스플레이), 표면 기포(블리스터) 및 급속한 금형강 부식을 유발합니다. 둘째, 차가운 금형강이 유동 중인 수지 표층을 지나치게 빨리 고화시켜 사출 압력이 20–30% 급등하고, 잔류 응력이 갇히며, 웰드라인 파단이나 조기 크랙이 발생합니다.</p>
+      <ul><li>20°C 이하 운전 전 이슬점을 반드시 확인하십시오. 금형 표면 온도를 현장 이슬점보다 최소 3°C 이상 높게 유지하거나, 형체부 주변을 금형 제습기로 차폐하십시오.</li><li>유리섬유 강화 수지(PA66-GF, PBT-GF, PPS-GF)에는 절대 칠러만 단독으로 사용하지 마십시오. 차가운 금형 벽면이 유리섬유를 표면으로 밀어내어 탁한 백색 유리섬유 노출 자국(파이버 스트릭)을 유발합니다.</li><li>금형 온도를 억지로 높이기 위해 칠러 볼밸브를 교축(잠금 조절)하지 마십시오. 유량을 줄이면 냉각수로가 난류에서 층류로 전환되어 8°C–12°C의 국부 과열부(핫스팟)와 심각한 변형(휨)이 발생합니다.</li></ul>
+      <h2>3. 엔지니어링 수지에 금형온도조절기와 냉수 공급이 모두 필요한 이유</h2>
+      <p>많은 구매 담당자가 PC 금형을 90°C, PA66-GF30 금형을 100°C로 운전하므로 가열 장치만 있으면 되고 칠러는 필요 없다고 오해합니다. 실제로는 금형온도조절기가 25–40분간 금형강을 설정 온도까지 예열하고 나면, 270°C–300°C로 사출되는 용융 수지가 매 사이클 사출 중량 1 kg당 380–550 kJ의 열을 금형에 투입합니다. 정상 양산 운전 중 금형온도조절기는 전체 가동 시간의 80–95%를 냉각 모드로 작동합니다.</p>
+      <p>온도 드리프트 없이 ±0.1°C를 유지하려면 금형온도조절기가 이 사출열을 외부 냉각수 공급원으로 지속적으로 배출해야 합니다. 습한 여름철 오후에 34°C의 미지근한 개방형 냉각탑수를 냉각수 유입구에 공급하면 온도차(ΔT) 감소로 MTC 열교환기의 냉각 능력이 부족해져 금형 온도가 5°C–10°C 서서히 상승하고 사이클이 지연됩니다. 산업용 칠러에서 12°C–15°C의 청정 냉수를 MTC 냉각수 유입구에 공급하면 PID 제어기가 연중 즉각적이고 재현성 높은 냉각 제어력을 확보할 수 있습니다.</p>
+      <div class="table-wrap"><table class="spec-table"><thead><tr><th>수지 / 제품 유형</th><th>목표 금형 온도</th><th>주 금형 온도 제어 장비</th><th>필요 냉각수 공급원</th><th>구성 오류 시 발생 위험</th></tr></thead><tbody>
+            <tr><td>PP / HDPE 박육 패키징</td><td>10°C – 25°C</td><td>산업용 칠러 단독</td><td>직접 폐루프 냉수 순환</td><td>고온 냉각탑수 사용 시 사이클 타임 지연</td></tr>
+            <tr><td>PET 보틀 프리폼</td><td>7°C – 12°C</td><td>저온 / 프로세스 칠러</td><td>칠러 직결 + 금형 제습기</td><td>건조 공기 미공급 시 백화(결정화) 또는 결로 발생</td></tr>
+            <tr><td>외관용 ABS / SAN / ASA</td><td>55°C – 75°C</td><td>120°C 수식 금형온도조절기</td><td>12°C–15°C 칠러 냉수를 MTC 냉각 포트에 공급</td><td>광택 저하, 플로우 마크, 높은 성형 잔류 응력</td></tr>
+            <tr><td>광학용 PC / PC-ABS / PMMA</td><td>80°C – 110°C</td><td>120°C 또는 180°C 수식 금형온도조절기</td><td>12°C–15°C 칠러 냉수를 간접식 MTC 열교환기에 공급</td><td>복굴절, 응력 균열(크랙), 변형(휨)</td></tr>
+            <tr><td>PA6 / PA66-GF30 / POM / PBT</td><td>85°C – 120°C</td><td>180°C 가압 수식 금형온도조절기</td><td>12°C–15°C 칠러 냉수를 간접식 MTC 열교환기에 공급</td><td>유리섬유 노출 자국(파이버 스트릭), 성형 후 치수 변동</td></tr>
+            <tr><td>PEEK / PPS / LCP / PEI</td><td>150°C – 210°C</td><td>200°C – 300°C Oil MTC</td><td>밀폐식 칠러 또는 청정 냉각탑수를 오일 쿨러에 공급</td><td>결정화 불완전, 취성 파손</td></tr>
+          </tbody></table></div>
+      <h2>4. 칠러 + 금형온도조절기 셀을 위한 올바른 냉각 배관 구성</h2>
+      <p>칠러와 금형온도조절기를 잘못 배관하는 것은 시운전 시 매우 흔한 실수입니다. 중앙 칠러 헤더에서 공급되는 냉수(12°C–15°C, 공급 압력 3.0–4.0 bar)는 사출기 측 세 곳의 병렬 분기처로 공급되어야 합니다. 즉, 작동유 오일 쿨러(또는 냉각탑 루프를 통한 서보 드라이브 쿨러), 실린더 호퍼 하부 피드 스로트 블록, 그리고 금형온도조절기의 냉각수 유입구입니다. 이후 금형온도조절기는 금형 매니폴드를 직접 통과하는 독립된 폐루프 대유량 가압 순환 회로를 유지합니다.</p>
+      <p>수질과 설정 온도에 따라 직접 냉각식과 간접 냉각식 금형온도조절기를 선택하십시오. 직접 냉각식 수식 금형온도조절기(최대 120°C)는 차가운 공급수를 순환 루프에 직접 주입하면서 동일 체적의 고온수를 배출하는 방식으로, 공급수 경도가 100 ppm 미만인 조건에서 가장 빠른 냉각 응답 속도와 낮은 장비 비용을 제공합니다. 간접 냉각식 금형온도조절기(180°C 가압 수식 및 모든 유식 장비에 필수)는 스테인리스 브레이징 판형 또는 쉘앤튜브 열교환기에 냉수를 통과시켜 금형 순환 루프를 스케일 및 압력 서지로부터 완전히 격리합니다.</p>
+      <ul><li>냉각 솔레노이드 밸브가 안정적으로 배수·작동하도록 MTC 냉각수 유입구와 환수 헤더 간 차압을 최소 1.5–2.5 bar 이상 유지하십시오.</li><li>배관 녹이나 이물질이 솔레노이드 밸브 시트에 끼이는 것을 방지하기 위해 모든 MTC 냉각수 유입구 전단에 40–60 메쉬 Y형 스트레이너와 차단 볼밸브를 설치하십시오.</li><li>유량 제한기(오리피스)를 확인하지 않은 상태에서 핫러너 매니폴드 냉각판에 냉수를 직접 직결 배관하지 마십시오. 매니폴드가 과냉각되면 게이트 팁이 동결됩니다.</li></ul>
+      <h2>5. 사출기 투자수익률(ROI)을 극대화하는 듀얼 존 및 하이브리드 구성</h2>
+      <p>정밀 다캐비티 금형 및 깊은 형상(딥 드로우) 금형은 고정측(캐비티)과 가동측(코어)에 서로 다른 온도를 요구하는 경우가 많습니다. 예를 들어 캐비티를 85°C로 유지해 웰드라인을 없애고 표면 광택을 극대화하면서, 코어는 60°C로 운전해 성형품이 뒤틀림 없이 이젝터 핀 측으로 깔끔하게 수축되도록 합니다. 듀얼 존 금형온도조절기를 도입하거나 캐비티에 싱글 존 수식 금형온도조절기, 코어에 냉수를 조합하면 양측 모두 고온 운전할 때보다 사이클 타임을 통상 12–18% 단축할 수 있습니다.</p>
+      <p>두 장비를 함께 용량 선정할 때는 초기 가열 부하와 정상 운전 냉각 부하를 구분해야 합니다. 금형온도조절기의 히터 용량은 예열 시간 기준으로 kW = (M_mold × 0.46 × ΔT) / (3600 × t_hours) × 1.3 공식을 적용해 산출합니다(여기서 M_mold는 금형강 질량[kg]). 칠러 냉각 부하는 수지 처리량을 기준으로 산정합니다(처리 수지 kg/h당 약 0.35–0.55 kW의 냉각 부하 + 칠러로 냉각할 경우 작동유 발열량). 금형온도조절기에 12 kW 히터가 장착되어 있더라도 정상 운전 중 칠러에 걸리는 부하는 히터 정격이 아니라 플라스틱 방열량과 일치합니다.</p>
+      <ul><li>사출기 군별로 부하를 점검하십시오. 10대 규모의 사출 공장에서는 흔히 중앙 칠러 1대(30–50 HP)로 사출기 측 금형온도조절기 6–8대와 직접 냉각 범용 금형 2–4대를 동시에 공급하는 구성이 적합합니다.</li><li>히터 용량(kW)을 과다 선정하기보다 금형 압력 손실에 맞춰 MTC 펌프 양정(4–6 bar)을 선정하십시오. 과도한 가열 용량보다 충분한 고유량이 제품 품질을 훨씬 크게 좌우합니다.</li><li>사출기 매니폴드에서 냉각수 환수 온도를 확인하십시오. MTC 열교환기 입출구 ΔT가 6°C를 초과하면 냉수 공급 배관 구경을 확대해야 합니다.</li></ul>
+
+        <h2 style="margin-top:42px;">자주 묻는 질문</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>금형온도조절기를 구매하는 대신 산업용 칠러를 60°C로 설정해 사용할 수 있습니까?</span><span class="faq-plus">+</span></summary><p>불가능합니다. 표준 산업용 칠러는 출수 온도 5°C–35°C 범위로 설계되어 있으며, 35°C–40°C 이상의 온수를 증발기에 통과시키면 흡입 압력이 과도하게 상승하여 압축기 과부하 보호 장치가 작동(트립)합니다. 또한 칠러에는 가동 초기에 금형강을 예열할 전기 히터가 없습니다.</p></details>
+        <details class="faq-item"><summary><span>120°C 수식 금형온도조절기에도 냉각수 유입구에 칠러를 연결해야 합니까?</span><span class="faq-plus">+</span></summary><p>대부분의 연속 성형 공정에서는 필요합니다. 폐루프 칠러(12°C–15°C) 또는 청정 냉각탑 순환수(&lt;30°C)를 MTC 냉각 포트에 공급해야 합니다. 금형이 설정 온도에 도달한 뒤에는 매 샷마다 용융 수지가 지속적으로 열을 가하므로, 2–4 bar 차압의 냉각수 공급이 없으면 금형온도조절기가 사출열을 제거하지 못해 온도가 계속 상승합니다.</p></details>
+        <details class="faq-item"><summary><span>박육 PP 또는 PET 금형에 냉수를 사용할 때 금형 결로를 어떻게 방지합니까?</span><span class="faq-plus">+</span></summary><p>작업장의 주위 온도와 상대습도로 이슬점을 계산하십시오(예: 30°C, 70% RH일 때 이슬점은 23.9°C). 금형 냉각수 온도를 이슬점보다 최소 3°C 이상 높게 유지하거나, 고속 사이클을 위해 8°C–12°C 냉수가 필수적인 경우에는 타이바 주변에 데시칸트식 금형 제습기 후드를 설치해 국부 이슬점을 4°C 이하로 낮추십시오.</p></details>
+        <details class="faq-item"><summary><span>12 kW 금형온도조절기를 중앙 칠러에 연결하면 칠러 용량 계산 시 12 kW를 그대로 더해야 합니까?</span><span class="faq-plus">+</span></summary><p>아닙니다. 금형온도조절기의 12 kW 히터는 주로 생산 시작 전 차가운 금형강을 예열할 때 사용되며, 정상 양산 중에는 히터가 대부분 꺼진 상태에서 냉각 밸브가 용융 수지의 투입열을 배출합니다. 따라서 MTC 히터 정격 용량이 아니라 사출기의 플라스틱 발열 부하(통상 처리 수지 kg/h당 0.35–0.55 kW)를 합산해야 합니다.</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">성형기별 금형온도조절기 및 칠러 용량 산정이 필요하신가요?</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">사출기 형체력(톤수), 수지 그레이드, 사출 중량 및 주위 온도를 알려주시면 엔지니어가 1시간 이내에 정확한 칠러 마력(HP)과 금형온도조절기(MTC) 용량(kW)을 무료로 산출해 드립니다.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="금형온도조절기 + 칠러 용량 선정 문의" class="btn btn-primary btn-sm">공장 직거래 견적 요청 →</button>
+            <a data-wa-msg="안녕하세요 BoYuan 담당자님, 가이드 10(금형온도조절기 vs. 칠러)을 읽고 사출성형기용 금형온도조절기와 칠러 패키지 용량 선정 상담을 요청드립니다." class="btn btn-wa btn-sm">WhatsApp 엔지니어 상담</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">제품 소개</span>
+            <h2 class="h2">본 공정 권장 설비</h2>
+          </div>
+          <a href="../products/index.html" class="text-link">전체 20종 모델 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/water-mold-temperature-controller-120c.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-water.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-water.jpg?v=20261210" alt="BoYuan MT-W120 표준 120°C 수식 금형온도조절기 정면 모습" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-W120 시리즈 · 표준 수식 (최대 120°C)</div>
+              <h3><a href="../products/water-mold-temperature-controller-120c.html">120°C 수식 금형온도조절기 (MT-W120)</a></h3>
+              <p>고효율 사출 및 블로우 성형을 위해 ±0.1°C PID 정밀 제어와 SUS 304 배관을 적용한 폐회로 120°C 수식 금형온도조절기입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">최고 온도: 120°C</span><span class="submodel-chip">제어 정밀도: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD~</span>
+                <a href="../products/water-mold-temperature-controller-120c.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/dual-zone-mold-temperature-controller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/mtc-dual.webp?v=20261210" type="image/webp"><img src="../../assets/images/mtc-dual.jpg?v=20261210" alt="BoYuan MT-2Z 듀얼 존 독립형 금형온도조절기 전면 패널" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">MT-2Z 시리즈 · 독립형 듀얼 회로</div>
+              <h3><a href="../products/dual-zone-mold-temperature-controller.html">듀얼 존 독립형 금형온도조절기 (MT-2Z)</a></h3>
+              <p>단일 캐비닛 내에 ±0.1°C 정밀도의 독립 PID 제어 회로 2개를 탑재하여 캐비티, 코어 또는 핫러너 온도를 개별 제어하는 공간 절약형 듀얼 존 금형온도조절기입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">ZONES: 2개 독립 회로</span><span class="submodel-chip">제어 정밀도: ±0.1°C PID</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="mtc">$200 USD~</span>
+                <a href="../products/dual-zone-mold-temperature-controller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../../assets/images/chiller-air.webp?v=20261210" type="image/webp"><img src="../../assets/images/chiller-air.jpg?v=20261210" alt="BoYuan AC 시리즈 공랭식 박스형 산업용 칠러 정면도" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC 시리즈 · 즉시 설치·가동형 공정 냉각</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">공랭식 박스형 칠러 (AC 시리즈)</a></h3>
+              <p>Copeland 스크롤 압축기와 내장 스테인리스 탱크를 갖춰 별도의 냉각탑 없이 즉시 설치·가동할 수 있는 3–60 HP 공랭식 박스형 칠러입니다.</p>
+              <div class="submodel-meta"><span class="submodel-chip">용량: 3–60 HP</span><span class="submodel-chip">출수 온도: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+                <span class="submodel-price" dir="ltr" data-price-val="chiller">$180 USD~</span>
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">전체 사양 보기 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">기술 가이드</span>
+            <h2 class="h2">관련 엔지니어링 가이드</h2>
+          </div>
+          <a href="index.html" class="text-link">전체 16개 가이드 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>금형 온도 제어</span><span>GUIDE 01</span></div>
+              <h3><a href="water-vs-oil-mtc-guide.html">수식 vs. 유식 금형온도조절기: 올바른 선정 방법</a></h3>
+              <p>열전달 효율, 운전 온도 한계(120°C / 180°C / 350°C), 유지보수 비용 및 수지별 최적 적용 분야를 비교 분석합니다.</p>
+            </div>
+            <a href="water-vs-oil-mtc-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>산업용 칠러</span><span>가이드 02</span></div>
+              <h3><a href="injection-molding-chiller-sizing-formula.html">사출 성형 칠러 냉동톤(RT) 및 HP 용량 산정 공식 (100T–1000T 선정표 포함)</a></h3>
+              <p>수지 엔탈피 공식, 외기 온도 디레이팅(능력 저하) 계수 및 검증된 100T–1000T 사출기 선정표를 바탕으로 사출 성형 칠러의 정확한 RT, kW, HP 용량을 계산합니다.</p>
+            </div>
+            <a href="injection-molding-chiller-sizing-formula.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>금형 온도 제어</span><span>가이드 04</span></div>
+              <h3><a href="mtc-heating-power-calculation-guide.html">금형온도조절기 가열 출력(kW) 계산 방법 (공식 및 예제)</a></h3>
+              <p>금형 중량별 조견표, 열손실 계수, 난류 펌프 유량 계산식, 수식·유식 실전 예제를 통해 금형온도조절기 가열 출력 산출법을 완벽히 익히십시오.</p>
+            </div>
+            <a href="mtc-heating-power-calculation-guide.html" class="text-link">전체 가이드 읽기 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>BOYUAN</span> Refrigeration Equipment Co., Ltd.</span>
+        <span>
+          <a href="../index.html">홈</a> ·
+          <a href="../products/index.html">제품 소개</a> ·
+          <a href="../resources/index.html">기술 가이드</a> ·
+          <a href="../applications.html">적용 분야</a> ·
+          <a href="../factory.html">공장 및 품질보증</a> ·
+          <a href="../contact.html">문의하기</a> ·
+          <a href="../privacy.html">개인정보 처리방침 및 약관</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>Email: <a data-email-display href="mailto:lyl312849@gmail.com">lyl312849@gmail.com</a></span>
+        <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer">LINE (ID: <span data-line-id>ZYuceMzYcw</span>)</a>
+        <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer">Zalo (<span data-zalo-name>Lý Ngọc Linh</span> · ID: <span data-zalo-id>1nq85luob3xya</span>)</a>
+        <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>무료 엔지니어링 용량 계산 도구:</span>
+        <a href="../tools/mtc-power-calculator.html">금형온도조절기 kW 용량 계산기</a>
+        <a href="../tools/chiller-sizing-calculator.html">칠러 용량 선정 계산기</a>
+        <span style="margin-left:8px;">글로벌 수출 시장:</span>
+        <a href="../markets/mexico-latam.html">멕시코 및 중남미</a>
+        <a href="../markets/middle-east.html">중동 및 북아프리카(MENA)</a>
+        <a href="../markets/southeast-asia.html">동남아시아</a>
+        <a href="../markets/india.html">인도</a>
+        <a href="../markets/turkey.html">튀르키예</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../../resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="zh-CN" data-footer-lang="zh">简体中文</a>
+        <a href="../../en/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../../ko/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="ko" data-footer-lang="ko" class="active" aria-current="page">한국어</a>
+        <a href="../../es/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../../vi/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../../th/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../../id/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../../ms/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../../hi/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../../ar/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../../tr/resources/mtc-vs-chiller-injection-molding-guide.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+    <aside class="intl-float-dock" aria-label="Direct Instant Messaging & Facebook">
+    <div class="intl-float-item">
+      <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="intl-float-btn intl-float-btn--wa" aria-label="Chat on WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>WhatsApp</span></a>
+    </div>
+    <div class="intl-float-item">
+      <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--line" aria-label="Add on LINE"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.4 10.6C19.4 6.9 15.8 4 11.4 4S3.4 6.9 3.4 10.6c0 3.3 2.9 6 6.8 6.5.3.1.6.2.7.5.1.2 0 .6 0 .8l-.1.7c0 .2-.2.8.7.4 1-.4 5.2-3 7.1-5.2 1.3-1.4 1.8-2.6 1.8-3.7Z"/></svg><span>LINE QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="LINE QR Code">
+        <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="BoYuan LINE QR Code" width="640" height="640" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">LINE QR 스캔</div>
+        <div class="intl-qr-pop-sub">ID: <span data-line-id>ZYuceMzYcw</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--zalo" aria-label="Chat on Zalo"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.9 1.5 5.5 3.8 7.2L4.9 22l3.8-1.6c1 .3 2.1.5 3.3.5 5.5 0 10-4.1 10-9.2S17.5 2 12 2Zm-3.6 7.5h4.3v1.1l-2.7 3.3h2.8V15H8.3v-1.1l2.7-3.3H8.4V9.5Zm7.2 5.5c-1.5 0-2.6-1-2.6-2.6s1.1-2.6 2.6-2.6 2.6 1 2.6 2.6-1.1 2.6-2.6 2.6Z"/></svg><span>Zalo QR</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="Zalo QR Code">
+        <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="BoYuan Zalo QR Code - Lý Ngọc Linh" width="640" height="975" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">Zalo · <span data-zalo-name>Lý Ngọc Linh</span></div>
+        <div class="intl-qr-pop-sub">ID: <span data-zalo-id>1nq85luob3xya</span></div>
+      </div>
+    </div>
+    <div class="intl-float-item">
+      <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--fb" aria-label="Visit Official Facebook Page"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg><span>Facebook</span></a>
+    </div>
+  </aside>
+
+  <div class="mobile-bar">
+    <a data-wa-msg="Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing." class="btn btn-wa">WhatsApp</a>
+    <button type="button" data-quote="공장 직출고 견적" class="btn btn-primary">견적 요청</button>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="quoteModalBody">
+        <span class="kicker">공장 직출고 견적</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">공장 직출고 견적 요청</h3>
+        <p class="text-xs muted" style="margin:6px 0 14px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="margin-bottom:14px;">담당 응용 엔지니어가 영업시간 기준 1시간 이내에 기술 사양서와 공장 직출고 견적을 회신해 드립니다.</p>
+        <form class="lead-form" style="display:grid;gap:10px;">
+          <input type="hidden" name="product" value="">
+          <div class="field"><input type="text" name="name" required placeholder="성함 *"></div>
+          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / 연락처 (국가번호 포함) *"></div>
+          <div class="field"><input type="email" name="email" placeholder="회사 이메일 *"></div>
+          <div class="field"><textarea name="message" rows="2" placeholder="희망 모델, 용량(kW/HP), 현지 전압(예: 380V 60Hz / 220V 60Hz / 440V 60Hz) 및 수량을 입력해 주세요..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block">공장 직출고 견적 문의 제출 →</button>
+        </form>
+        <div class="modal-divider">또는 WhatsApp으로 바로 상담</div>
+        <div class="modal-social-row">
+          <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">WhatsApp</a>
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-sm">LINE</a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="btn btn-zalo btn-sm">Zalo</a>
+          <a data-fb-link href="https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn btn-fb btn-sm">Facebook</a>
+        </div>
+        <div class="modal-qr-strip">
+          <a data-line-link href="https://line.me/ti/p/ZYuceMzYcw" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/line-qr.webp" type="image/webp"><img src="../../assets/images/line-qr.jpg" alt="LINE QR" width="640" height="640" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>LINE QR</strong><span>ID: <span data-line-id>ZYuceMzYcw</span></span></div>
+          </a>
+          <a data-zalo-link href="https://zaloapp.com/qr/p/1nq85luob3xya?src=qr" target="_blank" rel="noopener noreferrer" class="modal-qr-mini">
+            <picture><source srcset="../../assets/images/zalo-qr.webp" type="image/webp"><img src="../../assets/images/zalo-qr.jpg" alt="Zalo QR" width="640" height="975" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>Zalo · <span data-zalo-name>Lý Ngọc Linh</span></strong><span>ID: <span data-zalo-id>1nq85luob3xya</span></span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../assets/js/site-config.js?v=20261217" defer></script>
+  <script src="../../assets/js/locales/ko.js" defer></script>
+  <script src="../../assets/js/i18n.js?v=20261217" defer></script>
+  <script src="../../assets/js/main.js?v=20261217" defer></script>
+</body>
+</html>

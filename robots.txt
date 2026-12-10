@@ -3,6 +3,7 @@ Allow: /
 Disallow: /lp/
 Disallow: /zh/lp/
 Disallow: /en/lp/
+Disallow: /ko/lp/
 Disallow: /es/lp/
 Disallow: /vi/lp/
 Disallow: /th/lp/
