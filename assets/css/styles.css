@@ -3037,6 +3037,11 @@ html[dir="rtl"] .intl-float-dock {
   filter: brightness(1.06);
   color: #FFFFFF;
 }
+.intl-float-btn {
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
 .intl-float-btn--wa { background: #16A34A; }
 .intl-float-btn--line { background: #06C755; }
 .intl-float-btn--zalo { background: #0068FF; }
@@ -3046,47 +3051,49 @@ html[dir="rtl"] .intl-float-dock {
   position: absolute;
   right: calc(100% + 12px);
   bottom: 0;
-  width: 188px;
-  padding: 12px 12px 10px;
+  width: 222px;
+  padding: 14px 14px 12px;
   background: #FFFFFF;
   border: 1px solid #E2E8F0;
-  border-radius: 8px;
-  box-shadow: 0 16px 38px rgba(8, 30, 56, 0.24);
+  border-radius: 10px;
+  box-shadow: 0 20px 44px rgba(8, 30, 56, 0.28);
   text-align: center;
   opacity: 0;
   visibility: hidden;
-  transform: translateX(8px);
+  transform: translateX(8px) scale(0.96);
   transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease;
   pointer-events: none;
+  z-index: 65;
 }
 html[dir="rtl"] .intl-qr-pop {
   right: auto;
   left: calc(100% + 12px);
-  transform: translateX(-8px);
+  transform: translateX(-8px) scale(0.96);
 }
 .intl-float-item:hover .intl-qr-pop,
 .intl-float-item:focus-within .intl-qr-pop {
   opacity: 1;
   visibility: visible;
-  transform: translateX(0);
+  transform: translateX(0) scale(1);
   pointer-events: auto;
 }
 .intl-qr-pop img {
-  width: 158px;
-  height: auto;
-  margin: 0 auto 7px;
-  border-radius: 4px;
+  width: 190px;
+  height: 190px;
+  object-fit: contain;
+  margin: 0 auto 8px;
+  border-radius: 6px;
   display: block;
 }
 .intl-qr-pop-title {
-  font-size: 0.78rem;
+  font-size: 0.82rem;
   font-weight: 700;
   color: var(--navy);
   line-height: 1.3;
 }
 .intl-qr-pop-sub {
-  margin-top: 2px;
-  font-size: 0.7rem;
+  margin-top: 3px;
+  font-size: 0.72rem;
   color: var(--ink-muted);
   font-family: var(--font-mono);
   word-break: break-all;
@@ -3151,14 +3158,22 @@ html[dir="rtl"] .intl-qr-pop {
 .intl-qr-card-badge--line { background: #06C755; }
 .intl-qr-card-badge--zalo { background: #0068FF; }
 .intl-qr-card-img {
+  position: relative;
   width: 148px;
   max-width: 100%;
   background: #FFFFFF;
   border: 1px solid #E2E8F0;
   border-radius: 6px;
   padding: 6px;
+  cursor: zoom-in;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
 }
-.intl-qr-card-img img {
+.intl-qr-card-img:hover {
+  border-color: var(--eng-blue);
+  box-shadow: 0 6px 18px rgba(8, 30, 56, 0.12);
+}
+.intl-qr-card-img > picture > img,
+.intl-qr-card-img > img {
   width: 100%;
   height: auto;
   display: block;
@@ -3199,7 +3214,7 @@ html[dir="rtl"] .intl-qr-pop {
   color: #FFFFFF;
 }
 
-/* ---------- Quote Modal Multi-Channel Social Bar & Mini QRs ---------- */
+/* ---------- Quote Modal Multi-Channel Social Bar & Hover-to-Zoom QRs ---------- */
 .modal-social-row {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -3212,17 +3227,30 @@ html[dir="rtl"] .intl-qr-pop {
   margin-top: 10px;
 }
 .modal-qr-mini {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 8px;
   padding: 7px 8px;
   border: 1px solid var(--rule);
-  border-radius: 5px;
+  border-radius: 6px;
   background: var(--surface-alt);
   text-decoration: none;
   text-align: left;
+  cursor: zoom-in;
+  font: inherit;
+  width: 100%;
+  transition: border-color 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
 }
-.modal-qr-mini img {
+.modal-qr-mini:hover,
+.modal-qr-mini:focus-visible {
+  border-color: var(--navy);
+  background: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(8, 30, 56, 0.12);
+  outline: none;
+}
+.modal-qr-mini > picture > img,
+.modal-qr-mini > img {
   width: 54px;
   height: 54px;
   object-fit: contain;
@@ -3243,6 +3271,158 @@ html[dir="rtl"] .intl-qr-pop {
   color: var(--navy);
   font-size: 0.75rem;
 }
+
+/* Hover-to-Magnify Floating QR Popup (Desktop PC hover without leaving site) */
+.qr-hover-pop {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 10px);
+  width: 232px;
+  padding: 14px 14px 12px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 10px;
+  box-shadow: 0 22px 48px rgba(8, 30, 56, 0.32);
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-50%) translateY(6px) scale(0.95);
+  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+  pointer-events: none;
+  z-index: 88;
+}
+.modal-qr-mini:first-child .qr-hover-pop {
+  left: 0;
+  transform: translateY(6px) scale(0.95);
+}
+.modal-qr-mini:last-child .qr-hover-pop {
+  left: auto;
+  right: 0;
+  transform: translateY(6px) scale(0.95);
+}
+.qr-zoom-wrap:hover .qr-hover-pop,
+.qr-zoom-wrap:focus-within .qr-hover-pop {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0) scale(1);
+}
+.modal-qr-mini:first-child:hover .qr-hover-pop,
+.modal-qr-mini:first-child:focus-within .qr-hover-pop,
+.modal-qr-mini:last-child:hover .qr-hover-pop,
+.modal-qr-mini:last-child:focus-within .qr-hover-pop {
+  transform: translateY(0) scale(1);
+}
+.qr-hover-pop img {
+  width: 200px !important;
+  height: 200px !important;
+  max-width: none !important;
+  object-fit: contain;
+  margin: 0 auto 8px;
+  border-radius: 6px;
+  border: 1px solid #E2E8F0;
+  padding: 4px;
+  background: #FFFFFF;
+  display: block;
+}
+.qr-hover-pop-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.3;
+}
+.qr-hover-pop-sub {
+  margin-top: 2px;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  word-break: break-all;
+}
+@media (hover: none) {
+  .qr-hover-pop {
+    display: none !important;
+  }
+}
+
+/* Footer interactive QR button (replaces outbound line.me/zaloapp.com links) */
+.footer-qr-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.footer-qr-btn:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+/* Centered QR Zoom Lightbox Modal (for click/tap on both PC and Mobile) */
+#qrZoomModal {
+  z-index: 95;
+}
+.qr-lightbox-dialog {
+  max-width: 360px !important;
+  padding: 24px 22px 22px !important;
+  text-align: center;
+  border-radius: 10px;
+}
+.qr-lightbox-img {
+  width: 244px;
+  height: 244px;
+  margin: 14px auto 12px;
+  padding: 8px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(8, 30, 56, 0.08);
+}
+.qr-lightbox-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 4px;
+}
+.qr-lightbox-id {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 6px;
+  padding: 6px 12px;
+  background: var(--surface-alt);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--navy);
+}
+.qr-copy-btn {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--navy);
+  background: var(--navy);
+  color: #FFFFFF;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+.qr-copy-btn:hover {
+  filter: brightness(1.12);
+}
+
 @media (max-width: 480px) {
   .intl-social-grid,
   .modal-qr-strip {

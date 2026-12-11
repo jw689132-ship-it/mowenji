@@ -226,25 +226,94 @@
       }
     });
 
-    document.querySelectorAll("[data-line-link]").forEach((link) => {
-      const lUrl = (CFG.lineUrl || "https://line.me/ti/p/ZYuceMzYcw").trim();
-      link.setAttribute("href", lUrl);
-      link.setAttribute("target", "_blank");
-      link.setAttribute("rel", "noopener noreferrer");
-      if (link.dataset.lineBound !== "1") {
-        link.dataset.lineBound = "1";
-        link.addEventListener("click", () => trackConversion("line_click", document.title || "line"));
-      }
-    });
+    function openQrZoomLightbox(kind) {
+      const isLine = kind === "line";
+      const rootMeta = document.querySelector('meta[name="kt-root"]');
+      const siteRoot = rootMeta ? rootMeta.getAttribute("content") : "";
+      const imgWebp = siteRoot + (isLine ? "assets/images/line-qr.webp" : "assets/images/zalo-qr.webp?v=2");
+      const imgJpg = siteRoot + (isLine ? "assets/images/line-qr.jpg" : "assets/images/zalo-qr.jpg?v=2");
+      const badgeCls = isLine ? "intl-qr-card-badge--line" : "intl-qr-card-badge--zalo";
+      const badgeTxt = isLine ? "LINE QR" : "Zalo QR";
+      const titleTxt = isLine ? "LINE Official" : ("Zalo · " + (CFG.zaloName || "Lý Ngọc Linh"));
+      const idVal = isLine ? (CFG.lineId || "ZYuceMzYcw") : (CFG.zaloId || "1nq85luob3xya");
 
-    document.querySelectorAll("[data-zalo-link]").forEach((link) => {
-      const zUrl = (CFG.zaloUrl || "https://zaloapp.com/qr/p/1nq85luob3xya?src=qr").trim();
-      link.setAttribute("href", zUrl);
-      link.setAttribute("target", "_blank");
-      link.setAttribute("rel", "noopener noreferrer");
-      if (link.dataset.zaloBound !== "1") {
-        link.dataset.zaloBound = "1";
-        link.addEventListener("click", () => trackConversion("zalo_click", document.title || "zalo"));
+      let modal = document.getElementById("qrZoomModal");
+      if (!modal) {
+        modal = document.createElement("div");
+        modal.id = "qrZoomModal";
+        modal.className = "modal-backdrop";
+        modal.setAttribute("role", "dialog");
+        modal.setAttribute("aria-modal", "true");
+        modal.setAttribute("aria-label", "QR Code Zoom");
+        modal.innerHTML =
+          '<div class="modal-dialog qr-lightbox-dialog">' +
+            '<button type="button" class="modal-close" aria-label="Close">×</button>' +
+            '<span id="qrZoomBadge" class="intl-qr-card-badge"></span>' +
+            '<h3 id="qrZoomTitle" class="h3" style="margin-top:8px;font-size:1.05rem;"></h3>' +
+            '<div class="qr-lightbox-img"><picture><source id="qrZoomWebp" type="image/webp"><img id="qrZoomImg" alt="QR Code" width="640" height="640"></picture></div>' +
+            '<div class="qr-lightbox-id"><span>ID:</span><strong id="qrZoomIdVal"></strong></div>' +
+            '<div><button type="button" id="qrZoomCopyBtn" class="qr-copy-btn">Copy ID</button></div>' +
+          '</div>';
+        document.body.appendChild(modal);
+        const closeLb = () => modal.classList.remove("open");
+        modal.querySelector(".modal-close").addEventListener("click", closeLb);
+        modal.addEventListener("click", (ev) => {
+          if (ev.target === modal) closeLb();
+        });
+        document.addEventListener("keydown", (ev) => {
+          if (ev.key === "Escape" && modal.classList.contains("open")) closeLb();
+        });
+      }
+
+      const badgeEl = modal.querySelector("#qrZoomBadge");
+      badgeEl.className = "intl-qr-card-badge " + badgeCls;
+      badgeEl.textContent = badgeTxt;
+      modal.querySelector("#qrZoomTitle").textContent = titleTxt;
+      modal.querySelector("#qrZoomWebp").setAttribute("srcset", imgWebp);
+      const imgEl = modal.querySelector("#qrZoomImg");
+      imgEl.setAttribute("src", imgJpg);
+      imgEl.setAttribute("alt", titleTxt + " QR Code");
+      modal.querySelector("#qrZoomIdVal").textContent = idVal;
+
+      const copyBtn = modal.querySelector("#qrZoomCopyBtn");
+      copyBtn.textContent = "Copy ID";
+      copyBtn.onclick = () => {
+        const done = () => {
+          copyBtn.textContent = "Copied ✓ (" + idVal + ")";
+          setTimeout(() => { copyBtn.textContent = "Copy ID"; }, 2000);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(idVal).then(done).catch(done);
+        } else {
+          const ta = document.createElement("textarea");
+          ta.value = idVal;
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); } catch (_) {}
+          ta.remove();
+          done();
+        }
+      };
+
+      modal.classList.add("open");
+      trackConversion(isLine ? "line_qr_zoom" : "zalo_qr_zoom", idVal);
+    }
+
+    document.querySelectorAll("[data-qr-zoom]").forEach((el) => {
+      if (el.dataset.qrZoomBound === "1") return;
+      el.dataset.qrZoomBound = "1";
+      const kind = el.getAttribute("data-qr-zoom");
+      el.addEventListener("click", (e) => {
+        e.preventDefault();
+        openQrZoomLightbox(kind);
+      });
+      if (el.tagName !== "BUTTON") {
+        el.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openQrZoomLightbox(kind);
+          }
+        });
       }
     });
 
