@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /_builder/
+Disallow: /AGENTS.md
+Disallow: /README.md
 Disallow: /lp/
 Disallow: /zh/lp/
 Disallow: /en/lp/

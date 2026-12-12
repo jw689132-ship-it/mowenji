@@ -1,0 +1,292 @@
+{
+  "section_meta": {
+    "en": {
+      "kicker": "BOYUAN COMPLETE TURNKEY LINEUP",
+      "h2": "Full Injection Molding Auxiliary Systems (Official Brochure)",
+      "sub": "Beyond mold temperature controllers, chillers, and granulators, BoYuan manufactures all peripheral drying, feeding, dosing, mixing, plant cooling, and 5-axis robotics in-house at our 35,000 m² Huizhou facility.",
+      "cta": "Request Brochure Quote →",
+      "spec_kicker": "OFFICIAL BOYUAN MODEL SPECIFICATIONS",
+      "mtc_spec_h2": "BoYuan Water/Oil & Dual-Zone MTC Specifications (Brochure P.16–17)",
+      "chiller_spec_h2": "BoYuan Box & Screw Industrial Chiller Specifications (Brochure P.07–10)",
+      "gran_spec_h2": "BoYuan Powerful, Beside-Press & Silent Granulator Specs (Brochure P.18–21)"
+    },
+    "zh": {
+      "kicker": "博远全系注塑辅机产品矩阵",
+      "h2": "整厂注塑辅机一站式直供（源自官方宣传画册）",
+      "sub": "除模温机、工业冷水机与塑料粉碎机外，博远惠州 35,000㎡ 工厂全系自产除湿干燥、真空吸料、螺杆色母机、称重混料、液冷节能空调及五轴伺服机械手，3,600 台现货 24 小时发货。",
+      "cta": "获取该系列出厂报价 →",
+      "spec_kicker": "博远官方画册实测型号参数",
+      "mtc_spec_h2": "博远模具恒温机（水式/油式/双温机）技术参数表",
+      "chiller_spec_h2": "博远工业冷水机（风冷/水冷/螺杆/激光）技术参数表",
+      "gran_spec_h2": "博远塑料粉碎机（强力/慢速/中速/65dB静音）技术参数表"
+    },
+    "es": {
+      "kicker": "LÍNEA COMPLETA LLAVE EN MANO BOYUAN",
+      "h2": "Sistemas Auxiliares Completos de Moldeo por Inyección",
+      "sub": "Además de controladores de temperatura de molde, chillers y molinos, BoYuan fabrica en su planta de 35,000 m² en Huizhou secadores deshumidificadores, cargadores al vacío, dosificadores, mezcladores, aire acondicionado industrial y robots servo de 5 ejes.",
+      "cta": "Solicitar Cotización →",
+      "spec_kicker": "ESPECIFICACIONES OFICIALES DEL CATÁLOGO BOYUAN",
+      "mtc_spec_h2": "Especificaciones de MTC Agua/Aceite y Doble Zona BoYuan",
+      "chiller_spec_h2": "Especificaciones de Chillers Industriales Box y Tornillo BoYuan",
+      "gran_spec_h2": "Especificaciones de Molinos Potentes y Silenciosos BoYuan"
+    },
+    "vi": {
+      "kicker": "HỆ SINH THÁI MÁY PHỤ TRỢ NHỰA BOYUAN",
+      "h2": "Giải Pháp Đồng Bộ Máy Phụ Trợ Ép Nhựa (Theo Catalogue Chính Hãng)",
+      "sub": "Bên cạnh máy điều nhiệt khuôn, chiller và máy nghiền nhựa, nhà máy BoYuan 35.000 m² tại Huệ Châu còn trực tiếp sản xuất máy sấy hút ẩm, máy hút liệu, máy định lượng màu, máy trộn, điều hòa công nghiệp và robot 5 trục.",
+      "cta": "Nhận Báo Giá Dòng Máy Này →",
+      "spec_kicker": "THÔNG SỐ MODEL CHÍNH HÃNG BOYUAN",
+      "mtc_spec_h2": "Bảng Thông Số Máy Điều Nhiệt Khuôn Nước/Dầu & 2 Vùng BoYuan",
+      "chiller_spec_h2": "Bảng Thông Số Chiller Công Nghiệp Giải Nhiệt Gió/Nước & Trục Vít BoYuan",
+      "gran_spec_h2": "Bảng Thông Số Máy Nghiền Nhựa Mạnh, Tốc Độ Chậm & Siêu Êm 65dB BoYuan"
+    },
+    "th": {
+      "kicker": "สายผลิตภัณฑ์เครื่องจักรเสริมงานฉีดพลาสติกครบวงจร BOYUAN",
+      "h2": "ระบบเครื่องจักรเสริมโรงงานฉีดพลาสติกครบชุด (ตามแคตตาล็อกโรงงาน)",
+      "sub": "นอกจากเครื่องควบคุมอุณหภูมิแม่พิมพ์ ชิลเลอร์ และเครื่องบดพลาสติก โรงงาน BoYuan ขนาด 35,000 ตร.ม. ยังผลิตเครื่องอบลดความชื้น เครื่องดูดเม็ดพลาสติก เครื่องผสมสี เครื่องผสมเม็ด แอร์อุตสาหกรรม และหุ่นยนต์ 5 แกนครบวงจร",
+      "cta": "ขอใบเสนอราคาโรงงาน →",
+      "spec_kicker": "ข้อมูลสเปกรุ่นมาตรฐานจากแคตตาล็อก BOYUAN",
+      "mtc_spec_h2": "ตารางสเปกเครื่องควบคุมอุณหภูมิแม่พิมพ์ น้ำ/น้ำมัน และแบบคู่ BoYuan",
+      "chiller_spec_h2": "ตารางสเปกชิลเลอร์อุตสาหกรรม แบบกล่องและสกรู BoYuan",
+      "gran_spec_h2": "ตารางสเปกเครื่องบดพลาสติกแรงสูงและรุ่นเสียงเงียบ 65dB BoYuan"
+    },
+    "id": {
+      "kicker": "LINI LENGKAP MESIN PENDUKUNG INJEKSI BOYUAN",
+      "h2": "Sistem Pendukung Cetakan Injeksi Lengkap (Katalog Resmi)",
+      "sub": "Selain mold temperature controller, chiller, dan crusher, pabrik BoYuan seluas 35.000 m² di Huizhou memproduksi pengering dehumidifying, vacuum loader, doser warna, mixer, AC industri hemat energi, dan robot servo 5-axis.",
+      "cta": "Minta Penawaran Pabrik →",
+      "spec_kicker": "SPESIFIKASI MODEL RESMI KATALOG BOYUAN",
+      "mtc_spec_h2": "Spesifikasi MTC Air/Oli & Dual-Zone BoYuan",
+      "chiller_spec_h2": "Spesifikasi Industrial Chiller Box & Screw BoYuan",
+      "gran_spec_h2": "Spesifikasi Crusher Kuat, Kecepatan Lambat & Silent 65dB BoYuan"
+    },
+    "ms": {
+      "kicker": "BARISAN LENGKAP MESIN SOKONGAN SUNTIKAN BOYUAN",
+      "h2": "Sistem Mesin Sokongan Acuan Suntikan Lengkap (Brosur Rasmi)",
+      "sub": "Selain pengawal suhu acuan, chiller dan penghancur plastik, kilang BoYuan seluas 35,000 m² di Huizhou turut mengeluarkan pengering nyahlembap, pemuat vakum, pengukur warna, pengadun, penyaman udara industri dan robot servo 5-paksi.",
+      "cta": "Mohon Sebut Harga Kilang →",
+      "spec_kicker": "SPESIFIKASI MODEL RASMI BROSUR BOYUAN",
+      "mtc_spec_h2": "Spesifikasi Pengawal Suhu Acuan Air/Minyak & Dwi-Zon BoYuan",
+      "chiller_spec_h2": "Spesifikasi Chiller Industri Kotak & Skru BoYuan",
+      "gran_spec_h2": "Spesifikasi Penghancur Plastik Kuat & Senyap 65dB BoYuan"
+    },
+    "hi": {
+      "kicker": "BOYUAN संपूर्ण इंजेक्शन मोल्डिंग सहायक श्रृंखला",
+      "h2": "पूर्ण प्लांट सहायक मशीनरी (आधिकारिक ब्रोशर के अनुसार)",
+      "sub": "मोल्ड टेम्परेचर कंट्रोलर, चिलर और ग्रैनुलेटर के अलावा, BoYuan का 35,000 m² हुईझोउ प्लांट डीह्यूमिडिफाइंग ड्रायर, वैक्यूम लोडर, कलर डोजर, मिक्सर, इंडस्ट्रियल एसी और 5-एक्सिस रोबोट भी बनाता है।",
+      "cta": "फ़ैक्टरी कोटेशन पाएं →",
+      "spec_kicker": "आधिकारिक BOYUAN मॉडल स्पेसिफिकेशन",
+      "mtc_spec_h2": "BoYuan वॉटर/ऑयल और डुअल-ज़ोन MTC स्पेसिफिकेशन",
+      "chiller_spec_h2": "BoYuan बॉक्स व स्क्रू इंडस्ट्रियल चिलर स्पेसिफिकेशन",
+      "gran_spec_h2": "BoYuan हैवी-ड्यूटी, स्लो-स्पीड और 65dB साइलेंट ग्रैनुलेटर स्पेक्स"
+    },
+    "ar": {
+      "kicker": "منظومة بويوان المتكاملة لمعدات الحقن المساعدة",
+      "h2": "خط إنتاج متكامل للمعدات المساعدة لمصانع البلاستيك (الكتالوج الرسمي)",
+      "sub": "إلى جانب أجهزة التحكم بحرارة القوالب والشيلرات والكسارات، يصنع مصنع بويوان بمساحة 35,000 م² في هويتشو مجففات إزالة الرطوبة، شافطات الخام، معايرات الألوان، الخلاطات، المكيفات الصناعية وروبوتات السيرفو خماسية المحاور.",
+      "cta": "اطلب عرض سعر المصنع ←",
+      "spec_kicker": "المواصفات الرسمية لموديلات بويوان",
+      "mtc_spec_h2": "مواصفات أجهزة حرارة القوالب (ماء/زيت ومزدوجة) من بويوان",
+      "chiller_spec_h2": "مواصفات شيلرات بويوان الصناعية (صندوقية ولولبية)",
+      "gran_spec_h2": "مواصفات كسارات البلاستيك القوية والصامتة 65dB من بويوان"
+    },
+    "tr": {
+      "kicker": "BOYUAN KOMPLE ENJEKSİYON YARDIMCI EKİPMAN SERİSİ",
+      "h2": "Anahtar Teslim Plastik Enjeksiyon Yardımcı Sistemleri (Resmi Katalog)",
+      "sub": "Kalıp şartlandırıcı, chiller ve kırma makinelerine ek olarak BoYuan'ın 35.000 m² Huizhou fabrikası nem alıcı kurutucular, vakum yükleyiciler, dozajlama üniteleri, mikserler, endüstriyel klimalar ve 5 eksenli servo robotlar üretir.",
+      "cta": "Fabrika Teklifi Al →",
+      "spec_kicker": "RESMİ BOYUAN KATALOG MODEL ÖZELLİKLERİ",
+      "mtc_spec_h2": "BoYuan Su/Yağ ve Çift Bölgeli Kalıp Şartlandırıcı Özellikleri",
+      "chiller_spec_h2": "BoYuan Kutu Tipi ve Vidalı Endüstriyel Chiller Özellikleri",
+      "gran_spec_h2": "BoYuan Ağır Hizmet, Yavaş Hız ve 65dB Sessiz Kırıcı Özellikleri"
+    },
+    "ko": {
+      "kicker": "BOYUAN 사출 주변기기 풀 라인업",
+      "h2": "사출 성형 공장 원스톱 주변기기 시스템 (공식 카탈로그)",
+      "sub": "금형온도조절기, 산업용 칠러, 플라스틱 분쇄기 외에도 보위안 후이저우 35,000㎡ 자체 공장에서 제습 건조기, 진공 호퍼 로더, 스크류 컬러 도저, 믹서, 산업용 수냉식 절전 에어컨 및 5축 서보 취출 로봇을 직접 제조합니다.",
+      "cta": "이 시리즈 공장 견적 요청 →",
+      "spec_kicker": "BOYUAN 공식 카탈로그 실측 사양",
+      "mtc_spec_h2": "BoYuan 금형온도조절기 (수식/유식/듀얼존) 기술 사양표",
+      "chiller_spec_h2": "BoYuan 산업용 칠러 (공냉/수냉/스크류/레이저) 기술 사양표",
+      "gran_spec_h2": "BoYuan 플라스틱 분쇄기 (강력/저속/중속/65dB 저소음) 기술 사양표"
+    }
+  },
+  "aux_cards": [
+    {
+      "img": "chiller-laser.jpg",
+      "code": "0.6HP – 2HP · R410a / R22",
+      "en": {
+        "title": "Laser Water Chiller Series",
+        "desc": "Dedicated closed-loop cooling for fiber/CO2 laser generators. 5–30°C range (±0.3°C customizable), 1520–5600W capacity, 220V plug-and-play.",
+        "m1": "5–30°C",
+        "m2": "R410a Option"
+      },
+      "zh": {
+        "title": "激光冷水机 / R410a 环保款",
+        "desc": "专为激光发生器水循环控温设计，0.6HP–2HP（1520–5600W），控温 5~30℃（可定制 ±0.3℃），支持 R410a 环保冷媒与 220V 供电。",
+        "m1": "0.6–2HP",
+        "m2": "±0.3℃ 可定制"
+      },
+      "ko": {
+        "title": "레이저 전용 냉각기 / R410a 친환경 시리즈",
+        "desc": "파이버·CO2 레이저 발진기 전용 밀폐 순환 냉각기. 0.6HP–2HP (1520–5600W), 5–30°C 정밀 제어(±0.3°C 맞춤 가능), 220V 플러그앤플레이.",
+        "m1": "5–30°C",
+        "m2": "R410a 옵션"
+      }
+    },
+    {
+      "img": "aux-dehumidifier.jpg",
+      "code": "25KG – 400KG · DEW POINT <-40°C",
+      "en": {
+        "title": "3-in-1 Dehumidifying Dryer",
+        "desc": "Closed-loop drying for hygroscopic PA, PET, PC, PBT & TPU resins. Dew point below -40°C reduces moisture to <0.02% to prevent silver streaks and bubbles.",
+        "m1": "<-40°C Dew Pt",
+        "m2": "25–400 kg"
+      },
+      "zh": {
+        "title": "三机一体除湿干燥机",
+        "desc": "针对 PA、PET、PC、TPU 等吸湿工程塑料，密闭循环露点低于 -40℃，成型前含水率降至 0.02% 以下，彻底消除银纹气泡。",
+        "m1": "露点 <-40℃",
+        "m2": "25–400kg"
+      },
+      "ko": {
+        "title": "3-in-1 일체형 제습 건조기",
+        "desc": "PA, PET, PC, PBT, TPU 등 흡습성 엔지니어링 수지용 밀폐 순환 건조. 노점 -40°C 이하로 수분 0.02% 미만 유지, 실버 스트릭·기포 원천 방지.",
+        "m1": "노점 <-40°C",
+        "m2": "25–400 kg"
+      }
+    },
+    {
+      "img": "aux-hopper-dryer.jpg",
+      "code": "5KG – 5000KG · VFD ENERGY SAVING",
+      "en": {
+        "title": "European, VFD & Hopper Dryers",
+        "desc": "Double-insulated stainless steel hoppers with ±1°C PID control, optional hot-air recovery (40%+ savings), VFD smart airflow (cuts workshop heat 5–10°C) & box dryers.",
+        "m1": "5–5000 kg",
+        "m2": "40% Energy Save"
+      },
+      "zh": {
+        "title": "欧化 / 变频节能 / 料斗 / 箱型干燥机",
+        "desc": "双层保温不锈钢料筒 ±1℃ PID 控温，可选配热风回收（节能 40%+）及变频节能电箱，同时覆盖 BY-BD5~20 箱型烤箱。",
+        "m1": "5–5000kg",
+        "m2": "节能 40%+"
+      },
+      "ko": {
+        "title": "유럽형·인버터·호퍼 건조기",
+        "desc": "이중 단열 스테인리스 호퍼, ±1°C PID 온도 제어, 열풍 회수(40%+ 절전), 인버터 스마트 풍량 제어 및 박스형 건조기.",
+        "m1": "5–5000 kg",
+        "m2": "40% 에너지 절감"
+      }
+    },
+    {
+      "img": "aux-vacuum-loader.jpg",
+      "code": "300G – 900G · 350–650 kg/h",
+      "en": {
+        "title": "Vacuum Auto-Loader Series",
+        "desc": "Dust-free negative-pressure conveying for pellets and powders with vortex blower, PC steel-wire hose, and automatic reverse-blow filter cleaning.",
+        "m1": "350–650 kg/h",
+        "m2": "Auto Reverse-Blow"
+      },
+      "zh": {
+        "title": "真空吸料机（300G–900G）",
+        "desc": "无尘密闭式负压自动送料，350–650kg/h 可选，标配漩涡泵与定时自动反吹防堵系统，保护电机不烧机。",
+        "m1": "350–650kg/h",
+        "m2": "自动反吹清堵"
+      },
+      "ko": {
+        "title": "진공 자동 원료 이송기 (호퍼 로더)",
+        "desc": "분리형·일체형 300G–900G 진공 로더(최대 1,200 kg/h). 스테인리스 호퍼, 고효율 집진 필터 및 원료 부족 자동 경보.",
+        "m1": "300G–900G",
+        "m2": "최대 1200 kg/h"
+      }
+    },
+    {
+      "img": "aux-color-doser.jpg",
+      "code": "BY-12 / 16 / 20 · ±0.2g PRECISION",
+      "en": {
+        "title": "Screw Color Masterbatch Doser",
+        "desc": "Microcomputer stepper-motor direct drive (no gearbox maintenance) for 1–2 masterbatch/additives. Quick-swap SUS304 screws (12/16/24mm), 0.05–64 kg/h.",
+        "m1": "±0.2g Accuracy",
+        "m2": "1–2 Colors"
+      },
+      "zh": {
+        "title": "螺杆式色母机（单色/双色）",
+        "desc": "微电脑步进直驱无减速箱免维护，1–2 种色母/添加剂 ±0.2g 精准配比，304 不锈钢螺杆快换，支持配方一键调用。",
+        "m1": "±0.2g 精度",
+        "m2": "单色/双色"
+      },
+      "ko": {
+        "title": "정밀 스크류 컬러 도저 (계량기)",
+        "desc": "마스터배치·첨가제 고정밀 정량 투입(±0.2g 오차). 서보/스테핑 구동, 사출기 신호 연동 및 손쉬운 분해 세척 구조.",
+        "m1": "±0.2g 정밀도",
+        "m2": "0.1–80 kg/h"
+      }
+    },
+    {
+      "img": "aux-mixer-blender.jpg",
+      "code": "BGB 100–3500 kg/h · 25–5000KG",
+      "en": {
+        "title": "Gravimetric Blenders & Mixers",
+        "desc": "BGB gravimetric dosing for 2–8 components (50 recipes, USB export) plus vertical (50–5000kg), horizontal dual-shaft (100–200kg) & roller mixers.",
+        "m1": "2–8 Components",
+        "m2": "50–5000 kg"
+      },
+      "zh": {
+        "title": "称重式混合计量机 & 立卧式搅拌机",
+        "desc": "BGB 系列 2–8 组份称重配料（100–3500kg/h，50组配方 USB 导出），另有 25–5000kg 立式、卧式及滚筒拌料机。",
+        "m1": "2–8 组份配料",
+        "m2": "25–5000kg"
+      },
+      "ko": {
+        "title": "산업용 수직·수평 원료 믹서",
+        "desc": "50–5,000 kg 대용량 원료 혼합기 및 스테인리스 수직 배합기. 신속 균일 혼합, 안전 인터록 및 저소음 감속기.",
+        "m1": "50–5000 kg",
+        "m2": "SUS304 탱크"
+      }
+    },
+    {
+      "img": "aux-industrial-ac.jpg",
+      "code": "5HP – 15HP · R410a · 30–40% SAVING",
+      "en": {
+        "title": "Liquid-Cooled Industrial & Kitchen A/C",
+        "desc": "Evaporative water-cooled industrial air conditioners saving 30–40% power vs. air-cooled units. 150–700 m² coverage, 10–25m airflow throw, PVC pipe installation.",
+        "m1": "150–700 m²",
+        "m2": "30–40% Saving"
+      },
+      "zh": {
+        "title": "液冷节能工业空调 & 厨房空调",
+        "desc": "比传统风冷省电 30–40%，单台覆盖 150–700㎡、送风 10–25 米，PVC 水管连接免铜管焊接，支持立式射流/百叶/挂式/管道款。",
+        "m1": "覆盖 150–700㎡",
+        "m2": "省电 30–40%"
+      },
+      "ko": {
+        "title": "산업용 수냉식 절전 에어컨",
+        "desc": "고열 사출·다이캐스팅 공장 전용 대형 산업용 냉방기. 기존 에어컨 대비 30–40% 전력 절감, 광범위 쾌적 송풍.",
+        "m1": "30–40% 절전",
+        "m2": "대형 공장 전용"
+      }
+    },
+    {
+      "img": "aux-servo-robot.jpg",
+      "code": "BY-B-800 / 900 · 50–320T PRESS",
+      "en": {
+        "title": "5-Axis Servo Injection Robot",
+        "desc": "Full-axis servo motor drive with 1.5–1.7s takeout time, 5 kg payload, 1,000-mold memory (400 steps each), 4-step quick teach & CN/EN/VN controller UI.",
+        "m1": "1.5s Takeout",
+        "m2": "CN / EN / VN"
+      },
+      "zh": {
+        "title": "五轴单截伺服机械手（BY-B-800/900）",
+        "desc": "全轴伺服驱动适配 50–320T 注塑机，1.5–1.7 秒极速取出、5kg 荷载，可存 1000 套模号，标配中/英/越三国语言控制器。",
+        "m1": "1.5s 极速取出",
+        "m2": "中/英/越语言"
+      },
+      "ko": {
+        "title": "5축 서보 사출 취출 로봇",
+        "desc": "고속 5축 서보 암 로봇으로 제품·런너 자동 취출 및 인서트 자동화. ±0.05mm 반복 정밀도로 사이클 타임 단축.",
+        "m1": "5축 서보",
+        "m2": "±0.05mm 정밀"
+      }
+    }
+  ]
+}

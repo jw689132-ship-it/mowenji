@@ -1,0 +1,592 @@
+{
+  "tools": [
+    {
+      "slug": "mtc-power-calculator",
+      "seo_title": "Mold Temperature Controller kW Calculator | KronTherm",
+      "seo_desc": "Calculate mold temperature controller heating power (kW), turbulent pump flow (L/min), and water vs. oil MTC sizing for injection molding and die casting.",
+      "breadcrumb_name": "MTC kW Power Calculator",
+      "kicker": "FREE ENGINEERING TOOL · THERMAL SIZING",
+      "h1": "Mold Temperature Controller Heating Power (kW) Calculator",
+      "lead": "Compute the exact heating capacity (kW) and minimum turbulent pump flow rate (L/min) required to heat your injection or die casting mold to setpoint within your target startup window. Select your mold mass, steel alloy, temperature delta, and insulation condition to get an immediate water or thermal oil MTC series recommendation.",
+      "hero_img": "mtc-water.jpg",
+      "form_title": "Enter Your Mold & Process Parameters",
+      "result_kicker": "RECOMMENDED SIZING OUTPUT",
+      "fields": {
+        "weight_label": "Mold Weight (kg)",
+        "material_label": "Mold Steel / Alloy Material",
+        "mat_steel": "P20 / H13 Tool Steel (c = 0.46 kJ/kg·°C)",
+        "mat_aluminum": "Aluminum Alloy (c = 0.90 kJ/kg·°C)",
+        "mat_copper": "Beryllium Copper (c = 0.42 kJ/kg·°C)",
+        "start_temp_label": "Starting Ambient Temp (°C)",
+        "target_temp_label": "Target Mold Temp (°C)",
+        "heat_time_label": "Desired Heat-Up Time (min)",
+        "loss_label": "Press Insulation / Heat-Loss Factor",
+        "loss_std": "1.25× Standard Enclosed Injection Mold",
+        "loss_open": "1.35× Open Platen / Die Casting Mold"
+      },
+      "outputs": {
+        "rec_kw": "Recommended Heater Size",
+        "calc_kw": "Calculated Thermal Load",
+        "rec_flow": "Minimum Pump Flow",
+        "rec_medium": "Circulating Medium",
+        "rec_series": "Recommended KronTherm Series",
+        "view_series_cta": "View Recommended Series →",
+        "quote_cta": "Request Exact Quote →",
+        "wa_cta": "Send Sizing via WhatsApp",
+        "quote_tpl": "{model} ({series}) — {weight}kg mold, {t1}°C to {t2}°C in {mins} min",
+        "wa_tpl": "Hi, I calculated my MTC sizing on KronTherm: {quote}. Please send technical specs and factory price.",
+        "series_w120": "MT-W120 Series (120°C Water MTC)",
+        "medium_w120": "Water (≤120°C)",
+        "series_w180": "MT-W180 Series (180°C Pressurized Water MTC)",
+        "medium_w180": "Pressurized Water (≤180°C)",
+        "series_o200": "MT-O200 Series (200°C Thermal Oil MTC)",
+        "medium_o200": "Thermal Oil (≤200°C)",
+        "series_o350": "MT-O350 Series (300°C–350°C Oil Heater)",
+        "medium_o350": "High-Temp Oil (≤350°C)"
+      },
+      "formula_h2": "Engineering Formula Behind This Calculator",
+      "formula_paragraphs": [
+        "The baseline sensible heat required to raise a mold from ambient temperature (T₁) to operating setpoint (T₂) is calculated using Q = m × c × ΔT, where m is total mold mass in kg, c is the specific heat capacity of the mold alloy (0.46 kJ/kg·°C for P20/H13 tool steel, 0.90 kJ/kg·°C for aluminum, or 0.42 kJ/kg·°C for beryllium copper), and ΔT = T₂ − T₁. Converting total energy Q (kJ) across your desired heat-up time t (seconds) gives raw heating power in kilowatts: P_raw (kW) = (m × c × ΔT) / (t × 60).",
+        "Because real molding presses continuously lose heat by radiation, convection, and conduction into machine platens, our sizing engine multiplies P_raw by a safety factor of 1.25× for standard insulated injection molds or 1.35× for open platens and high-temperature die casting dies, then rounds up to the next standard KronTherm heater tier (6 kW to 72 kW). Pump flow (L/min) is simultaneously sized to keep inlet-to-outlet ΔT within 2°C–3°C and maintain turbulent flow (Reynolds number Re > 4,000) across mold cooling circuits so cavity walls heat and cool evenly."
+      ],
+      "faqs": [
+        {
+          "q": "Should I select a 180°C pressurized water MTC or a 200°C–350°C thermal oil MTC?",
+          "a": "Whenever your target mold temperature is 180°C or below, pressurized water (MT-W120 or MT-W180) is almost always preferred because water carries roughly twice the specific heat capacity and higher thermal conductivity than heat transfer oil, yielding faster cycles and zero oil-replacement cost. Choose thermal oil (MT-O200 or MT-O350) when operating above 180°C—such as aluminum/zinc die casting, PEEK/PPS/PEI engineering polymers, or high-temperature extrusion rollers—where pressurized water would require heavy high-pressure vessels."
+        },
+        {
+          "q": "Why does the calculator include a 1.25× or 1.35× heat-loss safety factor?",
+          "a": "Even with fiberglass thermal insulation plates fitted between the mold and press platens, 15%–25% of input heating energy escapes into the surrounding air, manifold hoses, and clamping steel during warm-up. Open-platen presses and die casting dies running above 200°C lose up to 35% through radiation. Including the safety factor ensures your mold reaches operating setpoint on schedule without running the heater at 100% duty cycle continuously."
+        },
+        {
+          "q": "Why is pump flow rate (L/min) just as critical as heating power (kW)?",
+          "a": "Heater kilowatts determine how fast the mold reaches temperature, whereas pump flow rate and head pressure govern temperature uniformity across the cavity during production. If fluid moves in laminar flow (Re < 2,300), a stagnant boundary layer insulates the channel wall and creates hot spots, warping, and sink marks. Maintaining turbulent flow (Re > 4,000) and a ≤2°C–3°C supply-to-return ΔT stabilizes part dimensions and shortens cycle times."
+        },
+        {
+          "q": "When do I need a dual-zone MTC instead of one larger single-zone unit?",
+          "a": "Use a dual-zone MTC (MT-2Z series) when your fixed (cavity) and moving (core) mold halves require different temperature setpoints to control part shrinkage, gloss, or ejection release—common in automotive trim, deep-draw containers, and optical lenses. Splitting a large multi-cavity mold across two independent zones also reduces manifold pressure drop and gives tighter ±0.1°C PID control per half."
+        }
+      ],
+      "related_products": [
+        "water-mold-temperature-controller-120c",
+        "high-temp-water-mtc-180c",
+        "high-temp-oil-mtc-300c-350c"
+      ],
+      "related_guides": [
+        "mtc-heating-power-calculation-guide",
+        "water-vs-oil-mtc-guide",
+        "mtc-common-alarms-troubleshooting"
+      ]
+    },
+    {
+      "slug": "chiller-sizing-calculator",
+      "seo_title": "Industrial Chiller HP & Tonnage Calculator | KronTherm",
+      "seo_desc": "Size your industrial chiller in HP, kW, and RT by hourly plastic throughput (kg/h) or press tonnage, with automatic 45°C–48°C tropical ambient derating.",
+      "breadcrumb_name": "Industrial Chiller Sizing Calculator",
+      "kicker": "FREE ENGINEERING TOOL · PROCESS COOLING",
+      "h1": "Industrial Chiller HP & Tonnage Sizing Calculator",
+      "lead": "Calculate your required industrial chiller capacity in horsepower (HP), kilowatts (kW), refrigeration tons (RT), and chilled water flow rate using either hourly plastic throughput (kg/h) or injection press clamping tonnage. Built-in derating factors automatically compensate for 40°C–48°C summer workshop ambient temperatures and low 5°C chilled water outlet setpoints.",
+      "hero_img": "chiller-air.jpg",
+      "form_title": "Configure Your Cooling Load & Ambient Conditions",
+      "result_kicker": "RECOMMENDED CHILLER SPECIFICATION",
+      "fields": {
+        "mode_throughput": "By Plastic Throughput (kg/h)",
+        "mode_tonnage": "By Press Tonnage (T)",
+        "resin_label": "Primary Plastic Resin",
+        "resin_pp_pe": "PP / HDPE / LDPE (High Enthalpy ~520 kJ/kg)",
+        "resin_pa_pom": "PA (Nylon) / POM / PBT (~480 kJ/kg)",
+        "resin_pc_pmma": "PC / PMMA / Optical (~390 kJ/kg)",
+        "resin_pet_pvc": "PET / PVC / Blow Molding (~360 kJ/kg)",
+        "resin_abs_ps": "ABS / PS / HIPS (~340 kJ/kg)",
+        "kg_label": "Hourly Plastic Throughput (kg/h)",
+        "ton_label": "Single Injection Press Clamping Force (Ton)",
+        "qty_label": "Number of Presses Connected",
+        "ambient_label": "Peak Summer Workshop Ambient Temp",
+        "amb_35": "35°C Standard Climate",
+        "amb_40": "40°C Warm Workshop",
+        "amb_45": "45°C Hot Summer (SEA / Mexico)",
+        "amb_48": "48°C Tropical Extreme (Middle East / India)",
+        "cool_label": "Condenser Cooling Type",
+        "cool_air": "Air-Cooled (No Cooling Tower Needed)",
+        "cool_water": "Water-Cooled (With Cooling Tower)",
+        "outlet_label": "Target Chilled Water Outlet Temp",
+        "out_5": "5°C Low-Temp Fast Cycle / Blow Molding",
+        "out_10": "10°C Standard Injection Molding",
+        "out_15": "15°C Hydraulic & General Process Cooling"
+      },
+      "outputs": {
+        "rec_hp": "Recommended Chiller Size",
+        "req_kw": "Required Cooling Capacity",
+        "req_rt": "Refrigeration Tonnage (RT)",
+        "rec_flow": "Chilled Water Flow Rate",
+        "rec_series": "Recommended KronTherm Series",
+        "view_series_cta": "View Recommended Series →",
+        "quote_cta": "Request Exact Quote →",
+        "wa_cta": "Send Sizing via WhatsApp",
+        "quote_tpl": "{model} ({series}) — {input}, {amb}°C ambient, {out}°C outlet",
+        "wa_tpl": "Hi, I sized an industrial chiller on KronTherm: {quote}. Please send specs and factory price.",
+        "series_ac_box": "AC Series Air-Cooled Box Chiller",
+        "series_wc_box": "WC Series Water-Cooled Box Chiller",
+        "series_ac_screw": "ACS Series Outdoor Air-Cooled Screw Chiller",
+        "series_wc_screw": "WCS Series Central Water-Cooled Screw Chiller",
+        "series_ac_t48": "AC-T48 Tropicalized 48°C High-Ambient Chiller",
+        "series_lt_glycol": "LT Series Low-Temp Glycol Chiller"
+      },
+      "formula_h2": "Chiller Sizing Methodology & High-Ambient Derating",
+      "formula_paragraphs": [
+        "In Throughput Mode, cooling load is derived directly from polymer heat removal: Q_load (kW) = (ṁ × Δh) / 3,600, where ṁ is hourly plastic throughput (kg/h) and Δh is resin enthalpy change from melt injection to ejection (ranging from ~340 kJ/kg for amorphous ABS/PS up to ~520 kJ/kg for semi-crystalline PP/HDPE). In Press Tonnage Mode, our engine applies an industry-calibrated clamping-force heat-load ratio weighted by resin class and connected press count, then adds a 20% engineering margin for hydraulic oil coolers, insulated piping losses, and pump motor heat.",
+        "Nominal chiller ratings are published at 35°C ambient air and 7°C–12°C chilled water outlet. When workshop temperatures climb to 45°C–48°C across Southeast Asia, Mexico, India, or the Middle East, condensing pressure rises sharply and cuts net refrigeration output by 15%–25%—while a 5°C low-temperature outlet reduces evaporator capacity by an additional ~15%. Our calculator applies both ambient and outlet-temperature derating automatically, matching your duty to standard AC/WC box chillers, central screw chillers, or KronTherm AC-T48 tropicalized units."
+      ],
+      "faqs": [
+        {
+          "q": "Why is hourly plastic throughput (kg/h) more accurate than press clamping tonnage?",
+          "a": "Two 250-ton injection presses can impose vastly different cooling loads: a thin-wall PP container mold cycling every 6 seconds processes far more kg/h of high-enthalpy resin than a thick-wall ABS automotive bezel cycling every 45 seconds. Whenever shot weight and cycle time are known, use Throughput Mode (kg/h) for exact chiller sizing, and use Press Tonnage Mode for early plant-planning estimates."
+        },
+        {
+          "q": "What happens if I run a standard 35°C chiller in a 45°C–48°C summer factory?",
+          "a": "In high ambient air, an undersized air-cooled condenser cannot reject refrigerant heat fast enough, causing discharge pressure to spike until the high-pressure switch trips the compressor—often right in the middle of afternoon shifts. Even before tripping, effective cooling capacity drops by 20%+, letting mold water drift upward and extending cycle times. Selecting an oversized tropicalized AC-T48 chiller prevents summer shutdowns."
+        },
+        {
+          "q": "Should I install one central screw chiller or multiple beside-the-press box chillers?",
+          "a": "Plants running 1–4 presses or processes requiring distinct water temperatures (for example, 5°C for blow molding and 12°C for standard molding) benefit from modular AC/WC box chillers (3–60 HP) with zero single-point failure risk. Facilities operating 6+ presses continuously on a common chilled-water header achieve lower kWh/ton energy costs and smaller floor footprints with a central WCS or ACS screw chiller (40–200 HP) paired with a standby pump."
+        },
+        {
+          "q": "Do I need ethylene or propylene glycol when operating at a 5°C chilled water outlet?",
+          "a": "At a steady 5°C outlet setpoint, clean treated soft water can still run safely on standard shell-and-tube or coil-in-tank chillers equipped with anti-freeze protection switches, provided flow remains uninterrupted. However, if your process demands outlet temperatures below 5°C (0°C to −15°C) for rapid PET preform or blow-molding cycles, you must add a 20%–35% glycol mixture and specify a KronTherm LT Series low-temperature glycol chiller."
+        }
+      ],
+      "related_products": [
+        "air-cooled-box-chiller",
+        "tropical-48c-industrial-chiller",
+        "water-cooled-screw-chiller"
+      ],
+      "related_guides": [
+        "injection-molding-chiller-sizing-formula",
+        "high-ambient-48c-chiller-guide",
+        "air-cooled-vs-water-cooled-chiller-guide"
+      ]
+    }
+  ],
+  "markets": [
+    {
+      "slug": "mexico-latam",
+      "region_badge": "Mexico & LatAm",
+      "seo_title": "Chillers & MTCs for Mexico & LatAm (440V 60Hz) | KronTherm",
+      "seo_desc": "Factory-direct 440V/220V 60Hz industrial chillers, MTCs & granulators for Mexico and LatAm plants. Direct CIF shipping to Manzanillo, Veracruz & Callao.",
+      "breadcrumb_name": "Mexico & Latin America",
+      "kicker": "REGIONAL EXPORT SUPPLY · MEXICO & LATAM",
+      "h1": "Industrial Chillers, MTCs & Granulators for Mexico & Latin America",
+      "lead": "Built natively for 440V/220V 60Hz three-phase grids across Monterrey, Querétaro, Guanajuato, and wider LatAm automotive and packaging hubs without bulky external step-down transformers. KronTherm ships 24-hour full-load tested equipment direct from our Ningbo factory to Manzanillo, Veracruz, and key South American ports with bilingual Spanish technical support.",
+      "hero_img": "app-injection.jpg",
+      "key_specs": [
+        [
+          "STANDARD VOLTAGE",
+          "440V / 220V / 480V · 3-Phase 60Hz Native"
+        ],
+        [
+          "AMBIENT RATING",
+          "45°C Summer & High-Altitude Condenser Rated"
+        ],
+        [
+          "SHIPPING & PORTS",
+          "CIF / FOB Ningbo → Manzanillo, Veracruz, Callao"
+        ],
+        [
+          "EXPORT DOCS",
+          "CO, Commercial Invoice, Packing List, Spanish Manuals"
+        ]
+      ],
+      "challenges_h2": "Local Plant Operating Conditions We Engineer For",
+      "challenges": [
+        {
+          "title": "Native 440V / 220V 60Hz Grid Compatibility",
+          "desc": "Running 50Hz-wound Asian pumps or compressors on 60Hz Mexican power increases impeller speed by 20%, causing motor overload trips and premature bearing wear. KronTherm configures genuine 60Hz Copeland/Danfoss compressors, matched 60Hz impellers, and 440V/220V Schneider switchgear directly on the assembly line—eliminating external autotransformers."
+        },
+        {
+          "title": "Northern Heat & Bajío High-Altitude Air Density",
+          "desc": "Workshops in Monterrey and Saltillo regularly exceed 42°C in summer, while major molding clusters in Querétaro, Aguascalientes, and Puebla sit at 1,800m–2,100m altitude where lower air density reduces condenser heat rejection. We specify oversized air-cooled fin coils and high-static axial fans so chillers maintain stable 10°C mold water across peak shifts."
+        },
+        {
+          "title": "24/7 Tier-1 Automotive Nearshoring OEE Demands",
+          "desc": "Automotive Tier-1 and Tier-2 molders running PA-GF, PC/ABS, and bumper tools on strict JIT schedules cannot absorb mold temperature drift or multi-week European lead times. Our ±0.1°C Omron PID controllers, 180°C pressurized water MTCs, and 48-hour express spare parts dispatch keep lines running around the clock."
+        }
+      ],
+      "recommended_h2": "Best-Selling Equipment Configurations for This Market",
+      "recommended_products": [
+        "high-temp-water-mtc-180c",
+        "air-cooled-box-chiller",
+        "soundproof-plastic-granulator"
+      ],
+      "logistics_h2": "Export Packaging, Customs Documentation & Spare Parts Support",
+      "logistics_bullets": [
+        "Direct FCL and LCL ocean freight from Ningbo-Zhoushan Port to Manzanillo and Lázaro Cárdenas (22–28 days), Veracruz/Altamira, Buenaventura, Callao, and Santos on FOB or CIF terms.",
+        "Complete customs dossier including Commercial Invoice, Packing List, Bill of Lading, Certificate of Origin (CO), HS tariff codes, and bilingual English/Spanish wiring diagrams and manuals for smooth pedimento clearance.",
+        "ISPM-15 fumigation-free export plywood crating with steel-reinforced bases and pre-shipment live WhatsApp video verification running full-load tests at 440V/220V 60Hz before balance payment.",
+        "12-month whole-machine warranty, lifetime remote Spanish/English engineering support, and 48-hour DHL/FedEx dispatch for critical wear parts (Schneider relays, Omron PIDs, pump seals, and SKD-11 blades)."
+      ],
+      "faqs": [
+        {
+          "q": "Can KronTherm manufacture machines natively for 440V 60Hz or 220V 60Hz Mexican factory power?",
+          "a": "Yes. Over 30% of our export volume is built specifically for 440V 60Hz and 220V 60Hz three-phase grids in Mexico and Latin America. Compressors, circulation pumps, blower motors, control transformers, and contactors are all factory-rated for 60Hz operation and tested under load prior to shipment."
+        },
+        {
+          "q": "What is the total lead time from order confirmation to arrival at Manzanillo or Veracruz?",
+          "a": "Custom 440V/220V 60Hz production typically takes 10–15 days for standard MTCs, box chillers, and granulators, or 18–25 days for large screw chillers. Direct sea transit from Ningbo Port takes roughly 22–26 days to Manzanillo/Lázaro Cárdenas and 30–35 days to Veracruz."
+        },
+        {
+          "q": "What documentation do you provide for Mexican and Latin American customs brokers?",
+          "a": "Every shipment includes a Commercial Invoice, detailed Packing List with machine serial numbers and weights, Ocean Bill of Lading, Certificate of Origin, CE/ISO 9001 certificates, and Spanish/English machine nameplates and technical manuals so your customs broker can clear goods smoothly."
+        },
+        {
+          "q": "How do you handle technical support and spare parts after delivery in Mexico and LatAm?",
+          "a": "All units carry a 12-month warranty and lifetime remote video support via WhatsApp or Teams with Spanish- and English-speaking engineers. Because we use standard Schneider Electric, Omron, and Copeland components, common electrical items are easy to source locally, while factory-specific seals, heaters, and SKD-11 blades dispatch via DHL/FedEx within 48 hours."
+        }
+      ],
+      "related_guides": [
+        "industrial-voltage-frequency-export-guide",
+        "mtc-vs-chiller-injection-molding-guide",
+        "injection-molding-chiller-sizing-formula"
+      ],
+      "cta_title": "Request Mexico & LatAm CIF / FOB Factory Quote",
+      "cta_desc": "Share your plant voltage (440V/220V 60Hz), press tonnage, and destination port for a same-day USD factory proposal.",
+      "cta_quote": "Mexico & LatAm 60Hz Equipment Quote",
+      "cta_wa": "Hi KronTherm, I need a factory CIF/FOB quote for Mexico/LatAm (440V/220V 60Hz). Please send technical specs and lead time to my port."
+    },
+    {
+      "slug": "middle-east",
+      "region_badge": "Middle East & MENA",
+      "seo_title": "48°C Tropical Chillers & MTCs for Middle East | KronTherm",
+      "seo_desc": "48°C tropicalized industrial chillers, MTCs & granulators for UAE, Saudi Arabia, Egypt & MENA. 380V/415V 50Hz & 60Hz builds shipping to Jebel Ali & Dammam.",
+      "breadcrumb_name": "Middle East & MENA",
+      "kicker": "REGIONAL EXPORT SUPPLY · MIDDLE EAST & MENA",
+      "h1": "48°C Tropicalized Industrial Chillers & MTCs for Middle East & MENA",
+      "lead": "Engineered with T3 tropicalized oversized condensers, high-ambient refrigeration circuits, and sand-dust pre-filtration to operate 24/7 in 48°C+ Gulf and North African summer heat. Built for both 380V/415V 50Hz (UAE, Egypt, Qatar, Oman) and 380V/460V 60Hz (Saudi Arabia), shipping factory-direct from Ningbo to Jebel Ali, Dammam, Jeddah, and Alexandria.",
+      "hero_img": "chiller-blue.jpg",
+      "key_specs": [
+        [
+          "STANDARD VOLTAGE",
+          "380V/415V 50Hz (UAE/Egypt) & 380V/460V 60Hz (KSA)"
+        ],
+        [
+          "AMBIENT RATING",
+          "48°C–50°C Tropicalized T3 Condenser Rated"
+        ],
+        [
+          "SHIPPING & PORTS",
+          "CIF / FOB → Jebel Ali, Dammam, Jeddah, Alexandria"
+        ],
+        [
+          "EXPORT DOCS",
+          "CO, CE, SABER/SASO & ACID-Ready Technical Dossier"
+        ]
+      ],
+      "challenges_h2": "Local Plant Operating Conditions We Engineer For",
+      "challenges": [
+        {
+          "title": "48°C–50°C Desert Summer Ambient Without HP Trips",
+          "desc": "Standard 35°C-rated chillers suffer severe condensing pressure spikes and shutdowns across UAE, Saudi Arabia, Kuwait, and Egypt from May through September. KronTherm AC-T48 tropicalized chillers integrate 30% oversized hydrophilic-fin condensers, T3-class compressors, and high-airflow axial fans verified under sustained 48°C thermal loads."
+        },
+        {
+          "title": "Water Scarcity & Airborne Desert Sand Fouling",
+          "desc": "Open cooling towers evaporate massive volumes of costly desalinated water and foul rapidly with fine desert sand and high-TDS mineral scale. Our closed-loop air-cooled box and outdoor screw chillers eliminate cooling-tower makeup water while slide-out washable aluminum mesh filters shield condenser coils from dust buildup."
+        },
+        {
+          "title": "Dual 50Hz / 60Hz Power Standards Across GCC & MENA",
+          "desc": "Industrial cities in Saudi Arabia (Riyadh, Dammam, Jubail, Jeddah) operate on 60Hz grids whereas UAE, Oman, Jordan, and Egypt run 50Hz. We custom-match every compressor, pump, and phase-protection relay to your exact plant utility plate and supply clear Arabic/English operational documentation."
+        }
+      ],
+      "recommended_h2": "Best-Selling Equipment Configurations for This Market",
+      "recommended_products": [
+        "tropical-48c-industrial-chiller",
+        "air-cooled-screw-chiller",
+        "pet-bottle-blow-molding-granulator"
+      ],
+      "logistics_h2": "Export Packaging, Customs Documentation & Spare Parts Support",
+      "logistics_bullets": [
+        "Frequent direct sea sailings from Ningbo-Zhoushan Port to Jebel Ali (16–20 days), Dammam and Jeddah (18–24 days), Sohar, Hamad, and Alexandria/Sokhna on FOB or CIF terms.",
+        "Complete MENA export documentation including Commercial Invoice, Packing List, Certificate of Origin (CCPIT/Chamber attested on request), CE certificates, and technical specs ready for Saudi SABER and Egypt ACID registration.",
+        "Sealed ISPM-15 export plywood crating with anti-corrosion VCI wrap and live WhatsApp video inspection of 24-hour full-load thermal testing before balance shipment.",
+        "12-month warranty and 48-hour DHL/Aramex air dispatch for critical components (condenser fan motors, high-pressure switches, Omron controllers, pump seals, and SKD-11 blades) with lifetime remote support."
+      ],
+      "faqs": [
+        {
+          "q": "Will KronTherm tropicalized chillers run non-stop in 48°C–50°C Gulf summer temperatures?",
+          "a": "Yes. Our AC-T48 and tropicalized ACS screw series are specifically engineered for T3 high-ambient climates using oversized copper-tube hydrophilic-fin condensers, high-ambient R134a/R407C circuits, and upgraded axial fans so they maintain rated cooling capacity without high-pressure compressor trips."
+        },
+        {
+          "q": "Can you supply both 60Hz equipment for Saudi Arabia and 50Hz units for UAE and Egypt?",
+          "a": "Yes. We manufacture native 380V/460V 60Hz machines for Saudi Arabian plants alongside standard 380V/415V 50Hz units for UAE, Oman, Qatar, Kuwait, Jordan, and Egypt, verifying exact amperage and rotation during our 24-hour factory load test."
+        },
+        {
+          "q": "Do you support Saudi SABER/SASO documentation and Egypt ACID customs requirements?",
+          "a": "Yes. Our export team prepares full HS-coded invoices, CE declarations, ISO 9001 certificates, product datasheets, and Certificate of Origin legalization required by importers for Saudi SABER conformity certificates and Egyptian CargoX/ACID pre-registration."
+        },
+        {
+          "q": "How quickly can spare parts reach Dubai, Riyadh, Dammam, or Cairo if needed?",
+          "a": "We stock all wear and control parts at our Ningbo factory and dispatch emergency orders within 48 hours via DHL or Aramex express air freight (typically 3–5 days door-to-door across GCC), while globally standard Schneider and Copeland components are also widely stocked locally in Dubai and Riyadh."
+        }
+      ],
+      "related_guides": [
+        "high-ambient-48c-chiller-guide",
+        "chiller-high-pressure-alarm-troubleshooting",
+        "air-cooled-vs-water-cooled-chiller-guide"
+      ],
+      "cta_title": "Request Middle East & MENA CIF / FOB Factory Quote",
+      "cta_desc": "Share your country, 50Hz/60Hz grid voltage, and cooling load for a 48°C tropicalized factory quote to Jebel Ali, Dammam, Jeddah, or Alexandria.",
+      "cta_quote": "Middle East 48°C Tropical Equipment Quote",
+      "cta_wa": "Hi KronTherm, I need a factory CIF/FOB quote for Middle East/MENA (48°C tropicalized chiller/MTC/granulator). Please send technical specs and pricing."
+    },
+    {
+      "slug": "southeast-asia",
+      "region_badge": "Southeast Asia",
+      "seo_title": "Chillers & MTCs for Southeast Asia (Form E CO) | KronTherm",
+      "seo_desc": "Factory-direct chillers, MTCs & granulators for Vietnam, Thailand, Indonesia & Malaysia with Form E CO tariff savings. Fast 7–15 day shipping from Ningbo.",
+      "breadcrumb_name": "Southeast Asia (ASEAN)",
+      "kicker": "REGIONAL EXPORT SUPPLY · SOUTHEAST ASIA",
+      "h1": "Plastics Auxiliary Equipment for Southeast Asia (Vietnam, Thailand, Indonesia & Malaysia)",
+      "lead": "Built for 380V/415V 50Hz tropical high-humidity workshops across Vietnam, Thailand, Indonesia, and Malaysia, featuring IP54 anti-condensation panels, SUS 304 water loops, and 45°C-rated condensers. Every shipment from our Ningbo factory includes an official ASEAN-China Form E Certificate of Origin for 0%–5% preferential import duty and fast 5–12 day sea transit.",
+      "hero_img": "factory-line.jpg",
+      "key_specs": [
+        [
+          "STANDARD VOLTAGE",
+          "380V (VN/TH/ID) & 415V (MY) · 3-Phase 50Hz"
+        ],
+        [
+          "AMBIENT RATING",
+          "45°C Tropical Heat & 90% RH Anti-Humidity"
+        ],
+        [
+          "SHIPPING & PORTS",
+          "5–12 Days → Haiphong, HCMC, Laem Chabang, Jakarta, Port Klang"
+        ],
+        [
+          "EXPORT DOCS",
+          "Form E CO (ASEAN Tariff Reduction), CE, CI/PL"
+        ]
+      ],
+      "challenges_h2": "Local Plant Operating Conditions We Engineer For",
+      "challenges": [
+        {
+          "title": "Year-Round 85%–90% Humidity & Mold Condensation",
+          "desc": "Monsoon humidity in Ho Chi Minh City, Bangkok, Jakarta, and Penang causes electrical relay corrosion and mold surface sweating that creates streaks and rust on high-gloss cavities. KronTherm equips sealed IP54 Schneider electrical boxes and ±0.1°C PID water MTCs to keep mold steel cleanly above workshop dew point."
+        },
+        {
+          "title": "Rapid Line Scaling & Short Equipment Lead Times",
+          "desc": "Electronics, EV parts, and packaging factories expanding rapidly in Bac Ninh, Binh Duong, Chonburi, Cikarang, and Johor cannot wait 10–12 weeks for European or Japanese auxiliary imports. KronTherm keeps high-runner MTCs, box chillers, and granulators ready to ship in 7–15 days with just 5–12 days sea transit from Ningbo."
+        },
+        {
+          "title": "3-Shift Energy Cost & Hard Industrial Park Water",
+          "desc": "Continuous 24/7 operation under rising industrial electricity tariffs and mineral-rich industrial zone water accelerates rust and scaling inside ordinary steel piping. We build all water MTC circuits and insulated chiller tanks in SUS 304 stainless steel paired with high-COP Copeland scroll or Hanbell/Bitzer screw compressors."
+        }
+      ],
+      "recommended_h2": "Best-Selling Equipment Configurations for This Market",
+      "recommended_products": [
+        "water-mold-temperature-controller-120c",
+        "water-cooled-screw-chiller",
+        "beside-the-press-granulator"
+      ],
+      "logistics_h2": "Export Packaging, Customs Documentation & Spare Parts Support",
+      "logistics_bullets": [
+        "Official ASEAN-China Free Trade Area (ACFTA) Form E Certificate of Origin issued directly from our Ningbo factory so importers in Vietnam, Thailand, Indonesia, Malaysia, and the Philippines cut import duties to 0%–5%.",
+        "Weekly direct ocean sailings from Ningbo-Zhoushan Port with fast 5–12 day transit to Haiphong, Cat Lai (Ho Chi Minh City), Laem Chabang, Tanjung Priok (Jakarta), and Port Klang/Penang under FOB or CIF terms.",
+        "One-stop 20GP/40HQ container consolidation combining chillers, cooling towers, MTCs, water manifolds, and granulators into a single shipment to minimize freight and local clearance charges.",
+        "Same-timezone (UTC+8) WhatsApp/Zalo/LINE live video commissioning and 48-hour express DHL air dispatch for spare parts under our 12-month factory warranty."
+      ],
+      "faqs": [
+        {
+          "q": "Can KronTherm issue an official Form E Certificate of Origin to lower our import tariffs?",
+          "a": "Yes. Because KronTherm manufactures directly in Ningbo, China, we issue authentic Form E Certificates of Origin for every eligible shipment to Vietnam, Thailand, Indonesia, Malaysia, and other ASEAN member states, reducing customs duties to 0%–5% under ACFTA rules."
+        },
+        {
+          "q": "How fast can standard auxiliary equipment arrive in Vietnam, Thailand, Indonesia, or Malaysia?",
+          "a": "Standard water/oil MTCs, box chillers, and granulators ship within 7–15 days after deposit. Direct sea freight from Ningbo takes roughly 5–7 days to Haiphong/Ho Chi Minh City, 7–10 days to Laem Chabang, and 9–12 days to Port Klang or Jakarta."
+        },
+        {
+          "q": "How do your chillers and MTCs prevent corrosion and rust in humid tropical workshops?",
+          "a": "All water-side piping, heater barrels, and chilled buffer tanks are fabricated from SUS 304 stainless steel, air-cooled condenser fins feature hydrophilic anti-corrosion coatings, and electrical enclosures are sealed to IP54 to block humid workshop air and plastic dust."
+        },
+        {
+          "q": "Can you supply a complete turnkey auxiliary package consolidated in one container?",
+          "a": "Yes. Many ASEAN molding plants order matched packages—central screw chillers or modular box chillers, beside-the-press water/oil MTCs, and low-speed sprue granulators—engineered as one integrated system and loaded together in a single 20GP or 40HQ container."
+        }
+      ],
+      "related_guides": [
+        "central-auxiliary-plant-layout-guide",
+        "closed-loop-vs-open-loop-cooling-systems",
+        "water-vs-oil-mtc-guide"
+      ],
+      "cta_title": "Request Southeast Asia Form E CIF / FOB Quote",
+      "cta_desc": "Send your press list and destination port in Vietnam, Thailand, Indonesia, or Malaysia for factory pricing with Form E tariff documentation.",
+      "cta_quote": "Southeast Asia Form E Equipment Quote",
+      "cta_wa": "Hi KronTherm, I need a factory CIF/FOB quote for Southeast Asia with Form E Certificate of Origin. Please share specs and container loading options."
+    },
+    {
+      "slug": "india",
+      "region_badge": "India",
+      "seo_title": "415V 50Hz Chillers & MTCs for India (48°C) | KronTherm",
+      "seo_desc": "415V 50Hz industrial chillers, MTCs & heavy-duty granulators for India. 48°C summer ambient & wide voltage protection, shipping to Nhava Sheva & Chennai.",
+      "breadcrumb_name": "India",
+      "kicker": "REGIONAL EXPORT SUPPLY · INDIA",
+      "h1": "Industrial Chillers, MTCs & Granulators Engineered for Indian Plastics Plants",
+      "lead": "Built specifically for 415V 50Hz ±10% power grids, 48°C summer heat, and dusty industrial estates across Gujarat (Ahmedabad, Vapi, Vadodara), Pune, Chennai, and Delhi-NCR. Direct factory exports from Ningbo to Nhava Sheva (Mumbai), Mundra, and Chennai combine tropicalized condensers, voltage-protection relays, and heavy-duty scrap recovery at direct manufacturer pricing.",
+      "hero_img": "workshop-hero.jpg",
+      "key_specs": [
+        [
+          "STANDARD VOLTAGE",
+          "415V 3-Phase 50Hz (±10% Wide-Tolerance Relay)"
+        ],
+        [
+          "AMBIENT RATING",
+          "48°C Peak Indian Summer + Dustproof Mesh Filters"
+        ],
+        [
+          "SHIPPING & PORTS",
+          "14–20 Days → Nhava Sheva, Mundra, Chennai"
+        ],
+        [
+          "EXPORT DOCS",
+          "CO, CE, ISO 9001, HSN-Ready Invoice & Packing List"
+        ]
+      ],
+      "challenges_h2": "Local Plant Operating Conditions We Engineer For",
+      "challenges": [
+        {
+          "title": "415V ±10% Grid Swings & DG Set Switchovers",
+          "desc": "Voltage sags, phase imbalance, and diesel generator switchovers across GIDC, MIDC, and NCR industrial areas quickly damage unprotected scroll compressors and pump motors. Every India-spec KronTherm control panel includes Schneider over/under-voltage relays, phase-sequence monitors, and thermal overload protection as standard."
+        },
+        {
+          "title": "48°C Peak Summer Heat & Airborne Workshop Dust",
+          "desc": "April–June ambient temperatures above 45°C–48°C paired with regrind and industrial estate dust rapidly choke ordinary finned condensers and cause afternoon chiller shutdowns. Our AC-T48 tropical condensers pair wide-pitch fins with tool-free washable aluminum dust filters that operators clean in minutes without stopping presses."
+        },
+        {
+          "title": "High-Output Packaging, Pipe & Auto Cost Efficiency",
+          "desc": "Competitive Indian thin-wall packaging, PVC/HDPE pipe, blow-molded drum, and auto-component molders require fast cycle times and 100% scrap recovery. High-COP chillers combined with SKD-11 heavy-duty lump crushers and 200°C oil MTCs lower electricity cost per kilogram processed."
+        }
+      ],
+      "recommended_h2": "Best-Selling Equipment Configurations for This Market",
+      "recommended_products": [
+        "tropical-48c-industrial-chiller",
+        "heavy-duty-plastic-crusher",
+        "oil-mold-temperature-controller-200c"
+      ],
+      "logistics_h2": "Export Packaging, Customs Documentation & Spare Parts Support",
+      "logistics_bullets": [
+        "Direct sea freight sailings from Ningbo Port to JNPT Nhava Sheva (Mumbai), Mundra (Gujarat), Pipavav, and Chennai in 14–20 days with transparent FOB or CIF pricing.",
+        "Complete customs clearance paperwork—Commercial Invoice, Packing List, Bill of Lading, Certificate of Origin, CE/ISO 9001 certificates, and verified HSN/HS classifications—prepared for fast Indian CHA clearance.",
+        "Every 415V 50Hz unit completes a 24-hour full-load thermal run test at our Ningbo factory with live WhatsApp video inspection of nameplate, pressures, and amp draw before ISPM-15 export crating.",
+        "Built with globally available Schneider, Omron, and Copeland components for effortless local plant servicing, backed by our 12-month warranty and 48-hour DHL express dispatch for wear parts and SKD-11 blades."
+      ],
+      "faqs": [
+        {
+          "q": "Are KronTherm machines protected against Indian 415V 50Hz voltage fluctuations and DG changeovers?",
+          "a": "Yes. India-bound units are wired for 415V 3-phase 50Hz and include built-in Schneider phase-failure, phase-reversal, and ±10% over/under-voltage protection relays so compressors and pumps trip safely and auto-protect during grid dips or generator transfers."
+        },
+        {
+          "q": "How do your chillers handle 48°C summer temperatures and dusty workshops in Gujarat or NCR?",
+          "a": "We supply our AC-T48 tropicalized series featuring 30% oversized condensers, high-ambient R134a/R407C refrigeration circuits, and slide-out washable aluminum mesh dust filters that stop lint and dust before it reaches the coil fins."
+        },
+        {
+          "q": "What is the typical delivery time to Nhava Sheva, Mundra, or Chennai port?",
+          "a": "Standard chillers, MTCs, and heavy-duty crushers take 7–15 days to build and 24-hour load test at our Ningbo factory, followed by 14–20 days ocean transit to Chennai, Nhava Sheva, or Mundra depending on vessel routing."
+        },
+        {
+          "q": "Can our local plant maintenance team easily service the machines after commissioning?",
+          "a": "Yes. We avoid proprietary black-box boards and build with standard Schneider switchgear, Omron PID temperature controllers, Copeland/Bitzer compressors, and standard mechanical seals—all widely understood by Indian technicians, supported by English wiring diagrams and lifetime WhatsApp video assistance."
+        }
+      ],
+      "related_guides": [
+        "high-ambient-48c-chiller-guide",
+        "plastic-granulator-rotor-blade-selection",
+        "chiller-high-pressure-alarm-troubleshooting"
+      ],
+      "cta_title": "Request India CIF / FOB Factory Quote (USD)",
+      "cta_desc": "Share your press tonnage, peak summer ambient, and nearest port (Nhava Sheva, Mundra, or Chennai) for a same-day 415V 50Hz proposal.",
+      "cta_quote": "India 415V 50Hz Equipment Quote",
+      "cta_wa": "Hi KronTherm, I need a factory CIF/FOB quote for India (415V 50Hz, 48°C summer rated). Please send specs and pricing to Nhava Sheva/Mundra/Chennai."
+    },
+    {
+      "slug": "turkey",
+      "region_badge": "Türkiye",
+      "seo_title": "CE-Certified Chillers & MTCs for Türkiye | KronTherm",
+      "seo_desc": "CE-certified 380V 50Hz industrial chillers, MTCs & granulators for Türkiye. Schneider & Omron components with direct CIF shipping to Ambarli & Mersin.",
+      "breadcrumb_name": "Türkiye",
+      "kicker": "REGIONAL EXPORT SUPPLY · TÜRKİYE",
+      "h1": "CE-Certified Industrial Chillers, MTCs & Granulators for Türkiye",
+      "lead": "Manufactured to European CE Machinery and Low-Voltage Directive standards on 380V/400V 50Hz power using genuine Schneider Electric switchgear, Omron PID controllers, and Bitzer/Copeland compressors trusted by Istanbul, Bursa, Kocaeli, and Gaziantep processors. Direct factory shipments from Ningbo to Ambarli, Gemlik, Izmir, and Mersin deliver EU-grade thermal stability at manufacturer-direct cost.",
+      "hero_img": "workshop-site2.jpg",
+      "key_specs": [
+        [
+          "STANDARD VOLTAGE",
+          "380V / 400V · 3-Phase 50Hz EU-Standard Wiring"
+        ],
+        [
+          "AMBIENT RATING",
+          "43°C–45°C Mediterranean & Anatolian Summer Rated"
+        ],
+        [
+          "SHIPPING & PORTS",
+          "26–32 Days → Ambarli, Gemlik, Izmir, Mersin"
+        ],
+        [
+          "EXPORT DOCS",
+          "EU CE Declaration, CO, ISO 9001, TAREKS-Ready Docs"
+        ]
+      ],
+      "challenges_h2": "Local Plant Operating Conditions We Engineer For",
+      "challenges": [
+        {
+          "title": "EU Export Audits, CE Safety & TAREKS Inspection Readiness",
+          "desc": "Turkish automotive Tier-1, white-goods, and technical molding suppliers in Bursa, Kocaeli, and Istanbul must pass strict European OEM plant audits and Turkish TAREKS import checks. KronTherm equips every unit with CE Machinery/LVD/EMC Declarations of Conformity, safety relief valves, emergency-stop interlocks, and compliant electrical schematics."
+        },
+        {
+          "title": "Tight ±0.1°C Stability for Automotive & White-Goods Molds",
+          "desc": "Large appliance housings, automotive interior trims, and multi-layer extrusion lines demand uniform mold cavity temperature to hold gloss and keep export reject rates below 1%. Our dual-zone MTCs and 300°C–350°C high-temperature oil heaters deliver repeatable ±0.1°C PID precision with leak-free magnetic-drive or high-temp seal pumps."
+        },
+        {
+          "title": "Reducing kWh Energy Cost in 24/7 OSB Industrial Zones",
+          "desc": "Continuous three-shift molding, packaging, and recycling plants across Istanbul, Gaziantep, and Konya face high industrial power tariffs. KronTherm high-COP multi-scroll and central screw chillers step compressor stages automatically to match partial night-shift loads, cutting annual cooling electricity draw by up to 25%."
+        }
+      ],
+      "recommended_h2": "Best-Selling Equipment Configurations for This Market",
+      "recommended_products": [
+        "dual-zone-mold-temperature-controller",
+        "high-temp-oil-mtc-300c-350c",
+        "central-plastic-granulator"
+      ],
+      "logistics_h2": "Export Packaging, Customs Documentation & Spare Parts Support",
+      "logistics_bullets": [
+        "Regular FCL and LCL sailings from Ningbo-Zhoushan Port to Ambarli (Istanbul), Gemlik (Bursa gateway), Aliağa/Izmir, and Mersin (serving Gaziantep & Southern Anatolia) in 26–32 days on FOB or CIF terms.",
+        "Complete EU-aligned export documentation—CE Declaration of Conformity, LVD/EMC test reports, ISO 9001 certificate, Certificate of Origin, Commercial Invoice, and Packing List—ready for Turkish customs and TAREKS verification.",
+        "Built with widely stocked European and Japanese industrial components (Schneider Electric switchgear, Omron PID controllers, Bitzer/Copeland compressors, SUS 304 piping) for effortless local servicing in any Turkish OSB.",
+        "24-hour full-load pre-shipment test with live WhatsApp video verification, ISPM-15 export crating, 12-month factory warranty, and 48-hour DHL express parts dispatch."
+      ],
+      "faqs": [
+        {
+          "q": "Do KronTherm machines include CE Declarations of Conformity and test reports for Turkish TAREKS clearance?",
+          "a": "Yes. All Türkiye-bound chillers, MTCs, and granulators ship with full EU CE Declarations of Conformity (Machinery, LVD, and EMC directives), electrical safety test reports, CE nameplates, and detailed schematics required for smooth customs and TAREKS inspection."
+        },
+        {
+          "q": "What component brands are inside KronTherm machines for local serviceability in Türkiye?",
+          "a": "We standardize on globally recognized brands—Schneider Electric breakers and contactors, Omron/RKC PID controllers, Copeland or Bitzer compressors, and SKD-11 tool-steel granulator blades—so maintenance teams in Istanbul, Bursa, Izmir, or Gaziantep can inspect and service equipment easily."
+        },
+        {
+          "q": "What is the production and shipping timeline to Ambarli, Gemlik, Izmir, or Mersin?",
+          "a": "Standard 380V 50Hz models ship from our Ningbo factory in 7–15 days after 24-hour full-load testing. Ocean freight transit typically takes 26–32 days to Ambarli, Gemlik, Izmir, or Mersin depending on direct carrier schedules."
+        },
+        {
+          "q": "Can KronTherm customize dual-zone MTCs, 350°C oil heaters, or central chiller packages for OSB expansions?",
+          "a": "Yes. We engineer custom multi-zone MTC skids, high-temperature 300°C–350°C thermal oil units for die casting and extrusion rollers, and turnkey central chiller + granulator lines tailored to your exact press layout and floor space."
+        }
+      ],
+      "related_guides": [
+        "prevent-warping-sink-marks-mold-temperature",
+        "die-casting-mold-temperature-control-guide",
+        "granulator-blade-sharpening-gap-maintenance"
+      ],
+      "cta_title": "Request Türkiye CE-Certified CIF / FOB Quote",
+      "cta_desc": "Share your required equipment specs and target port (Ambarli, Gemlik, Izmir, or Mersin) for a CE-compliant factory quote in USD or EUR.",
+      "cta_quote": "Türkiye CE-Certified Equipment Quote",
+      "cta_wa": "Hi KronTherm, I need a CE-certified factory CIF/FOB quote for Türkiye (380V 50Hz). Please share technical specs and lead time."
+    }
+  ]
+}
