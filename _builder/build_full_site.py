@@ -439,6 +439,9 @@ def zh_wechat_quote_modal_html(site_root):
     </div>
   </div>'''
 
+WA_NUMBER = "8613527924231"
+WA_DISPLAY = "+86 135 2792 4231"
+WA_URL = "https://wa.me/8613527924231?s=p"
 LINE_URL = "https://line.me/ti/p/ZYuceMzYcw"
 LINE_ID = "ZYuceMzYcw"
 ZALO_URL = "https://zaloapp.com/qr/p/1nq85luob3xya?src=qr"
@@ -451,10 +454,29 @@ def intl_social_showcase_html(site_root, lang_code):
     if lang_code == "zh":
         return ""
     fb_svg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg>'
+    wa_card_msg = tr("Hi, I would like to talk to a BoYuan engineer about equipment sizing and pricing.", lang_code)
     return f'''<div class="intl-social-showcase">
           <span class="kicker" style="font-size:0.7rem;">{esc_text(mc("social_kicker", lang_code))}</span>
           <h3 class="h3" style="margin-top:4px;font-size:1.02rem;">{esc_text(mc("social_h3", lang_code))}</h3>
           <div class="intl-social-grid">
+            <div class="intl-qr-card intl-qr-card--wa">
+              <div class="intl-qr-card-img qr-zoom-wrap" tabindex="0" role="button" data-qr-zoom="whatsapp" aria-label="Zoom WhatsApp QR Code">
+                <picture><source srcset="{site_root}assets/images/whatsapp-qr.webp" type="image/webp"><img src="{site_root}assets/images/whatsapp-qr.jpg" alt="BoYuan WhatsApp QR Code" width="640" height="640" loading="lazy" decoding="async"></picture>
+                <div class="qr-hover-pop" aria-hidden="true">
+                  <picture><source srcset="{site_root}assets/images/whatsapp-qr.webp" type="image/webp"><img src="{site_root}assets/images/whatsapp-qr.jpg" alt="BoYuan WhatsApp QR Code" width="640" height="640" loading="lazy" decoding="async"></picture>
+                  <div class="qr-hover-pop-title">{esc_text(mc("wa_scan", lang_code))}</div>
+                  <div class="qr-hover-pop-sub"><span data-wa-display>{WA_DISPLAY}</span></div>
+                </div>
+              </div>
+              <div class="intl-qr-card--wa-body">
+                <span class="intl-qr-card-badge intl-qr-card-badge--wa">WhatsApp QR</span>
+                <div class="intl-qr-card-meta">
+                  <strong>{esc_text(mc("wa_scan", lang_code))}</strong>
+                  <span class="mono"><span data-wa-display>{WA_DISPLAY}</span></span>
+                </div>
+                <a data-wa-msg="{esc_attr(wa_card_msg)}" href="{WA_URL}" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">{esc_text(mc("wa_btn", lang_code))}</a>
+              </div>
+            </div>
             <div class="intl-qr-card">
               <span class="intl-qr-card-badge intl-qr-card-badge--line">LINE QR</span>
               <div class="intl-qr-card-img qr-zoom-wrap" tabindex="0" role="button" data-qr-zoom="line" aria-label="Zoom LINE QR Code">
@@ -498,10 +520,19 @@ def intl_modal_social_html(site_root, lang_code):
     if lang_code == "zh":
         return ""
     return f'''<div class="modal-social-row">
-          <a id="modalWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">WhatsApp</a>
+          <a id="modalWaLink" href="{WA_URL}" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">WhatsApp</a>
           <a data-fb-link href="{FB_URL}" target="_blank" rel="noopener noreferrer" class="btn btn-fb btn-sm">Facebook</a>
         </div>
         <div class="modal-qr-strip">
+          <button type="button" data-qr-zoom="whatsapp" class="modal-qr-mini modal-qr-mini--wa qr-zoom-wrap" aria-label="Zoom WhatsApp QR Code">
+            <picture><source srcset="{site_root}assets/images/whatsapp-qr.webp" type="image/webp"><img src="{site_root}assets/images/whatsapp-qr.jpg" alt="WhatsApp QR" width="640" height="640" loading="lazy" decoding="async"></picture>
+            <div class="modal-qr-mini-txt"><strong>WhatsApp QR · {esc_text(mc("wa_scan", lang_code))}</strong><span><span data-wa-display>{WA_DISPLAY}</span></span></div>
+            <div class="qr-hover-pop" aria-hidden="true">
+              <picture><source srcset="{site_root}assets/images/whatsapp-qr.webp" type="image/webp"><img src="{site_root}assets/images/whatsapp-qr.jpg" alt="BoYuan WhatsApp QR Code" width="640" height="640" loading="lazy" decoding="async"></picture>
+              <div class="qr-hover-pop-title">{esc_text(mc("wa_scan", lang_code))}</div>
+              <div class="qr-hover-pop-sub"><span data-wa-display>{WA_DISPLAY}</span></div>
+            </div>
+          </button>
           <button type="button" data-qr-zoom="line" class="modal-qr-mini qr-zoom-wrap" aria-label="Zoom LINE QR Code">
             <picture><source srcset="{site_root}assets/images/line-qr.webp" type="image/webp"><img src="{site_root}assets/images/line-qr.jpg" alt="LINE QR" width="640" height="640" loading="lazy" decoding="async"></picture>
             <div class="modal-qr-mini-txt"><strong>LINE QR</strong><span>ID: <span data-line-id>{LINE_ID}</span></span></div>
@@ -531,7 +562,12 @@ def pc_float_dock_html(site_root, lang_code, wa_msg, is_lp=False):
     if lang_code != "zh":
         return f'''  <aside class="intl-float-dock" aria-label="Direct Instant Messaging & Facebook">
     <div class="intl-float-item">
-      <a data-wa-msg="{esc_attr(wa_msg)}" class="intl-float-btn intl-float-btn--wa" aria-label="Chat on WhatsApp">{wa_svg}<span>WhatsApp</span></a>
+      <a data-wa-msg="{esc_attr(wa_msg)}" href="{WA_URL}" target="_blank" rel="noopener noreferrer" class="intl-float-btn intl-float-btn--wa" aria-label="Chat on WhatsApp or Hover for QR">{wa_svg}<span>WhatsApp</span></a>
+      <div class="intl-qr-pop" role="region" aria-label="WhatsApp QR Code">
+        <picture><source srcset="{site_root}assets/images/whatsapp-qr.webp" type="image/webp"><img src="{site_root}assets/images/whatsapp-qr.jpg" alt="BoYuan WhatsApp QR Code" width="640" height="640" loading="lazy" decoding="async"></picture>
+        <div class="intl-qr-pop-title">{esc_text(mc("wa_scan", lang_code))}</div>
+        <div class="intl-qr-pop-sub"><span data-wa-display>{WA_DISPLAY}</span></div>
+      </div>
     </div>
     <div class="intl-float-item">
       <button type="button" data-qr-zoom="line" class="intl-float-btn intl-float-btn--line" aria-label="Hover or Click to Zoom LINE QR">{line_svg}<span>LINE QR</span></button>
@@ -699,8 +735,8 @@ def apply_boyuan_branding(html_str, lang_code):
         ("KRONTHERM", "BOYUAN"),
         ("sales@krontherm.com", SITE_EMAIL),
         ("sales@boyuan-cooling.com", SITE_EMAIL),
-        ("+86 000 0000 0000", "+86 158 1831 3531"),
-        ("8600000000000", "8615818313531"),
+        ("+86 000 0000 0000", WA_DISPLAY if lang_code != "zh" else "+86 158 1831 3531"),
+        ("8600000000000", WA_NUMBER if lang_code != "zh" else "8615818313531"),
         ("20,000 m²", "35,000 m²"),
         ("20.000 m²", "35.000 m²"),
         ("20,000 m2", "35,000 m²"),
@@ -1096,7 +1132,7 @@ def build_head_html(lang_info, page, title, desc, og_img, og_type, jsonld_obj, l
         lines.append(f'  <link href="{lang_info["font"]}" rel="stylesheet">')
     if lcp_preload_img and lcp_preload_img.endswith(".jpg"):
         lines.append(f'  <link rel="preload" as="image" href="{asset_prefix}assets/images/{lcp_preload_img[:-4]}.webp{IMG_V}" type="image/webp" fetchpriority="high">')
-    lines.append(f'  <link rel="stylesheet" href="{asset_prefix}assets/css/styles.css?v=20261220">')
+    lines.append(f'  <link rel="stylesheet" href="{asset_prefix}assets/css/styles.css?v=20261221">')
 
     img_w, img_h = IMG_DIMS.get(og_img, (1200, 896))
     abs_img = f"{BASE_URL}/assets/images/{og_img}"
@@ -1172,7 +1208,7 @@ def shared_header_html(lang_info, page, active_nav=""):
     topbar_contact = (
         '<button type="button" data-quote="微信扫码联系博远工程师" class="topbar-wa" style="background:none;border:0;padding:0;cursor:pointer;font:inherit;">微信扫码联系 · 158-1831-3531</button>'
         if lang_code == "zh" else
-        f'<a data-wa-msg="{esc_attr(wa_nav_msg)}" class="topbar-wa">WhatsApp: <span data-wa-display>+86 158 1831 3531</span></a>'
+        f'<a data-wa-msg="{esc_attr(wa_nav_msg)}" href="{WA_URL}" target="_blank" rel="noopener noreferrer" class="topbar-wa">WhatsApp: <span data-wa-display>{WA_DISPLAY}</span></a>'
     )
     header_cta_html = (
         '<button type="button" data-quote="微信扫码联系博远工程师" class="btn btn-wechat btn-sm">微信扫码咨询</button>'
@@ -1261,10 +1297,10 @@ def shared_footer_and_modals_html(lang_info, page, extra_scripts=None):
     btn_send = "提交询盘获取出厂报价 →" if lang_code == "zh" else tr("Submit Inquiry for Factory Quote →", lang_code)
     btn_wa_fast = "或直接 WhatsApp 联系工程师" if lang_code == "zh" else tr("Or Chat Directly on WhatsApp", lang_code)
 
-    scripts = [f'{site_root}assets/js/site-config.js?v=20261220']
+    scripts = [f'{site_root}assets/js/site-config.js?v=20261221']
     if lang_code not in ("en", "zh"):
         scripts.append(f'{site_root}assets/js/locales/{lang_code}.js')
-    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261220', f'{site_root}assets/js/main.js?v=20261220'])
+    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261221', f'{site_root}assets/js/main.js?v=20261221'])
     if extra_scripts:
         for es in extra_scripts:
             scripts.append(f'{site_root}{es}')
@@ -1306,6 +1342,7 @@ def shared_footer_and_modals_html(lang_info, page, extra_scripts=None):
         intl_footer_social = f'''
       <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
         <span>Email: <a data-email-display href="mailto:{SITE_EMAIL}">{SITE_EMAIL}</a></span>
+        <button type="button" class="footer-qr-btn" data-qr-zoom="whatsapp">WhatsApp QR (<span data-wa-display>{WA_DISPLAY}</span>)</button>
         <button type="button" class="footer-qr-btn" data-qr-zoom="line">LINE QR (ID: <span data-line-id>{LINE_ID}</span>)</button>
         <button type="button" class="footer-qr-btn" data-qr-zoom="zalo">Zalo QR (<span data-zalo-name>{ZALO_NAME}</span> · ID: <span data-zalo-id>{ZALO_ID}</span>)</button>
         <a data-fb-link href="{FB_URL}" target="_blank" rel="noopener noreferrer">Facebook</a>
@@ -2095,7 +2132,7 @@ def build_tool_page(t, lang_info):
   </main>
 
   <script id="ktCalcConfig" type="application/json">{json.dumps(calc_cfg, ensure_ascii=False)}</script>
-{shared_footer_and_modals_html(lang_info, page, extra_scripts=["assets/js/calculators.js"])}
+{shared_footer_and_modals_html(lang_info, page, extra_scripts=["assets/js/calculators.js?v=20261221"])}
 </body>
 </html>
 '''
@@ -2981,10 +3018,10 @@ def build_lp_page(page, lang_info):
         wa_msg=lp["wa_msg"]
     )
 
-    scripts = [f'{site_root}assets/js/site-config.js?v=20261220']
+    scripts = [f'{site_root}assets/js/site-config.js?v=20261221']
     if lang_code not in ("en", "zh"):
         scripts.append(f'{site_root}assets/js/locales/{lang_code}.js')
-    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261220', f'{site_root}assets/js/main.js?v=20261220'])
+    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261221', f'{site_root}assets/js/main.js?v=20261221'])
     script_tags = "\n  ".join(f'<script src="{esc_attr(s)}" defer></script>' for s in scripts)
 
     if is_zh:
@@ -3065,6 +3102,7 @@ def build_lp_page(page, lang_info):
         lp_footer_social = f'''
       <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
         <span>Email: <a data-email-display href="mailto:{SITE_EMAIL}">{SITE_EMAIL}</a></span>
+        <button type="button" class="footer-qr-btn" data-qr-zoom="whatsapp">WhatsApp QR (<span data-wa-display>{WA_DISPLAY}</span>)</button>
         <button type="button" class="footer-qr-btn" data-qr-zoom="line">LINE QR (ID: <span data-line-id>{LINE_ID}</span>)</button>
         <button type="button" class="footer-qr-btn" data-qr-zoom="zalo">Zalo QR (<span data-zalo-name>{ZALO_NAME}</span> · ID: <span data-zalo-id>{ZALO_ID}</span>)</button>
         <a data-fb-link href="{FB_URL}" target="_blank" rel="noopener noreferrer">Facebook</a>
@@ -3263,7 +3301,7 @@ def build_privacy_page(lang_info):
         if lang_code == "zh" else
         f'''          <ul>
             <li><strong>Email:</strong> <a data-email-display href="mailto:{SITE_EMAIL}">{SITE_EMAIL}</a></li>
-            <li><strong>WhatsApp:</strong> <span data-wa-display>+86 158 1831 3531</span></li>
+            <li><strong>WhatsApp:</strong> <a href="{WA_URL}" target="_blank" rel="noopener noreferrer"><span data-wa-display>{WA_DISPLAY}</span></a> · <button type="button" data-qr-zoom="whatsapp" class="text-link" style="background:none;border:0;padding:0;cursor:pointer;">WhatsApp QR</button></li>
             <li><strong>LINE:</strong> <button type="button" data-qr-zoom="line" class="text-link" style="background:none;border:0;padding:0;cursor:pointer;">LINE QR · ID: <span data-line-id>{LINE_ID}</span></button></li>
             <li><strong>Zalo:</strong> <button type="button" data-qr-zoom="zalo" class="text-link" style="background:none;border:0;padding:0;cursor:pointer;">Zalo QR · <span data-zalo-name>{ZALO_NAME}</span> (ID: <span data-zalo-id>{ZALO_ID}</span>)</button></li>
             <li><strong>Facebook:</strong> <a data-fb-link href="{FB_URL}" target="_blank" rel="noopener noreferrer">{FB_URL}</a></li>
@@ -3354,6 +3392,7 @@ def build_core_jsonld(root_node, lang_info, page, title, desc):
     logo_url = f"{BASE_URL}/assets/images/logo.png"
     logo_obj = {"@type": "ImageObject", "url": logo_url, "width": 512, "height": 512}
     org_name = "博远制冷设备有限公司" if lang_code == "zh" else "BoYuan Refrigeration Equipment Co., Ltd."
+    schema_tel = "+86-158-1831-3531" if lang_code == "zh" else "+86-135-2792-4231"
     org_node = {
         "@type": ["Organization", "LocalBusiness"],
         "@id": f"{BASE_URL}/#organization",
@@ -3364,7 +3403,7 @@ def build_core_jsonld(root_node, lang_info, page, title, desc):
         "image": f"{BASE_URL}/assets/images/gallery-building.jpg",
         "description": desc,
         "foundingDate": "2006",
-        "telephone": "+86-158-1831-3531",
+        "telephone": schema_tel,
         "email": SITE_EMAIL,
         "numberOfEmployees": {"@type": "QuantitativeValue", "minValue": 200},
         "address": {
@@ -3386,7 +3425,7 @@ def build_core_jsonld(root_node, lang_info, page, title, desc):
         "contactPoint": {
             "@type": "ContactPoint",
             "contactType": "sales",
-            "telephone": "+86-158-1831-3531",
+            "telephone": schema_tel,
             "email": SITE_EMAIL,
             "availableLanguage": ["zh", "en", "ko", "es", "vi", "th", "id", "ms", "hi", "ar", "tr"]
         }
@@ -3559,11 +3598,11 @@ def upgrade_core_imgs_scripts_links(root_node, lang_code, page):
             sc.set_attr("defer", None)
             src_v = sc.get_attr("src") or ""
             if src_v.endswith("assets/js/site-config.js"):
-                sc.set_attr("src", src_v + "?v=20261220")
+                sc.set_attr("src", src_v + "?v=20261221")
             elif src_v.endswith("assets/js/i18n.js"):
-                sc.set_attr("src", src_v + "?v=20261220")
+                sc.set_attr("src", src_v + "?v=20261221")
             elif src_v.endswith("assets/js/main.js"):
-                sc.set_attr("src", src_v + "?v=20261220")
+                sc.set_attr("src", src_v + "?v=20261221")
         if lang_code not in ("en", "zh"):
             locale_src = f"{site_root}assets/js/locales/{lang_code}.js"
             if not any(sc.get_attr("src") == locale_src for sc in scripts):
@@ -3607,6 +3646,7 @@ def upgrade_core_imgs_scripts_links(root_node, lang_code, page):
                     soc_nav = Node("div", [("class", "footer-langs"), ("style", "border-top:0;margin-top:8px;padding-top:6px;")])
                     soc_nav.raw_html = (
                         f'<span>Email: <a data-email-display href="mailto:{SITE_EMAIL}">{SITE_EMAIL}</a></span> '
+                        f'<button type="button" class="footer-qr-btn" data-qr-zoom="whatsapp">WhatsApp QR (<span data-wa-display>{WA_DISPLAY}</span>)</button> '
                         f'<button type="button" class="footer-qr-btn" data-qr-zoom="line">LINE QR (ID: <span data-line-id>{LINE_ID}</span>)</button> '
                         f'<button type="button" class="footer-qr-btn" data-qr-zoom="zalo">Zalo QR (<span data-zalo-name>{ZALO_NAME}</span> · ID: <span data-zalo-id>{ZALO_ID}</span>)</button> '
                         f'<a data-fb-link href="{FB_URL}" target="_blank" rel="noopener noreferrer">Facebook</a>'
@@ -3889,7 +3929,8 @@ def generate_all():
         "- Spot Stock: 5,000 m² smart warehouse with 3,600+ standard units ready for 24-hour dispatch",
         f"- Factory-Direct Starting Prices (Export USD): Mold Temperature Controllers from ${PRICES['mtc']} USD | Industrial Chillers from ${PRICES['chiller']} USD | Plastic Granulators from ${PRICES['granulator']} USD | High-Temp / Dual-Zone / Screw Chiller / Heavy-Duty Models from ${PRICES['highEnd']} USD",
         "- Certifications: CE, ISO 9001:2015, RoHS; 48-hour global spare parts dispatch; custom export voltages (380V/400V/415V/440V/480V, 50/60Hz)",
-        f"- Direct Sales Contact: +86 158 1831 3531 (WhatsApp / Phone / WeChat) | Email: {SITE_EMAIL}",
+        f"- International Sales WhatsApp: {WA_DISPLAY} ({WA_URL}) | Email: {SITE_EMAIL}",
+        "- China Domestic Hotline / WeChat: +86 158 1831 3531",
         f"- LINE: {LINE_URL} (ID: {LINE_ID})",
         f"- Zalo: {ZALO_URL} ({ZALO_NAME} · ID: {ZALO_ID})",
         f"- Facebook Official Page: {FB_URL}",

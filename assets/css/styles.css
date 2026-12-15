@@ -3155,8 +3155,37 @@ html[dir="rtl"] .intl-qr-pop {
   font-weight: 700;
   color: #FFFFFF;
 }
+.intl-qr-card-badge--wa { background: #16A34A; }
 .intl-qr-card-badge--line { background: #06C755; }
 .intl-qr-card-badge--zalo { background: #0068FF; }
+.intl-qr-card--wa {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 118px minmax(0, 1fr);
+  align-items: center;
+  text-align: left;
+  gap: 14px;
+  padding: 14px 16px;
+}
+html[dir="rtl"] .intl-qr-card--wa {
+  text-align: right;
+}
+.intl-qr-card--wa .intl-qr-card-img {
+  width: 118px;
+}
+.intl-qr-card--wa-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+}
+html[dir="rtl"] .intl-qr-card--wa-body {
+  align-items: flex-end;
+}
+.intl-qr-card--wa-body .btn {
+  margin-top: 2px;
+}
 .intl-qr-card-img {
   position: relative;
   width: 148px;
@@ -3403,8 +3432,15 @@ html[dir="rtl"] .intl-qr-pop {
   font-size: 0.82rem;
   color: var(--navy);
 }
-.qr-copy-btn {
+.qr-lightbox-actions {
   margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.qr-copy-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -3422,11 +3458,35 @@ html[dir="rtl"] .intl-qr-pop {
 .qr-copy-btn:hover {
   filter: brightness(1.12);
 }
+.modal-qr-mini--wa {
+  grid-column: 1 / -1;
+}
+.modal-qr-mini--wa .qr-hover-pop {
+  left: 50% !important;
+  right: auto !important;
+  transform: translateX(-50%) translateY(6px) scale(0.95) !important;
+}
+.modal-qr-mini--wa:hover .qr-hover-pop,
+.modal-qr-mini--wa:focus-within .qr-hover-pop {
+  transform: translateX(-50%) translateY(0) scale(1) !important;
+}
 
 @media (max-width: 480px) {
   .intl-social-grid,
   .modal-qr-strip {
     grid-template-columns: 1fr;
+  }
+  .intl-qr-card--wa {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+  html[dir="rtl"] .intl-qr-card--wa {
+    text-align: center;
+  }
+  .intl-qr-card--wa-body,
+  html[dir="rtl"] .intl-qr-card--wa-body {
+    align-items: center;
   }
 }
 

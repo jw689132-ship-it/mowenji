@@ -14,8 +14,9 @@
     brandNameZh: "博远制冷设备",
     brandTagline: "REFRIGERATION & MOLD TEMPERATURE SYSTEMS",
     brandTaglineZh: "专业制冷 · 全球智造 · 定制护航",
-    whatsappNumber: "8615818313531",
-    whatsappDisplay: "+86 158 1831 3531",
+    whatsappNumber: "8613527924231",
+    whatsappDisplay: "+86 135 2792 4231",
+    whatsappUrl: "https://wa.me/8613527924231?s=p",
     facebookUrl: "https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr",
     lineUrl: "https://line.me/ti/p/ZYuceMzYcw",
     lineId: "ZYuceMzYcw",
@@ -321,7 +322,7 @@
       const ref = [attr.utm_source, attr.utm_campaign].filter(Boolean).join("/");
       fullMsg += ` [Ref: ${ref}]`;
     }
-    return `https://wa.me/${CFG.whatsappNumber}?text=${encodeURIComponent(fullMsg)}`;
+    return `https://wa.me/${CFG.whatsappNumber}?s=p&text=${encodeURIComponent(fullMsg)}`;
   }
 
   function hydrateBrandAndContacts() {
@@ -371,15 +372,18 @@
     });
 
     function openQrZoomLightbox(kind) {
+      const isWa = kind === "whatsapp";
       const isLine = kind === "line";
       const rootMeta = document.querySelector('meta[name="kt-root"]');
       const siteRoot = rootMeta ? rootMeta.getAttribute("content") : "";
-      const imgWebp = siteRoot + (isLine ? "assets/images/line-qr.webp" : "assets/images/zalo-qr.webp?v=2");
-      const imgJpg = siteRoot + (isLine ? "assets/images/line-qr.jpg" : "assets/images/zalo-qr.jpg?v=2");
-      const badgeCls = isLine ? "intl-qr-card-badge--line" : "intl-qr-card-badge--zalo";
-      const badgeTxt = isLine ? "LINE QR" : "Zalo QR";
-      const titleTxt = isLine ? "LINE Official" : ("Zalo · " + (CFG.zaloName || "Lý Ngọc Linh"));
-      const idVal = isLine ? (CFG.lineId || "ZYuceMzYcw") : (CFG.zaloId || "1nq85luob3xya");
+      const imgWebp = siteRoot + (isWa ? "assets/images/whatsapp-qr.webp" : (isLine ? "assets/images/line-qr.webp" : "assets/images/zalo-qr.webp?v=2"));
+      const imgJpg = siteRoot + (isWa ? "assets/images/whatsapp-qr.jpg" : (isLine ? "assets/images/line-qr.jpg" : "assets/images/zalo-qr.jpg?v=2"));
+      const badgeCls = isWa ? "intl-qr-card-badge--wa" : (isLine ? "intl-qr-card-badge--line" : "intl-qr-card-badge--zalo");
+      const badgeTxt = isWa ? "WhatsApp QR" : (isLine ? "LINE QR" : "Zalo QR");
+      const titleTxt = isWa ? "WhatsApp Official" : (isLine ? "LINE Official" : ("Zalo · " + (CFG.zaloName || "Lý Ngọc Linh")));
+      const idLabel = isWa ? "WhatsApp:" : "ID:";
+      const idVal = isWa ? (CFG.whatsappDisplay || "+86 135 2792 4231") : (isLine ? (CFG.lineId || "ZYuceMzYcw") : (CFG.zaloId || "1nq85luob3xya"));
+      const copyDefaultTxt = isWa ? "Copy Number" : "Copy ID";
 
       let modal = document.getElementById("qrZoomModal");
       if (!modal) {
@@ -395,8 +399,11 @@
             '<span id="qrZoomBadge" class="intl-qr-card-badge"></span>' +
             '<h3 id="qrZoomTitle" class="h3" style="margin-top:8px;font-size:1.05rem;"></h3>' +
             '<div class="qr-lightbox-img"><picture><source id="qrZoomWebp" type="image/webp"><img id="qrZoomImg" alt="QR Code" width="640" height="640"></picture></div>' +
-            '<div class="qr-lightbox-id"><span>ID:</span><strong id="qrZoomIdVal"></strong></div>' +
-            '<div><button type="button" id="qrZoomCopyBtn" class="qr-copy-btn">Copy ID</button></div>' +
+            '<div class="qr-lightbox-id"><span id="qrZoomIdLabel">ID:</span><strong id="qrZoomIdVal"></strong></div>' +
+            '<div class="qr-lightbox-actions">' +
+              '<a id="qrZoomDirectBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm" style="display:none;">Open WhatsApp →</a>' +
+              '<button type="button" id="qrZoomCopyBtn" class="qr-copy-btn">Copy ID</button>' +
+            '</div>' +
           '</div>';
         document.body.appendChild(modal);
         const closeLb = () => modal.classList.remove("open");
@@ -417,14 +424,28 @@
       const imgEl = modal.querySelector("#qrZoomImg");
       imgEl.setAttribute("src", imgJpg);
       imgEl.setAttribute("alt", titleTxt + " QR Code");
+      const idLblEl = modal.querySelector("#qrZoomIdLabel");
+      if (idLblEl) idLblEl.textContent = idLabel;
       modal.querySelector("#qrZoomIdVal").textContent = idVal;
 
+      const directBtn = modal.querySelector("#qrZoomDirectBtn");
+      if (directBtn) {
+        if (isWa) {
+          directBtn.setAttribute("href", CFG.whatsappUrl || ("https://wa.me/" + (CFG.whatsappNumber || "8613527924231") + "?s=p"));
+          directBtn.style.display = "inline-flex";
+          directBtn.onclick = () => trackConversion("whatsapp_click", "qr_lightbox_open");
+        } else {
+          directBtn.style.display = "none";
+          directBtn.setAttribute("href", "#");
+        }
+      }
+
       const copyBtn = modal.querySelector("#qrZoomCopyBtn");
-      copyBtn.textContent = "Copy ID";
+      copyBtn.textContent = copyDefaultTxt;
       copyBtn.onclick = () => {
         const done = () => {
           copyBtn.textContent = "Copied ✓ (" + idVal + ")";
-          setTimeout(() => { copyBtn.textContent = "Copy ID"; }, 2000);
+          setTimeout(() => { copyBtn.textContent = copyDefaultTxt; }, 2000);
         };
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(idVal).then(done).catch(done);
@@ -440,7 +461,7 @@
       };
 
       modal.classList.add("open");
-      trackConversion(isLine ? "line_qr_zoom" : "zalo_qr_zoom", idVal);
+      trackConversion(isWa ? "whatsapp_qr_zoom" : (isLine ? "line_qr_zoom" : "zalo_qr_zoom"), idVal);
     }
 
     document.querySelectorAll("[data-qr-zoom]").forEach((el) => {

@@ -33,14 +33,16 @@
     "wechat_sub": "Scan with WeChat to chat directly with our Huizhou factory engineers & request live video inspection.",
     "wechat_badge": "WECHAT DIRECT",
     "social_kicker": "INSTANT MESSAGING & SOCIAL",
-    "social_h3": "Scan LINE / Zalo QR or Follow Our Facebook Page",
+    "social_h3": "Scan WhatsApp / LINE / Zalo QR or Follow Our Facebook Page",
     "line_scan": "Scan LINE QR",
     "line_btn": "Zoom LINE QR",
     "zalo_scan": "Scan Zalo QR",
     "zalo_btn": "Zoom Zalo QR",
     "zalo_id_label": "Zalo Name / ID",
     "fb_label": "Official Facebook Page",
-    "fb_btn": "Visit Facebook Page"
+    "fb_btn": "Visit Facebook Page",
+    "wa_scan": "Scan WhatsApp QR",
+    "wa_btn": "Open WhatsApp →"
   },
   "zh": {
     "privacy_link": "隐私政策与条款",
@@ -83,7 +85,9 @@
     "zalo_btn": "放大 Zalo 二维码",
     "zalo_id_label": "",
     "fb_label": "",
-    "fb_btn": ""
+    "fb_btn": "",
+    "wa_scan": "",
+    "wa_btn": ""
   },
   "es": {
     "privacy_link": "Política de Privacidad y Términos",
@@ -119,14 +123,16 @@
     "wechat_sub": "Escanee con WeChat para chatear directo con ingenieros en Huizhou y pedir video en vivo.",
     "wechat_badge": "WECHAT DIRECTO",
     "social_kicker": "MENSAJERÍA INSTANTÁNEA Y REDES",
-    "social_h3": "Escanee QR de LINE / Zalo o Visite Nuestra Página de Facebook",
+    "social_h3": "Escanee QR de WhatsApp / LINE / Zalo o Visite Nuestra Página de Facebook",
     "line_scan": "Escanear QR LINE",
     "line_btn": "Ampliar QR de LINE",
     "zalo_scan": "Escanear QR Zalo",
     "zalo_btn": "Ampliar QR de Zalo",
     "zalo_id_label": "Nombre / ID Zalo",
     "fb_label": "Página Oficial de Facebook",
-    "fb_btn": "Visitar Facebook"
+    "fb_btn": "Visitar Facebook",
+    "wa_scan": "Escanear QR WhatsApp",
+    "wa_btn": "Abrir WhatsApp →"
   },
   "vi": {
     "privacy_link": "Chính Sách Bảo Mật & Điều Khoản",
@@ -162,14 +168,16 @@
     "wechat_sub": "Mở WeChat quét mã để trao đổi trực tiếp với kỹ sư nhà máy Huệ Châu và nhận báo giá gốc.",
     "wechat_badge": "WECHAT TRỰC TIẾP",
     "social_kicker": "KÊNH LIÊN HỆ NHANH & MẠNG XÃ HỘI",
-    "social_h3": "Quét Mã QR LINE / Zalo hoặc Xem Trang Facebook Chính Thức",
+    "social_h3": "Quét Mã QR WhatsApp / LINE / Zalo hoặc Xem Trang Facebook Chính Thức",
     "line_scan": "Quét mã QR LINE",
     "line_btn": "Phóng to mã LINE",
     "zalo_scan": "Quét mã QR Zalo",
     "zalo_btn": "Phóng to mã Zalo",
     "zalo_id_label": "Tên / ID Zalo",
     "fb_label": "Trang Facebook Chính Thức",
-    "fb_btn": "Xem Trang Facebook"
+    "fb_btn": "Xem Trang Facebook",
+    "wa_scan": "Quét mã QR WhatsApp",
+    "wa_btn": "Mở WhatsApp →"
   },
   "th": {
     "privacy_link": "นโยบายความเป็นส่วนตัวและเงื่อนไข",
@@ -205,14 +213,16 @@
     "wechat_sub": "สแกนผ่าน WeChat เพื่อคุยกับวิศวกรโรงงานฮุ่ยโจวโดยตรงและขอวิดีโอคอลตรวจเครื่อง",
     "wechat_badge": "WECHAT โดยตรง",
     "social_kicker": "แชทตรงและช่องทางโซเชียลอย่างเป็นทางการ",
-    "social_h3": "สแกน QR LINE / Zalo หรือเยี่ยมชมเพจ Facebook ของโรงงาน",
+    "social_h3": "สแกน QR WhatsApp / LINE / Zalo หรือเยี่ยมชมเพจ Facebook ของโรงงาน",
     "line_scan": "สแกน QR LINE",
     "line_btn": "ขยายคิวอาร์โค้ด LINE",
     "zalo_scan": "สแกน QR Zalo",
     "zalo_btn": "ขยายคิวอาร์โค้ด Zalo",
     "zalo_id_label": "ชื่อ / ID Zalo",
     "fb_label": "เพจ Facebook อย่างเป็นทางการ",
-    "fb_btn": "ไปที่เพจ Facebook"
+    "fb_btn": "ไปที่เพจ Facebook",
+    "wa_scan": "สแกน QR WhatsApp",
+    "wa_btn": "เปิด WhatsApp →"
   },
   "id": {
     "privacy_link": "Kebijakan Privasi & Ketentuan",
@@ -248,14 +258,16 @@
     "wechat_sub": "Pindai dengan WeChat untuk chat langsung dengan teknisi pabrik Huizhou & video call inspeksi.",
     "wechat_badge": "WECHAT LANGSUNG",
     "social_kicker": "PESAN INSTAN & MEDIA SOSIAL",
-    "social_h3": "Pindai QR LINE / Zalo atau Kunjungi Halaman Facebook Resmi",
+    "social_h3": "Pindai QR WhatsApp / LINE / Zalo atau Kunjungi Halaman Facebook Resmi",
     "line_scan": "Pindai QR LINE",
     "line_btn": "Perbesar QR LINE",
     "zalo_scan": "Pindai QR Zalo",
     "zalo_btn": "Perbesar QR Zalo",
     "zalo_id_label": "Nama / ID Zalo",
     "fb_label": "Halaman Facebook Resmi",
-    "fb_btn": "Kunjungi Facebook"
+    "fb_btn": "Kunjungi Facebook",
+    "wa_scan": "Pindai QR WhatsApp",
+    "wa_btn": "Buka WhatsApp →"
   },
   "ms": {
     "privacy_link": "Dasar Privasi & Terma",
@@ -291,14 +303,16 @@
     "wechat_sub": "Imbas dengan WeChat untuk berbual terus dengan jurutera kilang Huizhou & sebut harga kilang.",
     "wechat_badge": "WECHAT TERUS",
     "social_kicker": "MESEJ SEGERA & MEDIA SOSIAL",
-    "social_h3": "Imbas QR LINE / Zalo atau Lawati Halaman Facebook Rasmi",
+    "social_h3": "Imbas QR WhatsApp / LINE / Zalo atau Lawati Halaman Facebook Rasmi",
     "line_scan": "Imbas QR LINE",
     "line_btn": "Besarkan QR LINE",
     "zalo_scan": "Imbas QR Zalo",
     "zalo_btn": "Besarkan QR Zalo",
     "zalo_id_label": "Nama / ID Zalo",
     "fb_label": "Halaman Facebook Rasmi",
-    "fb_btn": "Lawati Facebook"
+    "fb_btn": "Lawati Facebook",
+    "wa_scan": "Imbas QR WhatsApp",
+    "wa_btn": "Buka WhatsApp →"
   },
   "hi": {
     "privacy_link": "गोपनीयता नीति और शर्तें",
@@ -334,14 +348,16 @@
     "wechat_sub": "हुईझोउ फ़ैक्टरी इंजीनियरों से सीधे चैट और लाइव वीडियो निरीक्षण के लिए WeChat स्कैन करें।",
     "wechat_badge": "WECHAT डायरेक्ट",
     "social_kicker": "त्वरित संपर्क और आधिकारिक सोशल चैनल",
-    "social_h3": "LINE / Zalo QR स्कैन करें या हमारा आधिकारिक Facebook पेज देखें",
+    "social_h3": "WhatsApp / LINE / Zalo QR स्कैन करें या हमारा आधिकारिक Facebook पेज देखें",
     "line_scan": "LINE QR स्कैन करें",
     "line_btn": "LINE QR बड़ा करें",
     "zalo_scan": "Zalo QR स्कैन करें",
     "zalo_btn": "Zalo QR बड़ा करें",
     "zalo_id_label": "Zalo नाम / ID",
     "fb_label": "आधिकारिक Facebook पेज",
-    "fb_btn": "Facebook पेज देखें"
+    "fb_btn": "Facebook पेज देखें",
+    "wa_scan": "WhatsApp QR स्कैन करें",
+    "wa_btn": "WhatsApp खोलें →"
   },
   "ar": {
     "privacy_link": "سياسة الخصوصية والشروط",
@@ -377,14 +393,16 @@
     "wechat_sub": "امسح الرمز عبر WeChat للتواصل مباشرة مع مهندسي مصنع هويتشو وطلب فحص فيديو مباشر.",
     "wechat_badge": "تواصل WECHAT",
     "social_kicker": "التواصل الفوري وصفحتنا الرسمية",
-    "social_h3": "امسح رمز QR لتطبيق LINE / Zalo أو زر صفحتنا على فيسبوك",
+    "social_h3": "امسح رمز QR لتطبيق WhatsApp / LINE / Zalo أو زر صفحتنا على فيسبوك",
     "line_scan": "امسح رمز LINE",
     "line_btn": "تكبير رمز LINE",
     "zalo_scan": "امسح رمز Zalo",
     "zalo_btn": "تكبير رمز Zalo",
     "zalo_id_label": "اسم / معرف Zalo",
     "fb_label": "صفحة فيسبوك الرسمية",
-    "fb_btn": "زيارة صفحة فيسبوك"
+    "fb_btn": "زيارة صفحة فيسبوك",
+    "wa_scan": "امسح رمز WhatsApp",
+    "wa_btn": "فتح WhatsApp ←"
   },
   "tr": {
     "privacy_link": "Gizlilik Politikası ve Koşullar",
@@ -420,14 +438,16 @@
     "wechat_sub": "Huizhou fabrika mühendisleriyle doğrudan görüşmek ve canlı video inceleme için WeChat ile tarayın.",
     "wechat_badge": "WECHAT DİREKT",
     "social_kicker": "ANLIK MESAJLAŞMA VE SOSYAL MEDYA",
-    "social_h3": "LINE / Zalo QR Kodunu Tarayın veya Resmi Facebook Sayfamızı Ziyaret Edin",
+    "social_h3": "WhatsApp / LINE / Zalo QR Kodunu Tarayın veya Resmi Facebook Sayfamızı Ziyaret Edin",
     "line_scan": "LINE QR Tara",
     "line_btn": "LINE QR Büyüt",
     "zalo_scan": "Zalo QR Tara",
     "zalo_btn": "Zalo QR Büyüt",
     "zalo_id_label": "Zalo Adı / ID",
     "fb_label": "Resmi Facebook Sayfası",
-    "fb_btn": "Facebook Sayfası"
+    "fb_btn": "Facebook Sayfası",
+    "wa_scan": "WhatsApp QR Tara",
+    "wa_btn": "WhatsApp Aç →"
   },
   "ko": {
     "privacy_link": "개인정보 처리방침 및 약관",
@@ -463,13 +483,15 @@
     "wechat_sub": "후이저우 공장 엔지니어와 직접 상담하세요.",
     "wechat_badge": "WECHAT DIRECT",
     "social_kicker": "실시간 메신저 & 공식 SNS",
-    "social_h3": "LINE / Zalo QR 스캔 또는 Facebook 공식 페이지 방문",
+    "social_h3": "WhatsApp / LINE / Zalo QR 스캔 또는 Facebook 공식 페이지 방문",
     "line_scan": "LINE QR 스캔",
     "line_btn": "LINE QR 확대하기",
     "zalo_scan": "Zalo QR 스캔",
     "zalo_btn": "Zalo QR 확대하기",
     "zalo_id_label": "Zalo 이름 / ID",
     "fb_label": "공식 Facebook 페이지",
-    "fb_btn": "Facebook 페이지 보기"
+    "fb_btn": "Facebook 페이지 보기",
+    "wa_scan": "WhatsApp QR 스캔",
+    "wa_btn": "WhatsApp 열기 →"
   }
 }

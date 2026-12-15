@@ -35,7 +35,7 @@ This file is the authoritative handover & engineering handbook for any AI coding
 
 ### Rule B — All 10 Non-Chinese Languages (`en, ko, es, vi, th, id, ms, hi, ar, tr` — 560 Pages)
 - **Unified Email**: `lyl312849@gmail.com` everywhere (ZERO legacy `sales@boyuan-cooling.com` or `sales@krontherm.com`).
-- **WhatsApp**: `+86 158 1831 3531` (`wa.me/8615818313531`).
+- **WhatsApp**: `+86 135 2792 4231` (`https://wa.me/8613527924231?s=p`), with scannable QR (`assets/images/whatsapp-qr.jpg`/`.webp`) on hover/click across non-ZH pages.
 - **Facebook Official Page**: `https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr` (external link allowed & expected).
 - **LINE QR & Zalo QR Interaction (CRITICAL UX RULE)**:
   - **LINE**: `assets/images/line-qr.webp` (`640×640`), ID: `ZYuceMzYcw`.

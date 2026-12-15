@@ -14,10 +14,11 @@ window.SITE_CONFIG = {
   companyLegalNameZh: "博远制冷设备有限公司",
   foundedYear: 2006,
 
-  // 2. 联系方式（已按《博远设备.pdf》画册封面 TEL: 158-1831-3531 填充）
+  // 2. 联系方式（中文国内热线：158-1831-3531；外贸 WhatsApp：+86 135 2792 4231）
   // WhatsApp 纯数字（含国家码，不加 + 和空格）
-  whatsappNumber: "8615818313531",
-  whatsappDisplay: "+86 158 1831 3531",
+  whatsappNumber: "8613527924231",
+  whatsappDisplay: "+86 135 2792 4231",
+  whatsappUrl: "https://wa.me/8613527924231?s=p",
   wechatName: "博远模温机源头工厂",
   facebookUrl: "https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr",
   messengerUrl: "https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr",

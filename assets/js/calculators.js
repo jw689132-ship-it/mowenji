@@ -19,8 +19,8 @@
 
   function buildWa(msg) {
     const cfg = window.SITE_CONFIG || {};
-    const num = cfg.whatsappNumber || "8615818313531";
-    return `https://wa.me/${num}?text=${encodeURIComponent(msg)}`;
+    const num = cfg.whatsappNumber || "8613527924231";
+    return `https://wa.me/${num}?s=p&text=${encodeURIComponent(msg)}`;
   }
 
   function tpl(s, vars) {
