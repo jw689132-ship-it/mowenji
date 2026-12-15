@@ -55,7 +55,7 @@ window.SITE_CONFIG = {
   // 部署完 Google Apps Script Web App 后，将生成的 URL 粘贴到这里，例如：
   // "https://script.google.com/macros/s/AKfycbxxxxxxxxxxxxxxxxxxxx/exec"
   // 留空时不再假装提交成功，而是自动切换为“带完整询盘信息的一键 WhatsApp + 邮件直发”防丢单模式
-  formEndpoint: "",
+  formEndpoint: "https://script.google.com/macros/s/AKfycbzAzn5PNpijRDitMO5G6sI8tACruinEQWZqBd9i-Szkfn66J3EIJg1N7Bz6uSXMPg/exec",
   // 是否同步把 WhatsApp / LINE / Zalo / Facebook 点击记录写入 Google Sheets「社媒点击日志」表
   trackClicksToSheet: true,
 

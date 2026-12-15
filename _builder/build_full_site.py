@@ -1096,7 +1096,7 @@ def build_head_html(lang_info, page, title, desc, og_img, og_type, jsonld_obj, l
         lines.append(f'  <link href="{lang_info["font"]}" rel="stylesheet">')
     if lcp_preload_img and lcp_preload_img.endswith(".jpg"):
         lines.append(f'  <link rel="preload" as="image" href="{asset_prefix}assets/images/{lcp_preload_img[:-4]}.webp{IMG_V}" type="image/webp" fetchpriority="high">')
-    lines.append(f'  <link rel="stylesheet" href="{asset_prefix}assets/css/styles.css?v=20261219">')
+    lines.append(f'  <link rel="stylesheet" href="{asset_prefix}assets/css/styles.css?v=20261220">')
 
     img_w, img_h = IMG_DIMS.get(og_img, (1200, 896))
     abs_img = f"{BASE_URL}/assets/images/{og_img}"
@@ -1261,10 +1261,10 @@ def shared_footer_and_modals_html(lang_info, page, extra_scripts=None):
     btn_send = "提交询盘获取出厂报价 →" if lang_code == "zh" else tr("Submit Inquiry for Factory Quote →", lang_code)
     btn_wa_fast = "或直接 WhatsApp 联系工程师" if lang_code == "zh" else tr("Or Chat Directly on WhatsApp", lang_code)
 
-    scripts = [f'{site_root}assets/js/site-config.js?v=20261219']
+    scripts = [f'{site_root}assets/js/site-config.js?v=20261220']
     if lang_code not in ("en", "zh"):
         scripts.append(f'{site_root}assets/js/locales/{lang_code}.js')
-    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261219', f'{site_root}assets/js/main.js?v=20261219'])
+    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261220', f'{site_root}assets/js/main.js?v=20261220'])
     if extra_scripts:
         for es in extra_scripts:
             scripts.append(f'{site_root}{es}')
@@ -2981,10 +2981,10 @@ def build_lp_page(page, lang_info):
         wa_msg=lp["wa_msg"]
     )
 
-    scripts = [f'{site_root}assets/js/site-config.js?v=20261219']
+    scripts = [f'{site_root}assets/js/site-config.js?v=20261220']
     if lang_code not in ("en", "zh"):
         scripts.append(f'{site_root}assets/js/locales/{lang_code}.js')
-    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261219', f'{site_root}assets/js/main.js?v=20261219'])
+    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261220', f'{site_root}assets/js/main.js?v=20261220'])
     script_tags = "\n  ".join(f'<script src="{esc_attr(s)}" defer></script>' for s in scripts)
 
     if is_zh:
@@ -3559,11 +3559,11 @@ def upgrade_core_imgs_scripts_links(root_node, lang_code, page):
             sc.set_attr("defer", None)
             src_v = sc.get_attr("src") or ""
             if src_v.endswith("assets/js/site-config.js"):
-                sc.set_attr("src", src_v + "?v=20261219")
+                sc.set_attr("src", src_v + "?v=20261220")
             elif src_v.endswith("assets/js/i18n.js"):
-                sc.set_attr("src", src_v + "?v=20261219")
+                sc.set_attr("src", src_v + "?v=20261220")
             elif src_v.endswith("assets/js/main.js"):
-                sc.set_attr("src", src_v + "?v=20261219")
+                sc.set_attr("src", src_v + "?v=20261220")
         if lang_code not in ("en", "zh"):
             locale_src = f"{site_root}assets/js/locales/{lang_code}.js"
             if not any(sc.get_attr("src") == locale_src for sc in scripts):
