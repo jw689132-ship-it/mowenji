@@ -31,7 +31,7 @@ B2_DIR = os.path.join(SCRATCH, "batch2")
 # Single constant to switch when binding a custom domain (e.g. "https://www.yourcompany.com")
 BASE_URL = "https://moldtempsys.com"
 ROOT_LANG = "zh"
-LASTMOD = "2026-12-10"
+LASTMOD = "2026-12-15"
 
 LANGUAGES = [
     {"code": "zh", "hreflang": "zh-CN", "og_locale": "zh_CN", "dir": "ltr", "font": None, "label": "简体中文"},
@@ -193,11 +193,11 @@ PRICE_I18N = {
 
 def load_prices_from_config():
     raw = open(os.path.join(REPO_ROOT, "assets/js/site-config.js"), encoding="utf-8").read()
-    prices = {"mtc": 200, "chiller": 180, "granulator": 350, "currency": "USD", "symbol": "$"}
+    prices = {"mtc": 400, "chiller": 350, "granulator": 300, "highEnd": 800, "currency": "USD", "symbol": "$"}
     m_block = re.search(r"prices\s*:\s*\{([^}]+)\}", raw, re.S)
     if m_block:
         blk = m_block.group(1)
-        for k in ("mtc", "chiller", "granulator"):
+        for k in ("mtc", "chiller", "granulator", "highEnd"):
             mk = re.search(rf"\b{k}\s*:\s*([0-9]+(?:\.[0-9]+)?)", blk)
             if mk:
                 v = float(mk.group(1))
@@ -209,6 +209,114 @@ def load_prices_from_config():
     return prices
 
 PRICES = load_prices_from_config()
+SEO_11 = json.load(open(os.path.join(SCRATCH, "seo_overrides_11lang.json"), encoding="utf-8"))
+
+_BRAND_TAIL_RE = re.compile(
+    r"\s*[\|｜]\s*(?:BoYuan(?:\s+(?:Machinery|OEM|Üretici|निर्माता|源头厂家))?|"
+    r"Fabricante BoYuan|Nhà sản xuất BoYuan|โรงงานผู้ผลิต BoYuan|Produsen BoYuan|"
+    r"Pengilang BoYuan|الشركة المصنعة BoYuan|제조사 BoYuan|博远制冷|博远)\s*$",
+    re.I,
+)
+
+_DANGLING_TAIL_RE = re.compile(
+    r"\s+(?:to|with|for|of|and|&|in|on|at|by|the|a|an|that|which|from|using|plus|para|con|de|del|en|y|cho|với|và|untuk|dengan|dan|ve|ile|için)\s*$",
+    re.I,
+)
+
+def _clean_trim(text, max_len):
+    text = re.sub(r"\s+", " ", (text or "")).strip()
+    if len(text) <= max_len:
+        return text
+    cut = text[:max_len]
+    res = None
+    # Prefer cutting at clean sentence/clause/word boundary when possible
+    for sep in (". ", "。", " | ", "｜", " – ", " - ", ", ", "، ", " "):
+        idx = cut.rfind(sep)
+        if idx >= int(max_len * 0.56):
+            res = cut[:idx].rstrip(" ,;:|–—-·،")
+            break
+    if res is None:
+        res = cut.rstrip(" ,;:|–—-·،")
+    # Strip trailing dangling prepositions/conjunctions cleanly
+    for _ in range(3):
+        cleaned = _DANGLING_TAIL_RE.sub("", res).rstrip(" ,;:|–—-·،&")
+        if cleaned == res:
+            break
+        res = cleaned
+    return res
+
+def fit_meta_title(title, lang_code):
+    limit = 32 if lang_code == "zh" else (36 if lang_code == "ko" else 60)
+    t = re.sub(r"\s+", " ", (title or "")).strip()
+    if len(t) <= limit:
+        return t
+    # First strip redundant trailing brand tail before trimming keywords
+    t_nb = _BRAND_TAIL_RE.sub("", t).strip()
+    if len(t_nb) <= limit:
+        return t_nb
+    return _clean_trim(t_nb, limit)
+
+def fit_meta_desc(desc, lang_code):
+    limit = 88 if lang_code == "zh" else (96 if lang_code == "ko" else 158)
+    d = re.sub(r"\s+", " ", (desc or "")).strip()
+    if len(d) <= limit:
+        return d
+    return _clean_trim(d, limit)
+
+def optimize_submodel_seo(p, lang_code, raw_title, raw_desc):
+    pkey = p["price_key"]
+    price_str = fmt_price_str(pkey)
+    if lang_code == "zh":
+        base_t = _BRAND_TAIL_RE.sub("", raw_title).strip()
+        if len(base_t) + 3 <= 32:
+            title = f"{base_t}｜博远"
+        else:
+            title = fit_meta_title(base_t, "zh")
+        hook = SEO_11.get("submodel_zh_hook", "惠州源头工厂直供，3600台现货。")
+        if "惠州" not in raw_desc and "博远" not in raw_desc:
+            desc = fit_meta_desc(f"{hook}{raw_desc}", "zh")
+        else:
+            desc = fit_meta_desc(raw_desc, "zh")
+        return title, desc
+
+    # Non-Chinese: sync China factory-direct + exact starting price ($400/$350/$300/$800) with SERP budget
+    t_lim = 36 if lang_code == "ko" else 60
+    d_lim = 96 if lang_code == "ko" else 158
+    price_tag = f" | {price_str}+"
+    base_t = _BRAND_TAIL_RE.sub("", raw_title).strip()
+    if price_str not in base_t:
+        if len(base_t) + len(price_tag) <= t_lim:
+            title = base_t + price_tag
+        else:
+            title = _clean_trim(base_t, t_lim - len(price_tag)) + price_tag
+    else:
+        title = fit_meta_title(base_t, lang_code)
+
+    hook_tpl = SEO_11.get("submodel_price_hook", {}).get(lang_code, "China factory-direct from {price} USD.")
+    hook = hook_tpl.replace("{price}", price_str)
+    clean_body = re.sub(r"^(?:Factory-direct|Factory direct)\s+", "", (raw_desc or "").strip(), flags=re.I)
+    if price_str not in clean_body:
+        avail = d_lim - len(hook) - 2
+        body = _clean_trim(clean_body, max(40, avail))
+        if lang_code == "en" and body and body[-1] not in ".!?":
+            # Avoid partial phrase ending like "with 42CrMo claw" or "produce uniform"
+            if re.search(r"\b(?:with\s+\w+\s+\w+)$", body, re.I) and "," in body:
+                cand = body.rsplit(",", 1)[0].strip()
+                if len(cand) >= 48:
+                    body = cand
+            body = re.sub(r"\s+produce\s+uniform$", " for low-dust regrind", body, flags=re.I)
+            body = body.rstrip(" ,;:") + "."
+        sep = "" if lang_code == "th" else " "
+        desc = f"{hook}{sep}{body}".strip()
+        if lang_code == "en" and "quote" not in desc.lower():
+            cta_tail = " 1h quote." if re.search(r"\bCE\b", desc) else " CE, 1h quote."
+            if len(desc) + len(cta_tail) <= d_lim:
+                desc += cta_tail
+        if len(desc) > d_lim:
+            desc = _clean_trim(desc, d_lim)
+    else:
+        desc = fit_meta_desc(clean_body, lang_code)
+    return title, desc
 
 # Load image dimensions from disk (with stdlib JSON cache fallback when Pillow is not installed)
 IMG_DIMS = {}
@@ -594,8 +702,18 @@ def apply_boyuan_branding(html_str, lang_code):
         ("+86 000 0000 0000", "+86 158 1831 3531"),
         ("8600000000000", "8615818313531"),
         ("20,000 m²", "35,000 m²"),
+        ("20.000 m²", "35.000 m²"),
+        ("20,000 m2", "35,000 m²"),
+        ("20.000 m2", "35.000 m²"),
         ("20,000㎡", "35,000㎡"),
+        ("20,000 sqm", "35,000 m²"),
         ("20,000 平方米", "35,000 平方米"),
+        ("3–200 HP", "1–280 HP"),
+        ("3–200HP", "1–280HP"),
+        ("3 HP–200 HP", "1 HP–280 HP"),
+        ("3 HP – 200 HP", "1 HP – 280 HP"),
+        ("3-200 HP", "1-280 HP"),
+        ("3HP–200HP", "1HP–280HP"),
         ("8,000+", "15,000+"),
         ("12 assembly lines", "3,600 units in stock & 200 units/day output"),
         ("12 条装配产线", "3,600 台现货库存 · 日产能 200 台"),
@@ -605,6 +723,16 @@ def apply_boyuan_branding(html_str, lang_code):
         ("浙江省宁波市工业园区 108 号", "广东省惠州市仲恺高新区沥林镇科创大道9号（2号厂房）5楼"),
         ("Ningbo, Zhejiang", "Huizhou, Guangdong"),
         ("Ningbo", "Huizhou"),
+        ("Ninh Ba", "Huệ Châu"),
+        ("Chiết Giang", "Quảng Đông"),
+        ("หนิงโป", "ฮุ่ยโจว"),
+        ("เจ้อเจียง", "กวางตุ้ง"),
+        ("निंगबो", "हुइझोउ"),
+        ("झेजियांग", "गुआंग्डोंग"),
+        ("نينغبو", "هويتشو"),
+        ("تشجيانغ", "غوانغدونغ"),
+        ("닝보", "후이저우"),
+        ("저장성", "광둥성"),
         ("宁波", "惠州"),
         ("Zhejiang", "Guangdong"),
         ("浙江", "广东"),
@@ -968,7 +1096,7 @@ def build_head_html(lang_info, page, title, desc, og_img, og_type, jsonld_obj, l
         lines.append(f'  <link href="{lang_info["font"]}" rel="stylesheet">')
     if lcp_preload_img and lcp_preload_img.endswith(".jpg"):
         lines.append(f'  <link rel="preload" as="image" href="{asset_prefix}assets/images/{lcp_preload_img[:-4]}.webp{IMG_V}" type="image/webp" fetchpriority="high">')
-    lines.append(f'  <link rel="stylesheet" href="{asset_prefix}assets/css/styles.css?v=20261218">')
+    lines.append(f'  <link rel="stylesheet" href="{asset_prefix}assets/css/styles.css?v=20261219">')
 
     img_w, img_h = IMG_DIMS.get(og_img, (1200, 896))
     abs_img = f"{BASE_URL}/assets/images/{og_img}"
@@ -1133,10 +1261,10 @@ def shared_footer_and_modals_html(lang_info, page, extra_scripts=None):
     btn_send = "提交询盘获取出厂报价 →" if lang_code == "zh" else tr("Submit Inquiry for Factory Quote →", lang_code)
     btn_wa_fast = "或直接 WhatsApp 联系工程师" if lang_code == "zh" else tr("Or Chat Directly on WhatsApp", lang_code)
 
-    scripts = [f'{site_root}assets/js/site-config.js?v=20261218']
+    scripts = [f'{site_root}assets/js/site-config.js?v=20261219']
     if lang_code not in ("en", "zh"):
         scripts.append(f'{site_root}assets/js/locales/{lang_code}.js')
-    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261218', f'{site_root}assets/js/main.js?v=20261218'])
+    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261219', f'{site_root}assets/js/main.js?v=20261219'])
     if extra_scripts:
         for es in extra_scripts:
             scripts.append(f'{site_root}{es}')
@@ -1315,8 +1443,7 @@ def build_submodel_product_page(p, lang_info):
     site_root = "../" * depth
     org_name = "博远制冷设备有限公司" if lang_code == "zh" else "BoYuan Refrigeration Equipment Co., Ltd."
 
-    title = tr(p["seo_title"], lang_code)
-    desc = tr(p["seo_desc"], lang_code)
+    title, desc = optimize_submodel_seo(p, lang_code, tr(p["seo_title"], lang_code), tr(p["seo_desc"], lang_code))
     h1 = tr(p["h1"], lang_code)
     bc_name = tr(p["breadcrumb_name"], lang_code)
     parent_label_en = {
@@ -1544,8 +1671,8 @@ def build_guide_page(g, lang_info):
     hero_img = g["hero_img"]
     abs_img = f"{BASE_URL}/assets/images/{hero_img}"
 
-    title = tr(g["seo_title"], lang_code)
-    desc = tr(g["seo_desc"], lang_code)
+    title = fit_meta_title(tr(g["seo_title"], lang_code), lang_code)
+    desc = fit_meta_desc(tr(g["seo_desc"], lang_code), lang_code)
     h1 = tr(g["h1"], lang_code)
     bc_name = tr(g["breadcrumb_name"], lang_code)
 
@@ -1695,8 +1822,8 @@ def build_tool_page(t, lang_info):
     depth = page_depth(lang_code, page)
     site_root = "../" * depth
     url = canonical_url(lang_code, page)
-    title = tr(t["seo_title"], lang_code)
-    desc = tr(t["seo_desc"], lang_code)
+    title = fit_meta_title(tr(t["seo_title"], lang_code), lang_code)
+    desc = fit_meta_desc(tr(t["seo_desc"], lang_code), lang_code)
     h1 = tr(t["h1"], lang_code)
     bc_name = tr(t["breadcrumb_name"], lang_code)
     f = t["fields"]
@@ -1979,10 +2106,11 @@ def build_market_page(m, all_markets, lang_info):
     depth = page_depth(lang_code, page)
     site_root = "../" * depth
     url = canonical_url(lang_code, page)
-    title = tr(m["seo_title"], lang_code)
-    desc = tr(m["seo_desc"], lang_code)
+    title = fit_meta_title(tr(m["seo_title"], lang_code), lang_code)
+    raw_desc = tr(m["seo_desc"], lang_code)
     if lang_code == "en" and m["slug"] == "middle-east":
-        desc = "48°C tropicalized industrial chillers, MTCs & granulators for Saudi Arabia, UAE & MENA. 400V/50Hz & 380V/60Hz SABER-ready export. Request CIF quotes."
+        raw_desc = "48°C tropicalized China chillers ($350+), MTCs ($400+) & granulators ($300+) for Saudi Arabia, UAE & MENA. 400V/50Hz & 380V/60Hz SABER-ready CIF quotes."
+    desc = fit_meta_desc(raw_desc, lang_code)
     h1 = tr(m["h1"], lang_code)
     bc_name = tr(m["breadcrumb_name"], lang_code)
 
@@ -2299,6 +2427,22 @@ def enhance_core_page_content(root_node, lang_code, page):
                     body_div.children.insert(idx, pnode)
                     body_div.children.insert(idx + 1, "\n              ")
                     break
+
+    # 1.4 index.html -> Upgrade H1 with core product + China factory keywords & add visible price strip (non-ZH only)
+    if page == "index.html":
+        hero_h1 = find_first(root_node, lambda n: n.tag == "h1")
+        if hero_h1 and lang_code in SEO_11.get("homepage_h1", {}):
+            hero_h1.children = [SEO_11["homepage_h1"][lang_code]]
+        if lang_code != "zh" and lang_code in SEO_11.get("hero_price_strip", {}):
+            hero_content = find_first(root_node, lambda n: n.tag == "div" and "hero-content" in (n.get_attr("class") or "").split())
+            if hero_content:
+                for idx, ch in enumerate(hero_content.children):
+                    if isinstance(ch, Node) and ch.tag == "div" and "hero-actions" in (ch.get_attr("class") or "").split():
+                        strip = Node("div", [("class", "hero-price-strip")])
+                        strip.raw_html = f'<span class="hero-price-strip-dot" aria-hidden="true"></span><span>{esc_text(SEO_11["hero_price_strip"][lang_code])}</span>'
+                        hero_content.children.insert(idx, strip)
+                        hero_content.children.insert(idx + 1, "\n          ")
+                        break
 
     # 1.5 index.html -> Showcase BoYuan Complete Brochure Turnkey Auxiliary Lineup (8 real product series)
     if page == "index.html" and main_el:
@@ -2837,10 +2981,10 @@ def build_lp_page(page, lang_info):
         wa_msg=lp["wa_msg"]
     )
 
-    scripts = [f'{site_root}assets/js/site-config.js?v=20261218']
+    scripts = [f'{site_root}assets/js/site-config.js?v=20261219']
     if lang_code not in ("en", "zh"):
         scripts.append(f'{site_root}assets/js/locales/{lang_code}.js')
-    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261218', f'{site_root}assets/js/main.js?v=20261218'])
+    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261219', f'{site_root}assets/js/main.js?v=20261219'])
     script_tags = "\n  ".join(f'<script src="{esc_attr(s)}" defer></script>' for s in scripts)
 
     if is_zh:
@@ -3083,8 +3227,8 @@ def build_lp_page(page, lang_info):
 def build_privacy_page(lang_info):
     lang_code = lang_info["code"]
     page = "privacy.html"
-    title = mc("privacy_title", lang_code)
-    desc = mc("privacy_desc", lang_code)
+    title = fit_meta_title(mc("privacy_title", lang_code), lang_code)
+    desc = fit_meta_desc(mc("privacy_desc", lang_code), lang_code)
     url = canonical_url(lang_code, page)
     jsonld = {
         "@context": "https://schema.org",
@@ -3415,11 +3559,11 @@ def upgrade_core_imgs_scripts_links(root_node, lang_code, page):
             sc.set_attr("defer", None)
             src_v = sc.get_attr("src") or ""
             if src_v.endswith("assets/js/site-config.js"):
-                sc.set_attr("src", src_v + "?v=20261218")
+                sc.set_attr("src", src_v + "?v=20261219")
             elif src_v.endswith("assets/js/i18n.js"):
-                sc.set_attr("src", src_v + "?v=20261218")
+                sc.set_attr("src", src_v + "?v=20261219")
             elif src_v.endswith("assets/js/main.js"):
-                sc.set_attr("src", src_v + "?v=20261218")
+                sc.set_attr("src", src_v + "?v=20261219")
         if lang_code not in ("en", "zh"):
             locale_src = f"{site_root}assets/js/locales/{lang_code}.js"
             if not any(sc.get_attr("src") == locale_src for sc in scripts):
@@ -3549,8 +3693,13 @@ def generate_all():
             d_node = find_first(head, lambda n: n.tag == "meta" and n.get_attr("name") == "description")
             title = norm(t_node.text()) if t_node else "BoYuan"
             desc = norm(d_node.get_attr("content")) if d_node else ""
-            if lang_code == "en" and page in EN_SEO_OVERRIDES:
+            if lang_code in SEO_11.get("core", {}) and page in SEO_11["core"][lang_code]:
+                title, desc = SEO_11["core"][lang_code][page]
+            elif lang_code == "en" and page in EN_SEO_OVERRIDES:
                 title, desc = EN_SEO_OVERRIDES[page]
+            else:
+                title = fit_meta_title(title, lang_code)
+                desc = fit_meta_desc(desc, lang_code)
 
             is_lp = page.startswith("lp/")
             meta = CORE_PAGE_META.get(page, {"img": "workshop-hero.jpg", "og_type": "website"})
@@ -3730,7 +3879,7 @@ def generate_all():
     llms_lines = [
         "# BoYuan Refrigeration Equipment Co., Ltd. (博远制冷设备有限公司)",
         "",
-        "> Direct source manufacturer of industrial mold temperature controllers (120–350°C), industrial chillers (1–280HP), plastic granulators (50–1,500 kg/h), dehumidifying dryers, vacuum loaders, color dosers, industrial energy-saving A/C, and 5-axis injection molding robots.",
+        "> China direct source factory (est. 2006, 35,000 m² Huizhou plant) of industrial mold temperature controllers (from $400 USD, 120–350°C), industrial chillers (from $350 USD, 1–280HP), plastic granulators (from $300 USD, 50–1,500 kg/h), heavy-duty/high-temp/screw models (from $800 USD), dehumidifying dryers, vacuum loaders, color dosers, industrial A/C, and 5-axis injection molding robots.",
         "",
         "## Factory & Company Facts",
         "- Legal Name: BoYuan Refrigeration Equipment Co., Ltd. (博远制冷设备有限公司)",
@@ -3738,6 +3887,7 @@ def generate_all():
         "- Plant Address: 5F, Building 2, No. 9 Kechuang Avenue, Lilin Town, Zhongkai High-tech Zone, Huizhou, Guangdong 516035, China",
         "- Scale: 35,000 m² manufacturing base, 200+ engineers & technicians, 200 units/day capacity, 15,000+ units annual output",
         "- Spot Stock: 5,000 m² smart warehouse with 3,600+ standard units ready for 24-hour dispatch",
+        f"- Factory-Direct Starting Prices (Export USD): Mold Temperature Controllers from ${PRICES['mtc']} USD | Industrial Chillers from ${PRICES['chiller']} USD | Plastic Granulators from ${PRICES['granulator']} USD | High-Temp / Dual-Zone / Screw Chiller / Heavy-Duty Models from ${PRICES['highEnd']} USD",
         "- Certifications: CE, ISO 9001:2015, RoHS; 48-hour global spare parts dispatch; custom export voltages (380V/400V/415V/440V/480V, 50/60Hz)",
         f"- Direct Sales Contact: +86 158 1831 3531 (WhatsApp / Phone / WeChat) | Email: {SITE_EMAIL}",
         f"- LINE: {LINE_URL} (ID: {LINE_ID})",
@@ -3759,9 +3909,9 @@ def generate_all():
         "",
         "## Flagship Equipment Series",
         f"- [All 20+ Auxiliary Models Catalog]({BASE_URL}/en/products/)",
-        f"- [Mold Temperature Controllers (BY-6KW–48KW, Water 120–180°C / Oil 180–350°C, Dual-Zone)]({BASE_URL}/en/products/mold-temperature-controller.html)",
-        f"- [Industrial Process Chillers (1–280HP Air/Water Box, Hanbell/Fusheng Screw, 48°C Tropicalized, Laser)]({BASE_URL}/en/products/industrial-chiller.html)",
-        f"- [Plastic Granulators & Crushers (BY-180–1000 Heavy, 40rpm Slow Beside-Press, 65dB Silent)]({BASE_URL}/en/products/plastic-granulator.html)",
+        f"- [Mold Temperature Controllers (From ${PRICES['mtc']} USD | BY-6KW–48KW, Water 120–180°C / Oil 180–350°C, Dual-Zone from ${PRICES['highEnd']})]({BASE_URL}/en/products/mold-temperature-controller.html)",
+        f"- [Industrial Process Chillers (From ${PRICES['chiller']} USD | 1–280HP Air/Water Box, Hanbell/Fusheng Screw & 48°C Tropical from ${PRICES['highEnd']})]({BASE_URL}/en/products/industrial-chiller.html)",
+        f"- [Plastic Granulators & Crushers (From ${PRICES['granulator']} USD | Beside-Press & 65dB Silent, Central & Heavy-Duty from ${PRICES['highEnd']})]({BASE_URL}/en/products/plastic-granulator.html)",
         "",
         "## 20 Specialized Equipment Sub-Models",
     ]

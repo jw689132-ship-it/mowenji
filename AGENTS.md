@@ -42,7 +42,11 @@ This file is the authoritative handover & engineering handbook for any AI coding
   - **Zalo**: `assets/images/zalo-qr.webp?v=2` (`640×640` clean cropped white-bg square), Account Name: `Lý Ngọc Linh`, ID: `1nq85luob3xya`.
   - **NEVER add clickable outbound `href="https://line.me/..."` or `href="https://zaloapp.com/..."` links!** Clicking QR codes must NOT redirect desktop buyers to LINE/Zalo's official website.
   - **REQUIRED interaction**: Desktop mouse hover displays enlarged QR popup (`.qr-hover-pop` / `.intl-qr-pop`); click/tap on both PC and mobile opens the in-page centered QR Zoom Lightbox (`#qrZoomModal` via `data-qr-zoom="line|zalo"` in `assets/js/main.js`) with a one-click **Copy ID** button.
-- **Centralized Frontend Config**: `assets/js/site-config.js` holds phone/email/social IDs/prices/video URLs. Keep constants in `_builder/build_full_site.py` in sync with `assets/js/site-config.js`.
+- **Real Factory-Direct Export Pricing (Non-Chinese 10 Languages ONLY)**:
+  - Maintained in `assets/js/site-config.js` (`prices: { mtc: 400, chiller: 350, granulator: 300, highEnd: 800 }`): standard MTC `$400+`, standard Chiller `$350+`, standard Granulator `$300+`, high-end models (180°C pressurized water, 350°C thermal oil, dual-zone, die casting, extrusion TCU, negative pressure, screw chillers, 48°C tropical, low-temp glycol, central/heavy/film granulators) `$800+`. Visible prices, Title/Meta Description hooks, and `Product` JSON-LD `AggregateOffer.lowPrice` MUST stay 100% synced.
+- **Google Sheets Webhook & Zero-Loss Form Mode**:
+  - `assets/js/main.js` natively supports Google Apps Script Web App (`https://script.google.com/macros/s/.../exec`) via CORS-preflight-free `Content-Type: text/plain;charset=utf-8` + `no-cors` resilience, logs full organic+UTM session attribution & optional channel clicks (`trackClicksToSheet: true`), and provides a zero-loss pre-filled WhatsApp + Email dispatch fallback whenever `formEndpoint` is blank (never silently swallowing leads).
+- **Centralized Frontend Config**: `assets/js/site-config.js` holds phone/email/social IDs/prices/video URLs/webhook URL. Keep constants in `_builder/build_full_site.py` in sync with `assets/js/site-config.js`.
 
 ### Rule C — Google SEO, Geo-IP & Verification Permanence
 - **Google Search Console Verification**: NEVER remove `<meta name="google-site-verification" content="fccVFhGfjtQw5V2XIYR3fuqi130REZJwgJzENyDpag4">` from the 11 language homepages (`build_head_html` in `_builder/build_full_site.py`).
@@ -60,6 +64,7 @@ This file is the authoritative handover & engineering handbook for any AI coding
 ```text
 _builder/
   build_full_site.py          # Master 11-language static site generator (zero-dependency Python 3)
+  seo_overrides_11lang.json   # Bespoke 11-language high-CTR Titles/Descriptions, Homepage H1s & Price Strips
   img_dims_cache.json         # Cached image dimensions (fallback if Pillow is not installed)
   multichannel_i18n.json      # Shared multi-channel, social QR, LP fast-strip, & privacy i18n (11 langs)
   brochure_catalog_i18n.json  # 8-series auxiliary equipment brochure showcase (zh/en/ko)
@@ -70,9 +75,9 @@ _builder/
   batch3/                     # 3 upgraded mobile LP pages master JSON + 10 language translations
 assets/
   css/styles.css              # Master stylesheet
-  js/site-config.js           # Central editable config (WhatsApp, email, LINE/Zalo IDs, FB, prices, videos)
+  js/site-config.js           # Central editable config (WhatsApp, email, LINE/Zalo IDs, FB, prices, videos, webhook)
   js/i18n.js                  # Geo-IP detection + language switcher + runtime localization helper
-  js/main.js                  # Modals, QR zoom lightbox + Copy ID, filters, lead forms, tracking
+  js/main.js                  # Modals, QR zoom lightbox + Copy ID, filters, Google Sheets webhook forms, tracking
   js/calculators.js           # Interactive MTC kW & Chiller HP/tonnage calculators
   js/locales/*.js             # Runtime locale packs (9 non-en/zh languages, including ko.js)
   images/                     # WebP + JPG dual-format product, workshop, logo & QR assets

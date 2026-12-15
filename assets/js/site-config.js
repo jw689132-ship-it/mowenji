@@ -31,13 +31,14 @@ window.SITE_CONFIG = {
   addressZh: "广东省惠州市仲恺高新区沥林镇科创大道9号（2号厂房）5楼",
   websiteUrl: "https://moldtempsys.com",
 
-  // 2.5 产品参考起价占位【后续拿到供应商报价后直接修改这里的数字即可】
+  // 2.5 产品真实出厂起售价（仅在非中文 10 语种外贸站展示，中文主站严格隐藏价格）
   prices: {
     currency: "USD",
     symbol: "$",
-    mtc: 200,          // 模温机参考起价（美元）
-    chiller: 180,      // 工业冷水机参考起价（美元）
-    granulator: 350    // 塑料粉碎机 / 破碎机参考起价（美元）
+    mtc: 400,          // 标准模温机真实起售价（美元）
+    chiller: 350,      // 标准工业冷水机真实起售价（美元）
+    granulator: 300,   // 标准塑料粉碎机真实起售价（美元）
+    highEnd: 800       // 高端机型（超高温/压铸/双温/螺杆冷水机/重型中央粉碎机等）真实起售价（美元）
   },
 
   // 2.6 车间实拍视频配置【拍好后填入 YouTube 嵌入链接或上传 MP4 路径，例如 "assets/videos/mtc-demo.mp4"】
@@ -50,11 +51,13 @@ window.SITE_CONFIG = {
     verticalShort: ""    // 9:16 竖屏车间短视频（适配 TikTok / Reels 30秒开机升温演示）
   },
 
-  // 3. 询盘表单接收接口【上线前请替换】
-  // 推荐去 https://formspree.io 注册免费表单，把得到的 URL 填在这里，例如：
-  // "https://formspree.io/f/xxxxxxxx"
-  // 留空时网站会自动工作在本地演示模式（提交后提示成功并打印到控制台）
+  // 3. 询盘表单接收接口（原生支持 Google Sheets Apps Script Webhook / Formspree）
+  // 部署完 Google Apps Script Web App 后，将生成的 URL 粘贴到这里，例如：
+  // "https://script.google.com/macros/s/AKfycbxxxxxxxxxxxxxxxxxxxx/exec"
+  // 留空时不再假装提交成功，而是自动切换为“带完整询盘信息的一键 WhatsApp + 邮件直发”防丢单模式
   formEndpoint: "",
+  // 是否同步把 WhatsApp / LINE / Zalo / Facebook 点击记录写入 Google Sheets「社媒点击日志」表
+  trackClicksToSheet: true,
 
   // 4. 广告与统计代码 ID【填入后自动注入加载，无需手动改 HTML】
   tracking: {

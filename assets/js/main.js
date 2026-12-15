@@ -119,30 +119,173 @@
     }
   }
 
-  /* ---------- 1. Capture Ad UTM / Click IDs ---------- */
+  /* ---------- 1. Capture Organic + Ad UTM / Click IDs & Source Channel ---------- */
+  function inferSourceChannel(attr) {
+    const src = (attr.utm_source || "").toLowerCase();
+    const med = (attr.utm_medium || "").toLowerCase();
+    const ref = (attr.referrer || document.referrer || "").toLowerCase();
+    if (attr.gclid || (src.includes("google") && (med.includes("cpc") || med.includes("ppc") || med.includes("paid")))) return "Google Ads";
+    if (attr.fbclid || src.includes("facebook") || src === "fb" || src.includes("instagram") || src === "ig" || src.includes("meta")) return "Facebook / Meta";
+    if (attr.ttclid || src.includes("tiktok") || src === "tt") return "TikTok";
+    if (src) return attr.utm_medium ? `${attr.utm_source} (${attr.utm_medium})` : attr.utm_source;
+    if (!ref || ref === "direct") return "Direct / Bookmark / QR";
+    if (ref.includes("google.")) return "Google Organic SEO";
+    if (ref.includes("bing.")) return "Bing Organic SEO";
+    if (ref.includes("naver.")) return "Naver SEO";
+    if (ref.includes("yahoo.")) return "Yahoo SEO";
+    if (ref.includes("baidu.")) return "Baidu SEO";
+    if (ref.includes("facebook.") || ref.includes("fb.com") || ref.includes("instagram.")) return "Facebook Organic";
+    if (ref.includes("tiktok.")) return "TikTok Organic";
+    if (ref.includes("youtube.") || ref.includes("youtu.be")) return "YouTube";
+    if (ref.includes("linkedin.")) return "LinkedIn";
+    try { return new URL(ref).hostname.replace(/^www\./, ""); } catch (_) { return "Referral"; }
+  }
+
+  function isAppsScriptEndpoint(url) {
+    return /script\.google\.com\/macros\/s\//i.test(String(url || "").trim());
+  }
+
   function captureAttribution() {
     const params = new URLSearchParams(window.location.search);
     const keys = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid", "ttclid"];
-    const found = {};
-    keys.forEach((k) => {
-      if (params.get(k)) found[k] = params.get(k);
-    });
-    if (Object.keys(found).length > 0) {
-      found.landing_page = window.location.pathname;
-      try { sessionStorage.setItem("kt_attribution", JSON.stringify(found)); } catch (_) {}
+    let existing = {};
+    try {
+      const raw = sessionStorage.getItem("kt_attribution");
+      if (raw) existing = JSON.parse(raw) || {};
+    } catch (_) {}
+
+    const next = Object.assign({}, existing);
+    if (!next.landing_page) next.landing_page = window.location.pathname;
+    if (!next.referrer) {
+      const ref = document.referrer || "";
+      next.referrer = (ref && !ref.includes(window.location.hostname)) ? ref : "direct";
     }
+    if (!next.first_visit_at) next.first_visit_at = new Date().toISOString();
+
+    keys.forEach((k) => {
+      const v = params.get(k);
+      if (v) next[k] = v;
+    });
+    next.source_channel = inferSourceChannel(next);
+    try { sessionStorage.setItem("kt_attribution", JSON.stringify(next)); } catch (_) {}
   }
 
   function getAttribution() {
     try {
       const raw = sessionStorage.getItem("kt_attribution");
-      return raw ? JSON.parse(raw) : { landing_page: window.location.pathname };
+      if (raw) {
+        const obj = JSON.parse(raw) || {};
+        if (!obj.source_channel) obj.source_channel = inferSourceChannel(obj);
+        return obj;
+      }
+    } catch (_) {}
+    const fallback = {
+      landing_page: window.location.pathname,
+      referrer: document.referrer || "direct"
+    };
+    fallback.source_channel = inferSourceChannel(fallback);
+    return fallback;
+  }
+
+  function formatChinaTime(date) {
+    try {
+      return new Intl.DateTimeFormat("zh-CN", {
+        timeZone: "Asia/Shanghai",
+        hour12: false,
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit"
+      }).format(date);
     } catch (_) {
-      return { landing_page: window.location.pathname };
+      return date.toISOString();
     }
   }
 
-  /* ---------- 2. Conversion Tracking Hooks (GA4 / Google Ads / Meta / TikTok) ---------- */
+  function getClientEnv() {
+    let tz = "";
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (_) {}
+    return {
+      device: /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent || "") ? "Mobile" : "Desktop",
+      timezone: tz,
+      browser_lang: navigator.language || ""
+    };
+  }
+
+  async function postToWebhook(endpoint, payload) {
+    const bodyStr = JSON.stringify(payload);
+    if (isAppsScriptEndpoint(endpoint)) {
+      // Google Apps Script Web App rejects OPTIONS preflight; text/plain avoids CORS preflight!
+      try {
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: bodyStr,
+          redirect: "follow"
+        });
+        if (res.ok || res.type === "opaque") return { ok: true, mode: "apps_script" };
+      } catch (_) {
+        // Fallback for strict proxies stripping redirect CORS headers: opaque no-cors still executes doPost()
+        await fetch(endpoint, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: bodyStr
+        });
+        return { ok: true, mode: "apps_script_nocors" };
+      }
+      throw new Error("Google Sheets Webhook returned non-OK status");
+    }
+
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: bodyStr
+    });
+    if (!res.ok) throw new Error("Form endpoint returned status " + res.status);
+    return { ok: true, mode: "json" };
+  }
+
+  function logChannelClickToSheet(eventType, detail, attr) {
+    const endpoint = String(CFG.formEndpoint || "").trim();
+    if (!endpoint || CFG.trackClicksToSheet === false || !isAppsScriptEndpoint(endpoint)) return;
+    if (eventType === "generate_lead") return;
+    const now = new Date();
+    const clickPayload = Object.assign({
+      event_type: "channel_click",
+      clicked_at_utc: now.toISOString(),
+      clicked_at_cn: formatChinaTime(now),
+      channel: eventType,
+      detail: String(detail || "").slice(0, 180),
+      lang: getLang(),
+      page: window.location.pathname,
+      page_title: document.title,
+      source_channel: attr.source_channel || inferSourceChannel(attr),
+      landing_page: attr.landing_page || window.location.pathname,
+      referrer: attr.referrer || "direct",
+      utm_source: attr.utm_source || "",
+      utm_campaign: attr.utm_campaign || ""
+    }, getClientEnv());
+    try {
+      const bodyStr = JSON.stringify(clickPayload);
+      if (navigator.sendBeacon) {
+        const blob = new Blob([bodyStr], { type: "text/plain;charset=utf-8" });
+        navigator.sendBeacon(endpoint, blob);
+      } else {
+        fetch(endpoint, {
+          method: "POST",
+          mode: "no-cors",
+          keepalive: true,
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: bodyStr
+        }).catch(() => {});
+      }
+    } catch (_) {}
+  }
+
+  /* ---------- 2. Conversion Tracking Hooks (GA4 / Google Ads / Meta / TikTok / Google Sheets) ---------- */
   function trackConversion(eventType, detail) {
     const attr = getAttribution();
     const payload = Object.assign({ event_category: "lead", label: detail || "general", lang: getLang() }, attr);
@@ -161,6 +304,7 @@
       const isContactEvt = ["whatsapp_click", "messenger_click", "line_click", "zalo_click", "facebook_click"].includes(eventType);
       window.ttq.track(isContactEvt ? "Contact" : "SubmitForm", { content_name: detail });
     }
+    logChannelClickToSheet(eventType, detail, attr);
   }
 
   /* ---------- 3. WhatsApp Link Builder ---------- */
@@ -715,7 +859,28 @@
     });
   }
 
-  /* ---------- 10. Unified Form Submission (Formspree / Webhook + Demo Fallback) ---------- */
+  /* ---------- 10. Unified Form Submission (Google Sheets Webhook / Formspree + Zero-Loss Fallback) ---------- */
+  function buildRichInquiryText(p) {
+    const parts = [
+      `[BoYuan Quote Request · ${p.lead_id}]`,
+      p.product ? `Equipment: ${p.product}` : "",
+      p.name ? `Name: ${p.name}` : "",
+      p.whatsapp ? `WhatsApp/Phone: ${p.whatsapp}` : "",
+      p.email ? `Email: ${p.email}` : "",
+      p.country ? `Country: ${p.country}` : "",
+      p.buyer_type ? `Buyer Type: ${p.buyer_type}` : "",
+      p.voltage ? `Voltage: ${p.voltage}` : "",
+      p.quantity ? `Quantity: ${p.quantity}` : "",
+      p.message ? `Requirements: ${p.message}` : "",
+      `Page: ${p.page} (${p.lang.toUpperCase()})`
+    ];
+    return parts.filter(Boolean).join("\n");
+  }
+
+  function escapeHtml(s) {
+    return String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+
   function bindForms(root) {
     (root || document).querySelectorAll("form.lead-form").forEach((form) => {
       if (form.dataset.bound === "1") return;
@@ -734,54 +899,130 @@
 
         const data = Object.fromEntries(new FormData(form).entries());
         const attr = getAttribution();
-        const payload = Object.assign({ page: window.location.pathname, lang: getLang() }, attr, data);
+        const now = new Date();
+        const leadId = "BY-" + now.toISOString().slice(0, 10).replace(/-/g, "") + "-" + Math.random().toString(36).slice(2, 6).toUpperCase();
+        const env = getClientEnv();
+        const prod = (data.product || "").trim() || ((ui && ui.formDefaultProduct) ? ui.formDefaultProduct : (zh ? "塑机辅机设备" : "Mold Temp Controller / Chiller / Granulator"));
+
+        const payload = {
+          event_type: "lead_submit",
+          lead_id: leadId,
+          submitted_at_utc: now.toISOString(),
+          submitted_at_cn: formatChinaTime(now),
+          lang: getLang(),
+          page: window.location.pathname,
+          page_url: window.location.href,
+          page_title: document.title,
+          source_channel: attr.source_channel || inferSourceChannel(attr),
+          landing_page: attr.landing_page || window.location.pathname,
+          referrer: attr.referrer || document.referrer || "direct",
+          utm_source: attr.utm_source || "",
+          utm_medium: attr.utm_medium || "",
+          utm_campaign: attr.utm_campaign || "",
+          utm_term: attr.utm_term || "",
+          utm_content: attr.utm_content || "",
+          gclid: attr.gclid || "",
+          fbclid: attr.fbclid || "",
+          ttclid: attr.ttclid || "",
+          device: env.device,
+          timezone: env.timezone,
+          browser_lang: env.browser_lang,
+          name: (data.name || "").trim(),
+          whatsapp: (data.whatsapp || "").trim(),
+          email: (data.email || "").trim(),
+          country: (data.country || "").trim(),
+          buyer_type: (data.buyer_type || "").trim(),
+          product: prod,
+          voltage: (data.voltage || "").trim(),
+          quantity: (data.quantity || "").trim(),
+          message: (data.message || "").trim()
+        };
+
+        const summaryText = buildRichInquiryText(payload);
+        const waUrl = buildWhatsAppUrl(summaryText);
+        const mailSubject = encodeURIComponent(`[BoYuan Quote ${leadId}] ${prod} — ${payload.name || "Website Buyer"}`);
+        const mailBody = encodeURIComponent(summaryText);
+        const mailtoUrl = `mailto:${CFG.email || "lyl312849@gmail.com"}?subject=${mailSubject}&body=${mailBody}`;
+
+        // Save resilient local backup so buyer never loses typed details
+        try {
+          const hist = JSON.parse(localStorage.getItem("boyuan_lead_history") || "[]");
+          hist.unshift(payload);
+          localStorage.setItem("boyuan_lead_history", JSON.stringify(hist.slice(0, 10)));
+        } catch (_) {}
+
+        const endpoint = String(CFG.formEndpoint || "").trim();
+        let deliveredToWebhook = false;
 
         try {
-          if (CFG.formEndpoint) {
-            const res = await fetch(CFG.formEndpoint, {
-              method: "POST",
-              headers: { "Content-Type": "application/json", Accept: "application/json" },
-              body: JSON.stringify(payload)
-            });
-            if (!res.ok) throw new Error("Form submit failed");
-          } else {
-            console.info("[BoYuan Lead Demo]", payload);
+          if (endpoint) {
+            await postToWebhook(endpoint, payload);
+            deliveredToWebhook = true;
           }
 
-          trackConversion("generate_lead", data.product || window.location.pathname);
+          trackConversion("generate_lead", prod || window.location.pathname);
 
-          const prod = data.product || ((ui && ui.formDefaultProduct) ? ui.formDefaultProduct : (zh ? "塑机辅机设备" : "auxiliary machinery"));
-          const waMsg = (ui && ui.formSuccessWaMsgTpl)
-            ? tpl(ui.formSuccessWaMsgTpl, { product: prod, name: data.name || "" })
-            : (zh
-                ? `您好，我刚刚在官网提交了关于 ${prod} 的询盘，联系人：${data.name || ""}。`
-                : `Hi, I just submitted an inquiry for ${prod}. My name is ${data.name || ""}.`);
-          const waUrl = buildWhatsAppUrl(waMsg);
-
-          const title = (ui && ui.formSuccessTitle) ? ui.formSuccessTitle : (zh ? "询盘已提交成功" : "Inquiry Received");
-          const desc = (ui && ui.formSuccessDesc) ? ui.formSuccessDesc : (zh ? "我们的应用工程师将在 1 个工作小时内通过 WhatsApp 或邮件与您联系。" : "Our applications engineer will reply via WhatsApp or email within 1 business hour.");
           const cta = (ui && ui.formSuccessWa) ? ui.formSuccessWa : (zh ? "立即通过 WhatsApp 沟通 →" : "Fast-Track on WhatsApp →");
 
-          form.innerHTML = `
-            <div class="form-success">
-              <div class="form-success-icon">✓</div>
-              <h3 style="margin-top:12px;">${title}</h3>
-              <p class="text-sm muted" style="margin:6px 0 16px;">${desc}</p>
-              <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">${cta}</a>
-            </div>
-          `;
+          if (deliveredToWebhook) {
+            const title = (ui && ui.formSuccessTitle) ? ui.formSuccessTitle : (zh ? "询盘已提交成功" : "Inquiry Received");
+            const desc = (ui && ui.formSuccessDesc) ? ui.formSuccessDesc : (zh ? "我们的应用工程师将在 1 个工作小时内通过 WhatsApp 或邮件与您联系。" : "Your quote request has been logged with our engineering team. Expect a reply via WhatsApp or email within 1 business hour.");
+            form.innerHTML = `
+              <div class="form-success">
+                <div class="form-success-icon">✓</div>
+                <h3 style="margin-top:12px;">${escapeHtml(title)}</h3>
+                <div class="form-ref-badge">Ref: ${escapeHtml(leadId)}</div>
+                <p class="text-sm muted" style="margin:8px 0 16px;">${escapeHtml(desc)}</p>
+                <div class="form-dispatch-actions">
+                  <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">${escapeHtml(cta)}</a>
+                </div>
+              </div>
+            `;
+          } else {
+            // Zero-Loss Direct Dispatch mode when formEndpoint is not yet pasted (never silently swallow leads!)
+            form.innerHTML = `
+              <div class="form-success">
+                <div class="form-success-icon">→</div>
+                <h3 style="margin-top:12px;">One-Click Send to BoYuan Engineer</h3>
+                <div class="form-ref-badge">Ref: ${escapeHtml(leadId)}</div>
+                <p class="text-sm muted" style="margin:8px 0 12px;">Your details are pre-filled below. Tap WhatsApp or Email to send immediately to our Huizhou factory engineer (reply within 1 hour):</p>
+                <div class="form-dispatch-actions">
+                  <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">Send via WhatsApp (Fastest) →</a>
+                  <a href="${mailtoUrl}" class="btn btn-primary btn-sm">Send via Email (${escapeHtml(CFG.email)})</a>
+                  <button type="button" class="form-copy-btn" data-copy-inquiry>Copy Details</button>
+                </div>
+              </div>
+            `;
+            const copyBtn = form.querySelector("[data-copy-inquiry]");
+            if (copyBtn) {
+              copyBtn.addEventListener("click", () => {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                  navigator.clipboard.writeText(summaryText).then(() => {
+                    copyBtn.textContent = "Copied ✓";
+                    setTimeout(() => { copyBtn.textContent = "Copy Details"; }, 1800);
+                  }).catch(() => {});
+                }
+              });
+            }
+          }
         } catch (err) {
           if (submitBtn) {
             submitBtn.disabled = false;
             submitBtn.textContent = origText;
           }
-          alert(
-            (ui && ui.formError)
-              ? ui.formError
-              : (zh
-                  ? "网络异常，提交失败。请直接通过 WhatsApp 联系工程师获取即时报价。"
-                  : "Network error sending form. Please chat with us directly on WhatsApp for immediate assistance.")
-          );
+          // Network failure fallback: offer instant pre-filled WhatsApp & Email instead of losing the lead
+          form.innerHTML = `
+            <div class="form-success">
+              <div class="form-success-icon">!</div>
+              <h3 style="margin-top:12px;">Direct Instant Dispatch</h3>
+              <div class="form-ref-badge">Ref: ${escapeHtml(leadId)}</div>
+              <p class="text-sm muted" style="margin:8px 0 12px;">Could not reach the cloud form server from this network. Your details are saved — click below to send directly to our engineer:</p>
+              <div class="form-dispatch-actions">
+                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">Send via WhatsApp →</a>
+                <a href="${mailtoUrl}" class="btn btn-primary btn-sm">Send via Email (${escapeHtml(CFG.email)})</a>
+              </div>
+            </div>
+          `;
         }
       });
     });

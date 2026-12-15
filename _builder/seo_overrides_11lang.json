@@ -1,0 +1,504 @@
+{
+  "homepage_h1": {
+    "zh": "博远模温机、工业冷水机与塑料粉碎机源头厂家",
+    "en": "China Mold Temperature Controller, Chiller & Granulator Factory.",
+    "ko": "중국 금형온도조절기·산업용 칠러·플라스틱 분쇄기 직영 공장",
+    "es": "Fábrica Directa en China de Termorreguladores, Chillers y Molinos.",
+    "vi": "Nhà Máy Gốc Trung Quốc: Máy Điều Nhiệt Khuôn, Chiller & Máy Nghiền.",
+    "th": "โรงงานผลิตตรงจากจีน เครื่องคุมอุณหภูมิแม่พิมพ์ ชิลเลอร์ และเครื่องบด",
+    "id": "Pabrik Langsung China: Mold Temp Controller, Chiller & Crusher Plastik.",
+    "ms": "Kilang Terus China: Pengawal Suhu Acuan, Chiller & Mesin Pengisar.",
+    "hi": "चीन डायरेक्ट फैक्ट्री: मोल्ड टेम्प कंट्रोलर, चिलर व प्लास्टिक ग्रैनुलेटर",
+    "ar": "مصنع صيني مباشر لأجهزة حرارة القوالب والمبردات الصناعية وكسارات البلاستيك",
+    "tr": "Çin Direkt Fabrika: Kalıp Şartlandırıcı, Chiller ve Kırma Makinesi."
+  },
+  "hero_price_strip": {
+    "en": "China Source Factory (Est. 2006) · MTC from $400 · Chiller from $350 · Granulator from $300 · High-End from $800 USD",
+    "ko": "중국 직영 공장 (2006) · 온조기 $400~ · 칠러 $350~ · 분쇄기 $300~ · 하이엔드 $800~ USD",
+    "es": "Fábrica Directa en China (2006) · MTC desde $400 · Chiller desde $350 · Molino desde $300 · Gama Alta desde $800 USD",
+    "vi": "Nhà Máy Gốc Trung Quốc (2006) · MTC từ $400 · Chiller từ $350 · Máy Nghiền từ $300 · Cao Cấp từ $800 USD",
+    "th": "โรงงานตรงจากจีน (2006) · MTC เริ่ม $400 · ชิลเลอร์เริ่ม $350 · เครื่องบดเริ่ม $300 · รุ่นไฮเอนด์เริ่ม $800 USD",
+    "id": "Pabrik Langsung China (2006) · MTC mulai $400 · Chiller mulai $350 · Crusher mulai $300 · Heavy-Duty mulai $800 USD",
+    "ms": "Kilang Terus China (2006) · MTC dari $400 · Chiller dari $350 · Pengisar dari $300 · Model Berat dari $800 USD",
+    "hi": "चीन डायरेक्ट फैक्ट्री (2006) · MTC $400 से · चिलर $350 से · ग्रैनुलेटर $300 से · हेवी-ड्यूटी $800 USD से",
+    "ar": "مصنع صيني مباشر (2006) · MTC من $400 · مبرد من $350 · كسارة من $300 · الفئة العليا من $800 USD",
+    "tr": "Çin Direkt Fabrika (2006) · MTC $400'dan · Chiller $350'dan · Kırma $300'dan · Ağır Hizmet $800 USD'dan başlayan"
+  },
+  "submodel_price_hook": {
+    "en": "China factory-direct from {price} USD.",
+    "ko": "중국 공장 직출고 {price} USD~.",
+    "es": "Fábrica en China desde {price} USD.",
+    "vi": "Nhà máy Trung Quốc từ {price} USD.",
+    "th": "โรงงานจีนตรงเริ่ม {price} USD",
+    "id": "Pabrik China mulai {price} USD.",
+    "ms": "Kilang China dari {price} USD.",
+    "hi": "चीन फैक्ट्री से {price} USD से।",
+    "ar": "من مصنع الصين يبدأ من {price} USD.",
+    "tr": "Çin fabrikadan {price} USD'den başlayan."
+  },
+  "submodel_zh_hook": "惠州源头工厂直供，3600台现货。",
+  "core": {
+    "zh": {
+      "index.html": [
+        "模温机_工业冷水机_塑料粉碎机源头厂家｜博远制冷",
+        "惠州35000㎡源头工厂直供（始于2006）：180°C水式/350°C油式模温机、1–280HP冷水机及粉碎机，3600台现货24h发货，微信扫码报价。"
+      ],
+      "products/index.html": [
+        "塑机辅机全系目录｜模温机_冷水机_粉碎机｜博远",
+        "浏览博远制冷20+款控温与辅机设备：水/油式模温机、风/水冷螺杆冷水机、静音/重型塑料粉碎机、除湿干燥机与机械手。惠州源头工厂现货直供。"
+      ],
+      "products/mold-temperature-controller.html": [
+        "模温机源头厂家（180°C水式/350°C油式）｜博远",
+        "惠州源头工厂直供6–48kW高精度水式/导热油式模温机、双温机及压铸模温机，±0.1°C PID控温，SUS304管路，CE认证，3600台现货速发。"
+      ],
+      "products/industrial-chiller.html": [
+        "工业冷水机源头厂家（1–280HP风冷/水冷/螺杆）｜博远",
+        "博远惠州工厂直供1–280HP箱式风冷、水冷、汉钟螺杆及48°C高温定制工业冷水机，谷轮/丹佛斯压缩机，CE认证，24小时现货发运。"
+      ],
+      "products/plastic-granulator.html": [
+        "塑料粉碎机/破碎机厂家（50–1500kg/h）｜博远",
+        "源头工厂直供机边慢速、65dB静音、中央集中及重型塑料粉碎机（50–1500kg/h），SKD-11合金刀具，低粉尘不堵料，现货速发。"
+      ],
+      "applications.html": [
+        "塑胶行业辅机成套方案｜注塑_吹塑_挤出_压铸｜博远",
+        "为注塑、吹塑、挤出、压铸、橡胶及PCB行业提供模温机、工业冷水机与粉碎机一站式整厂规划与源头直供方案，助力提产降耗。"
+      ],
+      "factory.html": [
+        "惠州35000㎡源头工厂与品控实拍｜博远制冷设备",
+        "走进博远惠州35000㎡智造基地（始于2006）：年产15000+台、3600台现货库存、24小时满载拷机、CE与ISO9001认证，支持视频验厂与OEM。"
+      ],
+      "resources/index.html": [
+        "16篇模温机/冷水机/粉碎机选型与故障指南｜博远",
+        "博远工程团队整理的16篇实用指南：模温机kW与冷水机HP选型公式、水温机与油温机对比、高压报警排查及整厂辅机管路设计。"
+      ],
+      "resources/water-vs-oil-mtc-guide.html": [
+        "水温机与油温机怎么选？180°C水式vs350°C油式｜博远",
+        "对比水式模温机（最高180°C）与导热油模温机（最高350°C）的传热效率、成本、洁净度及适用注塑/压铸工艺，附快速选型建议。"
+      ],
+      "contact.html": [
+        "联系博远惠州工厂｜微信扫码获取选型方案与报价",
+        "联系博远制冷惠州源头工厂：微信扫码或致电158-1831-3531，1小时内工程师一对一提供模温机、冷水机及粉碎机选型报价。"
+      ]
+    },
+    "en": {
+      "index.html": [
+        "China Mold Temp Controller & Chiller Factory | From $400",
+        "China source factory (35,000 m², est. 2006). MTCs from $400, 1–280HP chillers from $350, granulators from $300 USD. Factory-direct pricing, 3,600 in stock, CE."
+      ],
+      "products/index.html": [
+        "China Plastics Auxiliary Equipment Factory | $300–$800+",
+        "Buy direct from China's 35,000 m² source factory: MTCs from $400, chillers from $350, granulators from $300 & heavy/high-temp units from $800 USD. CE, 24h ship."
+      ],
+      "products/mold-temperature-controller.html": [
+        "China Mold Temperature Controller Factory – From $400 USD",
+        "China source factory for 120–180°C water & 200–350°C oil MTCs from $400 USD (350°C/dual-zone from $800). ±0.1°C PID, SUS304, CE, 3,600 in stock. 1h quote."
+      ],
+      "products/industrial-chiller.html": [
+        "China Industrial Chiller Factory (1–280HP) – From $350",
+        "China source factory for 1–280HP air/water chillers from $350 USD (screw & 48°C models from $800). Copeland/Hanbell compressors, CE, 24h stock dispatch."
+      ],
+      "products/plastic-granulator.html": [
+        "China Plastic Granulator & Crusher Factory – From $300",
+        "China source factory for beside-press & silent plastic granulators from $300 USD (central/heavy crushers from $800). 50–1500 kg/h, SKD-11 blades, CE. 1h quote."
+      ],
+      "applications.html": [
+        "Turnkey Molding Auxiliary Systems | China Factory Direct",
+        "Complete China factory-direct systems for injection, blow, extrusion, die casting & rubber: MTCs ($400+), chillers ($350+) & granulators ($300+). 1h sizing."
+      ],
+      "factory.html": [
+        "China 35,000 m² Huizhou Source Factory & QA | BoYuan",
+        "Tour BoYuan's 35,000 m² China factory (est. 2006): 15,000+ units/yr, 3,600 in stock, 24h QA testing, CE & ISO9001. Factory-direct pricing & OEM support."
+      ],
+      "resources/index.html": [
+        "16 MTC, Chiller & Granulator Engineering Guides | BoYuan",
+        "16 engineering guides: MTC kW & chiller HP sizing formulas, water vs. oil comparisons, export voltage charts & alarm fixes from China's source factory."
+      ],
+      "resources/water-vs-oil-mtc-guide.html": [
+        "Water vs. Oil Mold Temperature Controller: Selection Guide",
+        "Compare 180°C water vs. 350°C thermal oil MTCs on heat transfer, cycle time, cost & resin use. China source factory guide (MTCs from $400 USD, CE certified)."
+      ],
+      "contact.html": [
+        "2026 China Factory Price List & 1h Sizing Quote | BoYuan",
+        "Get direct China factory quotes in 1h: MTCs from $400, chillers from $350, granulators from $300, high-end from $800 USD. WhatsApp, LINE, Zalo & custom voltage."
+      ]
+    },
+    "ko": {
+      "index.html": [
+        "중국 금형온도조절기·칠러 직영 공장｜$400~",
+        "중국 35,000㎡ 직영 공장(2006): 온조기 $400~, 1–280HP 칠러 $350~, 분쇄기 $300~ USD. 3,600대 재고 24h 출고, CE."
+      ],
+      "products/index.html": [
+        "중국 플라스틱 주변기기 공장 직출고｜$300~$800+",
+        "중국 직영 공장 20여 종 라인업: 온조기 $400~, 칠러 $350~, 분쇄기 $300~, 고온·스크류·중형 $800~ USD. 380V/440V 60Hz 맞춤."
+      ],
+      "products/mold-temperature-controller.html": [
+        "중국 금형온도조절기 공장 직출고｜$400~ USD",
+        "중국 직영 공장 수식 180°C·유식 350°C 온조기 $400~(고온/이중 $800~ USD). ±0.1°C PID, SUS304, CE, 380V/440V 60Hz."
+      ],
+      "products/industrial-chiller.html": [
+        "중국 산업용 칠러 공장 (1–280HP)｜$350~ USD",
+        "중국 직영 공장 공랭·수랭 칠러 $350~ USD(스크류·48°C 열대형 $800~). Copeland/Hanbell 압축기, CE 인증, 24시간 재고 출하."
+      ],
+      "products/plastic-granulator.html": [
+        "중국 플라스틱 분쇄기 공장 직출고｜$300~ USD",
+        "중국 직영 공장 기계옆·저소음 분쇄기 $300~ USD(중앙·강력 파쇄기 $800~). 50–1500kg/h, SKD-11 칼날, CE, 1시간 내 견적."
+      ],
+      "applications.html": [
+        "사출·압출·다이캐스팅 턴키 주변기기｜중국 직영 공장",
+        "중국 공장 직공급 통합 솔루션: 온조기($400~), 칠러($350~), 분쇄기($300~). 사출·블로우·압출·고무 공정 맞춤 설계 및 견적."
+      ],
+      "factory.html": [
+        "중국 후이저우 35,000㎡ 직영 공장 & QA｜BoYuan",
+        "2006년 설립 중국 35,000㎡ 공장: 연 15,000대 생산, 3,600대 상시 재고, 24시간 전부하 테스트, CE·ISO9001, OEM/대리점 직공급."
+      ],
+      "resources/index.html": [
+        "온조기·칠러·분쇄기 선정 기술 가이드 16편｜BoYuan",
+        "중국 제조사 엔지니어의 16편 실무 가이드: kW/HP 용량 계산식, 수식 vs 유식 비교, 알람 조치 및 380V/440V 수출 전압 안내."
+      ],
+      "resources/water-vs-oil-mtc-guide.html": [
+        "수식 vs 유식 금형온도조절기 선정 가이드｜BoYuan",
+        "180°C 수식 vs 350°C 유식 온조기 열전달·유지비·적용 수지 비교. 중국 직영 공장 기준(온조기 $400~ USD, CE 인증)."
+      ],
+      "contact.html": [
+        "2026 중국 공장 단가표 & 1시간 맞춤 견적｜BoYuan",
+        "중국 직영 공장 단가표 즉시 요청: 온조기 $400~, 칠러 $350~, 분쇄기 $300~, 하이엔드 $800~ USD. LINE·WhatsApp 1시간 회신."
+      ]
+    },
+    "es": {
+      "index.html": [
+        "Fábrica China de Termorreguladores y Chillers | Desde $400",
+        "Fábrica directa en China (35,000 m², 2006). MTC desde $400, chillers 1–280HP desde $350, molinos desde $300 USD. 3,600 en stock, 440V/60Hz, CE."
+      ],
+      "products/index.html": [
+        "Catálogo Equipos Auxiliares China | Desde $300–$800+ USD",
+        "Compra directa en fábrica china (35,000 m²): MTC desde $400, chillers desde $350, molinos desde $300 y gama alta desde $800 USD. Envío 24h, CE."
+      ],
+      "products/mold-temperature-controller.html": [
+        "Fábrica China Termorregulador de Moldes – Desde $400 USD",
+        "Fábrica china de termorreguladores agua 180°C y aceite 350°C desde $400 USD (alta temp./doble desde $800). ±0.1°C PID, SUS304, CE, 440V 60Hz."
+      ],
+      "products/industrial-chiller.html": [
+        "Fábrica China Chiller Industrial (1–280HP) – Desde $350",
+        "Fábrica china de chillers aire/agua 1–280HP desde $350 USD (tornillo y 48°C desde $800). Compresores Copeland/Hanbell, CE, stock 24h, 440V."
+      ],
+      "products/plastic-granulator.html": [
+        "Fábrica China Molino y Triturador Plástico – Desde $300",
+        "Fábrica china de molinos a pie de máquina y silenciosos desde $300 USD (central/pesado desde $800). 50–1500 kg/h, cuchillas SKD-11, CE."
+      ],
+      "applications.html": [
+        "Sistemas Auxiliares Llave en Mano | Fábrica China Directa",
+        "Equipos directos de fábrica china para inyección, soplado, extrusión y fundición: MTC ($400+), chillers ($350+) y molinos ($300+). Cotización 1h."
+      ],
+      "factory.html": [
+        "Fábrica China 35,000 m² en Huizhou & Calidad | BoYuan",
+        "Conoce nuestra planta de 35,000 m² en Huizhou, China (2006): 15,000+ uds/año, 3,600 en stock, prueba 24h, CE e ISO9001. Precios directos y OEM."
+      ],
+      "resources/index.html": [
+        "16 Guías Técnicas de MTC, Chillers y Molinos | BoYuan",
+        "16 guías de ingeniería: fórmulas de kW y HP, comparativa agua vs. aceite, solución de alarmas y voltajes 440V/220V para plantas de plástico."
+      ],
+      "resources/water-vs-oil-mtc-guide.html": [
+        "Termorregulador de Agua vs. Aceite: Guía de Selección",
+        "Compara MTC de agua (180°C) vs. aceite (350°C): transferencia térmica, costo y aplicaciones. Guía de fábrica directa en China (MTC desde $400)."
+      ],
+      "contact.html": [
+        "Lista de Precios 2026 Fábrica China y Cotización | BoYuan",
+        "Solicita precios directos de fábrica china en 1h: MTC desde $400, chillers desde $350, molinos desde $300, gama alta desde $800 USD. WhatsApp."
+      ]
+    },
+    "vi": {
+      "index.html": [
+        "Nhà Máy Trung Quốc: Máy Điều Nhiệt Khuôn & Chiller | $400+",
+        "Nhà máy gốc Trung Quốc 35.000 m² (2006). Máy điều nhiệt từ $400, Chiller 1–280HP từ $350, máy nghiền từ $300 USD. 3.600 máy sẵn kho, Form E."
+      ],
+      "products/index.html": [
+        "Danh Mục Máy Phụ Trợ Ngành Nhựa Trung Quốc | Từ $300 USD",
+        "Giá gốc nhà máy Trung Quốc: Máy điều nhiệt khuôn từ $400, Chiller từ $350, máy nghiền nhựa từ $300, dòng cao cấp từ $800 USD. Có Form E, CE."
+      ],
+      "products/mold-temperature-controller.html": [
+        "Nhà Máy Máy Điều Nhiệt Khuôn Trung Quốc – Từ $400 USD",
+        "Nhà máy gốc Trung Quốc cung cấp máy điều nhiệt nước 180°C & dầu 350°C từ $400 USD (cao áp/2 vùng từ $800). ±0.1°C PID, SUS304, Form E, Zalo."
+      ],
+      "products/industrial-chiller.html": [
+        "Nhà Máy Chiller Công Nghiệp (1–280HP) – Giá Từ $350 USD",
+        "Giá gốc nhà máy Trung Quốc: Chiller gió/nước 1–280HP từ $350 USD (trục vít & 48°C từ $800). Máy nén Copeland/Hanbell, CE, Form E, sẵn kho."
+      ],
+      "products/plastic-granulator.html": [
+        "Nhà Máy Máy Nghiền Nhựa Trung Quốc – Giá Từ $300 USD",
+        "Nhà máy gốc Trung Quốc: máy nghiền cạnh máy ép & cách âm 65dB từ $300 USD (trung tâm/hạng nặng từ $800). 50–1500 kg/h, dao SKD-11, Form E."
+      ],
+      "applications.html": [
+        "Hệ Thống Phụ Trợ Ngành Nhựa Trọn Gói | Nhà Máy Trung Quốc",
+        "Giải pháp đồng bộ trực tiếp nhà máy Trung Quốc cho ép phun, thổi nhựa, đùn, đúc áp lực: MTC ($400+), Chiller ($350+), máy nghiền ($300+)."
+      ],
+      "factory.html": [
+        "Nhà Máy Gốc 35.000 m² Tại Huệ Châu, Trung Quốc | BoYuan",
+        "Tham quan nhà máy BoYuan 35.000 m² tại Huệ Châu, Trung Quốc (2006): 15.000+ máy/năm, 3.600 máy sẵn kho, chạy thử 24h, CE & ISO9001, OEM."
+      ],
+      "resources/index.html": [
+        "16 Tài Liệu Kỹ Thuật MTC, Chiller & Máy Nghiền | BoYuan",
+        "16 hướng dẫn kỹ thuật: công thức tính kW & HP, so sánh MTC nước vs. dầu, xử lý lỗi báo động và chọn điện áp xuất khẩu cho nhà máy nhựa."
+      ],
+      "resources/water-vs-oil-mtc-guide.html": [
+        "So Sánh Máy Điều Nhiệt Nước 180°C vs. Dầu 350°C | BoYuan",
+        "Hướng dẫn chọn máy điều nhiệt khuôn nước (180°C) hay dầu (350°C) về tốc độ gia nhiệt, chi phí & ứng dụng. Giá gốc nhà máy Trung Quốc từ $400."
+      ],
+      "contact.html": [
+        "Bảng Giá Nhà Máy Trung Quốc 2026 & Tư Vấn Zalo | BoYuan",
+        "Nhận báo giá gốc nhà máy Trung Quốc trong 1h: MTC từ $400, Chiller từ $350, máy nghiền từ $300, cao cấp từ $800 USD. Hỗ trợ Zalo, Form E."
+      ]
+    },
+    "th": {
+      "index.html": [
+        "โรงงานจีน เครื่องคุมอุณหภูมิแม่พิมพ์และชิลเลอร์ | เริ่ม $400",
+        "โรงงานตรงจากจีน 35,000 ตร.ม. (ก่อตั้ง 2006): เครื่องคุมอุณหภูมิเริ่ม $400 ชิลเลอร์ 1–280HP เริ่ม $350 เครื่องบดเริ่ม $300 USD สต็อก 3,600 เครื่อง CE"
+      ],
+      "products/index.html": [
+        "แคตตาล็อกเครื่องจักรเสริมพลาสติกจากโรงงานจีน | เริ่ม $300",
+        "ราคาตรงจากโรงงานจีน 35,000 ตร.ม.: MTC เริ่ม $400 ชิลเลอร์เริ่ม $350 เครื่องบดเริ่ม $300 รุ่นไฮเอนด์เริ่ม $800 USD สต็อกพร้อมส่ง 24 ชม. มี Form E"
+      ],
+      "products/mold-temperature-controller.html": [
+        "โรงงานจีน เครื่องคุมอุณหภูมิแม่พิมพ์ – เริ่ม $400 USD",
+        "โรงงานตรงจากจีน: เครื่องคุมอุณหภูมิน้ำ 180°C และน้ำมัน 350°C เริ่ม $400 USD (รุ่นอุณหภูมิสูง/2 โซนเริ่ม $800) ±0.1°C PID ท่อ SUS304 มาตรฐาน CE"
+      ],
+      "products/industrial-chiller.html": [
+        "โรงงานจีน ชิลเลอร์อุตสาหกรรม (1–280HP) – เริ่ม $350 USD",
+        "โรงงานตรงจากจีน: ชิลเลอร์ระบายอากาศ/น้ำ 1–280HP เริ่ม $350 USD (สกรูและรุ่น 48°C เริ่ม $800) คอมเพรสเซอร์ Copeland/Hanbell สต็อกพร้อมส่ง 24 ชม."
+      ],
+      "products/plastic-granulator.html": [
+        "โรงงานจีน เครื่องบดพลาสติก – ราคาตรงเริ่ม $300 USD",
+        "โรงงานตรงจากจีน: เครื่องบดข้างเครื่องและเก็บเสียง 65dB เริ่ม $300 USD (รุ่นกลาง/งานหนักเริ่ม $800) 50–1500 kg/h ใบมีด SKD-11 มาตรฐาน CE"
+      ],
+      "applications.html": [
+        "โซลูชันเครื่องจักรเสริมพลาสติกครบวงจร | โรงงานจีนตรง",
+        "ระบบครบวงจรตรงจากโรงงานจีนสำหรับฉีด เป่า อัดรีด และหล่อโลหะ: MTC ($400+) ชิลเลอร์ ($350+) เครื่องบด ($300+) ออกแบบขนาดฟรีใน 1 ชม."
+      ],
+      "factory.html": [
+        "โรงงานผลิตจีน 35,000 ตร.ม. เมืองฮุ่ยโจว & QA | BoYuan",
+        "เยี่ยมชมโรงงาน BoYuan 35,000 ตร.ม. เมืองฮุ่ยโจว จีน (ก่อตั้ง 2006): ผลิต 15,000+ เครื่อง/ปี สต็อก 3,600 เครื่อง ทดสอบโหลด 24 ชม. CE & ISO9001"
+      ],
+      "resources/index.html": [
+        "16 คู่มือเทคนิค MTC ชิลเลอร์ และเครื่องบดพลาสติก | BoYuan",
+        "รวม 16 คู่มือวิศวกรรม: สูตรคำนวณ kW และ HP เปรียบเทียบ MTC น้ำ vs น้ำมัน วิธีแก้สัญญาณเตือน และแรงดันไฟฟ้าส่งออกจากโรงงานจีนโดยตรง"
+      ],
+      "resources/water-vs-oil-mtc-guide.html": [
+        "เทียบเครื่องคุมอุณหภูมิแม่พิมพ์แบบน้ำ 180°C vs น้ำมัน 350°C",
+        "เปรียบเทียบ MTC น้ำ (180°C) vs น้ำมัน (350°C) ด้านการถ่ายเทความร้อน ต้นทุน และงานฉีดพลาสติก คู่มือจากโรงงานตรงจีน (เริ่ม $400 USD)"
+      ],
+      "contact.html": [
+        "ขอราคาโรงงานจีนปี 2026 & ใบเสนอราคาใน 1 ชม. | BoYuan",
+        "ขอราคาตรงจากโรงงานจีนภายใน 1 ชม.: MTC เริ่ม $400 ชิลเลอร์เริ่ม $350 เครื่องบดเริ่ม $300 รุ่นไฮเอนด์เริ่ม $800 USD ติดต่อ LINE/WhatsApp ได้ทันที"
+      ]
+    },
+    "id": {
+      "index.html": [
+        "Pabrik China Mold Temp Controller & Chiller | Mulai $400",
+        "Pabrik langsung China 35.000 m² (2006): MTC mulai $400, chiller 1–280HP mulai $350, crusher mulai $300 USD. 3.600 unit ready stock, Form E, CE."
+      ],
+      "products/index.html": [
+        "Katalog Mesin Bantu Plastik Pabrik China | Mulai $300 USD",
+        "Harga langsung pabrik China 35.000 m²: MTC mulai $400, chiller mulai $350, crusher mulai $300 & heavy-duty mulai $800 USD. Kirim 24 jam, CE."
+      ],
+      "products/mold-temperature-controller.html": [
+        "Pabrik China Mold Temperature Controller – Mulai $400 USD",
+        "Pabrik langsung China: MTC air 180°C & oli 350°C mulai $400 USD (suhu tinggi/2 zona mulai $800). ±0.1°C PID, pipa SUS304, CE, Form E, stok siap."
+      ],
+      "products/industrial-chiller.html": [
+        "Pabrik China Chiller Industri (1–280HP) – Mulai $350 USD",
+        "Pabrik langsung China: chiller udara/air 1–280HP mulai $350 USD (screw & tropis 48°C mulai $800). Kompresor Copeland/Hanbell, CE, kirim 24 jam."
+      ],
+      "products/plastic-granulator.html": [
+        "Pabrik China Mesin Penghancur Plastik – Mulai $300 USD",
+        "Pabrik langsung China: crusher samping mesin & kedap suara 65dB mulai $300 USD (sentral/heavy-duty mulai $800). 50–1500 kg/jam, pisau SKD-11, CE."
+      ],
+      "applications.html": [
+        "Sistem Bantu Plastik Turnkey | Langsung Pabrik China",
+        "Paket lengkap pabrik langsung China untuk injection, blow, ekstrusi & die casting: MTC ($400+), chiller ($350+) & crusher ($300+). Penawaran 1 jam."
+      ],
+      "factory.html": [
+        "Pabrik 35.000 m² di Huizhou, China & QA | BoYuan",
+        "Kunjungi pabrik BoYuan 35.000 m² di Huizhou, China (2006): 15.000+ unit/thn, 3.600 ready stock, uji beban 24 jam, CE & ISO9001, dukungan OEM."
+      ],
+      "resources/index.html": [
+        "16 Panduan Teknis MTC, Chiller & Crusher Plastik | BoYuan",
+        "16 panduan rekayasa: rumus hitung kW & HP, perbandingan MTC air vs. oli, solusi alarm & panduan voltase ekspor dari pabrik langsung di China."
+      ],
+      "resources/water-vs-oil-mtc-guide.html": [
+        "MTC Air 180°C vs. Oli 350°C: Panduan Memilih | BoYuan",
+        "Bandingkan mold temperature controller air (180°C) vs. oli (350°C): perpindahan panas, biaya & aplikasi plastik. Harga pabrik China mulai $400."
+      ],
+      "contact.html": [
+        "Daftar Harga Pabrik China 2026 & Penawaran 1 Jam | BoYuan",
+        "Minta harga langsung pabrik China dalam 1 jam: MTC mulai $400, chiller mulai $350, crusher mulai $300, heavy-duty mulai $800 USD. WhatsApp/Email."
+      ]
+    },
+    "ms": {
+      "index.html": [
+        "Kilang China Pengawal Suhu Acuan & Chiller | Dari $400",
+        "Kilang terus China 35,000 m² (2006): MTC dari $400, chiller 1–280HP dari $350, pengisar plastik dari $300 USD. 3,600 stok sedia, Form E, CE."
+      ],
+      "products/index.html": [
+        "Katalog Mesin Sokongan Plastik Kilang China | Dari $300",
+        "Harga terus kilang China 35,000 m²: MTC dari $400, chiller dari $350, pengisar dari $300 & model berat dari $800 USD. Penghantaran 24 jam, CE."
+      ],
+      "products/mold-temperature-controller.html": [
+        "Kilang China Pengawal Suhu Acuan (MTC) – Dari $400 USD",
+        "Kilang terus China: MTC air 180°C & minyak 350°C dari $400 USD (suhu tinggi/2 zon dari $800). ±0.1°C PID, paip SUS304, CE, Form E, stok sedia."
+      ],
+      "products/industrial-chiller.html": [
+        "Kilang China Chiller Industri (1–280HP) – Dari $350 USD",
+        "Kilang terus China: chiller udara/air 1–280HP dari $350 USD (skru & tropika 48°C dari $800). Pemampat Copeland/Hanbell, CE, penghantaran 24 jam."
+      ],
+      "products/plastic-granulator.html": [
+        "Kilang China Mesin Pengisar Plastik – Dari $300 USD",
+        "Kilang terus China: pengisar sisi mesin & senyap 65dB dari $300 USD (berpusat/tugas berat dari $800). 50–1500 kg/j, bilah SKD-11, CE."
+      ],
+      "applications.html": [
+        "Sistem Sokongan Plastik Turnkey | Kilang Terus China",
+        "Penyelesaian lengkap terus kilang China untuk suntikan, tiupan, penyemperitan & tuangan: MTC ($400+), chiller ($350+), pengisar ($300+)."
+      ],
+      "factory.html": [
+        "Kilang 35,000 m² di Huizhou, China & QA | BoYuan",
+        "Lawati kilang BoYuan 35,000 m² di Huizhou, China (2006): 15,000+ unit/thn, 3,600 stok sedia, ujian beban 24 jam, CE & ISO9001, sokongan OEM."
+      ],
+      "resources/index.html": [
+        "16 Panduan Teknikal MTC, Chiller & Pengisar | BoYuan",
+        "16 panduan kejuruteraan: formula kW & HP, perbandingan MTC air vs. minyak, penyelesaian penggera & panduan voltan eksport daripada kilang China."
+      ],
+      "resources/water-vs-oil-mtc-guide.html": [
+        "MTC Air 180°C vs. Minyak 350°C: Panduan Pilihan | BoYuan",
+        "Bandingkan pengawal suhu acuan air (180°C) vs. minyak (350°C): pemindahan haba, kos & kegunaan plastik. Harga kilang terus China dari $400 USD."
+      ],
+      "contact.html": [
+        "Senarai Harga Kilang China 2026 & Sebut Harga | BoYuan",
+        "Dapatkan harga terus kilang China dalam 1 jam: MTC dari $400, chiller dari $350, pengisar dari $300, model berat dari $800 USD. WhatsApp/Email."
+      ]
+    },
+    "hi": {
+      "index.html": [
+        "चीन डायरेक्ट फैक्ट्री: MTC और चिलर | $400 से शुरू",
+        "चीन की 35,000 m² डायरेक्ट फैक्ट्री (2006): MTC $400 से, 1–280HP चिलर $350 से, ग्रैनुलेटर $300 USD से। 3,600 स्टॉक, 415V/50Hz, CE।"
+      ],
+      "products/index.html": [
+        "चीन प्लास्टिक ऑक्सिलरी मशीन कैटलॉग | $300–$800+ USD",
+        "चीन की 35,000 m² फैक्ट्री से सीधा खरीदें: MTC $400 से, चिलर $350 से, ग्रैनुलेटर $300 से और हेवी/हाई-टेम्प $800 USD से। 24h डिस्पैच, CE।"
+      ],
+      "products/mold-temperature-controller.html": [
+        "चीन मोल्ड टेम्प कंट्रोलर (MTC) फैक्ट्री – $400 USD से",
+        "चीन की डायरेक्ट फैक्ट्री से 180°C वाटर व 350°C ऑयल MTC $400 USD से (हाई-टेम्प/डुअल $800 से)। ±0.1°C PID, SUS304, 415V, CE, 1 घंटे में कोट।"
+      ],
+      "products/industrial-chiller.html": [
+        "चीन इंडस्ट्रियल चिलर फैक्ट्री (1–280HP) – $350 से",
+        "चीन डायरेक्ट फैक्ट्री: 1–280HP एयर/वाटर चिलर $350 USD से (स्क्रू और 48°C ट्रॉपिकल $800 से)। Copeland/Hanbell कम्प्रेसर, 415V, 24h स्टॉक।"
+      ],
+      "products/plastic-granulator.html": [
+        "चीन प्लास्टिक ग्रैनुलेटर व क्रशर फैक्ट्री – $300 से",
+        "चीन डायरेक्ट फैक्ट्री: बिसाइड-प्रेस व 65dB साइलेंट ग्रैनुलेटर $300 USD से (सेंट्रल/हेवी क्रशर $800 से)। 50–1500 kg/h, SKD-11 ब्लेड, CE।"
+      ],
+      "applications.html": [
+        "टर्नकी प्लास्टिक ऑक्सिलरी सिस्टम | चीन डायरेक्ट फैक्ट्री",
+        "इंजेक्शन, ब्लो, एक्सट्रूज़न व डाई कास्टिंग के लिए चीन फैक्ट्री डायरेक्ट सिस्टम: MTC ($400+), चिलर ($350+) व ग्रैनुलेटर ($300+)। 1 घंटे में कोट।"
+      ],
+      "factory.html": [
+        "हुइझोउ, चीन 35,000 m² सोर्स फैक्ट्री व QA | BoYuan",
+        "हुइझोउ, चीन में BoYuan की 35,000 m² फैक्ट्री (2006): 15,000+ यूनिट/वर्ष, 3,600 स्टॉक, 24h लोड टेस्ट, CE व ISO9001, डायरेक्ट प्राइस व OEM।"
+      ],
+      "resources/index.html": [
+        "16 MTC, चिलर व ग्रैनुलेटर इंजीनियरिंग गाइड | BoYuan",
+        "16 प्रैक्टिकल गाइड: MTC kW व चिलर HP कैलकुलेशन, वाटर vs ऑयल तुलना, 48°C कूलिंग, अलार्म फिक्स और 415V एक्सपोर्ट वोल्टेज चार्ट।"
+      ],
+      "resources/water-vs-oil-mtc-guide.html": [
+        "वाटर (180°C) vs ऑयल (350°C) MTC चयन गाइड | BoYuan",
+        "180°C वाटर और 350°C ऑयल मोल्ड टेम्प कंट्रोलर की तुलना: हीट ट्रांसफर, लागत व उपयोग। चीन डायरेक्ट फैक्ट्री गाइड (MTC $400 USD से शुरू)।"
+      ],
+      "contact.html": [
+        "2026 चीन फैक्ट्री प्राइस लिस्ट व 1h कोटेशन | BoYuan",
+        "1 घंटे में चीन फैक्ट्री डायरेक्ट प्राइस पाएं: MTC $400 से, चिलर $350 से, ग्रैनुलेटर $300 से, हेवी मॉडल $800 USD से। WhatsApp व 415V कस्टम।"
+      ]
+    },
+    "ar": {
+      "index.html": [
+        "مصنع صيني لأجهزة حرارة القوالب والمبردات | يبدأ من $400",
+        "مصنع صيني مباشر 35,000 م² (2006): أجهزة حرارة القوالب من $400، مبردات 1–280HP من $350، كسارات من $300 USD. 3,600 وحدة بالمخزون، CE."
+      ],
+      "products/index.html": [
+        "كتالوج معدات البلاستيك من مصنع الصين | من $300–$800+",
+        "اشترِ مباشرة من مصنع الصين (35,000 م²): أجهزة MTC من $400، مبردات من $350، كسارات من $300 والفئة العليا من $800 USD. شحن خلال 24 ساعة، CE."
+      ],
+      "products/mold-temperature-controller.html": [
+        "مصنع صيني لأجهزة التحكم بحرارة القوالب – من $400 USD",
+        "مصنع صيني مباشر: أجهزة ماء 180°C وزيت 350°C من $400 USD (حرارة عالية/مزدوج من $800). دقة ±0.1°C PID، أنابيب SUS304، شهادة CE، عرض خلال ساعة."
+      ],
+      "products/industrial-chiller.html": [
+        "مصنع صيني للمبردات الصناعية (1–280HP) – من $350 USD",
+        "مصنع صيني مباشر: مبردات هواء/ماء 1–280HP من $350 USD (لولبي واستوائي 48°C من $800). ضواغط Copeland/Hanbell، شهادة CE، شحن 24 ساعة."
+      ],
+      "products/plastic-granulator.html": [
+        "مصنع صيني لكسارات ومطاحن البلاستيك – من $300 USD",
+        "مصنع صيني مباشر: كسارات بجانب الماكينة وعازلة للصوت 65dB من $300 USD (مركزية/ثقيلة من $800). 50–1500 كجم/ساعة، شفرات SKD-11، شهادة CE."
+      ],
+      "applications.html": [
+        "حلول معدات البلاستيك المتكاملة | مصنع صيني مباشر",
+        "أنظمة مباشرة من مصنع الصين للحقن والنفخ والبثق والسباكة: أجهزة MTC ($400+)، مبردات ($350+) وكسارات ($300+). تصميم وعرض سعر خلال ساعة."
+      ],
+      "factory.html": [
+        "مصنع BoYuan بمساحة 35,000 م² في هويتشو، الصين | QA",
+        "تجوّل في مصنعنا بالصين 35,000 م² (منذ 2006): 15,000+ وحدة/سنة، 3,600 بالمخزون، اختبار 24 ساعة، CE وISO9001، أسعار المصنع ودعم OEM."
+      ],
+      "resources/index.html": [
+        "16 دليلاً هندسياً لأجهزة MTC والمبردات والكسارات | BoYuan",
+        "16 دليلاً عملياً: معادلات حساب kW وHP، مقارنة الماء والزيت، حلول الأجواء الحارة 48°C، وإصلاح الإنذارات من المصنع الصيني المباشر."
+      ],
+      "resources/water-vs-oil-mtc-guide.html": [
+        "أجهزة حرارة القوالب بالماء 180°C مقابل الزيت 350°C",
+        "قارن بين MTC بالماء (180°C) والزيت (350°C) في سرعة التسخين والتكلفة والتطبيقات. دليل من مصنع صيني مباشر (الأسعار تبدأ من $400 USD)."
+      ],
+      "contact.html": [
+        "قائمة أسعار المصنع الصيني 2026 وعرض خلال ساعة | BoYuan",
+        "احصل على أسعار المصنع الصيني خلال ساعة: MTC من $400، مبردات من $350، كسارات من $300، الفئة العليا من $800 USD. واتساب، جهد مخصص، SABER."
+      ]
+    },
+    "tr": {
+      "index.html": [
+        "Çin Kalıp Şartlandırıcı & Chiller Fabrikası | $400'dan",
+        "Çin direkt fabrika 35.000 m² (2006): MTC $400, 1–280HP chiller $350, kırma makinesi $300 USD'den başlayan. 3.600 stok, 24 saat sevk, CE."
+      ],
+      "products/index.html": [
+        "Çin Plastik Yardımcı Ekipman Kataloğu | $300–$800+ USD",
+        "Çin'deki 35.000 m² fabrikadan direkt: MTC $400, chiller $350, kırma $300 ve ağır/yüksek sıcaklık modelleri $800 USD'den başlayan. CE, 24s sevk."
+      ],
+      "products/mold-temperature-controller.html": [
+        "Çin Kalıp Şartlandırıcı Fabrikası – $400 USD'den Başlayan",
+        "Çin direkt fabrika: 180°C su & 350°C yağlı kalıp şartlandırıcı $400 USD'den (yüksek sıcaklık/çift zon $800+). ±0.1°C PID, SUS304, CE, 1s teklif."
+      ],
+      "products/industrial-chiller.html": [
+        "Çin Endüstriyel Chiller Fabrikası (1–280HP) – $350'dan",
+        "Çin direkt fabrika: 1–280HP hava/su soğutmalı chiller $350 USD'den (vidalı & 48°C tropikal $800+). Copeland/Hanbell kompresör, CE, 24s stok."
+      ],
+      "products/plastic-granulator.html": [
+        "Çin Plastik Kırma Makinesi Fabrikası – $300 USD'den",
+        "Çin direkt fabrika: makine yanı & 65dB sessiz kırma $300 USD'den (merkezi/ağır hizmet $800+). 50–1500 kg/saat, SKD-11 bıçak, CE, 1s teklif."
+      ],
+      "applications.html": [
+        "Anahtar Teslim Plastik Yardımcı Sistemler | Çin Fabrika",
+        "Enjeksiyon, şişirme, ekstrüzyon ve döküm için Çin fabrikadan direkt sistemler: MTC ($400+), chiller ($350+) ve kırma ($300+). 1 saatte teklif."
+      ],
+      "factory.html": [
+        "Huizhou, Çin 35.000 m² Üretim Tesisi & QA | BoYuan",
+        "BoYuan'ın Huizhou, Çin'deki 35.000 m² tesisini keşfedin (2006): yılda 15.000+ ünite, 3.600 stok, 24s yük testi, CE & ISO9001, direkt fiyat."
+      ],
+      "resources/index.html": [
+        "16 MTC, Chiller ve Kırma Mühendislik Rehberi | BoYuan",
+        "16 pratik mühendislik rehberi: kW & HP hesaplama formülleri, su vs. yağ karşılaştırması, alarm çözümleri ve 380V 50Hz ihracat voltaj rehberi."
+      ],
+      "resources/water-vs-oil-mtc-guide.html": [
+        "Su (180°C) vs. Yağ (350°C) Kalıp Şartlandırıcı Rehberi",
+        "180°C su ve 350°C kızgın yağlı MTC karşılaştırması: ısı transferi, maliyet ve kullanım. Çin direkt fabrika rehberi ($400 USD'den başlayan)."
+      ],
+      "contact.html": [
+        "2026 Çin Fabrika Fiyat Listesi & 1 Saatte Teklif | BoYuan",
+        "1 saatte Çin fabrika direkt fiyatı alın: MTC $400, chiller $350, kırma $300, ağır hizmet $800 USD'den başlayan. WhatsApp, 380V 50Hz CE destek."
+      ]
+    }
+  }
+}

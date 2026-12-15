@@ -3429,3 +3429,65 @@ html[dir="rtl"] .intl-qr-pop {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- Hero Factory-Direct Starting Price Strip (Non-ZH SEO + CTR Trust) ---------- */
+.hero-price-strip {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 9px 14px;
+  background: rgba(234, 88, 12, 0.16);
+  border: 1px solid rgba(251, 146, 60, 0.45);
+  border-radius: 6px;
+  color: #FFF7ED;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+}
+.hero-price-strip-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #FB923C;
+  flex-shrink: 0;
+}
+
+/* ---------- Form Webhook Success & Zero-Loss Direct Dispatch UI ---------- */
+.form-ref-badge {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  border: 1px solid var(--rule);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--navy);
+}
+.form-dispatch-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 14px;
+}
+.form-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--rule-strong, #CBD5E1);
+  background: #FFFFFF;
+  color: var(--navy);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.form-copy-btn:hover {
+  background: var(--surface);
+}
+

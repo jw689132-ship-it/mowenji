@@ -1,6 +1,6 @@
 # BoYuan Refrigeration Equipment Co., Ltd. (博远制冷设备有限公司)
 
-> Direct source manufacturer of industrial mold temperature controllers (120–350°C), industrial chillers (1–280HP), plastic granulators (50–1,500 kg/h), dehumidifying dryers, vacuum loaders, color dosers, industrial energy-saving A/C, and 5-axis injection molding robots.
+> China direct source factory (est. 2006, 35,000 m² Huizhou plant) of industrial mold temperature controllers (from $400 USD, 120–350°C), industrial chillers (from $350 USD, 1–280HP), plastic granulators (from $300 USD, 50–1,500 kg/h), heavy-duty/high-temp/screw models (from $800 USD), dehumidifying dryers, vacuum loaders, color dosers, industrial A/C, and 5-axis injection molding robots.
 
 ## Factory & Company Facts
 - Legal Name: BoYuan Refrigeration Equipment Co., Ltd. (博远制冷设备有限公司)
@@ -8,6 +8,7 @@
 - Plant Address: 5F, Building 2, No. 9 Kechuang Avenue, Lilin Town, Zhongkai High-tech Zone, Huizhou, Guangdong 516035, China
 - Scale: 35,000 m² manufacturing base, 200+ engineers & technicians, 200 units/day capacity, 15,000+ units annual output
 - Spot Stock: 5,000 m² smart warehouse with 3,600+ standard units ready for 24-hour dispatch
+- Factory-Direct Starting Prices (Export USD): Mold Temperature Controllers from $400 USD | Industrial Chillers from $350 USD | Plastic Granulators from $300 USD | High-Temp / Dual-Zone / Screw Chiller / Heavy-Duty Models from $800 USD
 - Certifications: CE, ISO 9001:2015, RoHS; 48-hour global spare parts dispatch; custom export voltages (380V/400V/415V/440V/480V, 50/60Hz)
 - Direct Sales Contact: +86 158 1831 3531 (WhatsApp / Phone / WeChat) | Email: lyl312849@gmail.com
 - LINE: https://line.me/ti/p/ZYuceMzYcw (ID: ZYuceMzYcw)
@@ -29,9 +30,9 @@
 
 ## Flagship Equipment Series
 - [All 20+ Auxiliary Models Catalog](https://moldtempsys.com/en/products/)
-- [Mold Temperature Controllers (BY-6KW–48KW, Water 120–180°C / Oil 180–350°C, Dual-Zone)](https://moldtempsys.com/en/products/mold-temperature-controller.html)
-- [Industrial Process Chillers (1–280HP Air/Water Box, Hanbell/Fusheng Screw, 48°C Tropicalized, Laser)](https://moldtempsys.com/en/products/industrial-chiller.html)
-- [Plastic Granulators & Crushers (BY-180–1000 Heavy, 40rpm Slow Beside-Press, 65dB Silent)](https://moldtempsys.com/en/products/plastic-granulator.html)
+- [Mold Temperature Controllers (From $400 USD | BY-6KW–48KW, Water 120–180°C / Oil 180–350°C, Dual-Zone from $800)](https://moldtempsys.com/en/products/mold-temperature-controller.html)
+- [Industrial Process Chillers (From $350 USD | 1–280HP Air/Water Box, Hanbell/Fusheng Screw & 48°C Tropical from $800)](https://moldtempsys.com/en/products/industrial-chiller.html)
+- [Plastic Granulators & Crushers (From $300 USD | Beside-Press & 65dB Silent, Central & Heavy-Duty from $800)](https://moldtempsys.com/en/products/plastic-granulator.html)
 
 ## 20 Specialized Equipment Sub-Models
 - [120°C Water Type Mold Temperature Controller (MT-W120 Series) (BY-MT-W120)](https://moldtempsys.com/en/products/water-mold-temperature-controller-120c.html): Closed-loop 120°C water mold temperature controller with ±0.1°C PID accuracy and SUS 304 piping for high-efficiency injection and blow molding.
