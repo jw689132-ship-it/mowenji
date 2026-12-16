@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261222">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261223">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BoYuan">
   <meta property="og:locale" content="es_MX">
@@ -278,8 +278,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">Fórmula de Ingeniería Detrás de Esta Calculadora</h2>
-        <p>El calor sensible base necesario para elevar un molde desde la temperatura ambiente (T₁) hasta la consigna de operación (T₂) se calcula con Q = m × c × ΔT, donde m es la masa total del molde en kg, c es el calor específico de la aleación del molde (0.46 kJ/kg·°C para acero grado herramienta P20/H13, 0.90 kJ/kg·°C para aluminio o 0.42 kJ/kg·°C para cobre-berilio) y ΔT = T₂ − T₁. Dividir la energía total Q (kJ) entre el tiempo deseado de calentamiento t (segundos) arroja la potencia bruta en kilowatts: P_raw (kW) = (m × c × ΔT) / (t × 60).</p>
-        <p>Debido a que las máquinas reales pierden calor continuamente por radiación, convección y conducción hacia las platinas, nuestro motor de cálculo multiplica P_raw por un factor de seguridad de 1.25× para moldes de inyección aislados estándar o 1.35× para platinas abiertas y moldes de fundición a presión de alta temperatura, y luego redondea al siguiente escalón estándar BoYuan (6 kW a 72 kW). Simultáneamente se dimensiona el caudal de bomba (L/min) para conservar el ΔT entrada-salida en 2°C–3°C y sostener flujo turbulento (número de Reynolds Re &gt; 4,000) en los circuitos del molde para un calentamiento y enfriamiento parejos.</p>
+        <p>Use la masa del molde m (kg), el calor específico c (kJ/kg·°C), el aumento de temperatura ΔT (°C) y el tiempo t en minutos. Elija el factor de pérdidas K.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">Calculadora de Dimensionamiento de Chiller →</a></p>
       </div>
     </section>

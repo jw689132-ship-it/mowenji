@@ -3551,3 +3551,11 @@ html[dir="rtl"] .intl-qr-card--wa-body {
   background: var(--surface);
 }
 
+
+/* Long localized action labels must fit narrow screens. */
+@media (max-width: 600px) {
+  .contact-grid > *, .hero-actions > *, .mobile-bar > * { min-width: 0; }
+  .contact-grid, .hero-content, .h1 { overflow-wrap: anywhere; }
+  .btn { min-width: 0; max-width: 100%; white-space: normal; overflow-wrap: anywhere; text-align: center; height: auto; }
+  .mobile-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

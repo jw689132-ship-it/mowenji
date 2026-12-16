@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261222">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261223">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BoYuan">
   <meta property="og:locale" content="ms_MY">
@@ -278,8 +278,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">Formula Kejuruteraan di Sebalik Kalkulator Ini</h2>
-        <p>Haba deria garis dasar yang diperlukan untuk menaikkan acuan daripada suhu ambien (T₁) ke titik tetapan operasi (T₂) dikira menggunakan Q = m × c × ΔT, di mana m ialah jumlah jisim acuan dalam kg, c ialah muatan haba tentu aloi acuan (0.46 kJ/kg·°C bagi keluli alat P20/H13, 0.90 kJ/kg·°C bagi aluminium, atau 0.42 kJ/kg·°C bagi tembaga berilium), dan ΔT = T₂ − T₁. Menukar jumlah tenaga Q (kJ) merentasi masa pemanasan diingini t (saat) menghasilkan kuasa pemanasan mentah dalam kilowatt: P_raw (kW) = (m × c × ΔT) / (t × 60).</p>
-        <p>Oleh kerana mesin pengacuan sebenar sentiasa kehilangan haba melalui sinaran, perolakan, dan konduksi ke dalam platen mesin, enjin penentuan saiz kami mendarab P_raw dengan faktor keselamatan 1.25× bagi acuan suntikan berpenebat standard atau 1.35× bagi platen terbuka dan acuan tuangan mati suhu tinggi, kemudian membundarkan ke atas kepada peringkat pemanas BoYuan standard seterusnya (6 kW hingga 72 kW). Aliran pam (L/min) ditentukan saiznya serentak bagi mengekalkan ΔT masuk-ke-keluar dalam 2°C–3°C dan mengekalkan aliran bergelora (nombor Reynolds Re &gt; 4,000) merentasi litar penyejukan acuan supaya dinding rongga memanas serta menyejuk secara sekata.</p>
+        <p>Gunakan jisim acuan m (kg), haba tentu c (kJ/kg·°C), kenaikan suhu ΔT (°C) dan masa t dalam minit. Pilih faktor kehilangan haba K.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">Kalkulator Penentuan Saiz Chiller →</a></p>
       </div>
     </section>

@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261222">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261223">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BoYuan">
   <meta property="og:locale" content="th_TH">
@@ -279,8 +279,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">สูตรวิศวกรรมเบื้องหลังเครื่องมือคำนวณนี้</h2>
-        <p>ความร้อนสัมผัสพื้นฐานที่ต้องใช้ในการเพิ่มอุณหภูมิแม่พิมพ์จากอุณหภูมิแวดล้อม (T₁) ไปยังค่าตั้งทำงาน (T₂) คำนวณจาก Q = m × c × ΔT โดย m คือมวลแม่พิมพ์ทั้งหมดในหน่วย kg, c คือความจุความร้อนจำเพาะของโลหะแม่พิมพ์ (0.46 kJ/kg·°C สำหรับเหล็กเครื่องมือ P20/H13, 0.90 kJ/kg·°C สำหรับอะลูมิเนียม หรือ 0.42 kJ/kg·°C สำหรับเบริลเลียมคอปเปอร์) และ ΔT = T₂ − T₁ เมื่อแปลงพลังงานรวม Q (kJ) เทียบกับเวลาอุ่นเครื่องที่ต้องการ t (วินาที) จะได้กำลังทำความร้อนดิบในหน่วยกิโลวัตต์: P_raw (kW) = (m × c × ΔT) / (t × 60)</p>
-        <p>เนื่องจากเครื่องฉีดพลาสติกหน้างานจริงสูญเสียความร้อนอย่างต่อเนื่องจากการแผ่รังสี การพาความร้อน และการนำความร้อนเข้าสู่เพลทเครื่อง ระบบคำนวณของเราจึงคูณ P_raw ด้วยค่าเผื่อความปลอดภัย 1.25× สำหรับแม่พิมพ์ฉีดพลาสติกหุ้มฉนวนมาตรฐาน หรือ 1.35× สำหรับเพลทเปิดและแม่พิมพ์หล่อฉีดโลหะอุณหภูมิสูง แล้วปัดขึ้นสู่ระดับกำลังฮีตเตอร์มาตรฐานถัดไปของ BoYuan (6 kW ถึง 72 kW) พร้อมกันนี้อัตราการไหลปั๊ม (L/min) จะถูกคำนวณเพื่อรักษา ΔT ขาเข้า-ขาออกให้อยู่ในช่วง 2°C–3°C และคงสภาพการไหลแบบปั่นป่วน (เลขเรย์โนลด์ส Re &gt; 4,000) ทั่ววงจรแม่พิมพ์เพื่อให้ผนังโพรงร้อนและเย็นสม่ำเสมอ</p>
+        <p>ใช้มวลแม่พิมพ์ m (kg) ความร้อนจำเพาะ c (kJ/kg·°C) อุณหภูมิที่เพิ่มขึ้น ΔT (°C) และเวลา t เป็นนาที เลือกตัวคูณการสูญเสียความร้อน K</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">เครื่องมือคำนวณขนาดชิลเลอร์ →</a></p>
       </div>
     </section>

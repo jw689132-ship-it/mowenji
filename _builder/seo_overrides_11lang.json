@@ -1,16 +1,16 @@
 {
   "homepage_h1": {
-    "zh": "博远模温机、工业冷水机与塑料粉碎机源头厂家",
-    "en": "Mold Temperature Controllers & Industrial Chillers for Plastic Processing",
-    "ko": "중국 금형온도조절기·산업용 칠러·플라스틱 분쇄기 직영 공장",
-    "es": "Fábrica Directa en China de Termorreguladores, Chillers y Molinos.",
-    "vi": "Nhà Máy Gốc Trung Quốc: Máy Điều Nhiệt Khuôn, Chiller & Máy Nghiền.",
-    "th": "โรงงานผลิตตรงจากจีน เครื่องคุมอุณหภูมิแม่พิมพ์ ชิลเลอร์ และเครื่องบด",
-    "id": "Pabrik Langsung China: Mold Temp Controller, Chiller & Crusher Plastik.",
-    "ms": "Kilang Terus China: Pengawal Suhu Acuan, Chiller & Mesin Pengisar.",
-    "hi": "चीन डायरेक्ट फैक्ट्री: मोल्ड टेम्प कंट्रोलर, चिलर व प्लास्टिक ग्रैनुलेटर",
-    "ar": "مصنع صيني مباشر لأجهزة حرارة القوالب والمبردات الصناعية وكسارات البلاستيك",
-    "tr": "Çin Direkt Fabrika: Kalıp Şartlandırıcı, Chiller ve Kırma Makinesi."
+    "zh": "注塑模温机、工业冷水机与塑料粉碎机",
+    "en": "Mold Temperature Controllers and Chillers for Plastics",
+    "ko": "사출용 금형온도조절기·산업용 냉각기·분쇄기",
+    "es": "Termorreguladores, chillers y molinos para inyección de plástico",
+    "vi": "Máy điều nhiệt khuôn, chiller và máy băm nhựa",
+    "th": "เครื่องควบคุมอุณหภูมิแม่พิมพ์ ชิลเลอร์ และเครื่องบดพลาสติก",
+    "id": "Pengontrol suhu cetakan, chiller dan mesin pencacah plastik",
+    "ms": "Pengawal suhu acuan, penyejuk air dan mesin pengisar plastik",
+    "hi": "मोल्ड टेम्परेचर कंट्रोलर, इंडस्ट्रियल चिलर और प्लास्टिक ग्राइंडर",
+    "ar": "أجهزة التحكم بحرارة القوالب ومبردات المياه وكسارات البلاستيك",
+    "tr": "Kalıp şartlandırıcılar, endüstriyel chiller ve plastik kırma makineleri"
   },
   "hero_price_strip": {
     "en": "China Source Factory (Est. 2006) · MTC from $400 · Chiller from $350 · Granulator from $300 · High-End from $800 USD",
@@ -40,24 +40,24 @@
   "core": {
     "zh": {
       "index.html": [
-        "模温机_工业冷水机_塑料粉碎机源头厂家｜博远制冷",
-        "惠州35000㎡源头工厂直供（始于2006）：180°C水式/350°C油式模温机、1–280HP冷水机及粉碎机，3600台现货24h发货，微信扫码报价。"
+        "注塑模温机、工业冷水机与塑料粉碎机｜博远制冷",
+        "模具升温慢、冷却时间长，还是水口料不好回收？按现场工况对比机型，微信联系博远工程师核对参数。"
       ],
       "products/index.html": [
         "塑机辅机全系目录｜模温机_冷水机_粉碎机｜博远",
         "浏览博远制冷20+款控温与辅机设备：水/油式模温机、风/水冷螺杆冷水机、静音/重型塑料粉碎机、除湿干燥机与机械手。惠州源头工厂现货直供。"
       ],
       "products/mold-temperature-controller.html": [
-        "模温机源头厂家（180°C水式/350°C油式）｜博远",
-        "惠州源头工厂直供6–48kW高精度水式/导热油式模温机、双温机及压铸模温机，±0.1°C PID控温，SUS304管路，CE认证，3600台现货速发。"
+        "水式与油式模温机｜120–350℃",
+        "提供模具重量、目标模温和预热时间，先估算加热功率，再结合模具水路核对泵的流量和扬程。"
       ],
       "products/industrial-chiller.html": [
-        "工业冷水机源头厂家（1–280HP风冷/水冷/螺杆）｜博远",
-        "博远惠州工厂直供1–280HP箱式风冷、水冷、汉钟螺杆及48°C高温定制工业冷水机，谷轮/丹佛斯压缩机，CE认证，24小时现货发运。"
+        "风冷式与水冷式工业冷水机｜1–280 HP",
+        "选型时请注明车间最高温度、进出水温度和流量。现场有冷却塔的，还可对比水冷机组的配置。"
       ],
       "products/plastic-granulator.html": [
-        "塑料粉碎机/破碎机厂家（50–1500kg/h）｜博远",
-        "源头工厂直供机边慢速、65dB静音、中央集中及重型塑料粉碎机（50–1500kg/h），SKD-11合金刀具，低粉尘不堵料，现货速发。"
+        "机边粉碎机与集中式塑料破碎机｜50–1500 kg/h",
+        "水口料、薄膜和厚壁胶头适用的刀型不同。请提供材料、最大进料尺寸和每小时处理量，方便核对刀型和筛网。"
       ],
       "applications.html": [
         "塑胶行业辅机成套方案｜注塑_吹塑_挤出_压铸｜博远",
@@ -68,8 +68,8 @@
         "走进博远惠州35000㎡智造基地（始于2006）：年产15000+台、3600台现货库存、24小时满载拷机、CE与ISO9001认证，支持视频验厂与OEM。"
       ],
       "resources/index.html": [
-        "16篇模温机/冷水机/粉碎机选型与故障指南｜博远",
-        "博远工程团队整理的16篇实用指南：模温机kW与冷水机HP选型公式、水温机与油温机对比、高压报警排查及整厂辅机管路设计。"
+        "模温机、冷水机与粉碎机选型指南｜博远",
+        "水式与油式模温机 · 风冷式与水冷式工业冷水机 · 机边粉碎机与集中式塑料破碎机"
       ],
       "resources/water-vs-oil-mtc-guide.html": [
         "水温机与油温机怎么选？180°C水式vs350°C油式｜博远",
@@ -82,24 +82,24 @@
     },
     "en": {
       "index.html": [
-        "Mold Temperature Controller & Chiller Manufacturer | BoYuan",
-        "Compare BoYuan mold temperature controllers from $400, industrial chillers from $350 and plastic granulators from $300. Get sizing help and a factory quote."
+        "Mold Temperature Controllers and Chillers for Plastics | BoYuan",
+        "Compare mold heating, process cooling and granulation equipment for your line. Send your operating conditions for a model recommendation and factory quote."
       ],
       "products/index.html": [
         "China Plastics Auxiliary Equipment Factory | $300–$800+",
         "Buy direct from China's 35,000 m² source factory: MTCs from $400, chillers from $350, granulators from $300 & heavy/high-temp units from $800 USD. CE, 24h ship."
       ],
       "products/mold-temperature-controller.html": [
-        "Water & Oil Mold Temperature Controllers | From $400",
-        "China source factory for 120–180°C water & 200–350°C oil MTCs from $400 USD (350°C/dual-zone from $800). ±0.1°C PID, SUS304, CE, 3,600 in stock. 1h quote."
+        "Water and Oil Mold Temperature Controllers | 120–350°C",
+        "Share the mold weight, target temperature and warm-up time to estimate heater power. Include circuit pressure drop so we can check pump sizing."
       ],
       "products/industrial-chiller.html": [
-        "Air & Water Cooled Industrial Chillers | From $350",
-        "China source factory for 1–280HP air/water chillers from $350 USD (screw & 48°C models from $800). Copeland/Hanbell compressors, CE, 24h stock dispatch."
+        "Air-Cooled and Water-Cooled Industrial Chillers | 1–280 HP",
+        "Specify peak ambient temperature, water flow and supply and return temperatures. If you have a cooling tower, include its water temperature."
       ],
       "products/plastic-granulator.html": [
-        "Plastic Granulators & Crushers for Recycling | From $300",
-        "China source factory for beside-press & silent plastic granulators from $300 USD (central/heavy crushers from $800). 50–1500 kg/h, SKD-11 blades, CE. 1h quote."
+        "Plastic Granulators for Sprues, Runners and Scrap | 50–1,500 kg/h",
+        "Send the resin type, largest scrap dimensions and throughput in kg/h. Include the desired regrind size to help us match the rotor and screen."
       ],
       "applications.html": [
         "Turnkey Molding Auxiliary Systems | China Factory Direct",
@@ -110,8 +110,8 @@
         "Tour BoYuan's 35,000 m² China factory (est. 2006): 15,000+ units/yr, 3,600 in stock, 24h QA testing, CE & ISO9001. Factory-direct pricing & OEM support."
       ],
       "resources/index.html": [
-        "16 MTC, Chiller & Granulator Engineering Guides | BoYuan",
-        "16 engineering guides: MTC kW & chiller HP sizing formulas, water vs. oil comparisons, export voltage charts & alarm fixes from China's source factory."
+        "Equipment sizing guides for plastics processing | BoYuan",
+        "Water and Oil Mold Temperature Controllers · Air-Cooled and Water-Cooled Industrial Chillers · Plastic Granulators for Sprues, Runners and Scrap"
       ],
       "resources/water-vs-oil-mtc-guide.html": [
         "Water vs. Oil Mold Temperature Controller: Selection Guide",
@@ -124,24 +124,24 @@
     },
     "ko": {
       "index.html": [
-        "중국 금형온도조절기·칠러 직영 공장｜$400~",
-        "중국 35,000㎡ 직영 공장(2006): 온조기 $400~, 1–280HP 칠러 $350~, 분쇄기 $300~ USD. 3,600대 재고 24h 출고, CE."
+        "사출용 금형온도조절기·산업용 냉각기·분쇄기 | BoYuan",
+        "사출기별로 금형 예열과 냉각에 필요한 용량을 비교해 보세요. 사용 조건을 알려 주시면 적합한 모델과 견적을 안내해 드립니다."
       ],
       "products/index.html": [
         "중국 플라스틱 주변기기 공장 직출고｜$300~$800+",
         "중국 직영 공장 20여 종 라인업: 온조기 $400~, 칠러 $350~, 분쇄기 $300~, 고온·스크류·중형 $800~ USD. 380V/440V 60Hz 맞춤."
       ],
       "products/mold-temperature-controller.html": [
-        "중국 금형온도조절기 공장 직출고｜$400~ USD",
-        "중국 직영 공장 수식 180°C·유식 350°C 온조기 $400~(고온/이중 $800~ USD). ±0.1°C PID, SUS304, CE, 380V/440V 60Hz."
+        "수식·유식 금형온도조절기 | 120–350°C",
+        "금형 중량과 목표 온도, 예열 시간을 알려 주세요. 히터 용량을 계산하고 금형 유로에 맞는 펌프 유량과 양정을 확인합니다."
       ],
       "products/industrial-chiller.html": [
-        "중국 산업용 칠러 공장 (1–280HP)｜$350~ USD",
-        "중국 직영 공장 공랭·수랭 칠러 $350~ USD(스크류·48°C 열대형 $800~). Copeland/Hanbell 압축기, CE 인증, 24시간 재고 출하."
+        "공랭식·수랭식 산업용 냉각기 | 1–280 HP",
+        "작업장 최고 온도와 냉수 입출구 온도, 유량을 알려 주세요. 냉각탑 사용 여부에 따라 공랭식과 수랭식을 비교할 수 있습니다."
       ],
       "products/plastic-granulator.html": [
-        "중국 플라스틱 분쇄기 공장 직출고｜$300~ USD",
-        "중국 직영 공장 기계옆·저소음 분쇄기 $300~ USD(중앙·강력 파쇄기 $800~). 50–1500kg/h, SKD-11 칼날, CE, 1시간 내 견적."
+        "사출기 옆 소형 분쇄기와 중앙집중식 분쇄기 | 50–1,500 kg/h",
+        "러너와 스프루의 재질, 최대 크기, 시간당 처리량을 알려 주세요. 원하는 분쇄 입도에 맞춰 칼날과 스크린을 검토합니다."
       ],
       "applications.html": [
         "사출·압출·다이캐스팅 턴키 주변기기｜중국 직영 공장",
@@ -152,8 +152,8 @@
         "2006년 설립 중국 35,000㎡ 공장: 연 15,000대 생산, 3,600대 상시 재고, 24시간 전부하 테스트, CE·ISO9001, OEM/대리점 직공급."
       ],
       "resources/index.html": [
-        "온조기·칠러·분쇄기 선정 기술 가이드 16편｜BoYuan",
-        "중국 제조사 엔지니어의 16편 실무 가이드: kW/HP 용량 계산식, 수식 vs 유식 비교, 알람 조치 및 380V/440V 수출 전압 안내."
+        "사출 주변기기 선정 가이드 | BoYuan",
+        "수식·유식 금형온도조절기 · 공랭식·수랭식 산업용 냉각기 · 사출기 옆 소형 분쇄기와 중앙집중식 분쇄기"
       ],
       "resources/water-vs-oil-mtc-guide.html": [
         "수식 vs 유식 금형온도조절기 선정 가이드｜BoYuan",
@@ -166,24 +166,24 @@
     },
     "es": {
       "index.html": [
-        "Fábrica China de Termorreguladores y Chillers | Desde $400",
-        "Fábrica directa en China (35,000 m², 2006). MTC desde $400, chillers 1–280HP desde $350, molinos desde $300 USD. 3,600 en stock, 440V/60Hz, CE."
+        "Termorreguladores, chillers y molinos para inyección de plástico | BoYuan",
+        "Compare equipos para controlar la temperatura del molde, enfriar el proceso y recuperar coladas. Indique el voltaje y la frecuencia de su planta para cotizar."
       ],
       "products/index.html": [
         "Catálogo Equipos Auxiliares China | Desde $300–$800+ USD",
         "Compra directa en fábrica china (35,000 m²): MTC desde $400, chillers desde $350, molinos desde $300 y gama alta desde $800 USD. Envío 24h, CE."
       ],
       "products/mold-temperature-controller.html": [
-        "Fábrica China Termorregulador de Moldes – Desde $400 USD",
-        "Fábrica china de termorreguladores agua 180°C y aceite 350°C desde $400 USD (alta temp./doble desde $800). ±0.1°C PID, SUS304, CE, 440V 60Hz."
+        "Termorreguladores de moldes de agua y aceite | 120–350°C",
+        "Indique el peso del molde, la temperatura de trabajo y el tiempo de calentamiento. Con la caída de presión del circuito podemos dimensionar la bomba."
       ],
       "products/industrial-chiller.html": [
-        "Fábrica China Chiller Industrial (1–280HP) – Desde $350",
-        "Fábrica china de chillers aire/agua 1–280HP desde $350 USD (tornillo y 48°C desde $800). Compresores Copeland/Hanbell, CE, stock 24h, 440V."
+        "Chillers industriales enfriados por aire o agua | 1–280 HP",
+        "Comparta el caudal, las temperaturas de suministro y retorno y la temperatura ambiente máxima. Indique si la planta cuenta con torre de enfriamiento."
       ],
       "products/plastic-granulator.html": [
-        "Fábrica China Molino y Triturador Plástico – Desde $300",
-        "Fábrica china de molinos a pie de máquina y silenciosos desde $300 USD (central/pesado desde $800). 50–1500 kg/h, cuchillas SKD-11, CE."
+        "Molinos para coladas y residuos plásticos | 50–1,500 kg/h",
+        "Indique la resina, el tamaño máximo de las piezas y los kg/h que procesa. El tamaño del material molido que necesita orienta la selección de la criba."
       ],
       "applications.html": [
         "Sistemas Auxiliares Llave en Mano | Fábrica China Directa",
@@ -194,8 +194,8 @@
         "Conoce nuestra planta de 35,000 m² en Huizhou, China (2006): 15,000+ uds/año, 3,600 en stock, prueba 24h, CE e ISO9001. Precios directos y OEM."
       ],
       "resources/index.html": [
-        "16 Guías Técnicas de MTC, Chillers y Molinos | BoYuan",
-        "16 guías de ingeniería: fórmulas de kW y HP, comparativa agua vs. aceite, solución de alarmas y voltajes 440V/220V para plantas de plástico."
+        "Guías de selección para inyección de plástico | BoYuan",
+        "Termorreguladores de moldes de agua y aceite · Chillers industriales enfriados por aire o agua · Molinos para coladas y residuos plásticos"
       ],
       "resources/water-vs-oil-mtc-guide.html": [
         "Termorregulador de Agua vs. Aceite: Guía de Selección",
@@ -208,24 +208,24 @@
     },
     "vi": {
       "index.html": [
-        "Nhà Máy Trung Quốc: Máy Điều Nhiệt Khuôn & Chiller | $400+",
-        "Nhà máy gốc Trung Quốc 35.000 m² (2006). Máy điều nhiệt từ $400, Chiller 1–280HP từ $350, máy nghiền từ $300 USD. 3.600 máy sẵn kho, Form E."
+        "Máy điều nhiệt khuôn, chiller và máy băm nhựa | BoYuan",
+        "Chọn thiết bị gia nhiệt khuôn, làm lạnh nước và băm cuống nhựa cho xưởng ép. Gửi thông số máy qua Zalo để được tư vấn và báo giá."
       ],
       "products/index.html": [
         "Danh Mục Máy Phụ Trợ Ngành Nhựa Trung Quốc | Từ $300 USD",
         "Giá gốc nhà máy Trung Quốc: Máy điều nhiệt khuôn từ $400, Chiller từ $350, máy nghiền nhựa từ $300, dòng cao cấp từ $800 USD. Có Form E, CE."
       ],
       "products/mold-temperature-controller.html": [
-        "Nhà Máy Máy Điều Nhiệt Khuôn Trung Quốc – Từ $400 USD",
-        "Nhà máy gốc Trung Quốc cung cấp máy điều nhiệt nước 180°C & dầu 350°C từ $400 USD (cao áp/2 vùng từ $800). ±0.1°C PID, SUS304, Form E, Zalo."
+        "Máy điều nhiệt khuôn dùng nước hoặc dầu | 120–350°C",
+        "Cho biết khối lượng khuôn, nhiệt độ cần đạt và thời gian gia nhiệt. Thông số đường nước trong khuôn giúp xác định lưu lượng và cột áp bơm."
       ],
       "products/industrial-chiller.html": [
-        "Nhà Máy Chiller Công Nghiệp (1–280HP) – Giá Từ $350 USD",
-        "Giá gốc nhà máy Trung Quốc: Chiller gió/nước 1–280HP từ $350 USD (trục vít & 48°C từ $800). Máy nén Copeland/Hanbell, CE, Form E, sẵn kho."
+        "Máy làm lạnh nước công nghiệp giải nhiệt gió và nước | 1–280 HP",
+        "Gửi lưu lượng, nhiệt độ nước cấp và hồi cùng nhiệt độ cao nhất trong xưởng. Vui lòng cho biết xưởng đã có tháp giải nhiệt chưa."
       ],
       "products/plastic-granulator.html": [
-        "Nhà Máy Máy Nghiền Nhựa Trung Quốc – Giá Từ $300 USD",
-        "Nhà máy gốc Trung Quốc: máy nghiền cạnh máy ép & cách âm 65dB từ $300 USD (trung tâm/hạng nặng từ $800). 50–1500 kg/h, dao SKD-11, Form E."
+        "Máy băm nhựa cạnh máy ép và máy băm trung tâm | 50–1,500 kg/h",
+        "Cho biết loại nhựa, kích thước cuống nhựa lớn nhất và năng suất cần đạt theo kg/giờ. Kích thước hạt sau băm giúp chọn lưới sàng."
       ],
       "applications.html": [
         "Hệ Thống Phụ Trợ Ngành Nhựa Trọn Gói | Nhà Máy Trung Quốc",
@@ -236,8 +236,8 @@
         "Tham quan nhà máy BoYuan 35.000 m² tại Huệ Châu, Trung Quốc (2006): 15.000+ máy/năm, 3.600 máy sẵn kho, chạy thử 24h, CE & ISO9001, OEM."
       ],
       "resources/index.html": [
-        "16 Tài Liệu Kỹ Thuật MTC, Chiller & Máy Nghiền | BoYuan",
-        "16 hướng dẫn kỹ thuật: công thức tính kW & HP, so sánh MTC nước vs. dầu, xử lý lỗi báo động và chọn điện áp xuất khẩu cho nhà máy nhựa."
+        "Hướng dẫn chọn thiết bị phụ trợ ép nhựa | BoYuan",
+        "Máy điều nhiệt khuôn dùng nước hoặc dầu · Máy làm lạnh nước công nghiệp giải nhiệt gió và nước · Máy băm nhựa cạnh máy ép và máy băm trung tâm"
       ],
       "resources/water-vs-oil-mtc-guide.html": [
         "So Sánh Máy Điều Nhiệt Nước 180°C vs. Dầu 350°C | BoYuan",
@@ -250,24 +250,24 @@
     },
     "th": {
       "index.html": [
-        "โรงงานจีน เครื่องคุมอุณหภูมิแม่พิมพ์และชิลเลอร์ | เริ่ม $400",
-        "โรงงานตรงจากจีน 35,000 ตร.ม. (ก่อตั้ง 2006): เครื่องคุมอุณหภูมิเริ่ม $400 ชิลเลอร์ 1–280HP เริ่ม $350 เครื่องบดเริ่ม $300 USD สต็อก 3,600 เครื่อง CE"
+        "เครื่องควบคุมอุณหภูมิแม่พิมพ์ ชิลเลอร์ และเครื่องบดพลาสติก | BoYuan",
+        "เลือกเครื่องทำความร้อนแม่พิมพ์ ระบบน้ำเย็น และเครื่องบดเศษพลาสติกให้เหมาะกับไลน์ฉีด ส่งสเปกผ่าน LINE เพื่อขอใบเสนอราคา"
       ],
       "products/index.html": [
         "แคตตาล็อกเครื่องจักรเสริมพลาสติกจากโรงงานจีน | เริ่ม $300",
         "ราคาตรงจากโรงงานจีน 35,000 ตร.ม.: MTC เริ่ม $400 ชิลเลอร์เริ่ม $350 เครื่องบดเริ่ม $300 รุ่นไฮเอนด์เริ่ม $800 USD สต็อกพร้อมส่ง 24 ชม. มี Form E"
       ],
       "products/mold-temperature-controller.html": [
-        "โรงงานจีน เครื่องคุมอุณหภูมิแม่พิมพ์ – เริ่ม $400 USD",
-        "โรงงานตรงจากจีน: เครื่องคุมอุณหภูมิน้ำ 180°C และน้ำมัน 350°C เริ่ม $400 USD (รุ่นอุณหภูมิสูง/2 โซนเริ่ม $800) ±0.1°C PID ท่อ SUS304 มาตรฐาน CE"
+        "เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำและน้ำมัน | 120–350°C",
+        "แจ้งน้ำหนักแม่พิมพ์ อุณหภูมิเป้าหมาย และเวลาอุ่นแม่พิมพ์ เพื่อประเมินกำลังฮีตเตอร์และเลือกปั๊มให้เหมาะกับทางเดินน้ำ"
       ],
       "products/industrial-chiller.html": [
-        "โรงงานจีน ชิลเลอร์อุตสาหกรรม (1–280HP) – เริ่ม $350 USD",
-        "โรงงานตรงจากจีน: ชิลเลอร์ระบายอากาศ/น้ำ 1–280HP เริ่ม $350 USD (สกรูและรุ่น 48°C เริ่ม $800) คอมเพรสเซอร์ Copeland/Hanbell สต็อกพร้อมส่ง 24 ชม."
+        "ชิลเลอร์อุตสาหกรรมระบายความร้อนด้วยลมหรือน้ำ | 1–280 HP",
+        "แจ้งอุณหภูมิสูงสุดในโรงงาน อุณหภูมิน้ำจ่ายและน้ำกลับ รวมถึงอัตราการไหลและการมีหอหล่อเย็น"
       ],
       "products/plastic-granulator.html": [
-        "โรงงานจีน เครื่องบดพลาสติก – ราคาตรงเริ่ม $300 USD",
-        "โรงงานตรงจากจีน: เครื่องบดข้างเครื่องและเก็บเสียง 65dB เริ่ม $300 USD (รุ่นกลาง/งานหนักเริ่ม $800) 50–1500 kg/h ใบมีด SKD-11 มาตรฐาน CE"
+        "เครื่องบดพลาสติกข้างเครื่องฉีดและแบบรวมศูนย์ | 50–1,500 kg/h",
+        "แจ้งชนิดพลาสติก ขนาดเศษชิ้นงานที่ใหญ่ที่สุด และปริมาณที่ต้องบดต่อชั่วโมง เพื่อเลือกใบมีดและขนาดรูตะแกรง"
       ],
       "applications.html": [
         "โซลูชันเครื่องจักรเสริมพลาสติกครบวงจร | โรงงานจีนตรง",
@@ -278,8 +278,8 @@
         "เยี่ยมชมโรงงาน BoYuan 35,000 ตร.ม. เมืองฮุ่ยโจว จีน (ก่อตั้ง 2006): ผลิต 15,000+ เครื่อง/ปี สต็อก 3,600 เครื่อง ทดสอบโหลด 24 ชม. CE & ISO9001"
       ],
       "resources/index.html": [
-        "16 คู่มือเทคนิค MTC ชิลเลอร์ และเครื่องบดพลาสติก | BoYuan",
-        "รวม 16 คู่มือวิศวกรรม: สูตรคำนวณ kW และ HP เปรียบเทียบ MTC น้ำ vs น้ำมัน วิธีแก้สัญญาณเตือน และแรงดันไฟฟ้าส่งออกจากโรงงานจีนโดยตรง"
+        "คู่มือเลือกอุปกรณ์สำหรับงานฉีดพลาสติก | BoYuan",
+        "เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำและน้ำมัน · ชิลเลอร์อุตสาหกรรมระบายความร้อนด้วยลมหรือน้ำ · เครื่องบดพลาสติกข้างเครื่องฉีดและแบบรวมศูนย์"
       ],
       "resources/water-vs-oil-mtc-guide.html": [
         "เทียบเครื่องคุมอุณหภูมิแม่พิมพ์แบบน้ำ 180°C vs น้ำมัน 350°C",
@@ -292,24 +292,24 @@
     },
     "id": {
       "index.html": [
-        "Pabrik China Mold Temp Controller & Chiller | Mulai $400",
-        "Pabrik langsung China 35.000 m² (2006): MTC mulai $400, chiller 1–280HP mulai $350, crusher mulai $300 USD. 3.600 unit ready stock, Form E, CE."
+        "Pengontrol suhu cetakan, chiller dan mesin pencacah plastik | BoYuan",
+        "Bandingkan mesin pemanas cetakan, pendingin air dan penggiling sisa plastik untuk lini injeksi Anda. Kirim data produksi untuk mendapatkan rekomendasi dan harga."
       ],
       "products/index.html": [
         "Katalog Mesin Bantu Plastik Pabrik China | Mulai $300 USD",
         "Harga langsung pabrik China 35.000 m²: MTC mulai $400, chiller mulai $350, crusher mulai $300 & heavy-duty mulai $800 USD. Kirim 24 jam, CE."
       ],
       "products/mold-temperature-controller.html": [
-        "Pabrik China Mold Temperature Controller – Mulai $400 USD",
-        "Pabrik langsung China: MTC air 180°C & oli 350°C mulai $400 USD (suhu tinggi/2 zona mulai $800). ±0.1°C PID, pipa SUS304, CE, Form E, stok siap."
+        "Pengontrol suhu cetakan tipe air dan oli | 120–350°C",
+        "Sampaikan berat cetakan, suhu target dan waktu pemanasan. Data hambatan aliran di saluran cetakan membantu menentukan kapasitas pompa."
       ],
       "products/industrial-chiller.html": [
-        "Pabrik China Chiller Industri (1–280HP) – Mulai $350 USD",
-        "Pabrik langsung China: chiller udara/air 1–280HP mulai $350 USD (screw & tropis 48°C mulai $800). Kompresor Copeland/Hanbell, CE, kirim 24 jam."
+        "Chiller industri berpendingin udara atau air | 1–280 HP",
+        "Kirim suhu tertinggi di area produksi, debit air serta suhu air masuk dan keluar. Sebutkan apakah pabrik sudah memiliki menara pendingin."
       ],
       "products/plastic-granulator.html": [
-        "Pabrik China Mesin Penghancur Plastik – Mulai $300 USD",
-        "Pabrik langsung China: crusher samping mesin & kedap suara 65dB mulai $300 USD (sentral/heavy-duty mulai $800). 50–1500 kg/jam, pisau SKD-11, CE."
+        "Mesin pencacah plastik untuk sisa injeksi | 50–1,500 kg/h",
+        "Sebutkan jenis plastik, ukuran potongan terbesar dan kapasitas dalam kg/jam. Ukuran cacahan yang diinginkan membantu menentukan saringan."
       ],
       "applications.html": [
         "Sistem Bantu Plastik Turnkey | Langsung Pabrik China",
@@ -320,8 +320,8 @@
         "Kunjungi pabrik BoYuan 35.000 m² di Huizhou, China (2006): 15.000+ unit/thn, 3.600 ready stock, uji beban 24 jam, CE & ISO9001, dukungan OEM."
       ],
       "resources/index.html": [
-        "16 Panduan Teknis MTC, Chiller & Crusher Plastik | BoYuan",
-        "16 panduan rekayasa: rumus hitung kW & HP, perbandingan MTC air vs. oli, solusi alarm & panduan voltase ekspor dari pabrik langsung di China."
+        "Panduan memilih mesin pendukung injeksi plastik | BoYuan",
+        "Pengontrol suhu cetakan tipe air dan oli · Chiller industri berpendingin udara atau air · Mesin pencacah plastik untuk sisa injeksi"
       ],
       "resources/water-vs-oil-mtc-guide.html": [
         "MTC Air 180°C vs. Oli 350°C: Panduan Memilih | BoYuan",
@@ -334,24 +334,24 @@
     },
     "ms": {
       "index.html": [
-        "Kilang China Pengawal Suhu Acuan & Chiller | Dari $400",
-        "Kilang terus China 35,000 m² (2006): MTC dari $400, chiller 1–280HP dari $350, pengisar plastik dari $300 USD. 3,600 stok sedia, Form E, CE."
+        "Pengawal suhu acuan, penyejuk air dan mesin pengisar plastik | BoYuan",
+        "Bandingkan peralatan untuk memanaskan acuan, menyejukkan proses dan mengisar lebihan plastik. Kongsi keadaan operasi kilang untuk mendapatkan sebut harga."
       ],
       "products/index.html": [
         "Katalog Mesin Sokongan Plastik Kilang China | Dari $300",
         "Harga terus kilang China 35,000 m²: MTC dari $400, chiller dari $350, pengisar dari $300 & model berat dari $800 USD. Penghantaran 24 jam, CE."
       ],
       "products/mold-temperature-controller.html": [
-        "Kilang China Pengawal Suhu Acuan (MTC) – Dari $400 USD",
-        "Kilang terus China: MTC air 180°C & minyak 350°C dari $400 USD (suhu tinggi/2 zon dari $800). ±0.1°C PID, paip SUS304, CE, Form E, stok sedia."
+        "Pengawal suhu acuan jenis air dan minyak | 120–350°C",
+        "Nyatakan berat acuan, suhu sasaran dan tempoh pemanasan. Maklumat saluran acuan membantu menentukan kadar aliran dan tekanan pam."
       ],
       "products/industrial-chiller.html": [
-        "Kilang China Chiller Industri (1–280HP) – Dari $350 USD",
-        "Kilang terus China: chiller udara/air 1–280HP dari $350 USD (skru & tropika 48°C dari $800). Pemampat Copeland/Hanbell, CE, penghantaran 24 jam."
+        "Penyejuk air industri jenis sejukan udara dan air | 1–280 HP",
+        "Nyatakan suhu maksimum ruang pengeluaran, kadar aliran serta suhu air bekalan dan balik. Maklumkan jika kilang mempunyai menara penyejuk."
       ],
       "products/plastic-granulator.html": [
-        "Kilang China Mesin Pengisar Plastik – Dari $300 USD",
-        "Kilang terus China: pengisar sisi mesin & senyap 65dB dari $300 USD (berpusat/tugas berat dari $800). 50–1500 kg/j, bilah SKD-11, CE."
+        "Mesin pengisar plastik untuk lebihan pengacuan | 50–1,500 kg/h",
+        "Nyatakan jenis resin, saiz bahan terbesar dan kapasiti dalam kg/jam. Saiz kisaran yang dikehendaki membantu menentukan jenis pisau dan saiz ayak."
       ],
       "applications.html": [
         "Sistem Sokongan Plastik Turnkey | Kilang Terus China",
@@ -362,8 +362,8 @@
         "Lawati kilang BoYuan 35,000 m² di Huizhou, China (2006): 15,000+ unit/thn, 3,600 stok sedia, ujian beban 24 jam, CE & ISO9001, sokongan OEM."
       ],
       "resources/index.html": [
-        "16 Panduan Teknikal MTC, Chiller & Pengisar | BoYuan",
-        "16 panduan kejuruteraan: formula kW & HP, perbandingan MTC air vs. minyak, penyelesaian penggera & panduan voltan eksport daripada kilang China."
+        "Panduan memilih mesin sokongan pengacuan suntikan | BoYuan",
+        "Pengawal suhu acuan jenis air dan minyak · Penyejuk air industri jenis sejukan udara dan air · Mesin pengisar plastik untuk lebihan pengacuan"
       ],
       "resources/water-vs-oil-mtc-guide.html": [
         "MTC Air 180°C vs. Minyak 350°C: Panduan Pilihan | BoYuan",
@@ -376,24 +376,24 @@
     },
     "hi": {
       "index.html": [
-        "चीन डायरेक्ट फैक्ट्री: MTC और चिलर | $400 से शुरू",
-        "चीन की 35,000 m² डायरेक्ट फैक्ट्री (2006): MTC $400 से, 1–280HP चिलर $350 से, ग्रैनुलेटर $300 USD से। 3,600 स्टॉक, 415V/50Hz, CE।"
+        "मोल्ड टेम्परेचर कंट्रोलर, इंडस्ट्रियल चिलर और प्लास्टिक ग्राइंडर | BoYuan",
+        "अपने इंजेक्शन मोल्डिंग प्लांट के लिए मशीनें चुनें। कोटेशन के लिए उत्पादन क्षमता और बिजली सप्लाई की जानकारी भेजें, जैसे 415 V, 50 Hz।"
       ],
       "products/index.html": [
         "चीन प्लास्टिक ऑक्सिलरी मशीन कैटलॉग | $300–$800+ USD",
         "चीन की 35,000 m² फैक्ट्री से सीधा खरीदें: MTC $400 से, चिलर $350 से, ग्रैनुलेटर $300 से और हेवी/हाई-टेम्प $800 USD से। 24h डिस्पैच, CE।"
       ],
       "products/mold-temperature-controller.html": [
-        "चीन मोल्ड टेम्प कंट्रोलर (MTC) फैक्ट्री – $400 USD से",
-        "चीन की डायरेक्ट फैक्ट्री से 180°C वाटर व 350°C ऑयल MTC $400 USD से (हाई-टेम्प/डुअल $800 से)। ±0.1°C PID, SUS304, 415V, CE, 1 घंटे में कोट।"
+        "वॉटर और ऑयल टाइप मोल्ड टेम्परेचर कंट्रोलर | 120–350°C",
+        "हीटर की क्षमता तय करने के लिए मोल्ड का वजन, लक्ष्य तापमान और गर्म होने का समय बताएँ। पंप चुनने के लिए कूलिंग चैनल का विवरण भेजें।"
       ],
       "products/industrial-chiller.html": [
-        "चीन इंडस्ट्रियल चिलर फैक्ट्री (1–280HP) – $350 से",
-        "चीन डायरेक्ट फैक्ट्री: 1–280HP एयर/वाटर चिलर $350 USD से (स्क्रू और 48°C ट्रॉपिकल $800 से)। Copeland/Hanbell कम्प्रेसर, 415V, 24h स्टॉक।"
+        "एयर कूल्ड और वॉटर कूल्ड इंडस्ट्रियल चिलर | 1–280 HP",
+        "गर्मियों में प्लांट का अधिकतम तापमान, पानी का फ्लो और सप्लाई व रिटर्न का तापमान बताएँ। कूलिंग टावर उपलब्ध हो तो उसकी जानकारी भी दें।"
       ],
       "products/plastic-granulator.html": [
-        "चीन प्लास्टिक ग्रैनुलेटर व क्रशर फैक्ट्री – $300 से",
-        "चीन डायरेक्ट फैक्ट्री: बिसाइड-प्रेस व 65dB साइलेंट ग्रैनुलेटर $300 USD से (सेंट्रल/हेवी क्रशर $800 से)। 50–1500 kg/h, SKD-11 ब्लेड, CE।"
+        "प्लास्टिक स्क्रैप और रनर के लिए ग्राइंडर | 50–1,500 kg/h",
+        "प्लास्टिक का प्रकार, सबसे बड़े टुकड़े का आकार और प्रति घंटे की मात्रा किलोग्राम में बताएँ। तैयार दाने के आकार से जाली चुनने में मदद मिलती है।"
       ],
       "applications.html": [
         "टर्नकी प्लास्टिक ऑक्सिलरी सिस्टम | चीन डायरेक्ट फैक्ट्री",
@@ -404,8 +404,8 @@
         "हुइझोउ, चीन में BoYuan की 35,000 m² फैक्ट्री (2006): 15,000+ यूनिट/वर्ष, 3,600 स्टॉक, 24h लोड टेस्ट, CE व ISO9001, डायरेक्ट प्राइस व OEM।"
       ],
       "resources/index.html": [
-        "16 MTC, चिलर व ग्रैनुलेटर इंजीनियरिंग गाइड | BoYuan",
-        "16 प्रैक्टिकल गाइड: MTC kW व चिलर HP कैलकुलेशन, वाटर vs ऑयल तुलना, 48°C कूलिंग, अलार्म फिक्स और 415V एक्सपोर्ट वोल्टेज चार्ट।"
+        "इंजेक्शन मोल्डिंग मशीन के लिए उपकरण चयन गाइड | BoYuan",
+        "वॉटर और ऑयल टाइप मोल्ड टेम्परेचर कंट्रोलर · एयर कूल्ड और वॉटर कूल्ड इंडस्ट्रियल चिलर · प्लास्टिक स्क्रैप और रनर के लिए ग्राइंडर"
       ],
       "resources/water-vs-oil-mtc-guide.html": [
         "वाटर (180°C) vs ऑयल (350°C) MTC चयन गाइड | BoYuan",
@@ -418,24 +418,24 @@
     },
     "ar": {
       "index.html": [
-        "مصنع صيني لأجهزة حرارة القوالب والمبردات | يبدأ من $400",
-        "مصنع صيني مباشر 35,000 م² (2006): أجهزة حرارة القوالب من $400، مبردات 1–280HP من $350، كسارات من $300 USD. 3,600 وحدة بالمخزون، CE."
+        "أجهزة التحكم بحرارة القوالب ومبردات المياه وكسارات البلاستيك | BoYuan",
+        "اختر معدات تسخين القوالب وتبريد خطوط الحقن وجرش مخلفات البلاستيك. أرسل ظروف التشغيل ودرجة حرارة المصنع صيفًا للحصول على عرض سعر."
       ],
       "products/index.html": [
         "كتالوج معدات البلاستيك من مصنع الصين | من $300–$800+",
         "اشترِ مباشرة من مصنع الصين (35,000 م²): أجهزة MTC من $400، مبردات من $350، كسارات من $300 والفئة العليا من $800 USD. شحن خلال 24 ساعة، CE."
       ],
       "products/mold-temperature-controller.html": [
-        "مصنع صيني لأجهزة التحكم بحرارة القوالب – من $400 USD",
-        "مصنع صيني مباشر: أجهزة ماء 180°C وزيت 350°C من $400 USD (حرارة عالية/مزدوج من $800). دقة ±0.1°C PID، أنابيب SUS304، شهادة CE، عرض خلال ساعة."
+        "أجهزة التحكم بدرجة حرارة القوالب بالماء أو الزيت | 120–350°C",
+        "أرسل وزن القالب ودرجة الحرارة المطلوبة ومدة التسخين لتقدير قدرة السخان. تساعد بيانات قنوات القالب في تحديد تدفق المضخة وضغطها."
       ],
       "products/industrial-chiller.html": [
-        "مصنع صيني للمبردات الصناعية (1–280HP) – من $350 USD",
-        "مصنع صيني مباشر: مبردات هواء/ماء 1–280HP من $350 USD (لولبي واستوائي 48°C من $800). ضواغط Copeland/Hanbell، شهادة CE، شحن 24 ساعة."
+        "مبردات مياه صناعية بتبريد هوائي أو مائي | 1–280 HP",
+        "اذكر أعلى درجة حرارة صيفية عند موقع التركيب ودرجة حرارة مياه التغذية والرجوع ومعدل التدفق. أخبرنا إن كان لديك برج تبريد."
       ],
       "products/plastic-granulator.html": [
-        "مصنع صيني لكسارات ومطاحن البلاستيك – من $300 USD",
-        "مصنع صيني مباشر: كسارات بجانب الماكينة وعازلة للصوت 65dB من $300 USD (مركزية/ثقيلة من $800). 50–1500 كجم/ساعة، شفرات SKD-11، شهادة CE."
+        "كسارات البلاستيك لمخلفات الحقن | 50–1,500 kg/h",
+        "حدد نوع البلاستيك وأبعاد أكبر قطعة والكمية بالكيلوغرام في الساعة. يساعد حجم الحبيبات المطلوب في اختيار الشفرات وفتحات الغربال."
       ],
       "applications.html": [
         "حلول معدات البلاستيك المتكاملة | مصنع صيني مباشر",
@@ -446,8 +446,8 @@
         "تجوّل في مصنعنا بالصين 35,000 م² (منذ 2006): 15,000+ وحدة/سنة، 3,600 بالمخزون، اختبار 24 ساعة، CE وISO9001، أسعار المصنع ودعم OEM."
       ],
       "resources/index.html": [
-        "16 دليلاً هندسياً لأجهزة MTC والمبردات والكسارات | BoYuan",
-        "16 دليلاً عملياً: معادلات حساب kW وHP، مقارنة الماء والزيت، حلول الأجواء الحارة 48°C، وإصلاح الإنذارات من المصنع الصيني المباشر."
+        "دليل اختيار معدات حقن البلاستيك | BoYuan",
+        "أجهزة التحكم بدرجة حرارة القوالب بالماء أو الزيت · مبردات مياه صناعية بتبريد هوائي أو مائي · كسارات البلاستيك لمخلفات الحقن"
       ],
       "resources/water-vs-oil-mtc-guide.html": [
         "أجهزة حرارة القوالب بالماء 180°C مقابل الزيت 350°C",
@@ -460,24 +460,24 @@
     },
     "tr": {
       "index.html": [
-        "Çin Kalıp Şartlandırıcı & Chiller Fabrikası | $400'dan",
-        "Çin direkt fabrika 35.000 m² (2006): MTC $400, 1–280HP chiller $350, kırma makinesi $300 USD'den başlayan. 3.600 stok, 24 saat sevk, CE."
+        "Kalıp şartlandırıcılar, endüstriyel chiller ve plastik kırma makineleri | BoYuan",
+        "Enjeksiyon hattınız için kalıp ısıtma, proses soğutma ve yolluk kırma ekipmanlarını karşılaştırın. Model ve fiyat teklifi için çalışma koşullarınızı paylaşın."
       ],
       "products/index.html": [
         "Çin Plastik Yardımcı Ekipman Kataloğu | $300–$800+ USD",
         "Çin'deki 35.000 m² fabrikadan direkt: MTC $400, chiller $350, kırma $300 ve ağır/yüksek sıcaklık modelleri $800 USD'den başlayan. CE, 24s sevk."
       ],
       "products/mold-temperature-controller.html": [
-        "Çin Kalıp Şartlandırıcı Fabrikası – $400 USD'den Başlayan",
-        "Çin direkt fabrika: 180°C su & 350°C yağlı kalıp şartlandırıcı $400 USD'den (yüksek sıcaklık/çift zon $800+). ±0.1°C PID, SUS304, CE, 1s teklif."
+        "Sulu ve yağlı kalıp şartlandırıcılar | 120–350°C",
+        "Isıtıcı gücünü belirlemek için kalıp ağırlığını, hedef sıcaklığı ve ısıtma süresini belirtin. Pompa seçimi için kalıp kanallarındaki basınç kaybını paylaşın."
       ],
       "products/industrial-chiller.html": [
-        "Çin Endüstriyel Chiller Fabrikası (1–280HP) – $350'dan",
-        "Çin direkt fabrika: 1–280HP hava/su soğutmalı chiller $350 USD'den (vidalı & 48°C tropikal $800+). Copeland/Hanbell kompresör, CE, 24s stok."
+        "Hava ve su soğutmalı endüstriyel chiller | 1–280 HP",
+        "Tesisin en yüksek ortam sıcaklığını, su debisini, gidiş ve dönüş sıcaklıklarını iletin. Soğutma kuleniz varsa belirtin."
       ],
       "products/plastic-granulator.html": [
-        "Çin Plastik Kırma Makinesi Fabrikası – $300 USD'den",
-        "Çin direkt fabrika: makine yanı & 65dB sessiz kırma $300 USD'den (merkezi/ağır hizmet $800+). 50–1500 kg/saat, SKD-11 bıçak, CE, 1s teklif."
+        "Yolluk ve plastik fireleri için kırma makineleri | 50–1,500 kg/h",
+        "Plastik türünü, en büyük parçanın ölçülerini ve saatlik kapasiteyi kg cinsinden belirtin. İstenen kırma boyutuna göre bıçak ve elek seçilebilir."
       ],
       "applications.html": [
         "Anahtar Teslim Plastik Yardımcı Sistemler | Çin Fabrika",
@@ -488,8 +488,8 @@
         "BoYuan'ın Huizhou, Çin'deki 35.000 m² tesisini keşfedin (2006): yılda 15.000+ ünite, 3.600 stok, 24s yük testi, CE & ISO9001, direkt fiyat."
       ],
       "resources/index.html": [
-        "16 MTC, Chiller ve Kırma Mühendislik Rehberi | BoYuan",
-        "16 pratik mühendislik rehberi: kW & HP hesaplama formülleri, su vs. yağ karşılaştırması, alarm çözümleri ve 380V 50Hz ihracat voltaj rehberi."
+        "Plastik enjeksiyon yardımcı ekipman seçim rehberi | BoYuan",
+        "Sulu ve yağlı kalıp şartlandırıcılar · Hava ve su soğutmalı endüstriyel chiller · Yolluk ve plastik fireleri için kırma makineleri"
       ],
       "resources/water-vs-oil-mtc-guide.html": [
         "Su (180°C) vs. Yağ (350°C) Kalıp Şartlandırıcı Rehberi",
@@ -499,6 +499,239 @@
         "2026 Çin Fabrika Fiyat Listesi & 1 Saatte Teklif | BoYuan",
         "1 saatte Çin fabrika direkt fiyatı alın: MTC $400, chiller $350, kırma $300, ağır hizmet $800 USD'den başlayan. WhatsApp, 380V 50Hz CE destek."
       ]
+    }
+  },
+  "buyer_copy": {
+    "zh": {
+      "cta": "微信咨询选型与报价",
+      "catalog": "微信索取产品目录",
+      "pdf": "微信索取参数表",
+      "question": "选型报价需要提供哪些参数？",
+      "guide": "模温机、冷水机与粉碎机选型指南",
+      "leads": {
+        "index.html": "模具升温慢、冷却时间长，还是水口料不好回收？按现场工况对比机型，微信联系博远工程师核对参数。",
+        "products/mold-temperature-controller.html": "提供模具重量、目标模温和预热时间，先估算加热功率，再结合模具水路核对泵的流量和扬程。",
+        "products/industrial-chiller.html": "选型时请注明车间最高温度、进出水温度和流量。现场有冷却塔的，还可对比水冷机组的配置。",
+        "products/plastic-granulator.html": "水口料、薄膜和厚壁胶头适用的刀型不同。请提供材料、最大进料尺寸和每小时处理量，方便核对刀型和筛网。"
+      },
+      "headings": {
+        "index.html": "注塑模温机、工业冷水机与塑料粉碎机",
+        "products/mold-temperature-controller.html": "水式与油式模温机",
+        "products/industrial-chiller.html": "风冷式与水冷式工业冷水机",
+        "products/plastic-granulator.html": "机边粉碎机与集中式塑料破碎机"
+      },
+      "mtc": "模具重量 m（kg），材料比热 c（kJ/kg·℃），温升 ΔT（℃），预热时间 t（分钟）。按工况选择热损失系数 K。",
+      "chiller": "按产量估算时，M 为每小时用料量（kg/h），Δh 为单位质量散热量（kJ/kg）。按锁模力估算时，T 为所有注塑机的锁模力合计（吨）。计算器再按环境温度、出水温度和冷却方式修正。"
+    },
+    "en": {
+      "cta": "Get a sizing quote",
+      "catalog": "Request a catalog and price list",
+      "pdf": "Request a datasheet",
+      "question": "What information do I need for a quote?",
+      "guide": "Equipment sizing guides for plastics processing",
+      "leads": {
+        "index.html": "Compare mold heating, process cooling and granulation equipment for your line. Send your operating conditions for a model recommendation and factory quote.",
+        "products/mold-temperature-controller.html": "Share the mold weight, target temperature and warm-up time to estimate heater power. Include circuit pressure drop so we can check pump sizing.",
+        "products/industrial-chiller.html": "Specify peak ambient temperature, water flow and supply and return temperatures. If you have a cooling tower, include its water temperature.",
+        "products/plastic-granulator.html": "Send the resin type, largest scrap dimensions and throughput in kg/h. Include the desired regrind size to help us match the rotor and screen."
+      },
+      "headings": {
+        "index.html": "Mold Temperature Controllers and Chillers for Plastics",
+        "products/mold-temperature-controller.html": "Water and Oil Mold Temperature Controllers",
+        "products/industrial-chiller.html": "Air-Cooled and Water-Cooled Industrial Chillers",
+        "products/plastic-granulator.html": "Plastic Granulators for Sprues, Runners and Scrap"
+      },
+      "mtc": "Use mold mass m (kg), specific heat c (kJ/kg·°C), temperature rise ΔT (°C) and warm-up time t in minutes. Choose heat loss factor K for the setup.",
+      "chiller": "M is resin throughput (kg/h) and Δh is heat removed (kJ/kg). Alternatively, use total press clamping force T in metric tons. The estimate is then adjusted for ambient temperature, outlet temperature and cooling method."
+    },
+    "ko": {
+      "cta": "선정 및 견적 문의",
+      "catalog": "카탈로그 및 가격표 요청",
+      "pdf": "사양서 요청",
+      "question": "견적을 받으려면 어떤 정보가 필요한가요?",
+      "guide": "사출 주변기기 선정 가이드",
+      "leads": {
+        "index.html": "사출기별로 금형 예열과 냉각에 필요한 용량을 비교해 보세요. 사용 조건을 알려 주시면 적합한 모델과 견적을 안내해 드립니다.",
+        "products/mold-temperature-controller.html": "금형 중량과 목표 온도, 예열 시간을 알려 주세요. 히터 용량을 계산하고 금형 유로에 맞는 펌프 유량과 양정을 확인합니다.",
+        "products/industrial-chiller.html": "작업장 최고 온도와 냉수 입출구 온도, 유량을 알려 주세요. 냉각탑 사용 여부에 따라 공랭식과 수랭식을 비교할 수 있습니다.",
+        "products/plastic-granulator.html": "러너와 스프루의 재질, 최대 크기, 시간당 처리량을 알려 주세요. 원하는 분쇄 입도에 맞춰 칼날과 스크린을 검토합니다."
+      },
+      "headings": {
+        "index.html": "사출용 금형온도조절기·산업용 냉각기·분쇄기",
+        "products/mold-temperature-controller.html": "수식·유식 금형온도조절기",
+        "products/industrial-chiller.html": "공랭식·수랭식 산업용 냉각기",
+        "products/plastic-granulator.html": "사출기 옆 소형 분쇄기와 중앙집중식 분쇄기"
+      },
+      "mtc": "금형 중량 m(kg), 비열 c(kJ/kg·°C), 온도 상승폭 ΔT(°C), 예열 시간 t(분)를 사용합니다. 작업 조건에 따라 열손실 계수 K를 선택하세요.",
+      "chiller": "M은 수지 처리량(kg/h), Δh는 단위 질량당 제거 열량(kJ/kg)입니다. 또는 사출기의 총 형체력 T(톤)를 사용합니다. 주변 온도, 출수 온도와 냉각 방식에 따라 보정합니다."
+    },
+    "es": {
+      "cta": "Solicitar cotización",
+      "catalog": "Pedir catálogo y lista de precios",
+      "pdf": "Solicitar ficha técnica",
+      "question": "¿Qué datos necesito para cotizar un equipo?",
+      "guide": "Guías de selección para inyección de plástico",
+      "leads": {
+        "index.html": "Compare equipos para controlar la temperatura del molde, enfriar el proceso y recuperar coladas. Indique el voltaje y la frecuencia de su planta para cotizar.",
+        "products/mold-temperature-controller.html": "Indique el peso del molde, la temperatura de trabajo y el tiempo de calentamiento. Con la caída de presión del circuito podemos dimensionar la bomba.",
+        "products/industrial-chiller.html": "Comparta el caudal, las temperaturas de suministro y retorno y la temperatura ambiente máxima. Indique si la planta cuenta con torre de enfriamiento.",
+        "products/plastic-granulator.html": "Indique la resina, el tamaño máximo de las piezas y los kg/h que procesa. El tamaño del material molido que necesita orienta la selección de la criba."
+      },
+      "headings": {
+        "index.html": "Termorreguladores, chillers y molinos para inyección de plástico",
+        "products/mold-temperature-controller.html": "Termorreguladores de moldes de agua y aceite",
+        "products/industrial-chiller.html": "Chillers industriales enfriados por aire o agua",
+        "products/plastic-granulator.html": "Molinos para coladas y residuos plásticos"
+      },
+      "mtc": "Use la masa del molde m (kg), el calor específico c (kJ/kg·°C), el aumento de temperatura ΔT (°C) y el tiempo t en minutos. Elija el factor de pérdidas K.",
+      "chiller": "M es el consumo de resina (kg/h) y Δh el calor extraído (kJ/kg). También puede usar la fuerza de cierre total T en toneladas. Se ajusta por temperatura ambiente, temperatura de salida y tipo de enfriamiento."
+    },
+    "vi": {
+      "cta": "Nhận tư vấn và báo giá",
+      "catalog": "Yêu cầu catalogue và bảng giá",
+      "pdf": "Nhận bảng thông số",
+      "question": "Cần cung cấp thông tin gì để nhận báo giá?",
+      "guide": "Hướng dẫn chọn thiết bị phụ trợ ép nhựa",
+      "leads": {
+        "index.html": "Chọn thiết bị gia nhiệt khuôn, làm lạnh nước và băm cuống nhựa cho xưởng ép. Gửi thông số máy qua Zalo để được tư vấn và báo giá.",
+        "products/mold-temperature-controller.html": "Cho biết khối lượng khuôn, nhiệt độ cần đạt và thời gian gia nhiệt. Thông số đường nước trong khuôn giúp xác định lưu lượng và cột áp bơm.",
+        "products/industrial-chiller.html": "Gửi lưu lượng, nhiệt độ nước cấp và hồi cùng nhiệt độ cao nhất trong xưởng. Vui lòng cho biết xưởng đã có tháp giải nhiệt chưa.",
+        "products/plastic-granulator.html": "Cho biết loại nhựa, kích thước cuống nhựa lớn nhất và năng suất cần đạt theo kg/giờ. Kích thước hạt sau băm giúp chọn lưới sàng."
+      },
+      "headings": {
+        "index.html": "Máy điều nhiệt khuôn, chiller và máy băm nhựa",
+        "products/mold-temperature-controller.html": "Máy điều nhiệt khuôn dùng nước hoặc dầu",
+        "products/industrial-chiller.html": "Máy làm lạnh nước công nghiệp giải nhiệt gió và nước",
+        "products/plastic-granulator.html": "Máy băm nhựa cạnh máy ép và máy băm trung tâm"
+      },
+      "mtc": "Dùng khối lượng khuôn m (kg), nhiệt dung riêng c (kJ/kg·°C), độ tăng nhiệt ΔT (°C) và thời gian t tính bằng phút. Chọn hệ số tổn thất nhiệt K.",
+      "chiller": "M là lượng nhựa (kg/h), Δh là nhiệt lượng cần lấy đi (kJ/kg). Có thể dùng tổng lực kẹp T (tấn). Kết quả được hiệu chỉnh theo nhiệt độ môi trường, nhiệt độ nước ra và cách giải nhiệt."
+    },
+    "th": {
+      "cta": "ขอคำแนะนำและใบเสนอราคา",
+      "catalog": "ขอแคตตาล็อกและราคา",
+      "pdf": "ขอเอกสารสเปก",
+      "question": "ต้องแจ้งข้อมูลอะไรบ้างเพื่อขอใบเสนอราคา",
+      "guide": "คู่มือเลือกอุปกรณ์สำหรับงานฉีดพลาสติก",
+      "leads": {
+        "index.html": "เลือกเครื่องทำความร้อนแม่พิมพ์ ระบบน้ำเย็น และเครื่องบดเศษพลาสติกให้เหมาะกับไลน์ฉีด ส่งสเปกผ่าน LINE เพื่อขอใบเสนอราคา",
+        "products/mold-temperature-controller.html": "แจ้งน้ำหนักแม่พิมพ์ อุณหภูมิเป้าหมาย และเวลาอุ่นแม่พิมพ์ เพื่อประเมินกำลังฮีตเตอร์และเลือกปั๊มให้เหมาะกับทางเดินน้ำ",
+        "products/industrial-chiller.html": "แจ้งอุณหภูมิสูงสุดในโรงงาน อุณหภูมิน้ำจ่ายและน้ำกลับ รวมถึงอัตราการไหลและการมีหอหล่อเย็น",
+        "products/plastic-granulator.html": "แจ้งชนิดพลาสติก ขนาดเศษชิ้นงานที่ใหญ่ที่สุด และปริมาณที่ต้องบดต่อชั่วโมง เพื่อเลือกใบมีดและขนาดรูตะแกรง"
+      },
+      "headings": {
+        "index.html": "เครื่องควบคุมอุณหภูมิแม่พิมพ์ ชิลเลอร์ และเครื่องบดพลาสติก",
+        "products/mold-temperature-controller.html": "เครื่องควบคุมอุณหภูมิแม่พิมพ์แบบน้ำและน้ำมัน",
+        "products/industrial-chiller.html": "ชิลเลอร์อุตสาหกรรมระบายความร้อนด้วยลมหรือน้ำ",
+        "products/plastic-granulator.html": "เครื่องบดพลาสติกข้างเครื่องฉีดและแบบรวมศูนย์"
+      },
+      "mtc": "ใช้มวลแม่พิมพ์ m (kg) ความร้อนจำเพาะ c (kJ/kg·°C) อุณหภูมิที่เพิ่มขึ้น ΔT (°C) และเวลา t เป็นนาที เลือกตัวคูณการสูญเสียความร้อน K",
+      "chiller": "M คือปริมาณพลาสติก (kg/h) และ Δh คือความร้อนที่ต้องดึงออก (kJ/kg) หรือใช้แรงปิดแม่พิมพ์รวม T (ตัน) ปรับค่าตามอุณหภูมิแวดล้อม อุณหภูมิน้ำออก และวิธีระบายความร้อน"
+    },
+    "id": {
+      "cta": "Minta penawaran",
+      "catalog": "Minta katalog dan daftar harga",
+      "pdf": "Minta spesifikasi",
+      "question": "Data apa yang diperlukan untuk penawaran harga?",
+      "guide": "Panduan memilih mesin pendukung injeksi plastik",
+      "leads": {
+        "index.html": "Bandingkan mesin pemanas cetakan, pendingin air dan penggiling sisa plastik untuk lini injeksi Anda. Kirim data produksi untuk mendapatkan rekomendasi dan harga.",
+        "products/mold-temperature-controller.html": "Sampaikan berat cetakan, suhu target dan waktu pemanasan. Data hambatan aliran di saluran cetakan membantu menentukan kapasitas pompa.",
+        "products/industrial-chiller.html": "Kirim suhu tertinggi di area produksi, debit air serta suhu air masuk dan keluar. Sebutkan apakah pabrik sudah memiliki menara pendingin.",
+        "products/plastic-granulator.html": "Sebutkan jenis plastik, ukuran potongan terbesar dan kapasitas dalam kg/jam. Ukuran cacahan yang diinginkan membantu menentukan saringan."
+      },
+      "headings": {
+        "index.html": "Pengontrol suhu cetakan, chiller dan mesin pencacah plastik",
+        "products/mold-temperature-controller.html": "Pengontrol suhu cetakan tipe air dan oli",
+        "products/industrial-chiller.html": "Chiller industri berpendingin udara atau air",
+        "products/plastic-granulator.html": "Mesin pencacah plastik untuk sisa injeksi"
+      },
+      "mtc": "Gunakan massa cetakan m (kg), kalor jenis c (kJ/kg·°C), kenaikan suhu ΔT (°C) dan waktu t dalam menit. Pilih faktor kehilangan panas K.",
+      "chiller": "M adalah konsumsi resin (kg/jam) dan Δh adalah kalor yang dibuang (kJ/kg). Alternatifnya, gunakan gaya jepit total T (ton). Hasil disesuaikan dengan suhu sekitar, suhu air keluar dan metode pendinginan."
+    },
+    "ms": {
+      "cta": "Minta sebut harga",
+      "catalog": "Minta katalog dan senarai harga",
+      "pdf": "Minta helaian spesifikasi",
+      "question": "Apakah maklumat yang diperlukan untuk sebut harga?",
+      "guide": "Panduan memilih mesin sokongan pengacuan suntikan",
+      "leads": {
+        "index.html": "Bandingkan peralatan untuk memanaskan acuan, menyejukkan proses dan mengisar lebihan plastik. Kongsi keadaan operasi kilang untuk mendapatkan sebut harga.",
+        "products/mold-temperature-controller.html": "Nyatakan berat acuan, suhu sasaran dan tempoh pemanasan. Maklumat saluran acuan membantu menentukan kadar aliran dan tekanan pam.",
+        "products/industrial-chiller.html": "Nyatakan suhu maksimum ruang pengeluaran, kadar aliran serta suhu air bekalan dan balik. Maklumkan jika kilang mempunyai menara penyejuk.",
+        "products/plastic-granulator.html": "Nyatakan jenis resin, saiz bahan terbesar dan kapasiti dalam kg/jam. Saiz kisaran yang dikehendaki membantu menentukan jenis pisau dan saiz ayak."
+      },
+      "headings": {
+        "index.html": "Pengawal suhu acuan, penyejuk air dan mesin pengisar plastik",
+        "products/mold-temperature-controller.html": "Pengawal suhu acuan jenis air dan minyak",
+        "products/industrial-chiller.html": "Penyejuk air industri jenis sejukan udara dan air",
+        "products/plastic-granulator.html": "Mesin pengisar plastik untuk lebihan pengacuan"
+      },
+      "mtc": "Gunakan jisim acuan m (kg), haba tentu c (kJ/kg·°C), kenaikan suhu ΔT (°C) dan masa t dalam minit. Pilih faktor kehilangan haba K.",
+      "chiller": "M ialah penggunaan resin (kg/jam) dan Δh ialah haba yang disingkirkan (kJ/kg). Anda juga boleh menggunakan jumlah daya pengapit T (tan). Anggaran dilaraskan mengikut suhu sekitar, suhu air keluar dan kaedah penyejukan."
+    },
+    "hi": {
+      "cta": "मॉडल और कीमत पूछें",
+      "catalog": "कैटलॉग और मूल्य सूची मँगाएँ",
+      "pdf": "स्पेसिफिकेशन मँगाएँ",
+      "question": "कोटेशन के लिए कौन सी जानकारी भेजें?",
+      "guide": "इंजेक्शन मोल्डिंग मशीन के लिए उपकरण चयन गाइड",
+      "leads": {
+        "index.html": "अपने इंजेक्शन मोल्डिंग प्लांट के लिए मशीनें चुनें। कोटेशन के लिए उत्पादन क्षमता और बिजली सप्लाई की जानकारी भेजें, जैसे 415 V, 50 Hz।",
+        "products/mold-temperature-controller.html": "हीटर की क्षमता तय करने के लिए मोल्ड का वजन, लक्ष्य तापमान और गर्म होने का समय बताएँ। पंप चुनने के लिए कूलिंग चैनल का विवरण भेजें।",
+        "products/industrial-chiller.html": "गर्मियों में प्लांट का अधिकतम तापमान, पानी का फ्लो और सप्लाई व रिटर्न का तापमान बताएँ। कूलिंग टावर उपलब्ध हो तो उसकी जानकारी भी दें।",
+        "products/plastic-granulator.html": "प्लास्टिक का प्रकार, सबसे बड़े टुकड़े का आकार और प्रति घंटे की मात्रा किलोग्राम में बताएँ। तैयार दाने के आकार से जाली चुनने में मदद मिलती है।"
+      },
+      "headings": {
+        "index.html": "मोल्ड टेम्परेचर कंट्रोलर, इंडस्ट्रियल चिलर और प्लास्टिक ग्राइंडर",
+        "products/mold-temperature-controller.html": "वॉटर और ऑयल टाइप मोल्ड टेम्परेचर कंट्रोलर",
+        "products/industrial-chiller.html": "एयर कूल्ड और वॉटर कूल्ड इंडस्ट्रियल चिलर",
+        "products/plastic-granulator.html": "प्लास्टिक स्क्रैप और रनर के लिए ग्राइंडर"
+      },
+      "mtc": "मोल्ड का द्रव्यमान m (kg), विशिष्ट ऊष्मा c (kJ/kg·°C), तापमान वृद्धि ΔT (°C) और समय t मिनट में लें। ऊष्मा हानि का गुणांक K चुनें।",
+      "chiller": "M रेज़िन की खपत (kg/h) और Δh निकाली जाने वाली ऊष्मा (kJ/kg) है। विकल्प के तौर पर कुल क्लैंपिंग फ़ोर्स T (टन) लें। परिवेश, आउटलेट तापमान और कूलिंग विधि के अनुसार अनुमान समायोजित होता है।"
+    },
+    "ar": {
+      "cta": "اطلب عرض سعر",
+      "catalog": "اطلب الكتالوج وقائمة الأسعار",
+      "pdf": "اطلب المواصفات الفنية",
+      "question": "ما البيانات المطلوبة للحصول على عرض سعر؟",
+      "guide": "دليل اختيار معدات حقن البلاستيك",
+      "leads": {
+        "index.html": "اختر معدات تسخين القوالب وتبريد خطوط الحقن وجرش مخلفات البلاستيك. أرسل ظروف التشغيل ودرجة حرارة المصنع صيفًا للحصول على عرض سعر.",
+        "products/mold-temperature-controller.html": "أرسل وزن القالب ودرجة الحرارة المطلوبة ومدة التسخين لتقدير قدرة السخان. تساعد بيانات قنوات القالب في تحديد تدفق المضخة وضغطها.",
+        "products/industrial-chiller.html": "اذكر أعلى درجة حرارة صيفية عند موقع التركيب ودرجة حرارة مياه التغذية والرجوع ومعدل التدفق. أخبرنا إن كان لديك برج تبريد.",
+        "products/plastic-granulator.html": "حدد نوع البلاستيك وأبعاد أكبر قطعة والكمية بالكيلوغرام في الساعة. يساعد حجم الحبيبات المطلوب في اختيار الشفرات وفتحات الغربال."
+      },
+      "headings": {
+        "index.html": "أجهزة التحكم بحرارة القوالب ومبردات المياه وكسارات البلاستيك",
+        "products/mold-temperature-controller.html": "أجهزة التحكم بدرجة حرارة القوالب بالماء أو الزيت",
+        "products/industrial-chiller.html": "مبردات مياه صناعية بتبريد هوائي أو مائي",
+        "products/plastic-granulator.html": "كسارات البلاستيك لمخلفات الحقن"
+      },
+      "mtc": "استخدم كتلة القالب m بالكيلوغرام والحرارة النوعية c بوحدة kJ/kg·°C وفرق الحرارة ΔT بالدرجة المئوية والزمن t بالدقائق. اختر معامل الفقد الحراري K.",
+      "chiller": "يمثل M استهلاك البلاستيك بالكيلوغرام في الساعة ويمثل Δh الحرارة المسحوبة بوحدة kJ/kg. يمكن استخدام مجموع قوى الإغلاق T بالطن. تُعدّل النتيجة حسب حرارة الجو وحرارة مياه الخروج وطريقة التبريد."
+    },
+    "tr": {
+      "cta": "Teklif alın",
+      "catalog": "Katalog ve fiyat listesi isteyin",
+      "pdf": "Teknik föy isteyin",
+      "question": "Teklif almak için hangi bilgileri iletmeliyim?",
+      "guide": "Plastik enjeksiyon yardımcı ekipman seçim rehberi",
+      "leads": {
+        "index.html": "Enjeksiyon hattınız için kalıp ısıtma, proses soğutma ve yolluk kırma ekipmanlarını karşılaştırın. Model ve fiyat teklifi için çalışma koşullarınızı paylaşın.",
+        "products/mold-temperature-controller.html": "Isıtıcı gücünü belirlemek için kalıp ağırlığını, hedef sıcaklığı ve ısıtma süresini belirtin. Pompa seçimi için kalıp kanallarındaki basınç kaybını paylaşın.",
+        "products/industrial-chiller.html": "Tesisin en yüksek ortam sıcaklığını, su debisini, gidiş ve dönüş sıcaklıklarını iletin. Soğutma kuleniz varsa belirtin.",
+        "products/plastic-granulator.html": "Plastik türünü, en büyük parçanın ölçülerini ve saatlik kapasiteyi kg cinsinden belirtin. İstenen kırma boyutuna göre bıçak ve elek seçilebilir."
+      },
+      "headings": {
+        "index.html": "Kalıp şartlandırıcılar, endüstriyel chiller ve plastik kırma makineleri",
+        "products/mold-temperature-controller.html": "Sulu ve yağlı kalıp şartlandırıcılar",
+        "products/industrial-chiller.html": "Hava ve su soğutmalı endüstriyel chiller",
+        "products/plastic-granulator.html": "Yolluk ve plastik fireleri için kırma makineleri"
+      },
+      "mtc": "Kalıp kütlesi m (kg), özgül ısı c (kJ/kg·°C), sıcaklık artışı ΔT (°C) ve dakika cinsinden süre t kullanılır. Isı kaybı katsayısı K değerini seçin.",
+      "chiller": "M hammadde tüketimini (kg/sa), Δh uzaklaştırılan ısıyı (kJ/kg) gösterir. Alternatif olarak toplam kapama kuvveti T (ton) kullanılır. Sonuç ortam ve çıkış suyu sıcaklığına ve soğutma yöntemine göre düzeltilir."
     }
   }
 }

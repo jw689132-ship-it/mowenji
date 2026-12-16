@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/styles.css?v=20261222">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261223">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BoYuan">
   <meta property="og:locale" content="zh_CN">
@@ -276,8 +276,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">本计算器背后的热力学工程公式</h2>
-        <p>将模具从初始环境温度（T₁）加热至目标工作温度（T₂）所需的基准显热按公式 Q = m × c × ΔT 计算，其中 m 为模具总质量（kg），c 为模具合金比热容（P20/H13 模具钢取 0.46 kJ/kg·°C，铝合金取 0.90 kJ/kg·°C，铍铜取 0.42 kJ/kg·°C），ΔT = T₂ − T₁。将总热量 Q（kJ）除以期望升温秒数即可得到理论净加热功率：P_raw (kW) = (m × c × ΔT) / (t × 60)。</p>
-        <p>鉴于实际注塑与压铸机台会持续向模板传导以及向空气辐射和对流散热，我们的选型引擎将 P_raw 乘以安全系数（标准带隔热板注塑模取 1.25×，敞开模板或高温压铸模取 1.35×），随后向上圆整至 BoYuan 标准加热功率档位（6 kW 至 72 kW）。同时同步核算最低循环泵流量（L/min），确保模具进出水温差 ΔT 控制在 2°C–3°C 内并在冷却水路内维持充分湍流（雷诺数 Re &gt; 4,000），实现模腔均匀升降温。</p>
+        <p>模具重量 m（kg），材料比热 c（kJ/kg·℃），温升 ΔT（℃），预热时间 t（分钟）。按工况选择热损失系数 K。</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">冷水机冷量选型计算器 →</a></p>
       </div>
     </section>

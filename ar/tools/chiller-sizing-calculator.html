@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261222">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261223">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BoYuan">
   <meta property="og:locale" content="ar_SA">
@@ -300,8 +300,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">منهجية حساب سعة التشيلر والتخفيض للحرارة المحيطة العالية</h2>
-        <p>في وضع الإنتاجية (Throughput Mode)، يُشتق حمل التبريد مباشرةً من الحرارة المسحوبة من البوليمر: Q_load (kW) = (ṁ × Δh) / 3,600، حيث ṁ الإنتاجية الساعية للبلاستيك (kg/h) وΔh تغير المحتوى الحراري للخامة من حقن المصهور إلى الإخراج (يتراوح من ~340 kJ/kg لخامات ABS/PS غير المتبلورة حتى ~520 kJ/kg لخامات PP/HDPE شبه البلورية). أما في وضع قوة الغلق (Press Tonnage Mode)، فيطبق محركنا نسبة حمل حراري معايرة صناعيًا لقوة الغلق مرجَّحة بفئة الخامة وعدد الماكينات المتصلة، ثم يضيف هامشًا هندسيًا 20% لمبردات الزيت الهيدروليكي وفواقد المواسير المعزولة وحرارة محرك المضخة.</p>
-        <p>تُنشر التصنيفات الاسمية للتشيلرات عند هواء محيط 35°C ومخرج مياه مبردة 7°C–12°C. وعندما تصعد حرارة الورشة إلى 45°C–48°C في جنوب شرق آسيا أو المكسيك أو الهند أو الشرق الأوسط، يرتفع ضغط التكثيف بحدة ويخفض صافي التبريد بنسبة 15%–25%—فيما يخفض مخرج المياه المنخفض 5°C سعة المبخر بنحو ~15% إضافية. وتطبّق حاسبتنا تلقائيًا معاملات التخفيض لكل من الحرارة المحيطة وحرارة المخرج، لتطابق حملك مع التشيلرات الصندوقية AC/WC أو التشيلرات الحلزونية المركزية أو وحدات BoYuan AC-T48 المدارية.</p>
+        <p>يمثل M استهلاك البلاستيك بالكيلوغرام في الساعة ويمثل Δh الحرارة المسحوبة بوحدة kJ/kg. يمكن استخدام مجموع قوى الإغلاق T بالطن. تُعدّل النتيجة حسب حرارة الجو وحرارة مياه الخروج وطريقة التبريد.</p><p dir="ltr"><strong>Q₁ (kW) = M × Δh × 1.25 / 3600</strong></p><p dir="ltr"><strong>Q₂ (kW) = T × 2.9 / 60</strong></p>
         <p style="margin-top:18px;"><a href="mtc-power-calculator.html" class="text-link">حاسبة قدرة التسخين (kW) لجهاز التحكم بحرارة القوالب →</a></p>
       </div>
     </section>

@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261222">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261223">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BoYuan">
   <meta property="og:locale" content="tr_TR">
@@ -278,8 +278,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">Bu Hesaplayıcının Arkasındaki Mühendislik Formülü</h2>
-        <p>Bir kalıbı ortam sıcaklığından (T₁) çalışma set değerine (T₂) çıkarmak için gereken temel duyulur ısı Q = m × c × ΔT formülüyle hesaplanır; burada m kg cinsinden toplam kalıp kütlesi, c kalıp alaşımının özgül ısı kapasitesi (P20/H13 takım çeliği için 0,46 kJ/kg·°C, alüminyum için 0,90 kJ/kg·°C veya berilyum bakır için 0,42 kJ/kg·°C) ve ΔT = T₂ − T₁'dir. Toplam enerji Q'yu (kJ) istediğiniz ısınma süresi t'ye (saniye) bölmek kilovat cinsinden ham ısıtma gücünü verir: P_raw (kW) = (m × c × ΔT) / (t × 60).</p>
-        <p>Gerçek kalıplama makineleri radyasyon, konveksiyon ve makine plakalarına iletim yoluyla sürekli ısı kaybettiğinden boyutlandırma motorumuz P_raw değerini standart izoleli enjeksiyon kalıpları için 1,25× veya açık plakalar ile yüksek sıcaklık metal enjeksiyon kalıpları için 1,35× emniyet faktörüyle çarpar ve bir sonraki standart BoYuan ısıtıcı kademesine (6 kW ila 72 kW) yukarı yuvarlar. Pompa debisi (L/min) ise göz duvarlarının eşit ısınıp soğuması için gidiş-dönüş ΔT farkını 2°C–3°C içinde tutacak ve kalıp soğutma devrelerinde türbülanslı akışı (Reynolds sayısı Re &gt; 4.000) koruyacak şekilde eşzamanlı hesaplanır.</p>
+        <p>Kalıp kütlesi m (kg), özgül ısı c (kJ/kg·°C), sıcaklık artışı ΔT (°C) ve dakika cinsinden süre t kullanılır. Isı kaybı katsayısı K değerini seçin.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">Chiller Kapasite Hesaplayıcı →</a></p>
       </div>
     </section>

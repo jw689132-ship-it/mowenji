@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/styles.css?v=20261222">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261223">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BoYuan">
   <meta property="og:locale" content="zh_CN">
@@ -297,8 +297,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">冷水机选型计算方法与高温环境衰减修正说明</h2>
-        <p>在“按塑料产量计算”模式下，冷负荷直接依据树脂放热量导出：Q_load (kW) = (ṁ × Δh) / 3,600，其中 ṁ 为每小时塑料吞吐量（kg/h），Δh 为熔体注射至脱模顶出的树脂焓变（非结晶 ABS/PS 约 340 kJ/kg，半结晶 PP/HDPE 高达约 520 kJ/kg）。在“按锁模力计算”模式下，系统采用经行业验证并按树脂类别与联机台数加权的锁模力热负荷系数，同时叠加 20% 工程安全裕量以覆盖液压油冷、保温管路冷损及水泵电机发热。</p>
-        <p>行业名义冷水机冷量均按 35°C 环温与 7°C–12°C 出水标定。当东南亚、墨西哥、印度或中东夏季车间气温升至 45°C–48°C 时，冷凝压力急剧升高并使净制冷量衰减 15%–25%；而 5°C 低温出水还会令蒸发器冷量额外下降约 15%。本计算器自动叠加环温与低温出水双重衰减修正，将您的工况精准匹配至标准 AC/WC 箱式冷水机、中央螺杆式冷水机或 BoYuan AC-T48 热带高温冷水机。</p>
+        <p>按产量估算时，M 为每小时用料量（kg/h），Δh 为单位质量散热量（kJ/kg）。按锁模力估算时，T 为所有注塑机的锁模力合计（吨）。计算器再按环境温度、出水温度和冷却方式修正。</p><p dir="ltr"><strong>Q₁ (kW) = M × Δh × 1.25 / 3600</strong></p><p dir="ltr"><strong>Q₂ (kW) = T × 2.9 / 60</strong></p>
         <p style="margin-top:18px;"><a href="mtc-power-calculator.html" class="text-link">模温机加热功率 (kW) 计算器 →</a></p>
       </div>
     </section>

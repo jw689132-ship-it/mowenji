@@ -1148,7 +1148,7 @@ def build_head_html(lang_info, page, title, desc, og_img, og_type, jsonld_obj, l
         lines.append(f'  <link href="{lang_info["font"]}" rel="stylesheet">')
     if lcp_preload_img and lcp_preload_img.endswith(".jpg"):
         lines.append(f'  <link rel="preload" as="image" href="{asset_prefix}assets/images/{lcp_preload_img[:-4]}.webp{IMG_V}" type="image/webp" fetchpriority="high">')
-    lines.append(f'  <link rel="stylesheet" href="{asset_prefix}assets/css/styles.css?v=20261222">')
+    lines.append(f'  <link rel="stylesheet" href="{asset_prefix}assets/css/styles.css?v=20261223">')
 
     img_w, img_h = IMG_DIMS.get(og_img, (1200, 896))
     abs_img = f"{BASE_URL}/assets/images/{og_img}"
@@ -1613,7 +1613,7 @@ def build_submodel_product_page(p, lang_info):
           <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;">
             <button type="button" data-quote="{esc_attr(tr(p['quote_label'], lang_code))}" class="btn btn-primary btn-lg">{esc_text(tr("Request Factory Quote →", lang_code))}</button>
             <a data-wa-msg="{esc_attr(tr(p['wa_msg'], lang_code))}" class="btn btn-wa btn-lg">{esc_text(tr("WhatsApp Engineer", lang_code))}</a>
-            <button type="button" data-quote="{esc_attr(tr(p['quote_label'], lang_code))} — PDF" class="btn btn-outline">⬇ {esc_text(tr("PDF Datasheet", lang_code))}</button>
+            <button type="button" data-quote="{esc_attr(tr(p['quote_label'], lang_code))} — PDF" class="btn btn-outline">{esc_text(SEO_11["buyer_copy"][lang_code]["pdf"])}</button>
           </div>
 
           <div class="mono text-xs muted" style="display:flex;flex-wrap:wrap;gap:16px;margin-top:20px;padding-top:16px;border-top:1px solid var(--rule);">
@@ -2059,7 +2059,11 @@ def build_tool_page(t, lang_info):
 
     other_tool = "chiller-sizing-calculator.html" if t["slug"] == "mtc-power-calculator" else "mtc-power-calculator.html"
     other_label = tr("Chiller Sizing Calculator" if t["slug"] == "mtc-power-calculator" else "MTC kW Power Calculator", lang_code)
-    formula_ps = "\n        ".join(f'<p>{esc_text(tr(p, lang_code))}</p>' for p in t["formula_paragraphs"])
+    heater = t["slug"] == "mtc-power-calculator"
+    method = SEO_11["buyer_copy"][lang_code]["mtc" if heater else "chiller"]
+    equations = (["P (kW) = m × c × ΔT × K / (60 × t)", "K = 1.25 / 1.35"]
+                 if heater else ["Q₁ (kW) = M × Δh × 1.25 / 3600", "Q₂ (kW) = T × 2.9 / 60"])
+    formula_ps = f'<p>{esc_text(method)}</p>' + "".join(f'<p dir="ltr"><strong>{eq}</strong></p>' for eq in equations)
     head_html = build_head_html(lang_info, page, title, desc, t["hero_img"], "website", jsonld)
     dir_attr = ' dir="rtl"' if lang_info["dir"] == "rtl" else ""
 
@@ -3388,6 +3392,45 @@ def extract_faqs_from_dom(root_node):
                 faqs.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}})
     return faqs
 
+def localize_buyer_copy(root, lang, page):
+    copy = SEO_11["buyer_copy"][lang]
+    if page == "resources/index.html":
+        find_first(root, lambda n: n.tag == "h1").children = [copy["guide"]]
+        return
+    if page not in copy["headings"]:
+        return
+    home = page == "index.html"
+    h1 = find_first(root, lambda n: n.tag == "h1")
+    h1.children = [copy["headings"][page]]
+    parent = find_first(root, lambda n: h1 in n.children)
+    lead = next(n for n in parent.children[parent.children.index(h1)+1:]
+                if isinstance(n, Node) and n.tag == "p")
+    lead.children = [copy["leads"][page]]
+    for btn in find_all(parent, lambda n: n.tag == "button" and n.get_attr("data-quote")):
+        if "PDF" in btn.text() or "PDF" in btn.get_attr("data-quote"):
+            btn.children = [copy["catalog" if home else "pdf"]]
+        elif "btn-lg" in (btn.get_attr("class") or "").split():
+            btn.children = [copy["cta"]]
+    if home:
+        if lang in ("vi", "th"):
+            actions = find_first(parent, lambda n: n.get_attr("class") == "hero-actions")
+            kind, title = ("zalo", "Mở mã QR Zalo") if lang == "vi" else ("line", "เปิด QR Code LINE")
+            qr = Node("button", [("type","button"), ("class","btn btn-ghost-dark"), ("data-qr-zoom",kind)])
+            qr.children = [title]
+            actions.children.append(qr)
+        faq = find_first(root, lambda n: n.get_attr("class") == "faq-list")
+        item = Node("details", [("class", "faq-item")])
+        summary, label, plus, answer = Node("summary"), Node("span"), Node("span", [("class","faq-plus")]), Node("p")
+        label.children, plus.children = [copy["question"]], ["+"]
+        summary.children = [label, plus]
+        for key in copy["leads"]:
+            if key != page:
+                link = Node("a", [("href", key), ("class","text-link")])
+                link.children = [copy["headings"][key]]
+                answer.children.extend([link, " — ", copy["leads"][key], " ", Node("br")])
+        item.children = [summary, answer]
+        faq.children.append(item)
+
 def build_core_jsonld(root_node, lang_info, page, title, desc):
     lang_code = lang_info["code"]
     hreflang = lang_info["hreflang"]
@@ -3720,6 +3763,7 @@ def generate_all():
                 translate_core_dom(root_node, BASE_LOCALES[lang_code])
 
             enhance_core_page_content(root_node, lang_code, page)
+            localize_buyer_copy(root_node, lang_code, page)
             upgrade_core_imgs_scripts_links(root_node, lang_code, page)
 
             head = find_first(root_node, lambda n: n.tag == "head")

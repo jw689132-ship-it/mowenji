@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261222">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261223">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BoYuan">
   <meta property="og:locale" content="en_US">
@@ -299,8 +299,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">Chiller Sizing Methodology &amp; High-Ambient Derating</h2>
-        <p>In Throughput Mode, cooling load is derived directly from polymer heat removal: Q_load (kW) = (ṁ × Δh) / 3,600, where ṁ is hourly plastic throughput (kg/h) and Δh is resin enthalpy change from melt injection to ejection (ranging from ~340 kJ/kg for amorphous ABS/PS up to ~520 kJ/kg for semi-crystalline PP/HDPE). In Press Tonnage Mode, the estimate uses 2.9 kW per 60 tons of combined clamping force. Throughput mode adds a 25% margin. Confirm resin properties and auxiliary loads with an engineer.</p>
-        <p>Nominal chiller ratings are published at 35°C ambient air and 7°C–12°C chilled water outlet. When workshop temperatures climb to 45°C–48°C across Southeast Asia, Mexico, India, or the Middle East, condensing pressure rises sharply and cuts net refrigeration output by 15%–25%—while a 5°C low-temperature outlet reduces evaporator capacity by an additional ~15%. Our calculator applies both ambient and outlet-temperature derating automatically, matching your duty to standard AC/WC box chillers, central screw chillers, or BoYuan AC-T48 tropicalized units.</p>
+        <p>M is resin throughput (kg/h) and Δh is heat removed (kJ/kg). Alternatively, use total press clamping force T in metric tons. The estimate is then adjusted for ambient temperature, outlet temperature and cooling method.</p><p dir="ltr"><strong>Q₁ (kW) = M × Δh × 1.25 / 3600</strong></p><p dir="ltr"><strong>Q₂ (kW) = T × 2.9 / 60</strong></p>
         <p style="margin-top:18px;"><a href="mtc-power-calculator.html" class="text-link">MTC kW Power Calculator →</a></p>
       </div>
     </section>
