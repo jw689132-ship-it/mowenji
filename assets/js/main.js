@@ -60,7 +60,19 @@
       window.dataLayer = window.dataLayer || [];
       window.gtag = function () { window.dataLayer.push(arguments); };
       window.gtag("js", new Date());
-      if (tr.ga4Id) window.gtag("config", tr.ga4Id);
+      if (tr.ga4Id) {
+        const page = new URL(location.origin + location.pathname.replace(/\/index\.html$/, "/"));
+        // Retain standard campaign identifiers only, never arbitrary query strings.
+        for (const [key, value] of new URLSearchParams(location.search)) {
+          if (/^(utm_(source|medium|campaign|id|content|term)|gclid|gbraid|wbraid)$/.test(key)
+              && /^[a-zA-Z0-9._ -]{1,120}$/.test(value) && !/\d{8,}/.test(value)) page.searchParams.set(key, value);
+        }
+        window.gtag("config", tr.ga4Id, {
+          page_location: page.href,
+          page_referrer: document.referrer ? new URL(document.referrer).origin : "",
+          allow_google_signals: false, allow_ad_personalization_signals: false
+        });
+      }
       if (tr.googleAdsId) window.gtag("config", tr.googleAdsId);
       const s = document.createElement("script");
       s.async = true;
@@ -105,7 +117,7 @@
     // Fire ViewContent on product detail pages & ad landing pages for Meta/TikTok retargeting
     const ktPageMeta = document.querySelector('meta[name="kt-page"]');
     const ktPage = ktPageMeta ? (ktPageMeta.getAttribute("content") || "") : "";
-    if (ktPage.startsWith("products/") || ktPage.startsWith("lp/")) {
+    if (ktPage !== "products/index.html" && (ktPage.startsWith("products/") || ktPage.startsWith("lp/"))) {
       const contentName = document.title || ktPage;
       const contentType = ktPage.startsWith("lp/") ? "landing_page" : "product";
       if (typeof window.fbq === "function") {
@@ -115,7 +127,7 @@
         window.ttq.track("ViewContent", { content_name: contentName, content_type: "product", content_id: ktPage });
       }
       if (typeof window.gtag === "function") {
-        window.gtag("event", "view_item", { item_id: ktPage, item_name: contentName, item_category: contentType, lang: getLang() });
+        window.gtag("event", "view_item", { items: [{ item_id: ktPage, item_name: contentName, item_category: contentType }], lang: getLang() });
       }
     }
   }
@@ -282,7 +294,7 @@
   /* ---------- 2. Conversion Tracking Hooks (GA4 / Google Ads / Meta / TikTok / Google Sheets) ---------- */
   function trackConversion(eventType, detail) {
     const attr = getAttribution();
-    const payload = Object.assign({ event_category: "lead", label: detail || "general", lang: getLang() }, attr);
+    const payload = { lang: getLang(), site_page: document.querySelector('meta[name="kt-page"]')?.content || "unknown" };
 
     if (typeof window.gtag === "function") {
       window.gtag("event", eventType, payload);
@@ -967,6 +979,12 @@
         const mailBody = encodeURIComponent(summaryText);
         const mailtoUrl = `mailto:${CFG.email || "lyl312849@gmail.com"}?subject=${mailSubject}&body=${mailBody}`;
 
+        // Keep private prefilled messages out of outbound link analytics.
+        form.addEventListener("click", (event) => {
+          const action = event.target.closest("[data-dispatch]")?.dataset.dispatch;
+          if (action === "waUrl") window.open(waUrl, "_blank", "noopener,noreferrer");
+          if (action === "mailtoUrl") window.location.href = mailtoUrl;
+        });
         // Save resilient local backup so buyer never loses typed details
         try {
           const hist = JSON.parse(localStorage.getItem("boyuan_lead_history") || "[]");
@@ -997,7 +1015,7 @@
                 <div class="form-ref-badge">Ref: ${escapeHtml(leadId)}</div>
                 <p class="text-sm muted" style="margin:8px 0 16px;">${escapeHtml(desc)}</p>
                 <div class="form-dispatch-actions">
-                  <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">${escapeHtml(cta)}</a>
+                  <button type="button" data-dispatch="waUrl" class="btn btn-wa btn-sm">${escapeHtml(cta)}</button>
                 </div>
               </div>
             `;
@@ -1010,8 +1028,8 @@
                 <div class="form-ref-badge">Ref: ${escapeHtml(leadId)}</div>
                 <p class="text-sm muted" style="margin:8px 0 12px;">Your details are pre-filled below. Tap WhatsApp or Email to send immediately to our Huizhou factory engineer (reply within 1 hour):</p>
                 <div class="form-dispatch-actions">
-                  <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">Send via WhatsApp (Fastest) →</a>
-                  <a href="${mailtoUrl}" class="btn btn-primary btn-sm">Send via Email (${escapeHtml(CFG.email)})</a>
+                  <button type="button" data-dispatch="waUrl" class="btn btn-wa btn-sm">Send via WhatsApp (Fastest) →</button>
+                  <button type="button" data-dispatch="mailtoUrl" class="btn btn-primary btn-sm">Send via Email (${escapeHtml(CFG.email)})</button>
                   <button type="button" class="form-copy-btn" data-copy-inquiry>Copy Details</button>
                 </div>
               </div>
@@ -1041,8 +1059,8 @@
               <div class="form-ref-badge">Ref: ${escapeHtml(leadId)}</div>
               <p class="text-sm muted" style="margin:8px 0 12px;">Receipt could not be confirmed. Send your request directly with the same reference:</p>
               <div class="form-dispatch-actions">
-                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">Send via WhatsApp →</a>
-                <a href="${mailtoUrl}" class="btn btn-primary btn-sm">Send via Email (${escapeHtml(CFG.email)})</a>
+                <button type="button" data-dispatch="waUrl" class="btn btn-wa btn-sm">Send via WhatsApp →</button>
+                <button type="button" data-dispatch="mailtoUrl" class="btn btn-primary btn-sm">Send via Email (${escapeHtml(CFG.email)})</button>
               </div>
             </div>
           `;

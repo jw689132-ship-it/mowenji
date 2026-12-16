@@ -62,7 +62,7 @@ window.SITE_CONFIG = {
 
   // 4. 广告与统计代码 ID【填入后自动注入加载，无需手动改 HTML】
   tracking: {
-    ga4Id: "",              // 例如: "G-XXXXXXXXXX"
+    ga4Id: "G-FWDPSBGR1K",              // 例如: "G-XXXXXXXXXX"
     googleAdsId: "",        // 例如: "AW-XXXXXXXXXX"
     googleAdsLeadLabel: "", // 例如: "AW-XXXXXXXXXX/xxxxxxxx"
     metaPixelId: "",        // 例如: "123456789012345"
