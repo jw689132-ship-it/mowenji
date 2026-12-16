@@ -3,7 +3,7 @@
 KronTherm Unified 10-Language Full-Site SEO Builder (Batch 1 + Batch 2)
 Builds:
   - 13 existing core/LP pages (upgraded with flagship FAQs, 20-model catalog, 16-guide KB, internal links)
-  - 20 specialized sub-model product pages (products/<slug>.html) with Product + AggregateOffer + FAQPage JSON-LD
+  - 20 specialized sub-model product pages (products/<slug>.html) with Product + FAQPage JSON-LD
   - 15 engineering selection & troubleshooting articles (resources/<slug>.html) with Article + FAQPage JSON-LD
   - 2 standalone interactive engineering calculators (tools/<slug>.html) when Batch 2 data is ready
   - 5 regional export market pages (markets/<slug>.html) when Batch 2 data is ready
@@ -973,6 +973,22 @@ def apply_boyuan_branding(html_str, lang_code):
             out = out.replace(old_z, new_z)
         out = re.sub(r"whatsapp|messenger", "微信", out, flags=re.I)
 
+    # Prefer directory links, preserving the relative base of every language.
+    out = re.sub(r'href="((?:\.\./|\./)*(?:[a-z-]+/)*)index\.html(?=["?#])',
+                 lambda m: 'href="' + (m[1] or './'), out)
+    out = re.sub(r'(<span class="kicker kicker--light">[^<]*)2005', r"\g<1>2006", out)
+    # Avoid attributing an unverified temperature to the installed case model.
+    out = re.sub(r'(<div class="case-equip">[^<]*MT-12W[^<（(]*)[（(][^<]*180°C[^<]*', r'\1', out)
+    if lang_code == "en":
+        out = out.replace("6 kW to 72 kW", "6 kW to 48 kW, depending on series")
+        out = out.replace("↓ Download 2026 Catalog &amp; Price List (PDF)", "Request Catalog &amp; Price List")
+        out = out.replace("⬇ PDF Datasheet", "Request PDF Datasheet")
+        out = out.replace("WhatsApp gives the fastest turnaround; company email is also supported.", "Enter a WhatsApp number or company email so we can reply.")
+        if 'type="email"' in out and 'kt-page" content="lp/' not in out:
+            out = out.replace('name="whatsapp" type="text" required', 'name="whatsapp" type="text"').replace('name="whatsapp" required', 'name="whatsapp"')
+        out = out.replace("WhatsApp (with country code) *", "WhatsApp (with country code)").replace("WhatsApp Number (with country code) *", "WhatsApp or enter email below").replace("WhatsApp / Phone *", "WhatsApp / Phone").replace("WhatsApp / Phone (with country code) *", "WhatsApp / Phone or email below").replace("Company Email (optional)", "Company Email")
+        out = out.replace("our engine applies an industry-calibrated clamping-force heat-load ratio weighted by resin class and connected press count, then adds a 20% engineering margin for hydraulic oil coolers, insulated piping losses, and pump motor heat.", "the estimate uses 2.9 kW per 60 tons of combined clamping force. Throughput mode adds a 25% margin. Confirm resin properties and auxiliary loads with an engineer.")
+        out = out.replace("time t (seconds)", "time t (minutes)")
     return out
 
 # Index products & guides by slug
@@ -1132,7 +1148,7 @@ def build_head_html(lang_info, page, title, desc, og_img, og_type, jsonld_obj, l
         lines.append(f'  <link href="{lang_info["font"]}" rel="stylesheet">')
     if lcp_preload_img and lcp_preload_img.endswith(".jpg"):
         lines.append(f'  <link rel="preload" as="image" href="{asset_prefix}assets/images/{lcp_preload_img[:-4]}.webp{IMG_V}" type="image/webp" fetchpriority="high">')
-    lines.append(f'  <link rel="stylesheet" href="{asset_prefix}assets/css/styles.css?v=20261221">')
+    lines.append(f'  <link rel="stylesheet" href="{asset_prefix}assets/css/styles.css?v=20261222">')
 
     img_w, img_h = IMG_DIMS.get(og_img, (1200, 896))
     abs_img = f"{BASE_URL}/assets/images/{og_img}"
@@ -1297,10 +1313,10 @@ def shared_footer_and_modals_html(lang_info, page, extra_scripts=None):
     btn_send = "提交询盘获取出厂报价 →" if lang_code == "zh" else tr("Submit Inquiry for Factory Quote →", lang_code)
     btn_wa_fast = "或直接 WhatsApp 联系工程师" if lang_code == "zh" else tr("Or Chat Directly on WhatsApp", lang_code)
 
-    scripts = [f'{site_root}assets/js/site-config.js?v=20261221']
+    scripts = [f'{site_root}assets/js/site-config.js?v=20261222']
     if lang_code not in ("en", "zh"):
         scripts.append(f'{site_root}assets/js/locales/{lang_code}.js')
-    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261221', f'{site_root}assets/js/main.js?v=20261221'])
+    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261222', f'{site_root}assets/js/main.js?v=20261222'])
     if extra_scripts:
         for es in extra_scripts:
             scripts.append(f'{site_root}{es}')
@@ -1511,17 +1527,6 @@ def build_submodel_product_page(p, lang_info):
             {"@type": "PropertyValue", "name": m[0], "value": m[1]} for m in p["metrics"]
         ]
     }
-    if lang_code != "zh":
-        prod_schema["offers"] = {
-            "@type": "AggregateOffer",
-            "priceCurrency": PRICES["currency"],
-            "lowPrice": str(PRICES[p["price_key"]]),
-            "offerCount": str(max(4, len(p.get("spec_rows", [])))),
-            "availability": "https://schema.org/InStock",
-            "itemCondition": "https://schema.org/NewCondition",
-            "seller": {"@type": "Organization", "@id": f"{BASE_URL}/#organization", "name": org_name},
-            "url": url
-        }
     jsonld = {
         "@context": "https://schema.org",
         "@graph": [
@@ -2132,7 +2137,7 @@ def build_tool_page(t, lang_info):
   </main>
 
   <script id="ktCalcConfig" type="application/json">{json.dumps(calc_cfg, ensure_ascii=False)}</script>
-{shared_footer_and_modals_html(lang_info, page, extra_scripts=["assets/js/calculators.js?v=20261221"])}
+{shared_footer_and_modals_html(lang_info, page, extra_scripts=["assets/js/calculators.js?v=20261222"])}
 </body>
 </html>
 '''
@@ -3018,10 +3023,10 @@ def build_lp_page(page, lang_info):
         wa_msg=lp["wa_msg"]
     )
 
-    scripts = [f'{site_root}assets/js/site-config.js?v=20261221']
+    scripts = [f'{site_root}assets/js/site-config.js?v=20261222']
     if lang_code not in ("en", "zh"):
         scripts.append(f'{site_root}assets/js/locales/{lang_code}.js')
-    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261221', f'{site_root}assets/js/main.js?v=20261221'])
+    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261222', f'{site_root}assets/js/main.js?v=20261222'])
     script_tags = "\n  ".join(f'<script src="{esc_attr(s)}" defer></script>' for s in scripts)
 
     if is_zh:
@@ -3475,17 +3480,6 @@ def build_core_jsonld(root_node, lang_info, page, title, desc):
             "countryOfOrigin": {"@type": "Country", "name": "China"},
             "additionalProperty": [{"@type": "PropertyValue", "name": k, "value": v} for k, v in ps["props"]]
         }
-        if lang_code != "zh":
-            prod_node["offers"] = {
-                "@type": "AggregateOffer",
-                "priceCurrency": PRICES["currency"],
-                "lowPrice": str(PRICES[ps["price_key"]]),
-                "offerCount": "6",
-                "availability": "https://schema.org/InStock",
-                "itemCondition": "https://schema.org/NewCondition",
-                "seller": {"@type": "Organization", "@id": f"{BASE_URL}/#organization", "name": org_name},
-                "url": url
-            }
         graph.append(prod_node)
         graph.append(make_faq_jsonld(B1_MASTER["flagship_faqs"][page], lang_code))
     elif page == "resources/water-vs-oil-mtc-guide.html":
@@ -3598,11 +3592,11 @@ def upgrade_core_imgs_scripts_links(root_node, lang_code, page):
             sc.set_attr("defer", None)
             src_v = sc.get_attr("src") or ""
             if src_v.endswith("assets/js/site-config.js"):
-                sc.set_attr("src", src_v + "?v=20261221")
+                sc.set_attr("src", src_v + "?v=20261222")
             elif src_v.endswith("assets/js/i18n.js"):
-                sc.set_attr("src", src_v + "?v=20261221")
+                sc.set_attr("src", src_v + "?v=20261222")
             elif src_v.endswith("assets/js/main.js"):
-                sc.set_attr("src", src_v + "?v=20261221")
+                sc.set_attr("src", src_v + "?v=20261222")
         if lang_code not in ("en", "zh"):
             locale_src = f"{site_root}assets/js/locales/{lang_code}.js"
             if not any(sc.get_attr("src") == locale_src for sc in scripts):
@@ -3905,12 +3899,7 @@ def generate_all():
         "Disallow: /_builder/",
         "Disallow: /AGENTS.md",
         "Disallow: /README.md",
-        "Disallow: /lp/",
-        "Disallow: /zh/lp/",
     ]
-    for li in LANGUAGES:
-        if li["code"] != ROOT_LANG:
-            rb_lines.append(f"Disallow: /{li['code']}/lp/")
     rb_lines.extend(["", f"Sitemap: {BASE_URL}/sitemap.xml", ""])
     with open(os.path.join(REPO_ROOT, "robots.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(rb_lines))

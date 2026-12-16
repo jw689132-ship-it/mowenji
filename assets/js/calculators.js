@@ -7,6 +7,15 @@
 (function () {
   "use strict";
 
+  const review = ({
+    zh: "超出标准选型范围，请联系工程师", en: "Outside standard range · Request engineering review",
+    es: "Fuera de rango · Consulte a ingeniería", ko: "표준 범위 초과 · 엔지니어 문의",
+    ar: "خارج النطاق القياسي، راجع المهندس", vi: "Ngoài phạm vi tiêu chuẩn · Liên hệ kỹ sư",
+    tr: "Standart aralık dışında · Mühendise danışın", id: "Di luar rentang standar · Hubungi teknisi",
+    ms: "Di luar julat standard · Hubungi jurutera", th: "เกินช่วงมาตรฐาน โปรดติดต่อวิศวกร",
+    hi: "मानक सीमा से बाहर · इंजीनियर से संपर्क करें"
+  })[document.documentElement.lang.split("-")[0]] || "Request engineering review";
+
   function getConfig() {
     const el = document.getElementById("ktCalcConfig");
     if (!el) return {};
@@ -40,7 +49,7 @@
     const timeEl = document.getElementById("mtcHeatTime");
     const lossEl = document.getElementById("mtcLossFactor");
 
-    const KW_STEPS = [6, 9, 12, 18, 24, 36, 48, 72];
+
     const CP_MAP = { steel: 0.46, aluminum: 0.90, copper: 0.42 };
 
     function compute() {
@@ -54,7 +63,10 @@
       const deltaT = t2 - t1;
       const heatKj = m * cp * deltaT;
       const calcKw = (heatKj / (mins * 60)) * sf;
-      const recKw = KW_STEPS.find((k) => k >= calcKw) || 72;
+      const [suffix, tiers] = t2 <= 120 ? ["W", [6,9,12,24]]
+        : t2 <= 180 ? ["W180", [9,12,24,36]]
+        : t2 <= 200 ? ["O", [6,12,24,36]] : ["O350", [12,24,36,48]];
+      const recKw = tiers.find(k => k >= calcKw);
 
       const isOil = t2 > 180;
       const flowLpm = isOil
@@ -73,19 +85,20 @@
         o350: { name: "MT-O350 Series (300°C–350°C Thermal Oil MTC)", href: "../products/high-temp-oil-mtc-300c-350c.html", medium: "High-Temp Oil (≤350°C)" }
       };
       const picked = seriesMap[seriesKey] || seriesMap.w120;
-      const modelCode = `${isOil ? "MT-O" : "MT-W"}-${recKw}kW`;
+      const modelCode = !recKw ? calcKw.toFixed(1) + " kW" : `MT-${recKw}${suffix}`;
 
-      document.getElementById("resMtcKw").textContent = `${recKw} kW`;
+      document.getElementById("resMtcKw").textContent = !recKw ? "—" : `${recKw} kW`;
       document.getElementById("resMtcCalcKw").textContent = `${calcKw.toFixed(1)} kW`;
-      document.getElementById("resMtcFlow").textContent = `${flowLpm} L/min`;
-      document.getElementById("resMtcMedium").textContent = picked.medium;
-      document.getElementById("resMtcSeries").textContent = `${picked.name} (${modelCode})`;
+      document.getElementById("resMtcFlow").textContent = !recKw ? "—" : `${flowLpm} L/min`;
+      document.getElementById("resMtcMedium").textContent = !recKw ? "—" : picked.medium;
+      document.getElementById("resMtcSeries").textContent = !recKw ? review : `${picked.name} (${modelCode})`;
 
       const linkEl = document.getElementById("resMtcLink");
-      if (linkEl && picked.href) linkEl.setAttribute("href", picked.href);
+      if (linkEl) linkEl.style.display = recKw ? "" : "none";
+      if (linkEl && recKw && picked.href) linkEl.setAttribute("href", picked.href);
 
       const quoteTxt = tpl(L.quoteTpl || "{model} ({series}) — {weight}kg mold, {t1}°C→{t2}°C in {mins} min", {
-        model: modelCode, series: picked.name, weight: m, t1, t2, mins
+        model: modelCode, series: recKw ? picked.name : review, weight: m, t1, t2, mins
       });
       const waTxt = tpl(L.waTpl || "Hi, I calculated my MTC sizing on BoYuan: {quote}. Please send specs and factory price.", {
         quote: quoteTxt
@@ -166,7 +179,9 @@
       const reqKw = baseKw * ambFactor * outFactor;
       const reqRt = reqKw / 3.517;
       const rawHp = reqKw / 2.85;
-      const recHp = HP_STEPS.find((h) => h >= rawHp) || 200;
+      const tropical = cool === "air" && amb >= 45;
+      const recHp = HP_STEPS.find(h => h >= rawHp && h >= (tropical || cool === "water" ? 5 : 3)
+        && h <= (tropical ? 120 : cool === "air" ? 160 : 200));
       const flowM3h = Math.max(1.2, (reqKw * 0.86) / 5);
 
       let seriesKey = "ac_box";
@@ -191,19 +206,20 @@
         lt_glycol: { name: "LT Series Low-Temp Glycol Chiller", href: "../products/low-temp-glycol-chiller.html", code: "LT" }
       };
       const picked = seriesMap[seriesKey] || seriesMap.ac_box;
-      const modelCode = `${picked.code}-${recHp}HP`;
+      const modelCode = !recHp ? reqKw.toFixed(1) + " kW" : `${picked.code}-${recHp}HP`;
 
-      document.getElementById("resChHp").textContent = `${recHp} HP`;
+      document.getElementById("resChHp").textContent = !recHp ? "—" : `${recHp} HP`;
       document.getElementById("resChKw").textContent = `${reqKw.toFixed(1)} kW`;
       document.getElementById("resChRt").textContent = `${reqRt.toFixed(1)} RT`;
       document.getElementById("resChFlow").textContent = `${flowM3h.toFixed(1)} m³/h`;
-      document.getElementById("resChSeries").textContent = `${picked.name} (${modelCode})`;
+      document.getElementById("resChSeries").textContent = !recHp ? review : `${picked.name} (${modelCode})`;
 
       const linkEl = document.getElementById("resChLink");
-      if (linkEl && picked.href) linkEl.setAttribute("href", picked.href);
+      if (linkEl) linkEl.style.display = recHp ? "" : "none";
+      if (linkEl && recHp && picked.href) linkEl.setAttribute("href", picked.href);
 
       const quoteTxt = tpl(L.quoteTpl || "{model} ({series}) — {input}, {amb}°C ambient, {out}°C outlet", {
-        model: modelCode, series: picked.name, input: summaryInput, amb, out: outT
+        model: modelCode, series: recHp ? picked.name : review, input: summaryInput, amb, out: outT
       });
       const waTxt = tpl(L.waTpl || "Hi, I sized an industrial chiller on BoYuan: {quote}. Please send specs and factory quote.", {
         quote: quoteTxt

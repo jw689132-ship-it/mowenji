@@ -219,23 +219,16 @@
     const bodyStr = JSON.stringify(payload);
     if (isAppsScriptEndpoint(endpoint)) {
       // Google Apps Script Web App rejects OPTIONS preflight; text/plain avoids CORS preflight!
-      try {
-        const res = await fetch(endpoint, {
-          method: "POST",
-          headers: { "Content-Type": "text/plain;charset=utf-8" },
-          body: bodyStr,
-          redirect: "follow"
-        });
-        if (res.ok || res.type === "opaque") return { ok: true, mode: "apps_script" };
-      } catch (_) {
-        // Fallback for strict proxies stripping redirect CORS headers: opaque no-cors still executes doPost()
-        await fetch(endpoint, {
-          method: "POST",
-          mode: "no-cors",
-          headers: { "Content-Type": "text/plain;charset=utf-8" },
-          body: bodyStr
-        });
-        return { ok: true, mode: "apps_script_nocors" };
+      // An unreadable response may already have written the lead. Never replay it.
+      const res = await fetch(endpoint, {
+        method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: bodyStr, redirect: "follow", signal: AbortSignal.timeout(20000)
+      });
+      if (res.ok) {
+        const reply = await res.json();
+        if (reply && (reply.ok === true || reply.success === true || reply.status === "success")) {
+          return { ok: true, mode: "apps_script" };
+        }
       }
       throw new Error("Google Sheets Webhook returned non-OK status");
     }
@@ -690,14 +683,15 @@
       document.getElementById("szTonVal").textContent = `${t} ${tonUnit}`;
       document.getElementById("szQtyVal").textContent = `${q} ${unitLabel}`;
 
-      const hpNeed = (t * q) / 60;
+      const loadKw = (t * q / 60) * 2.9;
+      const hpNeed = loadKw / 2.85;
       const pick = HP_STEPS.find((m) => m >= hpNeed);
       const pre = coolType === "Air-Cooled" ? "AC" : "WC";
       const centralLabel = (ui && ui.sizerCentral) ? ui.sizerCentral : (zh ? "中央螺杆式冷水机" : "Central Screw Chiller");
-      const model = pick ? `${pre}-${pick}HP` : centralLabel;
+      const model = pick && pick < 40 ? `${pre}-${Math.max(pre === "WC" ? 5 : 3, pick)}HP` : centralLabel;
 
       document.getElementById("szModel").textContent = model;
-      document.getElementById("szKw").textContent = `${(hpNeed * 2.6).toFixed(1)} kW`;
+      document.getElementById("szKw").textContent = `${loadKw.toFixed(1)} kW`;
 
       const coolLabel = coolType === "Air-Cooled"
         ? ((ui && ui.sizerAir) ? ui.sizerAir : (zh ? "风冷式冷水机" : "Air-Cooled Chiller"))
@@ -912,6 +906,14 @@
         const ui = getUI();
         const zh = isZh();
         const submitBtn = form.querySelector("button[type='submit']");
+        const phone = form.elements.namedItem("whatsapp");
+        const email = form.elements.namedItem("email");
+        if (phone && email && !phone.value.trim() && !email.value.trim()) {
+          email.setCustomValidity("Enter a phone number or an email address.");
+          email.reportValidity();
+          email.setCustomValidity("");
+          return;
+        }
         const origText = submitBtn ? submitBtn.textContent : "";
         if (submitBtn) {
           submitBtn.disabled = true;
@@ -981,7 +983,7 @@
             deliveredToWebhook = true;
           }
 
-          trackConversion("generate_lead", prod || window.location.pathname);
+          if (deliveredToWebhook) trackConversion("generate_lead", prod || window.location.pathname);
 
           const cta = (ui && ui.formSuccessWa) ? ui.formSuccessWa : (zh ? "立即通过 WhatsApp 沟通 →" : "Fast-Track on WhatsApp →");
 
@@ -1035,9 +1037,9 @@
           form.innerHTML = `
             <div class="form-success">
               <div class="form-success-icon">!</div>
-              <h3 style="margin-top:12px;">Direct Instant Dispatch</h3>
+              <h3 style="margin-top:12px;">Confirm your request</h3>
               <div class="form-ref-badge">Ref: ${escapeHtml(leadId)}</div>
-              <p class="text-sm muted" style="margin:8px 0 12px;">Could not reach the cloud form server from this network. Your details are saved — click below to send directly to our engineer:</p>
+              <p class="text-sm muted" style="margin:8px 0 12px;">Receipt could not be confirmed. Send your request directly with the same reference:</p>
               <div class="form-dispatch-actions">
                 <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">Send via WhatsApp →</a>
                 <a href="${mailtoUrl}" class="btn btn-primary btn-sm">Send via Email (${escapeHtml(CFG.email)})</a>

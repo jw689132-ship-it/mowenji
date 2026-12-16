@@ -3,17 +3,5 @@ Allow: /
 Disallow: /_builder/
 Disallow: /AGENTS.md
 Disallow: /README.md
-Disallow: /lp/
-Disallow: /zh/lp/
-Disallow: /en/lp/
-Disallow: /ko/lp/
-Disallow: /es/lp/
-Disallow: /vi/lp/
-Disallow: /th/lp/
-Disallow: /id/lp/
-Disallow: /ms/lp/
-Disallow: /hi/lp/
-Disallow: /ar/lp/
-Disallow: /tr/lp/
 
 Sitemap: https://moldtempsys.com/sitemap.xml
