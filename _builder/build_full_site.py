@@ -3899,7 +3899,7 @@ def publish_cases(li, folder):
         items.append(dict(position=i+1,name=plain(heading),url=detail_url,**{"@type":"ListItem"}))
         anchor = f"project-{i+1}" if real else f"use-{i+1}"
         cardurl = prefix+page
-        tiles.append(f'''<article id="{anchor}" data-market="{markets[i]}" data-sector="{industry[i]}" data-device="{ids}">
+        tiles.append(f'''<article id="{anchor}" data-sector="{industry[i]}" data-device="{ids}">
         <a href="{cardurl}" aria-label="{esc_attr(plain(heading))}">{img}</a>
         <span class="libtag">{i+1:02} / {meta}</span><h2><a href="{cardurl}">{name}</a></h2><p>{setup}</p>
         <a class="text-link" style="margin-top:auto" href="{cardurl}">{ui[7]} →</a></article>''')
@@ -3914,25 +3914,43 @@ def publish_cases(li, folder):
         schema = {"@context":"https://schema.org","@type":"WebPage","name":plain(heading),"url":detail_url,"inLanguage":li["hreflang"],"isPartOf":{"@type":"CollectionPage","url":url,"name":title}}
         save(page,heading,fit_meta_desc(plain(meta+" · "+heading+" — "+intro),lang),schema,detail,pic+".jpg")
     controls = ""
-    for key,caption,opts in zip(["market","sector","device"],ui,[countries.items(),enumerate(ui[9:15]),enumerate(groups)]):
+    for key,caption,opts in zip(["sector","device"],ui[1:3],[enumerate(ui[9:15]),enumerate(groups)]):
         choices = "".join(f'<option value="{k}">{v}</option>' for k,v in opts)
         controls += f'<select aria-label="{caption}" data-key="{key}"><option value="">{caption}</option>{choices}</select>'
     script = """<script>
     (() => {
       const form=document.querySelector('.libfilters'), cards=document.querySelectorAll('.libgrid article');
+      const [sector, device] = form.querySelectorAll('select');
+      const choices = new Map([sector, device].map(s => [s, Array.from(s.options)]));
+      const matches = (card, industry, equipment) =>
+        (!industry || card.dataset.sector === industry) &&
+        (!equipment || card.dataset.device.includes(equipment));
       function refresh(){
-        let count=0;
-        for(const card of cards){
-          card.hidden=Array.from(form.querySelectorAll('select')).some(s=>{
-            const key=s.dataset.key, v=card.dataset[key];
-            return s.value && !(key==='device'?v.includes(s.value):v===s.value);
-          });
-          if(!card.hidden)count++;
+        const rows = Array.from(cards);
+        const valid = (a,b) => rows.filter(card => matches(card,a,b)).length >= 2;
+        if (!valid(sector.value,device.value)) {
+          sector.value = device.value = '';
         }
-        form.querySelector('output').textContent=count+' / '+cards.length;
+        const a = sector.value, b = device.value;
+        for (const [select, options] of choices) {
+          const keep = select.value;
+          select.replaceChildren(...options.filter(o => !o.value ||
+            (select === sector ? valid(o.value,b) : valid(a,o.value))));
+          select.value = keep;
+        }
+        let count = 0;
+        for (const card of rows) {
+          card.hidden = !matches(card,a,b);
+          if (!card.hidden) count++;
+        }
+        form.querySelector('output').textContent = count+' / '+rows.length;
       }
       form.addEventListener('change',refresh);
-      form.addEventListener('reset',()=>setTimeout(refresh,0));
+      form.addEventListener('reset',e=>{
+        e.preventDefault();
+        sector.value = device.value = '';
+        refresh();
+      });
       window.addEventListener('pageshow', refresh);
       refresh();
     })();
