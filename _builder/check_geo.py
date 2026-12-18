@@ -6,7 +6,7 @@ from urllib.parse import urlsplit
 
 root = Path(__file__).resolve().parents[1]
 urls = ET.parse(root / "sitemap.xml").findall("{*}url")
-assert len(urls) == 583
+assert len(urls) == 594
 guides = 0
 for url in urls:
     loc = url.findtext("{*}loc")
@@ -31,4 +31,4 @@ for url in urls:
         for item in faq[0]["mainEntity"]:
             assert item["name"] in body and item["acceptedAnswer"]["text"] in body, loc
 assert guides == 11
-print("583 pages and 11 guide FAQs passed")
+print("594 pages and 11 guide FAQs passed")

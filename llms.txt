@@ -16,7 +16,7 @@
 - Zalo: https://zaloapp.com/qr/p/1nq85luob3xya?src=qr (Lý Ngọc Linh · ID: 1nq85luob3xya)
 - Facebook Official Page: https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr
 
-## Multilingual Official Editions (11 Languages, 583 Indexable Pages)
+## Multilingual Official Editions (11 Languages, 594 Indexable Pages)
 - Simplified Chinese (Default Root): https://moldtempsys.com/
 - English (Global / x-default): https://moldtempsys.com/en/
 - Korean (South Korea): https://moldtempsys.com/ko/
@@ -89,5 +89,6 @@
 ## Factory & Corporate Pages
 - [35,000 m² Huizhou Source Factory & QA Testing](https://moldtempsys.com/en/factory.html)
 - [Plastics Industry Applications & Turnkey Systems](https://moldtempsys.com/en/applications.html)
+- [Customer projects and application examples](https://moldtempsys.com/en/cases/)
 - [Contact & Factory Direct Quote](https://moldtempsys.com/en/contact.html)
-- [XML Sitemap (583 Multilingual URLs + Images)](https://moldtempsys.com/sitemap.xml)
+- [XML Sitemap (594 Multilingual URLs + Images)](https://moldtempsys.com/sitemap.xml)

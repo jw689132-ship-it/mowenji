@@ -3768,6 +3768,106 @@ def upgrade_core_imgs_scripts_links(root_node, lang_code, page):
                 mkt_a.children = [tr("Export Markets", lang_code)]
                 tb_links.children = ["\n          ", calc_a, "\n          ", mkt_a] + tb_links.children
 
+from pathlib import Path
+CASE_PAGE = "cases/index.html"
+CASE_LINES = Path(__file__).with_name("cases.txt").read_text(encoding="utf8").splitlines()
+CASE_COPY = {row.split("|")[0]: (row.split("|")[1:], names.split("|"))
+             for row, names in zip(CASE_LINES[::2], CASE_LINES[1::2])}
+CASE_PRODUCTS = """high-temp-water-mtc-180c dual-zone-mold-temperature-controller oil-mold-temperature-controller-200c water-mold-temperature-controller-120c water-mold-temperature-controller-120c die-casting-mold-temperature-controller high-temp-oil-mtc-300c-350c extrusion-roller-temperature-controller water-mold-temperature-controller-120c negative-pressure-mold-temperature-controller tropical-48c-industrial-chiller water-cooled-screw-chiller air-cooled-box-chiller air-cooled-box-chiller water-cooled-box-chiller air-cooled-screw-chiller low-temp-glycol-chiller water-cooled-box-chiller air-cooled-box-chiller industrial-chiller soundproof-plastic-granulator heavy-duty-plastic-crusher pet-bottle-blow-molding-granulator film-sheet-edge-trim-granulator central-plastic-granulator beside-the-press-granulator""".split()
+CASE_NOTES = """玻纤增强材料先查牌号允许的模温，再核对加压水路的耐温、耐压及流量。|Check resin grade, required flow and hot-water circuit pressure ratings.
+分别记录动模与定模温度，比较门板两侧收缩及脱模后的翘曲。|Log both mold halves separately and compare door panel warpage after ejection.
+按模具重量、预热时间和材料牌号核算功率，校核导热油适温范围。|Size heating from mold mass and warm-up time. Verify the oil temperature range.
+换色后记录首件合格所需时间，并对比各批次表面光泽。|Compare time to the first acceptable part and surface gloss after color changes.
+冷水机负责散热，模温机调节各模具温度。核对同时开机时的冷却负荷。|Size shared cooling at peak production and regulate each mold separately.
+分别计算启动预热与连续压铸散热需求，检查分区回路。|Separate start-up heating from steady casting heat removal and check each zone.
+按硫化周期检查型腔温差，核对热油循环流量。|Compare cavity temperatures through the cure cycle and verify oil flow.
+按辊速与板材厚度分区调温，检查横向厚度偏差。|Set roller zones by line speed and sheet thickness. Check cross-web variation.
+检查循环水洁净度，比较镜片透明度及残余应力。|Check water cleanliness, lens clarity and residual stress.
+先停机排查漏点。负压循环仅在工程评估后采用，不能替代维修。|Stop and inspect leaks first. Negative pressure does not replace mold repairs.
+以冷凝器实际进风温度查制冷量，排查热风回流。|Check capacity at the condenser inlet temperature and prevent air recirculation.
+16台机组示例：假设总水量600 L/min、温差5℃，水侧负荷约209 kW。按同时率和实际工况复核。|Example for 16 presses at 600 L/min total and a 5°C water differential gives about 209 kW. Check simultaneous loads.
+按瓶模周期核算冷量，并核对车间露点，预防模具结露。|Check bottle cycle time and dew point to prevent condensation.
+先向激光器厂家核实水质、温度稳定性与报警联锁要求。|Confirm coolant purity, stability and interlocks with the laser manufacturer.
+核对主轴所需介质、流量和温差，再检查加工热漂移。|Confirm spindle coolant compatibility, flow and thermal drift limits.
+无冷却塔时预留风冷机排风空间并校核峰值环境温度。|Without a tower, plan exhaust clearance and verify peak ambient ratings.
+按最低液温选择防冻液浓度，并修正流量和泵压。|Check glycol concentration at minimum fluid temperature and correct pump sizing.
+记录线速度变化时的水槽温度和型材尺寸。|Monitor bath temperature and profile dimensions as line speed changes.
+隔离工艺冷却回路，核实清洁要求和接触材料规范。|Separate process cooling and check hygiene and contact material requirements.
+分期核算基础负荷与扩建峰值，预留管径和电力容量。|Compare base and expansion loads and reserve pipe and electrical capacity.
+核实每小时水口量、允许回料比例及机旁噪声要求。|Check sprue throughput, permitted regrind ratio and noise at the press.
+对比最大件尺寸与进料口，试料确认是否需要预切。|Compare bumper dimensions with the feed opening and trial pre-cutting.
+先分离瓶盖和标签，确认清洗线要求的碎片尺寸。|Separate caps and labels and match flake size to the washing line.
+根据边料宽度和牵引速度设计进料，试验防缠绕效果。|Match feed to trim width and speed and test for rotor wrapping.
+确认托盘尺寸、壁厚和金属异物，评估预破碎需求。|Inspect pallet thickness, dimensions and metal contamination before pre-shredding.
+换色时清理料斗、刀室及筛网，检查首批回料是否混色。|Clean the hopper, chamber and screen between colors and inspect the first batch.""".splitlines()
+
+def publish_cases(li, folder):
+    lang = li["code"]
+    (title, guide, note, cta, *groups), names = CASE_COPY[lang]
+    assert len(names) == len(CASE_PRODUCTS) == len(CASE_NOTES) == 26
+    prefix = "/" if lang == "zh" else f"/{lang}/"
+    def cards(file):
+        return re.findall(r'<article class="case-card">.*?</article>', (folder/file).read_text(encoding="utf8"), re.S)
+    records = cards("factory.html") + cards("index.html")[2:]
+    assert len(records) == 4
+    records = [re.sub(r'(<div class="case-top"><span>.*?</span>)<span>.*?</span>', r'\1', x) for x in records]
+    narratives = {
+        "zh": [
+            "这家汽车二级供应商需要改善保险杠饰件的流痕、熔接痕和光泽一致性。车间的12台注塑机覆盖350至800吨，改造时用12台MT-12W替换老旧温控设备，按当地440V、60Hz供电配置。项目记录显示，模温波动控制在±0.1℃以内，成型周期缩短15%，不良率下降6.5%。",
+            "胡志明市新建的薄壁包装车间有16台注塑机。冷却与水口料处理采用两组设备：4台30HP风冷机提供循环冷却，6台静音粉碎机在机边处理水口。项目记录的水口料在线回收率为98%，投资回收期18个月。回收比例不等于食品接触制品允许的回用比例。",
+            "伊斯坦布尔经销商需要用同一品牌供应模温机、冷水机和粉碎机。三条产品线统一采用蓝灰双色外壳和经销商铭牌，随设备配置易损件包，方便当地售后。项目年供货量超过60台，曾有整柜返单10天发运的记录，具体交期按订单确认。",
+            "家居制品工厂需要在夏季高温下同时处理工艺制冷和模具加热。项目采用加大冷凝器的热带版冷水机，配套300℃油式模温机，通过远程视频指导调试。48℃指冷水机的环境工况，300℃指模温机的温度等级。双方在第二年签订区域代理合作协议。"],
+        "en": [
+            "A Monterrey Tier 2 supplier was addressing flow marks, weld lines and uneven gloss on bumper trim. Twelve MT-12W water units replaced older controllers on 350–800 tonne presses with 440 V, 60 Hz power. Project figures show mold temperature fluctuations within ±0.1°C, a 15% shorter cycle and a reported 6.5% reduction in rejects.",
+            "A new thin-wall packaging shop in Ho Chi Minh City paired 16 presses with four 30 HP air-cooled chillers and six soundproof granulators. Cooling water served the presses while sprues were processed at the machine. Reported sprue recovery was 98%, with an 18-month payback. Food-contact reuse limits must be checked separately.",
+            "An Istanbul distributor wanted a consistent brand across controllers, chillers and granulators. Blue-gray cabinets, local nameplates and wear-part kits supported local servicing. Annual supply exceeded 60 units. One repeat container order shipped in ten days. Lead times depend on configuration.",
+            "A Saudi housewares plant needed process cooling and mold heating through the summer. Oversized condensers addressed the 48°C ambient design condition, while a separate oil controller was rated for 300°C. Engineers guided commissioning by video. A regional distribution agreement followed in year two."]
+    }
+    if lang in narratives:
+        records = [re.sub(r"<p>.*?</p>", f"<p>{text}</p>", record, count=1, flags=re.S)
+                   for text, record in zip(narratives[lang], records)]
+    url = canonical_url(lang, CASE_PAGE)
+    items = []
+    for i, record in enumerate(records, 1):
+        name = re.search(r'<h3>(.*?)</h3>',record).group(1)
+        items.append(dict(position=i, name=name, url=f"{url}#project-{i}", **{"@type":"ListItem"}))
+        records[i-1] = record.replace('<article ', f'<article id="project-{i}" ',1)
+    desc = title + " · " + " / ".join(groups) + ". " + note
+    schema = {"@context":"https://schema.org","@type":"CollectionPage","name":title,"url":url,
+              "inLanguage":li["hreflang"],"mainEntity":{"@type":"ItemList","itemListElement":items}}
+    head = build_head_html(li, CASE_PAGE, title+" | "+" · ".join(groups)+" | BoYuan", desc,"workshop-hero.jpg","website",schema)
+    nav = "".join(f'<a class="btn btn-primary btn-sm" href="#group-{i}">{v}</a> ' for i,v in enumerate(groups))
+    body = f'<section class="section"><div class="container"><span class="kicker">BOYUAN / 01—04</span><h1 class="h1">{title}</h1><div style="margin:24px 0">{nav}</div><div class="cases-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr))">{"".join(records)}</div></div></section>'
+    body += f'<section class="section"><div class="container"><h2 class="h2">{guide}</h2><p>{note}</p>'
+    for g,(start,end) in enumerate([(0,10),(10,20),(20,26)]):
+        body += f'<h3 class="h3" style="scroll-margin-top:110px;margin:36px 0 14px" id="group-{g}">{groups[g]}</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px">'
+        for i in range(start,end):
+            path = "products/"+CASE_PRODUCTS[i]+".html"
+            product = (folder/path).read_text(encoding="utf8")
+            label = re.search(r'<h1[^>]*>(.*?)</h1>',product,re.S).group(1)
+            detail = ""
+            if lang in ("zh","en"):
+                detail = CASE_NOTES[i].split("|")[int(lang=="en")]
+            else:
+                bullets = re.findall(r'<li>(.*?)</li>',product.partition('<ul class="pd-bullets">')[2].partition("</ul>")[0],re.S)
+                if bullets:
+                    detail = bullets[0]
+            body += f'<article id="use-{i+5}" style="background:white;color:#102842;border:1px solid #dbe3ec;border-radius:14px;padding:22px;overflow-wrap:anywhere"><span class="kicker">{i+5:02}</span><h4 style="font-size:1.2rem;margin:6px 0">{names[i]}</h4><p style="margin-bottom:12px">{detail}</p><a class="text-link" href="{prefix}{path}">{label} →</a></article>'
+        body += f'</div><a class="btn btn-primary" style="margin-top:18px" href="{prefix}contact.html">{cta}</a>'
+    body += '</div></section>'
+    target = folder/CASE_PAGE
+    target.parent.mkdir(exist_ok=True)
+    doc = f'<!DOCTYPE html>\n<html lang="{li["hreflang"]}" dir="{li["dir"]}">\n{head}\n<body>{shared_header_html(li,CASE_PAGE)}<main>{body}</main>{shared_footer_and_modals_html(li,CASE_PAGE)}</body></html>'
+    target.write_text(apply_boyuan_branding(doc,lang),encoding="utf8")
+    for file in ["index.html","factory.html","applications.html","resources/index.html","products/index.html"]:
+        path = folder/file
+        src = path.read_text(encoding="utf8")
+        link = f'<div class="container" style="padding-block:24px;text-align:center"><a class="btn btn-primary" href="{prefix}cases/">{title} →</a></div>'
+        pos = src.find('<div class="cases-grid">')
+        pos = src.find('</section>',pos) if pos >= 0 else src.find('</main>')
+        assert pos > 0
+        path.write_text(src[:pos]+link+src[pos:],encoding="utf8")
+
 def generate_all():
     built = 0
     sitemap_entries = []  # list of (page, priority)
@@ -3878,6 +3978,10 @@ def generate_all():
             f.write(apply_boyuan_branding(build_privacy_page(lang_info), lang_code))
         built += 1
 
+        publish_cases(lang_info, Path(REPO_ROOT) / out_pref)
+        built += 1
+
+    sitemap_entries.append((CASE_PAGE, "0.8"))
     # Add new pages to sitemap + collect image metadata for Google Image Sitemap extension
     page_images = {}
     for p in CORE_PAGES:
@@ -3963,7 +4067,7 @@ def generate_all():
             loc = canonical_url(li["code"], page)
             sm_lines.append("  <url>")
             sm_lines.append(f"    <loc>{loc}</loc>")
-            modified = "2026-12-18" if buyer_content(li["code"], page) else LASTMOD
+            modified = "2026-12-18" if page == CASE_PAGE or buyer_content(li["code"], page) else LASTMOD
             sm_lines.append(f"    <lastmod>{modified}</lastmod>")
             sm_lines.append(f"    <priority>{prio}</priority>")
             sm_lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{canonical_url("en", page)}"/>')
@@ -4056,6 +4160,7 @@ def generate_all():
         "## Factory & Corporate Pages",
         f"- [35,000 m² Huizhou Source Factory & QA Testing]({BASE_URL}/en/factory.html)",
         f"- [Plastics Industry Applications & Turnkey Systems]({BASE_URL}/en/applications.html)",
+        f"- [Customer projects and application examples]({BASE_URL}/en/cases/)",
         f"- [Contact & Factory Direct Quote]({BASE_URL}/en/contact.html)",
         f"- [XML Sitemap ({len(sitemap_entries) * len(LANGUAGES)} Multilingual URLs + Images)]({BASE_URL}/sitemap.xml)",
         "",
