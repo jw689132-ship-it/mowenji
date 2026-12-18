@@ -3770,6 +3770,7 @@ def upgrade_core_imgs_scripts_links(root_node, lang_code, page):
 
 from pathlib import Path
 CASE_PAGE = "cases/index.html"
+CASE_DETAILS = ["cases/"+slug+".html" for slug in """mexico-automotive vietnam-packaging turkey-oem saudi-housewares precision-connectors door-panels engine-plastics electronics-housings appliances aluminum-casting rubber-seals sheet-rollers optical-lenses mold-leaks packaging-cooling central-cooling pet-blowing laser-cooling cnc-spindles auto-parts chemical-cooling extrusion-baths food-packaging phased-expansion electronic-sprues bumpers pet-bottles film-trim plastic-pallets color-change""".split()]
 CASE_LINES = Path(__file__).with_name("cases.txt").read_text(encoding="utf8").splitlines()
 CASE_COPY = {row.split("|")[0]: (row.split("|")[1:], names.split("|"))
              for row, names in zip(CASE_LINES[::2], CASE_LINES[1::2])}
@@ -3826,39 +3827,121 @@ def publish_cases(li, folder):
     if lang in narratives:
         records = [re.sub(r"<p>.*?</p>", f"<p>{text}</p>", record, count=1, flags=re.S)
                    for text, record in zip(narratives[lang], records)]
+    data_dir = Path(__file__).parent
+    ui = next(x.split("|")[1:] for x in (data_dir/"case-ui.txt").read_text(encoding="utf8").splitlines() if x.startswith(lang+"|"))
+    focus = next((x.split("|")[1:] for x in (data_dir/"case-focus.txt").read_text(encoding="utf8").splitlines() if x.startswith(lang+"|")), [])
+    assert len(focus) == (0 if lang in ("zh","en") else 26)
+    countries = json.loads((data_dir/"regions.json").read_text(encoding="utf8"))[lang]
+    markets = "MX VN TR SA KR TH IN MY VN ID TR BR KR - AE IN TH VN KR MX TR MY ID PK VN TH IN MX ID MY".split()
+    industry = [0,1,5,3,2,0,0,2,3,4,4,4,2,5,1,5,1,2,2,0,4,4,1,3,2,0,1,4,4,5]
+    categories = ["0","12","012","10"] + ["0"]*10 + ["1"]*10 + ["2"]*6
     url = canonical_url(lang, CASE_PAGE)
-    items = []
-    for i, record in enumerate(records, 1):
-        name = re.search(r'<h3>(.*?)</h3>',record).group(1)
-        items.append(dict(position=i, name=name, url=f"{url}#project-{i}", **{"@type":"ListItem"}))
-        records[i-1] = record.replace('<article ', f'<article id="project-{i}" ',1)
-    desc = title + " · " + " / ".join(groups) + ". " + note
-    schema = {"@context":"https://schema.org","@type":"CollectionPage","name":title,"url":url,
-              "inLanguage":li["hreflang"],"mainEntity":{"@type":"ItemList","itemListElement":items}}
-    head = build_head_html(li, CASE_PAGE, title+" | "+" · ".join(groups)+" | BoYuan", desc,"workshop-hero.jpg","website",schema)
-    nav = "".join(f'<a class="btn btn-primary btn-sm" href="#group-{i}">{v}</a> ' for i,v in enumerate(groups))
-    body = f'<section class="section"><div class="container"><span class="kicker">BOYUAN / 01—04</span><h1 class="h1">{title}</h1><div style="margin:24px 0">{nav}</div><div class="cases-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr))">{"".join(records)}</div></div></section>'
-    body += f'<section class="section"><div class="container"><h2 class="h2">{guide}</h2><p>{note}</p>'
-    for g,(start,end) in enumerate([(0,10),(10,20),(20,26)]):
-        body += f'<h3 class="h3" style="scroll-margin-top:110px;margin:36px 0 14px" id="group-{g}">{groups[g]}</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px">'
-        for i in range(start,end):
-            path = "products/"+CASE_PRODUCTS[i]+".html"
+    items, tiles = [], []
+    css = """<style>
+    .library{background:#f3f6fa;color:#102842;padding:44px 0 64px;overflow-wrap:anywhere}
+    .library h1{font-size:clamp(1.8rem,4vw,3rem);line-height:1.2;margin:15px 0}
+    .library h2{font-size:1.32rem;line-height:1.35;margin:12px 0}
+    .library p,.library li{line-height:1.75;margin:10px 0}
+    .libgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:20px}
+    .library article,.libfilters{background:white;padding:22px;border:1px solid #dbe3ec;border-radius:16px;min-width:0}
+    .library article:not([hidden]){display:flex;flex-direction:column;scroll-margin-top:110px}
+    .library article img{width:100%;height:174px;object-fit:contain;margin-bottom:16px}
+    .libfilters{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:24px 0}
+    .libfilters select{flex:1 1 190px;min-width:0;max-width:100%;border:1px solid #c1ceda;border-radius:8px;padding:12px;background:white;color:#102842;font:inherit}
+    .libtag{font-size:.86rem;font-weight:700;color:#16547c}
+    .libdetail{max-width:850px;margin:auto;background:white;padding:clamp(18px,4vw,42px);border-radius:18px}
+    .libdetail ul{list-style:disc;padding-inline-start:20px}
+    .libdetail img{width:100%;height:230px;object-fit:contain}
+    </style>"""
+    def save(page, heading, description, schema, body, image):
+        head = build_head_html(li,page,heading+" | BoYuan",description,image,"website",schema)
+        head = head.replace("</head>",css+"</head>")
+        doc = f'<!DOCTYPE html>\n<html lang="{li["hreflang"]}" dir="{li["dir"]}">\n{head}\n<body>{shared_header_html(li,page)}<main class="library"><div class="container">{body}</div></main>{shared_footer_and_modals_html(li,page)}</body></html>'
+        target = folder/page
+        target.parent.mkdir(exist_ok=True)
+        target.write_text(apply_boyuan_branding(doc,lang),encoding="utf8")
+    for i, page in enumerate(CASE_DETAILS):
+        real = i < 4
+        market = countries.get(markets[i],"")
+        sector = ui[9+industry[i]]
+        tag = ui[3 if real else 4]
+        meta = " · ".join(filter(None,[tag,market,sector]))
+        ids = categories[i]
+        if real:
+            record = records[i]
+            name = re.search(r'<h3>(.*?)</h3>',record,re.S)[1]
+            intro = re.search(r'<p>(.*?)</p>',record,re.S)[1]
+            setup = re.search(r'class="case-equip">(.*?)</div>',record,re.S)[1]
+            paths = ["mold-temperature-controller industrial-chiller plastic-granulator".split()[int(j)] for j in ids]
+        else:
+            name = names[i-4]
+            paths = [CASE_PRODUCTS[i-4]]
+        links = []
+        for slug in paths:
+            path = "products/"+slug+".html"
             product = (folder/path).read_text(encoding="utf8")
-            label = re.search(r'<h1[^>]*>(.*?)</h1>',product,re.S).group(1)
-            detail = ""
-            if lang in ("zh","en"):
-                detail = CASE_NOTES[i].split("|")[int(lang=="en")]
-            else:
-                bullets = re.findall(r'<li>(.*?)</li>',product.partition('<ul class="pd-bullets">')[2].partition("</ul>")[0],re.S)
-                if bullets:
-                    detail = bullets[0]
-            body += f'<article id="use-{i+5}" style="background:white;color:#102842;border:1px solid #dbe3ec;border-radius:14px;padding:22px;overflow-wrap:anywhere"><span class="kicker">{i+5:02}</span><h4 style="font-size:1.2rem;margin:6px 0">{names[i]}</h4><p style="margin-bottom:12px">{detail}</p><a class="text-link" href="{prefix}{path}">{label} →</a></article>'
-        body += f'</div><a class="btn btn-primary" style="margin-top:18px" href="{prefix}contact.html">{cta}</a>'
-    body += '</div></section>'
-    target = folder/CASE_PAGE
-    target.parent.mkdir(exist_ok=True)
-    doc = f'<!DOCTYPE html>\n<html lang="{li["hreflang"]}" dir="{li["dir"]}">\n{head}\n<body>{shared_header_html(li,CASE_PAGE)}<main>{body}</main>{shared_footer_and_modals_html(li,CASE_PAGE)}</body></html>'
-    target.write_text(apply_boyuan_branding(doc,lang),encoding="utf8")
+            label = re.search(r'<h1[^>]*>(.*?)</h1>',product,re.S)[1]
+            links.append(f'<a class="text-link" href="{prefix}{path}">{label} →</a>')
+        photo = re.search(r'pd-main-stage.*?assets/images/([\w-]+)\.',product,re.S)
+        pic = (photo[1] if photo and not real else ["mtc-water","chiller-air","granulator-heavy"][int(ids[0])])
+        if not (folder.parents[0] if lang!="zh" else folder).joinpath("assets/images/"+pic+".jpg").exists():
+            pic = ["mtc-water","chiller-air","granulator-heavy"][int(ids[0])]
+        img = f'<img src="/assets/images/{pic}.jpg" loading="lazy" alt="{esc_attr(groups[int(ids[0])])}">'
+        technical = ""
+        if not real:
+            setup = label
+            bullets = re.findall(r'<li>(.*?)</li>',product.partition('<ul class="pd-bullets">')[2].partition("</ul>")[0],re.S)
+            intro = CASE_NOTES[i-4].split("|")[int(lang=="en")] if lang in ("zh","en") else focus[i-4]+" · "+bullets.pop(0)
+            technical = "<ul>"+"".join(f"<li>{b}</li>" for b in bullets[:3])+"</ul>"
+        heading = name if real else name+" · "+groups[int(ids[0])]
+        detail_url = canonical_url(lang,page)
+        plain = lambda t: html_mod.unescape(re.sub("<[^>]+>","",t)).strip()
+        items.append(dict(position=i+1,name=plain(heading),url=detail_url,**{"@type":"ListItem"}))
+        anchor = f"project-{i+1}" if real else f"use-{i+1}"
+        cardurl = prefix+page
+        tiles.append(f'''<article id="{anchor}" data-market="{markets[i]}" data-sector="{industry[i]}" data-device="{ids}">
+        <a href="{cardurl}" aria-label="{esc_attr(plain(heading))}">{img}</a>
+        <span class="libtag">{i+1:02} / {meta}</span><h2><a href="{cardurl}">{name}</a></h2><p>{setup}</p>
+        <a class="text-link" style="margin-top:auto" href="{cardurl}">{ui[7]} →</a></article>''')
+        criteria = "".join(f"<li>{groups[int(j)]} · {ui[16+int(j)]}</li>" for j in ids)
+        disclaimer = "" if real else f"<p>{ui[15]}</p>"
+        detail = f'''<div class="libdetail"><a class="text-link" href="{prefix}cases/#{anchor}">← {title}</a>
+        <p class="libtag">{meta}</p><h1>{heading}</h1>{disclaimer}
+        <h2>{ui[5]}</h2><p>{intro}</p>
+        <h2>{ui[2]}</h2><p>{setup}</p>{img}{technical}
+        <h2>{ui[6]}</h2><ul>{criteria}</ul><p>{"<br>".join(links)}</p>
+        <a class="btn btn-primary" href="{prefix}contact.html">{cta}</a></div>'''
+        schema = {"@context":"https://schema.org","@type":"WebPage","name":plain(heading),"url":detail_url,"inLanguage":li["hreflang"],"isPartOf":{"@type":"CollectionPage","url":url,"name":title}}
+        save(page,heading,fit_meta_desc(plain(meta+" · "+heading+" — "+intro),lang),schema,detail,pic+".jpg")
+    controls = ""
+    for key,caption,opts in zip(["market","sector","device"],ui,[countries.items(),enumerate(ui[9:15]),enumerate(groups)]):
+        choices = "".join(f'<option value="{k}">{v}</option>' for k,v in opts)
+        controls += f'<select aria-label="{caption}" data-key="{key}"><option value="">{caption}</option>{choices}</select>'
+    script = """<script>
+    (() => {
+      const form=document.querySelector('.libfilters'), cards=document.querySelectorAll('.libgrid article');
+      function refresh(){
+        let count=0;
+        for(const card of cards){
+          card.hidden=Array.from(form.querySelectorAll('select')).some(s=>{
+            const key=s.dataset.key, v=card.dataset[key];
+            return s.value && !(key==='device'?v.includes(s.value):v===s.value);
+          });
+          if(!card.hidden)count++;
+        }
+        form.querySelector('output').textContent=count+' / '+cards.length;
+      }
+      form.addEventListener('change',refresh);
+      form.addEventListener('reset',()=>setTimeout(refresh,0));
+      window.addEventListener('pageshow', refresh);
+      refresh();
+    })();
+    </script>"""
+    body = f'''<span class="kicker">BOYUAN / 01–30</span><h1>{title}</h1><p>4 {ui[3]} · 26 {ui[4]} — {ui[15]}</p>
+    <form class="libfilters">{controls}<button type="reset" class="btn btn-primary btn-sm">{ui[8]}</button><output aria-live="polite">30 / 30</output></form>
+    <div class="libgrid">{"".join(tiles)}</div>{script}'''
+    schema = {"@context":"https://schema.org","@type":"CollectionPage","name":title,"url":url,"inLanguage":li["hreflang"],"mainEntity":{"@type":"ItemList","numberOfItems":30,"itemListElement":items}}
+    save(CASE_PAGE,title+" | "+" · ".join(groups),title+" · "+" / ".join(groups)+". "+ui[15],schema,body,"workshop-hero.jpg")
     for file in ["index.html","factory.html","applications.html","resources/index.html","products/index.html"]:
         path = folder/file
         src = path.read_text(encoding="utf8")
@@ -3981,6 +4064,8 @@ def generate_all():
         publish_cases(lang_info, Path(REPO_ROOT) / out_pref)
         built += 1
 
+    built += len(CASE_DETAILS)*len(LANGUAGES)
+    sitemap_entries.extend((p,"0.7") for p in CASE_DETAILS)
     sitemap_entries.append((CASE_PAGE, "0.8"))
     # Add new pages to sitemap + collect image metadata for Google Image Sitemap extension
     page_images = {}
@@ -4067,7 +4152,7 @@ def generate_all():
             loc = canonical_url(li["code"], page)
             sm_lines.append("  <url>")
             sm_lines.append(f"    <loc>{loc}</loc>")
-            modified = "2026-12-18" if page == CASE_PAGE or buyer_content(li["code"], page) else LASTMOD
+            modified = "2026-12-18" if page.startswith("cases/") or buyer_content(li["code"], page) else LASTMOD
             sm_lines.append(f"    <lastmod>{modified}</lastmod>")
             sm_lines.append(f"    <priority>{prio}</priority>")
             sm_lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{canonical_url("en", page)}"/>')
