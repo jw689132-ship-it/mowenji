@@ -1316,7 +1316,7 @@ def shared_footer_and_modals_html(lang_info, page, extra_scripts=None):
     scripts = [f'{site_root}assets/js/site-config.js?v=20261224']
     if lang_code not in ("en", "zh"):
         scripts.append(f'{site_root}assets/js/locales/{lang_code}.js')
-    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261224', f'{site_root}assets/js/main.js?v=20261224'])
+    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261224', f'{site_root}assets/js/main.js?v=20261225'])
     if extra_scripts:
         for es in extra_scripts:
             scripts.append(f'{site_root}{es}')
@@ -3030,7 +3030,7 @@ def build_lp_page(page, lang_info):
     scripts = [f'{site_root}assets/js/site-config.js?v=20261224']
     if lang_code not in ("en", "zh"):
         scripts.append(f'{site_root}assets/js/locales/{lang_code}.js')
-    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261224', f'{site_root}assets/js/main.js?v=20261224'])
+    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261224', f'{site_root}assets/js/main.js?v=20261225'])
     script_tags = "\n  ".join(f'<script src="{esc_attr(s)}" defer></script>' for s in scripts)
 
     if is_zh:
@@ -3639,7 +3639,7 @@ def upgrade_core_imgs_scripts_links(root_node, lang_code, page):
             elif src_v.endswith("assets/js/i18n.js"):
                 sc.set_attr("src", src_v + "?v=20261224")
             elif src_v.endswith("assets/js/main.js"):
-                sc.set_attr("src", src_v + "?v=20261224")
+                sc.set_attr("src", src_v + "?v=20261225")
         if lang_code not in ("en", "zh"):
             locale_src = f"{site_root}assets/js/locales/{lang_code}.js"
             if not any(sc.get_attr("src") == locale_src for sc in scripts):

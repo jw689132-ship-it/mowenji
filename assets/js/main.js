@@ -365,6 +365,55 @@
       });
     }
 
+    // Route static links, calculator results, rebuilt modals and dispatch buttons alike.
+    const phone = navigator.userAgentData?.mobile ||
+      /iPhone|iPod|Android.*Mobile|Windows Phone/i.test(navigator.userAgent);
+    const waSelector = '[data-wa-msg], [data-qr-zoom="whatsapp"], [data-dispatch="waUrl"], a[href^="https://wa.me/"], [data-wa-desktop]';
+    if (!isZh()) {
+      document.addEventListener("click", (e) => {
+        const el = e.target.closest(waSelector);
+        if (!el) return;
+        if (!phone) {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          openQrZoomLightbox("whatsapp");
+        } else if (el.matches('[data-qr-zoom="whatsapp"]')) {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          trackConversion("whatsapp_click", "qr_mobile");
+          location.assign(CFG.whatsappUrl);
+        }
+      }, true);
+      if (!phone) {
+        const makeQrButton = (a) => {
+          a.dataset.waDesktop = "1";
+          a.removeAttribute("href");
+          a.removeAttribute("target");
+          a.setAttribute("role", "button");
+          a.tabIndex = 0;
+          a.style.cursor = "pointer";
+        };
+        const links = 'a[href^="https://wa.me/"]';
+        document.addEventListener("keydown", (e) => {
+          if ((e.key === "Enter" || e.key === " ") && e.target.closest("a[data-wa-desktop]")) {
+            e.preventDefault();
+            e.target.closest("a[data-wa-desktop]").click();
+          }
+        });
+        new MutationObserver((changes) => {
+          for (const change of changes) {
+            if (change.type === "attributes") {
+              if (change.target.matches(links)) makeQrButton(change.target);
+            } else for (const node of change.addedNodes) {
+              if (node.matches?.(links)) makeQrButton(node);
+              node.querySelectorAll?.(links).forEach(makeQrButton);
+            }
+          }
+        }).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:["href"]});
+        document.querySelectorAll(links).forEach(makeQrButton);
+      }
+    }
+
     document.querySelectorAll("[data-wa-msg]").forEach((link) => {
       const msg = link.getAttribute("data-wa-msg");
       link.setAttribute("href", buildWhatsAppUrl(msg));
@@ -406,7 +455,6 @@
             '<div class="qr-lightbox-img"><picture><source id="qrZoomWebp" type="image/webp"><img id="qrZoomImg" alt="QR Code" width="640" height="640"></picture></div>' +
             '<div class="qr-lightbox-id"><span id="qrZoomIdLabel">ID:</span><strong id="qrZoomIdVal"></strong></div>' +
             '<div class="qr-lightbox-actions">' +
-              '<a id="qrZoomDirectBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm" style="display:none;">Open WhatsApp →</a>' +
               '<button type="button" id="qrZoomCopyBtn" class="qr-copy-btn">Copy ID</button>' +
             '</div>' +
           '</div>';
@@ -432,18 +480,6 @@
       const idLblEl = modal.querySelector("#qrZoomIdLabel");
       if (idLblEl) idLblEl.textContent = idLabel;
       modal.querySelector("#qrZoomIdVal").textContent = idVal;
-
-      const directBtn = modal.querySelector("#qrZoomDirectBtn");
-      if (directBtn) {
-        if (isWa) {
-          directBtn.setAttribute("href", CFG.whatsappUrl || ("https://wa.me/" + (CFG.whatsappNumber || "8613527924231") + "?s=p"));
-          directBtn.style.display = "inline-flex";
-          directBtn.onclick = () => trackConversion("whatsapp_click", "qr_lightbox_open");
-        } else {
-          directBtn.style.display = "none";
-          directBtn.setAttribute("href", "#");
-        }
-      }
 
       const copyBtn = modal.querySelector("#qrZoomCopyBtn");
       copyBtn.textContent = copyDefaultTxt;
@@ -481,7 +517,7 @@
         el.addEventListener("keydown", (e) => {
           if (e.key === "Enter" || e.key === " ") {
             e.preventDefault();
-            openQrZoomLightbox(kind);
+            el.click();
           }
         });
       }
@@ -908,10 +944,47 @@
     return String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   }
 
+  const equipmentLabels = {
+    en: "Equipment needed|Mold temperature controller|Industrial chiller|Plastic granulator|Complete auxiliary line|Other equipment|Help me choose",
+    ko: "필요한 장비|금형 온도 조절기|산업용 냉각기|플라스틱 분쇄기|주변기기 일체|기타 장비|장비 선정 상담",
+    es: "Equipo que necesita|Termorregulador de moldes|Enfriador industrial|Molino para plástico|Línea completa de equipos auxiliares|Otro equipo|Necesito asesoría para elegir",
+    vi: "Thiết bị cần mua|Máy điều nhiệt khuôn|Máy làm lạnh nước công nghiệp|Máy nghiền nhựa|Trọn bộ thiết bị phụ trợ|Thiết bị khác|Cần tư vấn chọn máy",
+    th: "อุปกรณ์ที่ต้องการ|เครื่องควบคุมอุณหภูมิแม่พิมพ์|ชิลเลอร์อุตสาหกรรม|เครื่องบดพลาสติก|ชุดอุปกรณ์เสริมครบชุด|อุปกรณ์อื่น ๆ|ต้องการคำแนะนำในการเลือกเครื่อง",
+    id: "Peralatan yang dibutuhkan|Pengontrol suhu cetakan|Chiller industri|Mesin penghancur plastik|Paket lengkap peralatan pendukung|Peralatan lain|Perlu bantuan memilih",
+    ms: "Peralatan diperlukan|Pengawal suhu acuan|Penyejuk industri|Mesin penghancur plastik|Set lengkap peralatan tambahan|Peralatan lain|Perlukan bantuan memilih",
+    hi: "कौन सी मशीन चाहिए?|मोल्ड तापमान नियंत्रक|औद्योगिक चिलर|प्लास्टिक ग्रैनुलेटर|सहायक उपकरणों का पूरा सेट|अन्य उपकरण|चयन में मदद चाहिए",
+    ar: "المعدات المطلوبة|جهاز التحكم بدرجة حرارة القالب|مبرد صناعي|كسارة بلاستيك|خط كامل للمعدات المساعدة|معدات أخرى|أحتاج إلى مساعدة في الاختيار",
+    tr: "İhtiyaç duyduğunuz ekipman|Kalıp şartlandırıcı|Endüstriyel soğutucu|Plastik kırma makinesi|Komple yardımcı ekipman seti|Diğer ekipman|Seçim için destek istiyorum"
+  };
+
+  function addEquipmentChoice(form) {
+    if (isZh() || form.querySelector('select[name="message"]')) return;
+    const [label, ...choices] = (equipmentLabels[getLang()] || equipmentLabels.en).split("|");
+    const existing = form.querySelector('select[name="product"]');
+    if (existing) {
+      existing.prepend(new Option(label, "", true, true));
+      choices.slice(-2).forEach(text => existing.add(new Option(text, text)));
+      return;
+    }
+    const field = document.createElement("label");
+    field.className = "field";
+    field.style.minWidth = "0";
+    field.textContent = label;
+    const select = document.createElement("select");
+    select.name = "equipment";
+    select.style.cssText = "width:100%;max-width:100%;min-width:0";
+    const context = form.elements.product?.value;
+    select.add(new Option(context || "—", ""));
+    choices.forEach(text => select.add(new Option(text, text)));
+    field.append(select);
+    form.prepend(field);
+  }
+
   function bindForms(root) {
     (root || document).querySelectorAll("form.lead-form").forEach((form) => {
       if (form.dataset.bound === "1") return;
       form.dataset.bound = "1";
+      addEquipmentChoice(form);
 
       form.addEventListener("submit", async (e) => {
         e.preventDefault();
@@ -937,7 +1010,7 @@
         const now = new Date();
         const leadId = "BY-" + now.toISOString().slice(0, 10).replace(/-/g, "") + "-" + Math.random().toString(36).slice(2, 6).toUpperCase();
         const env = getClientEnv();
-        const prod = (data.product || "").trim() || ((ui && ui.formDefaultProduct) ? ui.formDefaultProduct : (zh ? "塑机辅机设备" : "Mold Temp Controller / Chiller / Granulator"));
+        const prod = data.equipment || (data.product || "").trim() || ((ui && ui.formDefaultProduct) ? ui.formDefaultProduct : (zh ? "塑机辅机设备" : "Mold Temp Controller / Chiller / Granulator"));
 
         const payload = {
           event_type: "lead_submit",
