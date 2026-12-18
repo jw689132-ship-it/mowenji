@@ -292,11 +292,22 @@
   }
 
   /* ---------- 2. Conversion Tracking Hooks (GA4 / Google Ads / Meta / TikTok / Google Sheets) ---------- */
+  function aiSource(attr) {
+    let host = "";
+    try { host = new URL(attr.referrer).hostname; } catch (_) {}
+    const source = (attr.utm_source || host).toLowerCase().replace(/^www\./, "");
+    return new Map([["chatgpt.com","chatgpt"],["chat.openai.com","chatgpt"],
+      ["perplexity.ai","perplexity"],["gemini.google.com","gemini"],
+      ["copilot.microsoft.com","copilot"],["claude.ai","claude"]]).get(source);
+  }
+
   function trackConversion(eventType, detail) {
     const attr = getAttribution();
     const payload = { lang: getLang(), site_page: document.querySelector('meta[name="kt-page"]')?.content || "unknown" };
 
     if (typeof window.gtag === "function") {
+      const ai = aiSource(attr);
+      if (ai) payload.ai_source = ai;
       window.gtag("event", eventType, payload);
       if (CFG.tracking && CFG.tracking.googleAdsLeadLabel && eventType === "generate_lead") {
         window.gtag("event", "conversion", { send_to: CFG.tracking.googleAdsLeadLabel });
@@ -1257,6 +1268,10 @@
   function boot() {
     initTrackingScripts();
     captureAttribution();
+    const ai = aiSource(getAttribution());
+    if (ai && typeof window.gtag === "function") {
+      window.gtag("event", "ai_page_view", { ai_source: ai, lang: getLang() });
+    }
     hydrateBrandAndContacts();
     initMobileNav();
     initMachineFinder();

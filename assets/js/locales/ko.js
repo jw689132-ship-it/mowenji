@@ -747,7 +747,7 @@ window.KT_LOCALES["ko"] = {
     "WhatsApp:": "WhatsApp:",
     "When to select staggered claw rotors vs. V-cut flat blades for rigid sprues, blow-molded bottles, and extrusion purgings.": "경질 스푸루, 블로우 성형 보틀 및 압출 퍼징 덩어리에 계단식 클로 로터와 V-컷 평날 중 어떤 방식을 선택해야 하는지 안내합니다.",
     "Why Injection Molders Switch to KronTherm": "사출성형 공장들이 BoYuan을 선택하는 이유",
-    "Yes. Every machine can be engineered for your exact country voltage and frequency (50Hz or 60Hz) with optional UL/CE switchgear.": "네. 한국 380V/220V 60Hz를 포함해 각국의 전압 및 주파수(50Hz/60Hz)에 맞춰 제작 가능하며, UL/CE 인증 전장 부품 옵션도 지원합니다.",
+    "Yes. Every machine can be engineered for your exact country voltage and frequency (50Hz or 60Hz) with optional UL/CE switchgear.": "한국 현장의 전압(380V 또는 220V), 주파수(60Hz), 단상·삼상 여부를 알려 주세요. 모델별 제작 가능 여부와 전장 부품 사양은 주문 전에 확인해 주세요.",
     "Your Name": "성함",
     "Your Name *": "성함 *",
     "dust separator for closed-loop feeding": "밀폐 순환 투입용 분진 분리기",

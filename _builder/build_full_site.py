@@ -1315,8 +1315,8 @@ def shared_footer_and_modals_html(lang_info, page, extra_scripts=None):
 
     scripts = [f'{site_root}assets/js/site-config.js?v=20261224']
     if lang_code not in ("en", "zh"):
-        scripts.append(f'{site_root}assets/js/locales/{lang_code}.js')
-    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261224', f'{site_root}assets/js/main.js?v=20261225'])
+        scripts.append(f'{site_root}assets/js/locales/{lang_code}.js' + ('?v=20261226' if lang_code == 'ko' else ''))
+    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261224', f'{site_root}assets/js/main.js?v=20261226'])
     if extra_scripts:
         for es in extra_scripts:
             scripts.append(f'{site_root}{es}')
@@ -1472,6 +1472,55 @@ def render_related_guides_cards(guide_slugs, lang_code, res_href_prefix):
             <a href="{esc_attr(href)}" class="text-link">{esc_text(tr("Read Full Guide →", lang_code))}</a>
           </article>''')
     return "\n".join(cards)
+
+GUIDE_PATH = "resources/water-vs-oil-mtc-guide.html"
+GUIDE_QA = {
+    "zh": ("选水式还是油式模温机？","先确认目标模温、流量和模具水路耐压。使用高温加压水前，应核对软管、接头和模具的温压额定值。选用油式时还要核对导热油的使用温度范围。"),
+    "en": ("Should I use water or thermal oil?", "Start with the target mold temperature and required flow. For pressurized water, check the temperature and pressure ratings of the mold, hoses and fittings. For oil, also verify the fluid’s operating temperature range."),
+    "ko": ("금형온도조절기는 물과 열매체유 중 어떤 방식을 선택해야 하나요?", "먼저 목표 금형 온도와 필요한 유량을 확인하세요. 가압수를 사용할 때는 금형 유로, 호스, 이음쇠의 허용 온도와 압력을 확인하세요. 열매체유를 쓸 때는 오일의 사용 온도 범위도 확인해야 합니다."),
+    "es": ("¿Agua o aceite térmico para el molde?", "Determine la temperatura del molde y el caudal necesario. Para agua presurizada, compruebe la presión y la temperatura admisibles del molde, las mangueras y las conexiones. Para aceite térmico, revise también el intervalo de uso del fluido."),
+    "vi": ("Nên dùng nước hay dầu truyền nhiệt để điều nhiệt khuôn?", "Xác định nhiệt độ khuôn và lưu lượng cần thiết. Với nước có áp, kiểm tra giới hạn nhiệt độ và áp suất của khuôn, ống mềm và đầu nối. Với dầu, kiểm tra thêm dải nhiệt độ làm việc của dầu."),
+    "th": ("ควรใช้น้ำหรือน้ำมันถ่ายเทความร้อนในการควบคุมอุณหภูมิแม่พิมพ์?", "กำหนดอุณหภูมิแม่พิมพ์และอัตราการไหลที่ต้องการก่อน หากใช้น้ำแรงดันสูง ให้ตรวจสอบพิกัดอุณหภูมิและแรงดันของแม่พิมพ์ สายยาง และข้อต่อ หากใช้น้ำมัน ให้ตรวจสอบช่วงอุณหภูมิใช้งานของน้ำมันด้วย"),
+    "id": ("Pilih air atau oli termal untuk cetakan?", "Tentukan suhu cetakan dan debit yang dibutuhkan. Untuk air bertekanan, periksa batas suhu dan tekanan cetakan, selang, serta sambungan. Untuk oli termal, periksa juga rentang suhu kerja oli."),
+    "ms": ("Air atau minyak terma untuk acuan?", "Tentukan suhu acuan dan kadar aliran yang diperlukan. Untuk air bertekanan, semak had suhu dan tekanan acuan, hos dan penyambung. Untuk minyak terma, semak juga julat suhu operasi minyak."),
+    "hi": ("मोल्ड के लिए पानी चुनें या थर्मल ऑयल?", "पहले मोल्ड का लक्ष्य तापमान और आवश्यक प्रवाह दर तय करें। दबावयुक्त पानी के लिए मोल्ड, होज़ और फिटिंग की तापमान और दबाव सीमाएँ जाँचें। तेल के लिए उसकी कार्य तापमान सीमा भी जाँचें।"),
+    "ar": ("هل أختار الماء أم الزيت الحراري للقالب؟", "حدّد درجة حرارة القالب المطلوبة ومعدل التدفق. عند استخدام الماء المضغوط، تحقّق من حدود الحرارة والضغط للقالب والخراطيم والوصلات. وعند استخدام الزيت، تحقّق أيضاً من نطاق حرارة تشغيله."),
+    "tr": ("Kalıp için su mu, ısı transfer yağı mı seçmeliyim?", "Önce hedef kalıp sıcaklığını ve gerekli debiyi belirleyin. Basınçlı su için kalıbın, hortumların ve bağlantıların sıcaklık ve basınç sınırlarını kontrol edin. Yağ için ayrıca çalışma sıcaklığı aralığını doğrulayın.")
+}
+
+def guide_questions(lang):
+    q, a = GUIDE_QA[lang]
+    return [dict(q=q, a=a)]
+
+KR_SELECTION = {
+    "mold-temperature-controller": "사출기 형체력만으로 히터 용량을 정하기 어렵습니다. 금형 중량, 초기 온도, 목표 온도, 예열 시간과 회로별 유량을 알려 주세요.",
+    "industrial-chiller": "냉수 입출구 온도와 유량을 같은 운전 조건에서 측정하세요. 예를 들어 물이 분당 60 L 흐르고 온도 차가 5°C이면 냉각 부하는 약 20.9 kW입니다. 실제 모델은 주변 온도와 부하 변동을 고려해 선정합니다.",
+    "plastic-granulator": "수지 종류, 투입물의 최대 치수와 두께, 시간당 처리량(kg/h), 원하는 분쇄 입도를 알려 주세요. 필름과 두꺼운 사출 불량품은 같은 중량이라도 투입 방식과 칼날 구성이 달라질 수 있습니다.",
+    "high-temp-water-mtc-180c": "최고 온도와 최대 유량만으로 운전 조건을 판단할 수 없습니다. 금형 유로의 압력 손실과 필요한 유량을 알려 주시고, 호스와 연결부의 허용 압력을 해당 운전 온도에서 확인하세요."
+}
+
+def buyer_content(lang, page):
+    if page == GUIDE_PATH:
+        return render_faq_section_html(guide_questions(lang), lang)
+    if lang != "ko":
+        return ""
+    if page == "index.html":
+        body = """<p>한국 공장의 전원 사양(예: 삼상 380 V, 60 Hz), 설치 지역, 희망 입고일을 견적 요청서에 적어 주세요. 출고일과 현장 도착일을 구분하고 운임, 통관 비용, 설치 지원이 견적에 포함되는지 확인하세요.</p>
+        <ul><li><a href="/ko/products/mold-temperature-controller.html">금형온도조절기</a> · 금형 중량과 목표 온도 → <a href="/ko/tools/mtc-power-calculator.html">히터 용량 계산</a></li>
+        <li><a href="/ko/products/industrial-chiller.html">산업용 냉각기</a> · 냉수 온도와 유량 → <a href="/ko/tools/chiller-sizing-calculator.html">냉각 부하 계산</a></li>
+        <li><a href="/ko/products/plastic-granulator.html">플라스틱 분쇄기</a> · 수지 종류, 투입 크기, 시간당 처리량</li></ul>"""
+    elif page.startswith("products/") and page[9:-5] in KR_SELECTION:
+        body = "<p>" + KR_SELECTION[page[9:-5]] + "</p><p>삼상 380 V, 60 Hz 전원을 사용하시나요? 표준 50 Hz 모델의 사용 가능 여부를 전압만으로 판단하지 마세요. 주문 전에 해당 모델의 주파수, 정격 전류 및 맞춤 제작 가능 여부를 서면으로 확인하세요.</p>"
+    else:
+        return ""
+    return f'<section class="section"><div class="container"><h2 class="h2">한국 공장용 설비 구매 전 확인 사항</h2>{body}<a class="btn btn-primary" href="/ko/contact.html">현장 조건으로 견적 문의</a></div></section>'
+
+def enriched(html, lang, page):
+    extra = buyer_content(lang, page)
+    if extra:
+        assert html.count("</main>") == 1
+        html = html.replace("</main>", extra + "</main>")
+    return apply_boyuan_branding(html, lang)
 
 def make_faq_jsonld(faqs, lang_code):
     return {
@@ -3029,8 +3078,8 @@ def build_lp_page(page, lang_info):
 
     scripts = [f'{site_root}assets/js/site-config.js?v=20261224']
     if lang_code not in ("en", "zh"):
-        scripts.append(f'{site_root}assets/js/locales/{lang_code}.js')
-    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261224', f'{site_root}assets/js/main.js?v=20261225'])
+        scripts.append(f'{site_root}assets/js/locales/{lang_code}.js' + ('?v=20261226' if lang_code == 'ko' else ''))
+    scripts.extend([f'{site_root}assets/js/i18n.js?v=20261224', f'{site_root}assets/js/main.js?v=20261226'])
     script_tags = "\n  ".join(f'<script src="{esc_attr(s)}" defer></script>' for s in scripts)
 
     if is_zh:
@@ -3534,17 +3583,12 @@ def build_core_jsonld(root_node, lang_info, page, title, desc):
             "image": [img_url, f"{BASE_URL}/assets/images/mtc-dual.jpg"],
             "inLanguage": hreflang,
             "datePublished": "2026-03-15",
-            "dateModified": LASTMOD,
+            "dateModified": "2026-12-18" if page == GUIDE_PATH else LASTMOD,
             "mainEntityOfPage": {"@type": "WebPage", "@id": url},
             "author": {"@type": "Organization", "name": "BoYuan Thermal Engineering Team", "url": canonical_url(lang_code, "factory.html")},
             "publisher": {"@type": "Organization", "@id": f"{BASE_URL}/#organization", "name": org_name, "logo": logo_obj}
         })
-        g01_faqs = [
-            {"q": "When should I choose a water type vs. oil type mold temperature controller?", "a": "Choose a water type MTC for mold temperatures up to 120°C (or pressurized water up to 180°C) for faster heat transfer and cleaner operation; choose an oil type MTC for 180°C–350°C high-temp engineering plastics, die casting, or rubber curing."},
-            {"q": "Does water or thermal oil transfer heat faster in injection molds?", "a": "Water has roughly twice the specific heat capacity and higher thermal conductivity than thermal oil, enabling faster mold warm-up and tighter ±0.1°C PID temperature stability below 180°C."},
-            {"q": "What maintenance is required for oil vs. water mold temperature controllers?", "a": "Water MTCs require softened/clean water to prevent scale buildup in SUS304 piping, while oil MTCs require high-flash-point synthetic thermal oil and periodic oil replacement every 6–12 months to prevent carbon deposits."}
-        ]
-        graph.append(make_faq_jsonld(g01_faqs, lang_code))
+        graph.append(make_faq_jsonld(guide_questions(lang_code), lang_code))
     else:
         page_type = {"products/index.html": "CollectionPage", "applications.html": "CollectionPage", "factory.html": "AboutPage", "resources/index.html": "CollectionPage", "contact.html": "ContactPage"}.get(page, "WebPage")
         graph.append({"@type": page_type, "name": title, "description": desc, "url": url, "inLanguage": hreflang})
@@ -3639,9 +3683,9 @@ def upgrade_core_imgs_scripts_links(root_node, lang_code, page):
             elif src_v.endswith("assets/js/i18n.js"):
                 sc.set_attr("src", src_v + "?v=20261224")
             elif src_v.endswith("assets/js/main.js"):
-                sc.set_attr("src", src_v + "?v=20261225")
+                sc.set_attr("src", src_v + "?v=20261226")
         if lang_code not in ("en", "zh"):
-            locale_src = f"{site_root}assets/js/locales/{lang_code}.js"
+            locale_src = f"{site_root}assets/js/locales/{lang_code}.js" + ('?v=20261226' if lang_code == 'ko' else '')
             if not any(sc.get_attr("src") == locale_src for sc in scripts):
                 for idx, ch in enumerate(body.children):
                     if isinstance(ch, Node) and ch.tag == "script" and "i18n.js" in (ch.get_attr("src") or ""):
@@ -3789,7 +3833,7 @@ def generate_all():
             out_fp = os.path.join(REPO_ROOT, out_pref + page)
             os.makedirs(os.path.dirname(out_fp), exist_ok=True)
             with open(out_fp, "w", encoding="utf-8") as f:
-                f.write(apply_boyuan_branding("<!DOCTYPE html>\n" + html_el.serialize() + "\n", lang_code))
+                f.write(enriched("<!DOCTYPE html>\n" + html_el.serialize() + "\n", lang_code, page))
             built += 1
 
         # B. 20 Specialized Sub-Model Product Pages
@@ -3798,7 +3842,7 @@ def generate_all():
             out_fp = os.path.join(REPO_ROOT, out_pref + page)
             os.makedirs(os.path.dirname(out_fp), exist_ok=True)
             with open(out_fp, "w", encoding="utf-8") as f:
-                f.write(apply_boyuan_branding(build_submodel_product_page(p, lang_info), lang_code))
+                f.write(enriched(build_submodel_product_page(p, lang_info), lang_code, page))
             built += 1
 
         # C. 15 Engineering Selection & Troubleshooting Guides
@@ -3919,7 +3963,8 @@ def generate_all():
             loc = canonical_url(li["code"], page)
             sm_lines.append("  <url>")
             sm_lines.append(f"    <loc>{loc}</loc>")
-            sm_lines.append(f"    <lastmod>{LASTMOD}</lastmod>")
+            modified = "2026-12-18" if buyer_content(li["code"], page) else LASTMOD
+            sm_lines.append(f"    <lastmod>{modified}</lastmod>")
             sm_lines.append(f"    <priority>{prio}</priority>")
             sm_lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{canonical_url("en", page)}"/>')
             for alt in LANGUAGES:
