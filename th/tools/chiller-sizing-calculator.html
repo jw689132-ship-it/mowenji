@@ -527,8 +527,8 @@
         <form class="lead-form" style="display:grid;gap:10px;">
           <input type="hidden" name="product" value="">
           <div class="field"><input type="text" name="name" required placeholder="ชื่อของคุณ *"></div>
-          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / เบอร์โทรศัพท์ (พร้อมรหัสประเทศ) *"></div>
-          <div class="field"><input type="email" name="email" placeholder="อีเมลที่ทำงาน *"></div>
+          <div class="text-sm" data-contact-hint>กรอกเบอร์โทรศัพท์หรืออีเมลอย่างน้อยหนึ่งช่อง</div><div class="field"><input type="tel" name="whatsapp" autocomplete="tel" aria-label="WhatsApp / โทรศัพท์ (พร้อมรหัสประเทศ)" placeholder="WhatsApp / โทรศัพท์ (พร้อมรหัสประเทศ)"></div>
+          <div class="field"><input type="email" name="email" autocomplete="email" aria-label="อีเมล" placeholder="อีเมล"></div>
           <div class="field"><textarea name="message" rows="2" placeholder="ระบุรุ่น กำลัง kW/HP แรงดันไฟฟ้าท้องถิ่น (เช่น 380V 50Hz / 440V 60Hz) และจำนวน..."></textarea></div>
           <button type="submit" class="btn btn-primary btn-block">ส่งคำขอใบเสนอราคาจากโรงงาน →</button>
         </form>
@@ -575,5 +575,6 @@
   <script src="../../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../../assets/js/main.js?v=20261226" defer></script>
   <script src="../../assets/js/calculators.js?v=20261224" defer></script>
+  <script defer src="../../assets/js/buyer-actions.js?v=20261226"></script>
 </body>
 </html>

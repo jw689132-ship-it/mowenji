@@ -14,6 +14,7 @@ import os
 import re
 import json
 import posixpath
+from guide_actions import GUIDE_ACTIONS, PILOT, UPDATED, pilot_forms, render_action
 import html as html_mod
 from html.parser import HTMLParser
 try:
@@ -989,7 +990,7 @@ def apply_boyuan_branding(html_str, lang_code):
         out = out.replace("WhatsApp (with country code) *", "WhatsApp (with country code)").replace("WhatsApp Number (with country code) *", "WhatsApp or enter email below").replace("WhatsApp / Phone *", "WhatsApp / Phone").replace("WhatsApp / Phone (with country code) *", "WhatsApp / Phone or email below").replace("Company Email (optional)", "Company Email")
         out = out.replace("our engine applies an industry-calibrated clamping-force heat-load ratio weighted by resin class and connected press count, then adds a 20% engineering margin for hydraulic oil coolers, insulated piping losses, and pump motor heat.", "the estimate uses 2.9 kW per 60 tons of combined clamping force. Throughput mode adds a 25% margin. Confirm resin properties and auxiliary loads with an engineer.")
         out = out.replace("time t (seconds)", "time t (minutes)")
-    return out
+    return pilot_forms(out, lang_code)
 
 # Index products & guides by slug
 PRODUCTS_BY_SLUG = {p["slug"]: p for p in B1_MASTER["products"]}
@@ -1762,8 +1763,12 @@ def build_guide_page(g, lang_info):
     hero_img = g["hero_img"]
     abs_img = f"{BASE_URL}/assets/images/{hero_img}"
 
-    title = fit_meta_title(tr(g["seo_title"], lang_code), lang_code)
-    desc = fit_meta_desc(tr(g["seo_desc"], lang_code), lang_code)
+    action = GUIDE_ACTIONS.get((lang_code, page))
+    if action:
+        title, desc = action[:2]
+    else:
+        title = fit_meta_title(tr(g["seo_title"], lang_code), lang_code)
+        desc = fit_meta_desc(tr(g["seo_desc"], lang_code), lang_code)
     h1 = tr(g["h1"], lang_code)
     bc_name = tr(g["breadcrumb_name"], lang_code)
 
@@ -1785,7 +1790,7 @@ def build_guide_page(g, lang_info):
                 "image": [abs_img],
                 "inLanguage": lang_info["hreflang"],
                 "datePublished": "2026-04-10",
-                "dateModified": LASTMOD,
+                "dateModified": UPDATED if action else LASTMOD,
                 "mainEntityOfPage": {"@type": "WebPage", "@id": url},
                 "author": {"@type": "Organization", "name": "BoYuan Thermal Engineering Team", "url": canonical_url(lang_code, "factory.html")},
                 "publisher": {"@type": "Organization", "@id": f"{BASE_URL}/#organization", "name": org_name, "logo": {"@type": "ImageObject", "url": f"{BASE_URL}/assets/images/logo.png", "width": 512, "height": 512}}
@@ -1795,7 +1800,7 @@ def build_guide_page(g, lang_info):
     }
 
     sec_blocks = []
-    for sec in g["sections"]:
+    for number, sec in enumerate(g["sections"], 1):
         parts = [f'      <h2>{esc_text(tr(sec["h2"], lang_code))}</h2>']
         for par in sec.get("paragraphs", []):
             parts.append(f'      <p>{esc_text(tr(par, lang_code))}</p>')
@@ -1810,6 +1815,8 @@ def build_guide_page(g, lang_info):
                 for row in tbl["rows"]
             )
             parts.append(f'      <div class="table-wrap"><table class="spec-table"><thead><tr>{ths}</tr></thead><tbody>\n            {trs}\n          </tbody></table></div>')
+        if action and number == action[2]:
+            parts.append(render_action(action))
         sec_blocks.append("\n".join(parts))
 
     faq_items = "\n        ".join(
@@ -4171,6 +4178,8 @@ def generate_all():
             sm_lines.append("  <url>")
             sm_lines.append(f"    <loc>{loc}</loc>")
             modified = "2026-12-18" if page.startswith("cases/") or buyer_content(li["code"], page) else LASTMOD
+            if (li["code"], page) in PILOT:
+                modified = UPDATED
             sm_lines.append(f"    <lastmod>{modified}</lastmod>")
             sm_lines.append(f"    <priority>{prio}</priority>")
             sm_lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{canonical_url("en", page)}"/>')

@@ -7,8 +7,8 @@
   <meta name="kt-root" content="../../">
   <meta name="kt-page" content="resources/mtc-heating-power-calculation-guide.html">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <title>สูตรคำนวณกำลังฮีตเตอร์ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์พร้</title>
-  <meta name="description" content="คำนวณกำลังฮีตเตอร์ (kW) และอัตราการไหลของปั๊มเครื่องควบคุมอุณหภูมิแม่พิมพ์ด้วยสูตรน้ำหนักเหล็ก ค่าเผื่อการสูญเสีย และตัวอย่างการคำนวณแบบน้ำและน้ำมันร้อน">
+  <title>คำนวณกำลังฮีตเตอร์แม่พิมพ์ (kW) พร้อมตัวอย่าง | BoYuan</title>
+  <meta name="description" content="คำนวณกำลังฮีตเตอร์จากน้ำหนักแม่พิมพ์ วัสดุ อุณหภูมิเริ่มต้นและเป้าหมาย พร้อมตัวอย่างและเครื่องมือประเมินขนาดเครื่องควบคุมอุณหภูมิ">
   <link rel="canonical" href="https://moldtempsys.com/th/resources/mtc-heating-power-calculation-guide.html">
   <link rel="alternate" hreflang="x-default" href="https://moldtempsys.com/en/resources/mtc-heating-power-calculation-guide.html">
   <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/resources/mtc-heating-power-calculation-guide.html">
@@ -45,18 +45,18 @@
   <meta property="og:locale:alternate" content="hi_IN">
   <meta property="og:locale:alternate" content="ar_SA">
   <meta property="og:locale:alternate" content="tr_TR">
-  <meta property="og:title" content="สูตรคำนวณกำลังฮีตเตอร์ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์พร้">
-  <meta property="og:description" content="คำนวณกำลังฮีตเตอร์ (kW) และอัตราการไหลของปั๊มเครื่องควบคุมอุณหภูมิแม่พิมพ์ด้วยสูตรน้ำหนักเหล็ก ค่าเผื่อการสูญเสีย และตัวอย่างการคำนวณแบบน้ำและน้ำมันร้อน">
+  <meta property="og:title" content="คำนวณกำลังฮีตเตอร์แม่พิมพ์ (kW) พร้อมตัวอย่าง | BoYuan">
+  <meta property="og:description" content="คำนวณกำลังฮีตเตอร์จากน้ำหนักแม่พิมพ์ วัสดุ อุณหภูมิเริ่มต้นและเป้าหมาย พร้อมตัวอย่างและเครื่องมือประเมินขนาดเครื่องควบคุมอุณหภูมิ">
   <meta property="og:url" content="https://moldtempsys.com/th/resources/mtc-heating-power-calculation-guide.html">
   <meta property="og:image" content="https://moldtempsys.com/assets/images/mtc-studio.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="900">
-  <meta property="og:image:alt" content="สูตรคำนวณกำลังฮีตเตอร์ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์พร้">
+  <meta property="og:image:alt" content="คำนวณกำลังฮีตเตอร์แม่พิมพ์ (kW) พร้อมตัวอย่าง | BoYuan">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="สูตรคำนวณกำลังฮีตเตอร์ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์พร้">
-  <meta name="twitter:description" content="คำนวณกำลังฮีตเตอร์ (kW) และอัตราการไหลของปั๊มเครื่องควบคุมอุณหภูมิแม่พิมพ์ด้วยสูตรน้ำหนักเหล็ก ค่าเผื่อการสูญเสีย และตัวอย่างการคำนวณแบบน้ำและน้ำมันร้อน">
+  <meta name="twitter:title" content="คำนวณกำลังฮีตเตอร์แม่พิมพ์ (kW) พร้อมตัวอย่าง | BoYuan">
+  <meta name="twitter:description" content="คำนวณกำลังฮีตเตอร์จากน้ำหนักแม่พิมพ์ วัสดุ อุณหภูมิเริ่มต้นและเป้าหมาย พร้อมตัวอย่างและเครื่องมือประเมินขนาดเครื่องควบคุมอุณหภูมิ">
   <meta name="twitter:image" content="https://moldtempsys.com/assets/images/mtc-studio.jpg">
-  <meta name="twitter:image:alt" content="สูตรคำนวณกำลังฮีตเตอร์ (kW) เครื่องควบคุมอุณหภูมิแม่พิมพ์พร้">
+  <meta name="twitter:image:alt" content="คำนวณกำลังฮีตเตอร์แม่พิมพ์ (kW) พร้อมตัวอย่าง | BoYuan">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -87,13 +87,13 @@
     {
       "@type": "Article",
       "headline": "วิธีคำนวณกำลังฮีตเตอร์เครื่องควบคุมอุณหภูมิแม่พิมพ์ (สูตร kW และตัวอย่างจริง)",
-      "description": "คำนวณกำลังฮีตเตอร์ (kW) และอัตราการไหลของปั๊มเครื่องควบคุมอุณหภูมิแม่พิมพ์ด้วยสูตรน้ำหนักเหล็ก ค่าเผื่อการสูญเสีย และตัวอย่างการคำนวณแบบน้ำและน้ำมันร้อน",
+      "description": "คำนวณกำลังฮีตเตอร์จากน้ำหนักแม่พิมพ์ วัสดุ อุณหภูมิเริ่มต้นและเป้าหมาย พร้อมตัวอย่างและเครื่องมือประเมินขนาดเครื่องควบคุมอุณหภูมิ",
       "image": [
         "https://moldtempsys.com/assets/images/mtc-studio.jpg"
       ],
       "inLanguage": "th",
       "datePublished": "2026-04-10",
-      "dateModified": "2026-12-15",
+      "dateModified": "2026-12-26",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://moldtempsys.com/th/resources/mtc-heating-power-calculation-guide.html"
@@ -249,6 +249,11 @@
       <p>ตัวอย่าง A — เครื่องควบคุมอุณหภูมิแบบน้ำ 120°C สำหรับแม่พิมพ์เลนส์ไฟหน้ารถยนต์ PC: แม่พิมพ์เหล็ก H13 หนัก 1,200 kg เริ่มจาก T1 = 25°C ต้องอุ่นถึง T2 = 95°C (ΔT = 70°C) ภายใน t = 0.5 ชั่วโมง (30 นาที) โดยมีแผ่นฉนวนกันความร้อนติดตั้งอยู่ (S = 1.35) คำนวณได้: P = (1,200 × 0.46 × 70 × 1.35) ÷ (3,600 × 0.5) = 52,164 ÷ 1,800 = 28.98 kW การเลือกรุ่น: เลือกเครื่องแบบน้ำขนาด 30 kW หรือ 36 kW หรือดีกว่านั้นคือรุ่นสองโซน 18 kW + 18 kW เพื่อคุมฝั่งแม่พิมพ์ตายตัวและเคลื่อนที่แยกกัน หากโรงงานยอมรับเวลาอุ่น 45 นาที (t = 0.75 h) กำลังไฟที่ต้องการจะลดลงเหลือ 19.3 kW ซึ่งใช้รุ่น 24 kW ได้</p>
       <p>ตัวอย่าง B — เครื่องควบคุมอุณหภูมิแบบน้ำมันร้อน 300°C สำหรับแม่พิมพ์ PEEK / งานหล่อฉีดโลหะ: แม่พิมพ์เหล็ก H13 หนัก 800 kg อุ่นจาก T1 = 25°C ถึง T2 = 220°C (ΔT = 195°C) เพื่อป้องกันการแตกร้าวจากช็อกความร้อนในเหล็ก H13 จึงจำกัดเวลาอุ่นที่ t = 1.0 ชั่วโมง (~3.25°C/นาที) โดยใช้ S = 1.60 คำนวณได้: P = (800 × 0.46 × 195 × 1.60) ÷ (3,600 × 1.0) = 114,816 ÷ 3,600 = 31.89 kW การเลือกรุ่น: ระบุเครื่องน้ำมันร้อน 300°C ขนาด 36 kW พร้อมระบบควบคุมสัดส่วน PID โซลิดสเตตรีเลย์ (SSR) เพื่อให้กำลังไฟขณะประคองอุณหภูมิลดอัตโนมัติเหลือเพียง 6–9 kW ในสภาวะคงตัว</p>
       <ul><li>ห้ามเร่งอุ่นแม่พิมพ์เหล็ก H13 ที่มีอุณหภูมิใช้งาน 200°C+ จากอุณหภูมิห้องเย็นสู่ค่าตั้งภายในเวลาน้อยกว่า 45–60 นาที เพราะอัตราเพิ่มอุณหภูมิที่เกิน 5°C/นาทีจะเร่งให้เกิดรอยร้าวขนาดเล็กที่ผิวเหล็ก</li><li>ควรติดตั้งแผ่นฉนวนกันความร้อน (ไฟเบอร์กลาส-อีพ็อกซี หรือฟีนอลิกลามิเนต หนา 10–15 mm) บนเพลทแม่พิมพ์ทั้งสองด้านเสมอ เพื่อช่วยลดการสูญเสียความร้อนเข้าสู่เพลทเครื่องฉีดในสภาวะคงตัวได้ถึง 35%–50%</li><li>สำหรับแม่พิมพ์สองโซนที่แกนและโพรงแม่พิมพ์มีอุณหภูมิต่างกัน &gt;10°C (เช่น ครีบลึกหรือเลนส์เชิงแสง) ให้แบ่งกำลัง kW รวมออกเป็นสองโซนอิสระแทนการใช้บอลวาล์วหรี่น้ำจากเครื่องขนาดใหญ่เพียงเครื่องเดียว</li></ul>
+        <aside class="callout-box" data-guide-action aria-labelledby="guide-next">
+          <h3 id="guide-next" style="margin-top:0">แม่พิมพ์ของคุณต้องใช้ฮีตเตอร์กี่ kW?</h3>
+          <p style="margin:8px 0 16px">ใส่น้ำหนักและวัสดุของแม่พิมพ์ อุณหภูมิเริ่มต้น อุณหภูมิเป้าหมาย และเวลาอุ่นแม่พิมพ์ เมื่อได้ผลแล้ว กดขอใบเสนอราคาเพื่อส่งข้อมูลให้วิศวกรตรวจสอบรุ่นและกำลังที่เหมาะสม</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><a data-action="tool" class="btn btn-primary" href="../tools/mtc-power-calculator.html">คำนวณกำลังฮีตเตอร์</a> <button type="button" data-action="quote" class="btn btn-outline" data-quote="เลือกเครื่องควบคุมอุณหภูมิแม่พิมพ์ตามกำลังฮีตเตอร์">สอบถามวิศวกร</button></div>
+        </aside>
       <h2>3. ตารางน้ำหนักแม่พิมพ์ เทียบกับ กำลังฮีตเตอร์ (kW) ที่แนะนำ</h2>
       <p>ตารางอ้างอิงด้านล่างแปลงสูตร kW เป็นระดับกำลังฮีตเตอร์มาตรฐานของ BoYuan (6, 9, 12, 18, 24, 36, 48 และ 72 kW) โดยเริ่มจากอุณหภูมิแวดล้อม 25°C แถวแบบน้ำอ้างอิงเป้าหมายเวลาอุ่น 45 นาที ส่วนแถวน้ำมันร้อน 240°C อ้างอิงเวลาไต่อุณหภูมิแบบควบคุม 60 นาที (90 นาทีสำหรับแม่พิมพ์หนัก 2,500 kg) เพื่อถนอมเหล็ก H13</p>
       <div class="table-wrap"><table class="spec-table"><thead><tr><th>น้ำหนักแม่พิมพ์รวม</th><th>แบบน้ำ 80°C (45 นาที)</th><th>แบบน้ำแรงดันสูง 140°C (45 นาที)</th><th>แบบน้ำมันร้อน 240°C (60 นาที)</th><th>รูปแบบเครื่องที่แนะนำ</th></tr></thead><tbody>
@@ -478,8 +483,8 @@
         <form class="lead-form" style="display:grid;gap:10px;">
           <input type="hidden" name="product" value="">
           <div class="field"><input type="text" name="name" required placeholder="ชื่อของคุณ *"></div>
-          <div class="field"><input type="text" name="whatsapp" required placeholder="WhatsApp / เบอร์โทรศัพท์ (พร้อมรหัสประเทศ) *"></div>
-          <div class="field"><input type="email" name="email" placeholder="อีเมลที่ทำงาน *"></div>
+          <div class="text-sm" data-contact-hint>กรอกเบอร์โทรศัพท์หรืออีเมลอย่างน้อยหนึ่งช่อง</div><div class="field"><input type="tel" name="whatsapp" autocomplete="tel" aria-label="WhatsApp / โทรศัพท์ (พร้อมรหัสประเทศ)" placeholder="WhatsApp / โทรศัพท์ (พร้อมรหัสประเทศ)"></div>
+          <div class="field"><input type="email" name="email" autocomplete="email" aria-label="อีเมล" placeholder="อีเมล"></div>
           <div class="field"><textarea name="message" rows="2" placeholder="ระบุรุ่น กำลัง kW/HP แรงดันไฟฟ้าท้องถิ่น (เช่น 380V 50Hz / 440V 60Hz) และจำนวน..."></textarea></div>
           <button type="submit" class="btn btn-primary btn-block">ส่งคำขอใบเสนอราคาจากโรงงาน →</button>
         </form>
@@ -525,5 +530,6 @@
   <script src="../../assets/js/locales/th.js" defer></script>
   <script src="../../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../../assets/js/main.js?v=20261226" defer></script>
+  <script defer src="../../assets/js/buyer-actions.js?v=20261226"></script>
 </body>
 </html>
