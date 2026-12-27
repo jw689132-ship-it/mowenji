@@ -388,8 +388,8 @@
             <input type="hidden" name="product" value="MT Series Mold Temperature Controller">
             <h3 class="h3">Get Model Pricing &amp; Voltage Confirmation</h3>
             <div class="form-grid" style="margin-top:14px;">
-              <div class="field"><input name="name" type="text" required placeholder="Your Name *"></div>
-              <div class="field"><input name="whatsapp" type="text" placeholder="WhatsApp Number *"></div>
+              <div class="text-sm field-full" data-contact-hint>Enter your email address or phone number with country code.</div><div class="field"><input name="name" type="text" required placeholder="Your Name *"></div>
+              <div class="field"><input type="tel" name="whatsapp" autocomplete="tel" aria-label="WhatsApp / Phone" placeholder="WhatsApp / Phone"></div><div class="field field-full"><input type="email" name="email" autocomplete="email" aria-label="Email address" placeholder="Email address"></div>
               <div class="field field-full"><input name="message" type="text" placeholder="Target temp, kW model, or press tonnage (e.g. 250T, 120°C)"></div>
             </div>
             <div class="form-foot">
@@ -660,8 +660,8 @@
         <form class="lead-form" style="display:grid;gap:12px;">
           <input type="hidden" name="product" value="">
           <div class="field"><input name="name" type="text" required placeholder="Full Name *"></div>
-          <div class="field"><input name="whatsapp" type="text" placeholder="WhatsApp Number *"></div>
-          <div class="field"><input name="email" type="email" placeholder="Company Email"></div>
+          <div class="text-sm" data-contact-hint>Enter your email address or phone number with country code.</div><div class="field"><input type="tel" name="whatsapp" autocomplete="tel" aria-label="WhatsApp / Phone" placeholder="WhatsApp / Phone"></div>
+          <div class="field"><input type="email" name="email" autocomplete="email" aria-label="Email address" placeholder="Email address"></div>
           <button type="submit" class="btn btn-primary btn-block">Submit Request →</button>
         </form>
         <div class="modal-divider">or chat directly</div>

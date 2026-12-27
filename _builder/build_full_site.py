@@ -14,7 +14,8 @@ import os
 import re
 import json
 import posixpath
-from guide_actions import GUIDE_ACTIONS, PILOT, UPDATED, pilot_forms, render_action
+from guide_actions import (CONTACT_ONLY, GUIDE_ACTIONS, LEAD_FORM, PILOT, UPDATED,
+                           english_contact_choice, pilot_forms, render_action)
 import html as html_mod
 from html.parser import HTMLParser
 try:
@@ -985,8 +986,8 @@ def apply_boyuan_branding(html_str, lang_code):
         out = out.replace("↓ Download 2026 Catalog &amp; Price List (PDF)", "Request Catalog &amp; Price List")
         out = out.replace("⬇ PDF Datasheet", "Request PDF Datasheet")
         out = out.replace("WhatsApp gives the fastest turnaround; company email is also supported.", "Enter a WhatsApp number or company email so we can reply.")
-        if 'type="email"' in out and 'kt-page" content="lp/' not in out:
-            out = out.replace('name="whatsapp" type="text" required', 'name="whatsapp" type="text"').replace('name="whatsapp" required', 'name="whatsapp"')
+        if 'kt-page" content="lp/' not in out:
+            out = LEAD_FORM.sub(english_contact_choice, out)
         out = out.replace("WhatsApp (with country code) *", "WhatsApp (with country code)").replace("WhatsApp Number (with country code) *", "WhatsApp or enter email below").replace("WhatsApp / Phone *", "WhatsApp / Phone").replace("WhatsApp / Phone (with country code) *", "WhatsApp / Phone or email below").replace("Company Email (optional)", "Company Email")
         out = out.replace("our engine applies an industry-calibrated clamping-force heat-load ratio weighted by resin class and connected press count, then adds a 20% engineering margin for hydraulic oil coolers, insulated piping losses, and pump motor heat.", "the estimate uses 2.9 kW per 60 tons of combined clamping force. Throughput mode adds a 25% margin. Confirm resin properties and auxiliary loads with an engineer.")
         out = out.replace("time t (seconds)", "time t (minutes)")
@@ -4180,6 +4181,7 @@ def generate_all():
             modified = "2026-12-18" if page.startswith("cases/") or buyer_content(li["code"], page) else LASTMOD
             if (li["code"], page) in PILOT:
                 modified = UPDATED
+            modified = CONTACT_ONLY.get((li["code"], page), modified)
             sm_lines.append(f"    <lastmod>{modified}</lastmod>")
             sm_lines.append(f"    <priority>{prio}</priority>")
             sm_lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{canonical_url("en", page)}"/>')

@@ -3,6 +3,10 @@ from html import escape
 import re
 
 UPDATED = '2026-12-26'
+LEAD_FORM = re.compile(r'<form\b[^>]*class="[^"]*\blead-form\b[^"]*"[^>]*>.*?</form>', re.S)
+MTC_PAGE = 'products/mold-temperature-controller.html'
+# Reuse the contact fields without adding guide or calculator tracking.
+CONTACT_ONLY = {('en', MTC_PAGE): '2026-12-27'}
 
 # Place the next step directly after a relevant section. Keep the full title
 # supplied by the editor (Thai words do not have reliable space boundaries).
@@ -51,10 +55,11 @@ GUIDE_ACTIONS = {
 PILOT = set(GUIDE_ACTIONS) | {
     ('th', 'tools/mtc-power-calculator.html'),
     ('th', 'tools/chiller-sizing-calculator.html'),
-    ('ko', 'products/mold-temperature-controller.html'),
+    ('ko', MTC_PAGE),
 }
 
 CONTACT = {
+    'en': ('Enter your email address or phone number with country code.', 'WhatsApp / Phone', 'Email address'),
     'th': ('กรอกเบอร์โทรศัพท์หรืออีเมลอย่างน้อยหนึ่งช่อง', 'WhatsApp / โทรศัพท์ (พร้อมรหัสประเทศ)', 'อีเมล'),
     'tr': ('Telefon veya e-posta bilgilerinden en az birini girin.', 'WhatsApp / Telefon (ülke koduyla)', 'E-posta'),
     'es': ('Indica al menos un teléfono o un correo electrónico.', 'WhatsApp / Teléfono con prefijo internacional', 'Correo electrónico'),
@@ -79,9 +84,20 @@ def render_action(spec):
         </aside>'''
 
 
+def english_contact_choice(match):
+    # Only a second contact field in this same form can replace the phone.
+    form = match[0]
+    if 'name="email"' not in form:
+        return form
+    return re.sub(r'(<input\b[^>]*\bname="whatsapp"[^>]*) required\b', r'\1', form)
+
+
 def pilot_forms(source, lang):
     page = re.search(r'<meta name="kt-page" content="([^"]+)"', source)
-    if not page or (lang, page[1]) not in PILOT:
+    if not page:
+        return source
+    key = (lang, page[1])
+    if key not in PILOT and key not in CONTACT_ONLY:
         return source
     hint, phone, email = CONTACT[lang]
 
@@ -94,15 +110,21 @@ def pilot_forms(source, lang):
         phone_input = f'<div class="field"><input type="tel" name="whatsapp" autocomplete="tel" aria-label="{escape(phone)}" placeholder="{escape(phone)}"></div>'
         email_input = f'<input type="email" name="email" autocomplete="email" aria-label="{escape(email)}" placeholder="{escape(email)}">'
         replacement = help_text + phone_input
+        if lang == 'en' and wide:
+            # Keep name and phone together on the first row of the desktop grid.
+            form = form.replace('<div class="field">', help_text + '<div class="field">', 1)
+            replacement = phone_input
         if 'name="email"' in form:
             form = re.sub(r'<input [^>]*name="email"[^>]*>', email_input, form, count=1)
         else:
-            # The inline Korean form used to have only a phone field.
-            assert lang == 'ko' and wide
+            # The inline MTC card in the shared template has only a phone field.
+            assert page[1] == MTC_PAGE and wide
             replacement += f'<div class="field field-full">{email_input}</div>'
         return form.replace(phone_field[0], replacement, 1)
 
-    result, count = re.subn(r'<form\b[^>]*class="[^"]*\blead-form\b[^"]*"[^>]*>.*?</form>', contact, source, flags=re.S)
-    assert count == (2 if lang == 'ko' else 1), page[1]
+    result, count = LEAD_FORM.subn(contact, source)
+    assert count == (2 if page[1] == MTC_PAGE else 1), page[1]
+    if key in CONTACT_ONLY:
+        return result
     root = re.search(r'<meta name="kt-root" content="([^"]+)"', result)[1]
     return result.replace('</body>', f'  <script defer src="{root}assets/js/buyer-actions.js?v=20261226"></script>\n</body>', 1)
