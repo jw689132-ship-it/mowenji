@@ -103,10 +103,10 @@
         },
         {
           "@type": "Question",
-          "name": "Tại sao công cụ tính lại nhân thêm hệ số an toàn tổn thất nhiệt 1,25× hoặc 1,35×?",
+          "name": "Cách chọn hệ số tổn thất nhiệt K?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ngay cả khi đã lắp tấm cách nhiệt sợi thủy tinh giữa khuôn và bàn kẹp máy ép, vẫn có 15%–25% năng lượng gia nhiệt thất thoát ra không khí xung quanh, ống mềm phân phối và thép bàn kẹp trong lúc hâm khuôn. Máy ép bàn kẹp hở và khuôn đúc áp lực chạy trên 200°C thất thoát tới 35% qua bức xạ. Hệ số an toàn đảm bảo khuôn đạt điểm đặt đúng tiến độ mà thanh nhiệt không phải chạy liên tục ở 100% chu kỳ tải."
+            "text": "K là S trong hướng dẫn. Các giá trị mặc định lần lượt dùng cho khuôn nước có cách nhiệt, nước áp lực và dầu tải nhiệt. Chọn hệ số trong dải tương ứng. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. Tải nhiệt là giá trị ước tính. Công cụ chỉ chọn một số mức công suất tiêu chuẩn. Hãy nhờ kỹ sư kiểm tra khi vượt dải hoặc dùng nhiều vùng."
           }
         },
         {
@@ -217,6 +217,7 @@
         <div class="calc-layout">
           <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
             <h2 class="h3" style="margin-bottom:20px;">Nhập thông số Khuôn &amp; Quy trình của bạn</h2>
+            <div data-guide-action style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button class="market-link-chip" type="button" data-example="a">Tính lại ví dụ A <bdi>1200 kg · 95°C</bdi></button><button class="market-link-chip" type="button" data-example="b">Tính lại ví dụ B <bdi>800 kg · 220°C</bdi></button></div>
             <div class="calc-field-row">
               <div class="calc-field">
                 <label for="mtcWeight">Khối lượng khuôn (kg)</label>
@@ -249,20 +250,21 @@
               <div class="calc-field">
                 <label for="mtcLossFactor">Hệ số cách nhiệt máy ép / tổn thất nhiệt</label>
                 <select id="mtcLossFactor">
-                  <option value="1.25">1,25× Khuôn ép phun tiêu chuẩn có cách nhiệt</option>
-                  <option value="1.35">1,35× Bàn kẹp hở / Khuôn đúc áp lực</option>
+                  <option value="auto">Tự động theo hướng dẫn</option>
                 </select>
               </div>
             </div>
+            <p style="margin-top:14px;font-size:0.92rem">Tải nhiệt là giá trị ước tính. Công cụ chỉ chọn một số mức công suất tiêu chuẩn. Hãy nhờ kỹ sư kiểm tra khi vượt dải hoặc dùng nhiều vùng.</p>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">Cách chọn hệ số tổn thất nhiệt K?</a>
           </form>
 
           <div class="calc-result-card">
             <span class="kicker kicker--light">KẾT QUẢ TÍNH CHỌN KHUYÊN DÙNG</span>
             <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
             <div class="calc-kpi-grid">
-              <div class="calc-kpi"><span>Công suất gia nhiệt khuyên dùng</span><strong id="resMtcKw">12 kW</strong></div>
-              <div class="calc-kpi"><span>Tải nhiệt tính toán</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
-              <div class="calc-kpi"><span>Lưu lượng bơm tối thiểu</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>Công suất gia nhiệt khuyên dùng</span><strong id="resMtcKw">24 kW</strong></div>
+              <div class="calc-kpi"><span>Tải nhiệt tính toán</span><strong id="resMtcCalcKw">12.08 kW</strong></div>
+              <div class="calc-kpi"><span>Lưu lượng bơm tối thiểu</span><strong id="resMtcFlow">115 L/min</strong></div>
               <div class="calc-kpi"><span>Môi chất tuần hoàn</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
@@ -278,7 +280,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">Công thức kỹ thuật đằng sau công cụ tính này</h2>
-        <p>Dùng khối lượng khuôn m (kg), nhiệt dung riêng c (kJ/kg·°C), độ tăng nhiệt ΔT (°C) và thời gian t tính bằng phút. Chọn hệ số tổn thất nhiệt K.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
+        <p>Dùng khối lượng khuôn m (kg), nhiệt dung riêng c (kJ/kg·°C), độ tăng nhiệt ΔT (°C) và thời gian t tính bằng phút. Chọn hệ số tổn thất nhiệt K.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = S · 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">Công cụ tính chọn công suất Chiller →</a></p>
       </div>
     </section>
@@ -297,8 +299,8 @@
             <p>Bất cứ khi nào nhiệt độ khuôn mục tiêu từ 180°C trở xuống, nước áp suất cao (MT-W120 hoặc MT-W180) gần như luôn được ưu tiên vì nước có nhiệt dung riêng gần gấp đôi và độ dẫn nhiệt cao hơn dầu tải nhiệt, cho chu kỳ ép nhanh hơn và không tốn chi phí thay dầu. Hãy chọn dầu tải nhiệt (MT-O200 hoặc MT-O350) khi vận hành trên 180°C—như đúc áp lực nhôm/kẽm, nhựa kỹ thuật PEEK/PPS/PEI hoặc trục cán đùn nhiệt độ cao—nơi nước áp suất cao sẽ đòi hỏi bình áp lực rất dày nặng.</p>
           </details>
           <details class="faq-item">
-            <summary><span>Tại sao công cụ tính lại nhân thêm hệ số an toàn tổn thất nhiệt 1,25× hoặc 1,35×?</span><span class="faq-plus">+</span></summary>
-            <p>Ngay cả khi đã lắp tấm cách nhiệt sợi thủy tinh giữa khuôn và bàn kẹp máy ép, vẫn có 15%–25% năng lượng gia nhiệt thất thoát ra không khí xung quanh, ống mềm phân phối và thép bàn kẹp trong lúc hâm khuôn. Máy ép bàn kẹp hở và khuôn đúc áp lực chạy trên 200°C thất thoát tới 35% qua bức xạ. Hệ số an toàn đảm bảo khuôn đạt điểm đặt đúng tiến độ mà thanh nhiệt không phải chạy liên tục ở 100% chu kỳ tải.</p>
+            <summary><span>Cách chọn hệ số tổn thất nhiệt K?</span><span class="faq-plus">+</span></summary>
+            <p>K là S trong hướng dẫn. Các giá trị mặc định lần lượt dùng cho khuôn nước có cách nhiệt, nước áp lực và dầu tải nhiệt. Chọn hệ số trong dải tương ứng. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. Tải nhiệt là giá trị ước tính. Công cụ chỉ chọn một số mức công suất tiêu chuẩn. Hãy nhờ kỹ sư kiểm tra khi vượt dải hoặc dùng nhiều vùng.</p>
           </details>
           <details class="faq-item">
             <summary><span>Tại sao lưu lượng bơm (L/min) lại quan trọng ngang với công suất gia nhiệt (kW)?</span><span class="faq-plus">+</span></summary>
@@ -410,7 +412,7 @@
     </section>
   </main>
 
-  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — khuôn {weight}kg, từ {t1}°C lên {t2}°C trong {mins} phút", "waTpl": "Chào BoYuan, tôi đã tính chọn công suất MTC trên hệ thống: {quote}. Vui lòng gửi thông số kỹ thuật và giá xuất xưởng.", "series": {"w120": {"name": "Dòng MT-W120 (MTC dùng nước 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Nước (≤120°C)"}, "w180": {"name": "Dòng MT-W180 (MTC dùng nước áp suất cao 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Nước áp suất cao (≤180°C)"}, "o200": {"name": "Dòng MT-O200 (MTC dùng dầu tải nhiệt 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Dầu tải nhiệt (≤200°C)"}, "o350": {"name": "Dòng MT-O350 (Máy gia nhiệt dầu 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "Dầu nhiệt độ cao (≤350°C)"}}}</script>
+  <script id="ktCalcConfig" type="application/json">{"bands": [{"lo": 40, "hi": 99, "default": 1.35, "choices": [1.3, 1.35]}, {"lo": 100, "hi": 180, "default": 1.45, "choices": [1.45, 1.5]}, {"lo": 200, "hi": 320, "default": 1.6, "choices": [1.6, 1.65, 1.7, 1.75]}], "examples": {"a": [1200, 25, 95, 30], "b": [800, 25, 220, 60]}, "steel": 0.46, "quoteTpl": "{model} ({series}) — khuôn {weight}kg, từ {t1}°C lên {t2}°C trong {mins} phút", "waTpl": "Chào BoYuan, tôi đã tính chọn công suất MTC trên hệ thống: {quote}. Vui lòng gửi thông số kỹ thuật và giá xuất xưởng.", "series": {"w120": {"name": "Dòng MT-W120 (MTC dùng nước 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Nước (≤120°C)"}, "w180": {"name": "Dòng MT-W180 (MTC dùng nước áp suất cao 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Nước áp suất cao (≤180°C)"}, "o200": {"name": "Dòng MT-O200 (MTC dùng dầu tải nhiệt 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Dầu tải nhiệt (≤200°C)"}, "o350": {"name": "Dòng MT-O350 (Máy gia nhiệt dầu 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "Dầu nhiệt độ cao (≤350°C)"}}}</script>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
@@ -552,6 +554,6 @@
   <script src="../../assets/js/locales/vi.js" defer></script>
   <script src="../../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../../assets/js/main.js?v=20261226" defer></script>
-  <script src="../../assets/js/calculators.js?v=20261224" defer></script>
+  <script src="../../assets/js/calculators.js?v=20261228" defer></script>
 </body>
 </html>

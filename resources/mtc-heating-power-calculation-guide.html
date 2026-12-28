@@ -92,7 +92,7 @@
       ],
       "inLanguage": "zh-CN",
       "datePublished": "2026-04-10",
-      "dateModified": "2026-12-15",
+      "dateModified": "2026-12-28",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://moldtempsys.com/resources/mtc-heating-power-calculation-guide.html"
@@ -247,15 +247,9 @@
       <p>算例 A——汽车 PC 车灯透镜模具 120°C 水式模温机：一套 1,200 kg H13 钢模从初始温度 T1 = 25°C 加热至目标模温 T2 = 95°C（ΔT = 70°C），要求在 t = 0.5 小时（30 分钟）内完成预热，且已装隔热板（S = 1.35）。计算：P = (1,200 × 0.46 × 70 × 1.35) ÷ (3,600 × 0.5) = 52,164 ÷ 1,800 = 28.98 kW。选型结果：应选 30 kW 或 36 kW 水式模温机——更佳方案是选用 18 kW + 18 kW 双机一体双回路模温机独立控制动定模。若工厂允许 45 分钟预热（t = 0.75 h），所需功率降至 19.3 kW，选用 24 kW 机型即可。</p>
       <p>算例 B——PEEK 工程塑料/压铸模具 300°C 导热油模温机：一套 800 kg H13 模具从 T1 = 25°C 升温至 T2 = 220°C（ΔT = 195°C）。为防止 H13 模钢热冲击开裂，升温时间限定为 t = 1.0 小时（约 3.25°C/min），取 S = 1.60。计算：P = (800 × 0.46 × 195 × 1.60) ÷ (3,600 × 1.0) = 114,816 ÷ 3,600 = 31.89 kW。选型结果：配置 36 kW 300°C 导热油模温机，配合 PID + SSR 固态继电器比例调功，进入稳态保温后自动降功至 6–9 kW 运行。</p>
       <ul><li>切忌强行在 45–60 分钟以内把常温 H13 模具拉升至 200°C 以上；超过 5°C/min 的升温速率会大幅加速模面微裂纹萌生。</li><li>务必在模具动定模底板两侧均加装 10–15 mm 厚隔热板（玻纤环氧板或酚醛层压板），可削减 35%–50% 向注塑机冷模板传导的稳态热损。</li><li>若动模与定模工艺温差大于 10°C（如深筋位或光学镜片模具），应将总功率拆分为双机一体双回路独立控温，切勿拿一台大功率单回路靠球阀节流凑合。</li></ul>
-      <h2>3. 模具总重量与推荐模温机加热功率速查表</h2>
-      <p>下表将加热功率公式直接对应至 BoYuan 标准功率档位（6、9、12、18、24、36、48 及 72 kW），均以 25°C 初始环温为基准。水式两列按 45 分钟预热核算；240°C 油温机列按 60 分钟受控升温核算（2,500 kg 大型模具按 90 分钟保护性升温）。</p>
-      <div class="table-wrap"><table class="spec-table"><thead><tr><th>模具总重量</th><th>80°C 水式模温机 (45 分钟)</th><th>140°C 高温水式 (45 分钟)</th><th>240°C 导热油模温机 (60 分钟)</th><th>推荐机型配置</th></tr></thead><tbody>
-            <tr><td>300 kg</td><td>6 kW（计算值 3.8 kW）</td><td>9–12 kW（计算值 8.5 kW）</td><td>18 kW（计算值 13.6 kW）</td><td>紧凑型单回路模温机</td></tr>
-            <tr><td>600 kg</td><td>9 kW（计算值 7.6 kW）</td><td>18 kW（计算值 17.0 kW）</td><td>30–36 kW（计算值 27.2 kW）</td><td>单回路或 2×9 kW 双机一体</td></tr>
-            <tr><td>1,000 kg</td><td>12–18 kW（计算值 12.7 kW）</td><td>30–36 kW（计算值 28.4 kW）</td><td>48 kW（计算值 45.3 kW）</td><td>单回路或 2×18 kW 双机一体</td></tr>
-            <tr><td>1,500 kg</td><td>24 kW（计算值 19.0 kW）</td><td>48 kW（计算值 42.6 kW）</td><td>72 kW（计算值 68.0 kW）</td><td>双机一体 2×24 kW / 2×36 kW</td></tr>
-            <tr><td>2,500 kg</td><td>36 kW（计算值 31.6 kW）</td><td>72 kW（或 2×36 kW）</td><td>2×48 kW（90 分钟缓升）</td><td>双回路大流量模温机</td></tr>
-          </tbody></table></div>
+<p>表中为估算热负荷。自动推荐仅覆盖部分标准档位，超范围或多区方案请工程师核实。</p>
+<div data-guide-action style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><a class="market-link-chip" href="../tools/mtc-power-calculator.html#example-a" data-action="example_a">复算示例 A <bdi>1200 kg · 95°C</bdi></a><a class="market-link-chip" href="../tools/mtc-power-calculator.html#example-b" data-action="example_b">复算示例 B <bdi>800 kg · 220°C</bdi></a></div>
+<h2>3. 模具预热负荷估算 (kW)</h2><p dir="ltr">H13 · c = 0.46 kJ/(kg·°C) · T₁ = 25°C</p><p>表中为估算热负荷。自动推荐仅覆盖部分标准档位，超范围或多区方案请工程师核实。</p><div class="table-wrap"><table class="spec-table" dir="ltr"><thead><tr><th scope="col">kg</th><th scope="col">80°C · 45 min · K=1.35</th><th scope="col">140°C · 45 min · K=1.45</th><th scope="col">240°C · 60 min · K=1.60</th></tr></thead><tbody><tr><th scope="row">300</th><td>3.80 kW</td><td>8.52 kW</td><td>13.19 kW</td></tr><tr><th scope="row">600</th><td>7.59 kW</td><td>17.05 kW</td><td>26.37 kW</td></tr><tr><th scope="row">1000</th><td>12.65 kW</td><td>28.41 kW</td><td>43.96 kW</td></tr><tr><th scope="row">1500</th><td>18.98 kW</td><td>42.61 kW</td><td>65.93 kW</td></tr><tr><th scope="row">2500</th><td>31.63 kW</td><td>71.02 kW</td><td>73.26 kW (90 min)</td></tr></tbody></table></div>
       <h2>4. 循环泵流量选型：为什么光看加热 kW 只算对了一半</h2>
       <p>36 kW 加热管若只配一台小流量弱泵，热量根本无法有效送入模钢——热能滞留在加热筒内触发超温报警停机，而模具远端温度却偏低 8°C。循环泵流量必须足以在模具水路内维持充分湍流（雷诺数 Re &gt; 4,000），并将进出水口温差 ΔT 锁在 1°C–3°C 内。</p>
       <p>所需流量公式：Flow (L/min) = (Q_kW × 60) ÷ (Cp_介质 × ρ × ΔT)。对于水（Cp = 4.186 kJ/kg·K，ρ = 1.0 kg/L），可简化为 14.33 × Q_kW ÷ ΔT；而对于 200°C 导热油（Cp ≈ 2.2 kJ/kg·K，ρ ≈ 0.80 kg/L），其体积比热容不到水的一半——这意味着在相同功率与相同 ΔT 下，油温机所需的循环泵流量（L/min）约为水式模温机的 2.4 倍。</p>

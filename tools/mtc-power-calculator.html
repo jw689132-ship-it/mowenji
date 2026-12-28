@@ -103,10 +103,10 @@
         },
         {
           "@type": "Question",
-          "name": "为什么计算器中要乘以 1.25× 或 1.35× 热损失安全系数？",
+          "name": "热损失系数 K 如何选择？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "即便在模具与机台模板之间加装了玻纤隔热板，预热阶段仍有 15%–25% 的输入热能会散失到周围空气、连接软管与锁模机构中；而运行在 200°C 以上的敞开模板热压机与压铸模辐射散热更高达 35%。计入安全系数可确保模具按时升温到位，避免电热管长期 100% 满载超负荷运行。"
+            "text": "K 与指南中的 S 相同。默认值分别用于带隔热板的水温模具、加压水和导热油。选择对应温区内的系数即可复算。 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. 表中为估算热负荷。自动推荐仅覆盖部分标准档位，超范围或多区方案请工程师核实。"
           }
         },
         {
@@ -216,6 +216,7 @@
         <div class="calc-layout">
           <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
             <h2 class="h3" style="margin-bottom:20px;">输入您的模具与工艺参数</h2>
+            <div data-guide-action style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button class="market-link-chip" type="button" data-example="a">复算示例 A <bdi>1200 kg · 95°C</bdi></button><button class="market-link-chip" type="button" data-example="b">复算示例 B <bdi>800 kg · 220°C</bdi></button></div>
             <div class="calc-field-row">
               <div class="calc-field">
                 <label for="mtcWeight">模具总重量 (kg)</label>
@@ -248,20 +249,21 @@
               <div class="calc-field">
                 <label for="mtcLossFactor">机台隔热 / 热损失安全系数</label>
                 <select id="mtcLossFactor">
-                  <option value="1.25">1.25× 标准带隔热板闭式注塑模</option>
-                  <option value="1.35">1.35× 敞开模板 / 高温压铸模具</option>
+                  <option value="auto">按指南自动选择</option>
                 </select>
               </div>
             </div>
+            <p style="margin-top:14px;font-size:0.92rem">表中为估算热负荷。自动推荐仅覆盖部分标准档位，超范围或多区方案请工程师核实。</p>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">热损失系数 K 如何选择？</a>
           </form>
 
           <div class="calc-result-card">
             <span class="kicker kicker--light">推荐选型计算结果</span>
             <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
             <div class="calc-kpi-grid">
-              <div class="calc-kpi"><span>推荐加热功率档位</span><strong id="resMtcKw">12 kW</strong></div>
-              <div class="calc-kpi"><span>理论计算热负荷</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
-              <div class="calc-kpi"><span>最低循环泵流量</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>推荐加热功率档位</span><strong id="resMtcKw">24 kW</strong></div>
+              <div class="calc-kpi"><span>理论计算热负荷</span><strong id="resMtcCalcKw">12.08 kW</strong></div>
+              <div class="calc-kpi"><span>最低循环泵流量</span><strong id="resMtcFlow">115 L/min</strong></div>
               <div class="calc-kpi"><span>适用传热介质</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
@@ -276,7 +278,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">本计算器背后的热力学工程公式</h2>
-        <p>模具重量 m（kg），材料比热 c（kJ/kg·℃），温升 ΔT（℃），预热时间 t（分钟）。按工况选择热损失系数 K。</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
+        <p>模具重量 m（kg），材料比热 c（kJ/kg·℃），温升 ΔT（℃），预热时间 t（分钟）。按工况选择热损失系数 K。</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = S · 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">冷水机冷量选型计算器 →</a></p>
       </div>
     </section>
@@ -295,8 +297,8 @@
             <p>只要目标模温不超过 180°C，几乎都应优先选用承压水式模温机（MT-W120 或 MT-W180），因为水的比热容约为导热油的两倍且导热系数更高，成型节拍更快且零换油耗材成本。仅当工艺温度高于 180°C（如铝/锌合金压铸、PEEK/PPS/PEI 特种工程塑料或高温挤出压光辊）时，由于水路需极高承压容器，才应改选导热油模温机（MT-O200 或 MT-O350）。</p>
           </details>
           <details class="faq-item">
-            <summary><span>为什么计算器中要乘以 1.25× 或 1.35× 热损失安全系数？</span><span class="faq-plus">+</span></summary>
-            <p>即便在模具与机台模板之间加装了玻纤隔热板，预热阶段仍有 15%–25% 的输入热能会散失到周围空气、连接软管与锁模机构中；而运行在 200°C 以上的敞开模板热压机与压铸模辐射散热更高达 35%。计入安全系数可确保模具按时升温到位，避免电热管长期 100% 满载超负荷运行。</p>
+            <summary><span>热损失系数 K 如何选择？</span><span class="faq-plus">+</span></summary>
+            <p>K 与指南中的 S 相同。默认值分别用于带隔热板的水温模具、加压水和导热油。选择对应温区内的系数即可复算。 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. 表中为估算热负荷。自动推荐仅覆盖部分标准档位，超范围或多区方案请工程师核实。</p>
           </details>
           <details class="faq-item">
             <summary><span>为什么循环泵流量（L/min）与加热功率（kW）同等重要？</span><span class="faq-plus">+</span></summary>
@@ -408,7 +410,7 @@
     </section>
   </main>
 
-  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model}（{series}）— {weight}kg 模具，{mins} 分钟内从 {t1}°C 升至 {t2}°C", "waTpl": "您好，我在 BoYuan 完成了模温机选型计算：{quote}。请发送详细技术参数及出厂报价。", "series": {"w120": {"name": "MT-W120 系列（120°C 标准水式模温机）", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "水式循环（≤120°C）"}, "w180": {"name": "MT-W180 系列（180°C 高温水式模温机）", "href": "../products/high-temp-water-mtc-180c.html", "medium": "承压高温水（≤180°C）"}, "o200": {"name": "MT-O200 系列（200°C 导热油模温机）", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "导热油（≤200°C）"}, "o350": {"name": "MT-O350 系列（300°C–350°C 超高温油温机）", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "超高温合成导热油（≤350°C）"}}}</script>
+  <script id="ktCalcConfig" type="application/json">{"bands": [{"lo": 40, "hi": 99, "default": 1.35, "choices": [1.3, 1.35]}, {"lo": 100, "hi": 180, "default": 1.45, "choices": [1.45, 1.5]}, {"lo": 200, "hi": 320, "default": 1.6, "choices": [1.6, 1.65, 1.7, 1.75]}], "examples": {"a": [1200, 25, 95, 30], "b": [800, 25, 220, 60]}, "steel": 0.46, "quoteTpl": "{model}（{series}）— {weight}kg 模具，{mins} 分钟内从 {t1}°C 升至 {t2}°C", "waTpl": "您好，我在 BoYuan 完成了模温机选型计算：{quote}。请发送详细技术参数及出厂报价。", "series": {"w120": {"name": "MT-W120 系列（120°C 标准水式模温机）", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "水式循环（≤120°C）"}, "w180": {"name": "MT-W180 系列（180°C 高温水式模温机）", "href": "../products/high-temp-water-mtc-180c.html", "medium": "承压高温水（≤180°C）"}, "o200": {"name": "MT-O200 系列（200°C 导热油模温机）", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "导热油（≤200°C）"}, "o350": {"name": "MT-O350 系列（300°C–350°C 超高温油温机）", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "超高温合成导热油（≤350°C）"}}}</script>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
@@ -485,6 +487,6 @@
   <script src="../assets/js/site-config.js?v=20261224" defer></script>
   <script src="../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../assets/js/main.js?v=20261226" defer></script>
-  <script src="../assets/js/calculators.js?v=20261224" defer></script>
+  <script src="../assets/js/calculators.js?v=20261228" defer></script>
 </body>
 </html>

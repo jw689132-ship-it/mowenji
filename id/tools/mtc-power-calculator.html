@@ -103,10 +103,10 @@
         },
         {
           "@type": "Question",
-          "name": "Mengapa kalkulator menyertakan faktor keamanan kehilangan panas 1,25× atau 1,35×?",
+          "name": "Bagaimana memilih faktor kehilangan panas K?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sekalipun pelat isolasi termal fiberglass terpasang di antara cetakan dan platen mesin, 15%–25% energi pemanasan yang masuk tetap terlepas ke udara sekitar, selang manifold, dan baja penjepit selama pemanasan awal. Mesin platen terbuka dan cetakan die casting yang berjalan di atas 200°C kehilangan hingga 35% lewat radiasi. Menyertakan faktor keamanan memastikan cetakan mencapai setpoint kerja tepat jadwal tanpa memaksa pemanas bekerja 100% terus-menerus."
+            "text": "K sama dengan S dalam panduan. Nilai bawaan berlaku untuk cetakan berinsulasi dengan air, air bertekanan dan oli termal secara berurutan. Pilih faktor sesuai rentang suhu. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. Beban ini berupa estimasi. Hanya sebagian ukuran standar yang dipilih otomatis. Hubungi teknisi untuk kapasitas di luar rentang atau beberapa zona."
           }
         },
         {
@@ -217,6 +217,7 @@
         <div class="calc-layout">
           <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
             <h2 class="h3" style="margin-bottom:20px;">Masukkan Parameter Cetakan &amp; Proses Anda</h2>
+            <div data-guide-action style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button class="market-link-chip" type="button" data-example="a">Hitung ulang contoh A <bdi>1200 kg · 95°C</bdi></button><button class="market-link-chip" type="button" data-example="b">Hitung ulang contoh B <bdi>800 kg · 220°C</bdi></button></div>
             <div class="calc-field-row">
               <div class="calc-field">
                 <label for="mtcWeight">Berat Cetakan (kg)</label>
@@ -249,20 +250,21 @@
               <div class="calc-field">
                 <label for="mtcLossFactor">Faktor Isolasi / Kehilangan Panas Mesin</label>
                 <select id="mtcLossFactor">
-                  <option value="1.25">1,25× Cetakan Injeksi Tertutup Standar</option>
-                  <option value="1.35">1,35× Platen Terbuka / Cetakan Die Casting</option>
+                  <option value="auto">Otomatis sesuai panduan</option>
                 </select>
               </div>
             </div>
+            <p style="margin-top:14px;font-size:0.92rem">Beban ini berupa estimasi. Hanya sebagian ukuran standar yang dipilih otomatis. Hubungi teknisi untuk kapasitas di luar rentang atau beberapa zona.</p>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">Bagaimana memilih faktor kehilangan panas K?</a>
           </form>
 
           <div class="calc-result-card">
             <span class="kicker kicker--light">HASIL PERHITUNGAN YANG DIREKOMENDASIKAN</span>
             <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
             <div class="calc-kpi-grid">
-              <div class="calc-kpi"><span>Ukuran Pemanas Disarankan</span><strong id="resMtcKw">12 kW</strong></div>
-              <div class="calc-kpi"><span>Beban Termal Terhitung</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
-              <div class="calc-kpi"><span>Aliran Pompa Minimum</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>Ukuran Pemanas Disarankan</span><strong id="resMtcKw">24 kW</strong></div>
+              <div class="calc-kpi"><span>Beban Termal Terhitung</span><strong id="resMtcCalcKw">12.08 kW</strong></div>
+              <div class="calc-kpi"><span>Aliran Pompa Minimum</span><strong id="resMtcFlow">115 L/min</strong></div>
               <div class="calc-kpi"><span>Media Sirkulasi</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
@@ -278,7 +280,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">Rumus Teknik di Balik Kalkulator Ini</h2>
-        <p>Gunakan massa cetakan m (kg), kalor jenis c (kJ/kg·°C), kenaikan suhu ΔT (°C) dan waktu t dalam menit. Pilih faktor kehilangan panas K.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
+        <p>Gunakan massa cetakan m (kg), kalor jenis c (kJ/kg·°C), kenaikan suhu ΔT (°C) dan waktu t dalam menit. Pilih faktor kehilangan panas K.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = S · 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">Kalkulator Kapasitas Chiller →</a></p>
       </div>
     </section>
@@ -297,8 +299,8 @@
             <p>Kapan pun target suhu cetakan Anda 180°C atau lebih rendah, air bertekanan (MT-W120 atau MT-W180) hampir selalu lebih disukai karena air memiliki kapasitas panas spesifik sekitar dua kali lipat dan konduktivitas termal lebih tinggi daripada oli perpindahan panas, menghasilkan siklus lebih cepat tanpa biaya penggantian oli. Pilih oli termal (MT-O200 atau MT-O350) saat beroperasi di atas 180°C—seperti die casting / pengecoran tekan aluminium/seng, polimer teknik PEEK/PPS/PEI, atau rol ekstrusi suhu tinggi—di mana air bertekanan membutuhkan bejana tekanan tinggi yang berat.</p>
           </details>
           <details class="faq-item">
-            <summary><span>Mengapa kalkulator menyertakan faktor keamanan kehilangan panas 1,25× atau 1,35×?</span><span class="faq-plus">+</span></summary>
-            <p>Sekalipun pelat isolasi termal fiberglass terpasang di antara cetakan dan platen mesin, 15%–25% energi pemanasan yang masuk tetap terlepas ke udara sekitar, selang manifold, dan baja penjepit selama pemanasan awal. Mesin platen terbuka dan cetakan die casting yang berjalan di atas 200°C kehilangan hingga 35% lewat radiasi. Menyertakan faktor keamanan memastikan cetakan mencapai setpoint kerja tepat jadwal tanpa memaksa pemanas bekerja 100% terus-menerus.</p>
+            <summary><span>Bagaimana memilih faktor kehilangan panas K?</span><span class="faq-plus">+</span></summary>
+            <p>K sama dengan S dalam panduan. Nilai bawaan berlaku untuk cetakan berinsulasi dengan air, air bertekanan dan oli termal secara berurutan. Pilih faktor sesuai rentang suhu. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. Beban ini berupa estimasi. Hanya sebagian ukuran standar yang dipilih otomatis. Hubungi teknisi untuk kapasitas di luar rentang atau beberapa zona.</p>
           </details>
           <details class="faq-item">
             <summary><span>Mengapa laju aliran pompa (L/min) sama pentingnya dengan daya pemanasan (kW)?</span><span class="faq-plus">+</span></summary>
@@ -410,7 +412,7 @@
     </section>
   </main>
 
-  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — cetakan {weight}kg, {t1}°C ke {t2}°C dalam {mins} mnt", "waTpl": "Halo, saya menghitung ukuran MTC saya di BoYuan: {quote}. Mohon kirim spesifikasi teknis dan harga pabrik.", "series": {"w120": {"name": "Seri MT-W120 (MTC Air 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Air (≤120°C)"}, "w180": {"name": "Seri MT-W180 (MTC Air Bertekanan 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Air Bertekanan (≤180°C)"}, "o200": {"name": "Seri MT-O200 (MTC Oli Termal 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Oli Termal (≤200°C)"}, "o350": {"name": "Seri MT-O350 (Pemanas Oli 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "Oli Suhu Tinggi (≤350°C)"}}}</script>
+  <script id="ktCalcConfig" type="application/json">{"bands": [{"lo": 40, "hi": 99, "default": 1.35, "choices": [1.3, 1.35]}, {"lo": 100, "hi": 180, "default": 1.45, "choices": [1.45, 1.5]}, {"lo": 200, "hi": 320, "default": 1.6, "choices": [1.6, 1.65, 1.7, 1.75]}], "examples": {"a": [1200, 25, 95, 30], "b": [800, 25, 220, 60]}, "steel": 0.46, "quoteTpl": "{model} ({series}) — cetakan {weight}kg, {t1}°C ke {t2}°C dalam {mins} mnt", "waTpl": "Halo, saya menghitung ukuran MTC saya di BoYuan: {quote}. Mohon kirim spesifikasi teknis dan harga pabrik.", "series": {"w120": {"name": "Seri MT-W120 (MTC Air 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Air (≤120°C)"}, "w180": {"name": "Seri MT-W180 (MTC Air Bertekanan 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Air Bertekanan (≤180°C)"}, "o200": {"name": "Seri MT-O200 (MTC Oli Termal 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Oli Termal (≤200°C)"}, "o350": {"name": "Seri MT-O350 (Pemanas Oli 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "Oli Suhu Tinggi (≤350°C)"}}}</script>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
@@ -552,6 +554,6 @@
   <script src="../../assets/js/locales/id.js" defer></script>
   <script src="../../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../../assets/js/main.js?v=20261226" defer></script>
-  <script src="../../assets/js/calculators.js?v=20261224" defer></script>
+  <script src="../../assets/js/calculators.js?v=20261228" defer></script>
 </body>
 </html>

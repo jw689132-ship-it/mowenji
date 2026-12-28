@@ -103,10 +103,10 @@
         },
         {
           "@type": "Question",
-          "name": "¿Por qué la calculadora incluye un factor de seguridad por pérdida térmica de 1.25× o 1.35×?",
+          "name": "¿Cómo se elige el factor de pérdidas K?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Incluso con placas aislantes térmicas de fibra de vidrio instaladas entre el molde y las platinas de la prensa, entre 15% y 25% de la energía calefactora se disipa al aire circundante, mangueras de colectores y acero de sujeción durante el calentamiento. Las prensas de platina abierta y los moldes de fundición a presión arriba de 200°C pierden hasta 35% por radiación. Incluir el factor de seguridad garantiza alcanzar la consigna en tiempo sin forzar la resistencia al 100% de ciclo de trabajo de forma continua."
+            "text": "K equivale a S en la guía. Los valores corresponden a moldes aislados con agua, agua presurizada y aceite térmico, respectivamente. Elija un factor del intervalo aplicable. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. La carga es estimada. La selección automática cubre solo algunos tamaños estándar. Consulte a ingeniería para equipos mayores o multizona."
           }
         },
         {
@@ -217,6 +217,7 @@
         <div class="calc-layout">
           <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
             <h2 class="h3" style="margin-bottom:20px;">Ingrese los Parámetros de Su Molde y Proceso</h2>
+            <div data-guide-action style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button class="market-link-chip" type="button" data-example="a">Recalcular ejemplo A <bdi>1200 kg · 95°C</bdi></button><button class="market-link-chip" type="button" data-example="b">Recalcular ejemplo B <bdi>800 kg · 220°C</bdi></button></div>
             <div class="calc-field-row">
               <div class="calc-field">
                 <label for="mtcWeight">Peso del Molde (kg)</label>
@@ -249,20 +250,21 @@
               <div class="calc-field">
                 <label for="mtcLossFactor">Factor de Aislamiento / Pérdida Térmica de Prensa</label>
                 <select id="mtcLossFactor">
-                  <option value="1.25">1.25× Molde de Inyección Cerrado Estándar</option>
-                  <option value="1.35">1.35× Platina Abierta / Molde de Fundición a Presión</option>
+                  <option value="auto">Auto · guía</option>
                 </select>
               </div>
             </div>
+            <p style="margin-top:14px;font-size:0.92rem">La carga es estimada. La selección automática cubre solo algunos tamaños estándar. Consulte a ingeniería para equipos mayores o multizona.</p>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">¿Cómo se elige el factor de pérdidas K?</a>
           </form>
 
           <div class="calc-result-card">
             <span class="kicker kicker--light">RESULTADO DE DIMENSIONAMIENTO RECOMENDADO</span>
             <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
             <div class="calc-kpi-grid">
-              <div class="calc-kpi"><span>Potencia de Calentamiento Recomendada</span><strong id="resMtcKw">12 kW</strong></div>
-              <div class="calc-kpi"><span>Carga Térmica Calculada</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
-              <div class="calc-kpi"><span>Caudal Mínimo de Bomba</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>Potencia de Calentamiento Recomendada</span><strong id="resMtcKw">24 kW</strong></div>
+              <div class="calc-kpi"><span>Carga Térmica Calculada</span><strong id="resMtcCalcKw">12.08 kW</strong></div>
+              <div class="calc-kpi"><span>Caudal Mínimo de Bomba</span><strong id="resMtcFlow">115 L/min</strong></div>
               <div class="calc-kpi"><span>Fluido Circulante</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
@@ -278,7 +280,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">Fórmula de Ingeniería Detrás de Esta Calculadora</h2>
-        <p>Use la masa del molde m (kg), el calor específico c (kJ/kg·°C), el aumento de temperatura ΔT (°C) y el tiempo t en minutos. Elija el factor de pérdidas K.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
+        <p>Use la masa del molde m (kg), el calor específico c (kJ/kg·°C), el aumento de temperatura ΔT (°C) y el tiempo t en minutos. Elija el factor de pérdidas K.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = S · 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">Calculadora de Dimensionamiento de Chiller →</a></p>
       </div>
     </section>
@@ -297,8 +299,8 @@
             <p>Siempre que su temperatura objetivo de molde sea de 180°C o menor, el agua presurizada (MT-W120 o MT-W180) es casi siempre preferible porque el agua posee cerca del doble de calor específico y mayor conductividad térmica que el aceite térmico, ofreciendo ciclos más rápidos y cero gasto en reposición de aceite. Elija aceite térmico (MT-O200 o MT-O350) al operar arriba de 180°C —como fundición a presión de aluminio/zinc, polímeros de ingeniería PEEK/PPS/PEI o rodillos de extrusión de alta temperatura— donde el agua presurizada exigiría recipientes pesados de muy alta presión.</p>
           </details>
           <details class="faq-item">
-            <summary><span>¿Por qué la calculadora incluye un factor de seguridad por pérdida térmica de 1.25× o 1.35×?</span><span class="faq-plus">+</span></summary>
-            <p>Incluso con placas aislantes térmicas de fibra de vidrio instaladas entre el molde y las platinas de la prensa, entre 15% y 25% de la energía calefactora se disipa al aire circundante, mangueras de colectores y acero de sujeción durante el calentamiento. Las prensas de platina abierta y los moldes de fundición a presión arriba de 200°C pierden hasta 35% por radiación. Incluir el factor de seguridad garantiza alcanzar la consigna en tiempo sin forzar la resistencia al 100% de ciclo de trabajo de forma continua.</p>
+            <summary><span>¿Cómo se elige el factor de pérdidas K?</span><span class="faq-plus">+</span></summary>
+            <p>K equivale a S en la guía. Los valores corresponden a moldes aislados con agua, agua presurizada y aceite térmico, respectivamente. Elija un factor del intervalo aplicable. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. La carga es estimada. La selección automática cubre solo algunos tamaños estándar. Consulte a ingeniería para equipos mayores o multizona.</p>
           </details>
           <details class="faq-item">
             <summary><span>¿Por qué el caudal de la bomba (L/min) es tan crítico como la potencia de calentamiento (kW)?</span><span class="faq-plus">+</span></summary>
@@ -410,7 +412,7 @@
     </section>
   </main>
 
-  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — molde de {weight}kg, {t1}°C a {t2}°C en {mins} min", "waTpl": "Hola, calculé el dimensionamiento de mi termorregulador en BoYuan: {quote}. Por favor envíen ficha técnica y precio de fábrica.", "series": {"w120": {"name": "Serie MT-W120 (Termorregulador de Agua 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Agua (≤120°C)"}, "w180": {"name": "Serie MT-W180 (Termorregulador de Agua Presurizada 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Agua Presurizada (≤180°C)"}, "o200": {"name": "Serie MT-O200 (Termorregulador de Aceite Térmico 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Aceite Térmico (≤200°C)"}, "o350": {"name": "Serie MT-O350 (Calentador de Aceite 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "Aceite Alta Temp. (≤350°C)"}}}</script>
+  <script id="ktCalcConfig" type="application/json">{"bands": [{"lo": 40, "hi": 99, "default": 1.35, "choices": [1.3, 1.35]}, {"lo": 100, "hi": 180, "default": 1.45, "choices": [1.45, 1.5]}, {"lo": 200, "hi": 320, "default": 1.6, "choices": [1.6, 1.65, 1.7, 1.75]}], "examples": {"a": [1200, 25, 95, 30], "b": [800, 25, 220, 60]}, "steel": 0.46, "quoteTpl": "{model} ({series}) — molde de {weight}kg, {t1}°C a {t2}°C en {mins} min", "waTpl": "Hola, calculé el dimensionamiento de mi termorregulador en BoYuan: {quote}. Por favor envíen ficha técnica y precio de fábrica.", "series": {"w120": {"name": "Serie MT-W120 (Termorregulador de Agua 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Agua (≤120°C)"}, "w180": {"name": "Serie MT-W180 (Termorregulador de Agua Presurizada 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Agua Presurizada (≤180°C)"}, "o200": {"name": "Serie MT-O200 (Termorregulador de Aceite Térmico 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Aceite Térmico (≤200°C)"}, "o350": {"name": "Serie MT-O350 (Calentador de Aceite 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "Aceite Alta Temp. (≤350°C)"}}}</script>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
@@ -552,6 +554,6 @@
   <script src="../../assets/js/locales/es.js" defer></script>
   <script src="../../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../../assets/js/main.js?v=20261226" defer></script>
-  <script src="../../assets/js/calculators.js?v=20261224" defer></script>
+  <script src="../../assets/js/calculators.js?v=20261228" defer></script>
 </body>
 </html>

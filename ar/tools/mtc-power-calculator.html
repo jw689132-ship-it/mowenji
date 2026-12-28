@@ -104,10 +104,10 @@
         },
         {
           "@type": "Question",
-          "name": "لماذا تتضمن الحاسبة معامل أمان لفقد الحرارة بمقدار 1.25× أو 1.35×؟",
+          "name": "كيف أختار معامل فقد الحرارة K؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "حتى مع تركيب ألواح العزل الحراري من الألياف الزجاجية بين القالب وألواح الماكينة، يتسرب 15%–25% من طاقة التسخين إلى الهواء المحيط وخراطيم المجمّع وفولاذ الغلق أثناء الإحماء. وتفقد المكابس ذات الألواح المفتوحة وقوالب صب المعادن بالضغط فوق 200°C ما يصل إلى 35% بالإشعاع. ويضمن إدراج معامل الأمان بلوغ القالب نقطة ضبط التشغيل في موعده دون تشغيل السخان بدورة عمل 100% باستمرار."
+            "text": "يرمز K إلى S في الدليل. تنطبق القيم الافتراضية بالترتيب على القوالب المعزولة بالماء والماء المضغوط والزيت الحراري. اختر المعامل ضمن نطاق الحرارة المناسب. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. الحمل تقديري. يقتصر الاختيار التلقائي على بعض القدرات القياسية. استشر المهندس عند تجاوز النطاق أو تعدد المناطق."
           }
         },
         {
@@ -218,6 +218,7 @@
         <div class="calc-layout">
           <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
             <h2 class="h3" style="margin-bottom:20px;">أدخل معاملات القالب والعملية التشغيلية</h2>
+            <div data-guide-action style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button class="market-link-chip" type="button" data-example="a">أعد حساب المثال A <bdi>1200 kg · 95°C</bdi></button><button class="market-link-chip" type="button" data-example="b">أعد حساب المثال B <bdi>800 kg · 220°C</bdi></button></div>
             <div class="calc-field-row">
               <div class="calc-field">
                 <label for="mtcWeight">وزن القالب (kg)</label>
@@ -250,20 +251,21 @@
               <div class="calc-field">
                 <label for="mtcLossFactor">معامل العزل الحراري وفقد الحرارة في الماكينة</label>
                 <select id="mtcLossFactor">
-                  <option value="1.25">1.25× قالب حقن بلاستيك قياسي مغلق</option>
-                  <option value="1.35">1.35× لوح مفتوح / قالب صب معادن بالضغط</option>
+                  <option value="auto">تلقائي حسب الدليل</option>
                 </select>
               </div>
             </div>
+            <p style="margin-top:14px;font-size:0.92rem">الحمل تقديري. يقتصر الاختيار التلقائي على بعض القدرات القياسية. استشر المهندس عند تجاوز النطاق أو تعدد المناطق.</p>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">كيف أختار معامل فقد الحرارة K؟</a>
           </form>
 
           <div class="calc-result-card">
             <span class="kicker kicker--light">نتيجة حساب السعة الموصى بها</span>
             <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
             <div class="calc-kpi-grid">
-              <div class="calc-kpi"><span>قدرة السخان الموصى بها</span><strong id="resMtcKw">12 kW</strong></div>
-              <div class="calc-kpi"><span>الحمل الحراري المحسوب</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
-              <div class="calc-kpi"><span>الحد الأدنى لتدفق المضخة</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>قدرة السخان الموصى بها</span><strong id="resMtcKw">24 kW</strong></div>
+              <div class="calc-kpi"><span>الحمل الحراري المحسوب</span><strong id="resMtcCalcKw">12.08 kW</strong></div>
+              <div class="calc-kpi"><span>الحد الأدنى لتدفق المضخة</span><strong id="resMtcFlow">115 L/min</strong></div>
               <div class="calc-kpi"><span>وسيط التدوير الحراري</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
@@ -279,7 +281,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">المعادلة الهندسية المعتمدة في هذه الحاسبة</h2>
-        <p>استخدم كتلة القالب m بالكيلوغرام والحرارة النوعية c بوحدة kJ/kg·°C وفرق الحرارة ΔT بالدرجة المئوية والزمن t بالدقائق. اختر معامل الفقد الحراري K.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
+        <p>استخدم كتلة القالب m بالكيلوغرام والحرارة النوعية c بوحدة kJ/kg·°C وفرق الحرارة ΔT بالدرجة المئوية والزمن t بالدقائق. اختر معامل الفقد الحراري K.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = S · 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">حاسبة تحديد حجم مبرد المياه الصناعي (تشيلر) →</a></p>
       </div>
     </section>
@@ -298,8 +300,8 @@
             <p>كلما كانت درجة حرارة القالب المستهدفة 180°C أو أقل، يُفضَّل الماء المضغوط (MT-W120 أو MT-W180) في جميع الأحوال تقريبًا، لأن الماء يحمل قرابة ضعف السعة الحرارية النوعية وموصلية حرارية أعلى من زيت نقل الحرارة، مما يحقق دورات إنتاج أسرع وتكلفة استبدال زيت تساوي صفرًا. اختر الزيت الحراري (MT-O200 أو MT-O350) عند التشغيل فوق 180°C—مثل صب الألمنيوم والزنك بالضغط أو اللدائن الهندسية PEEK/PPS/PEI أو أسطوانات البثق عالية الحرارة—حيث يتطلب الماء المضغوط أوعية ضغط ثقيلة جدًا.</p>
           </details>
           <details class="faq-item">
-            <summary><span>لماذا تتضمن الحاسبة معامل أمان لفقد الحرارة بمقدار 1.25× أو 1.35×؟</span><span class="faq-plus">+</span></summary>
-            <p>حتى مع تركيب ألواح العزل الحراري من الألياف الزجاجية بين القالب وألواح الماكينة، يتسرب 15%–25% من طاقة التسخين إلى الهواء المحيط وخراطيم المجمّع وفولاذ الغلق أثناء الإحماء. وتفقد المكابس ذات الألواح المفتوحة وقوالب صب المعادن بالضغط فوق 200°C ما يصل إلى 35% بالإشعاع. ويضمن إدراج معامل الأمان بلوغ القالب نقطة ضبط التشغيل في موعده دون تشغيل السخان بدورة عمل 100% باستمرار.</p>
+            <summary><span>كيف أختار معامل فقد الحرارة K؟</span><span class="faq-plus">+</span></summary>
+            <p>يرمز K إلى S في الدليل. تنطبق القيم الافتراضية بالترتيب على القوالب المعزولة بالماء والماء المضغوط والزيت الحراري. اختر المعامل ضمن نطاق الحرارة المناسب. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. الحمل تقديري. يقتصر الاختيار التلقائي على بعض القدرات القياسية. استشر المهندس عند تجاوز النطاق أو تعدد المناطق.</p>
           </details>
           <details class="faq-item">
             <summary><span>لماذا يُعد معدل تدفق المضخة (L/min) بنفس أهمية قدرة التسخين (kW)؟</span><span class="faq-plus">+</span></summary>
@@ -411,7 +413,7 @@
     </section>
   </main>
 
-  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — قالب بوزن {weight} kg، من {t1}°C إلى {t2}°C خلال {mins} دقيقة", "waTpl": "مرحبًا، لقد حسبت سعة جهاز التحكم بدرجة حرارة القوالب على موقع BoYuan: {quote}. يُرجى إرسال المواصفات الفنية وسعر المصنع.", "series": {"w120": {"name": "سلسلة MT-W120 (جهاز التحكم بحرارة القوالب بالماء 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "ماء (≤120°C)"}, "w180": {"name": "سلسلة MT-W180 (جهاز التحكم بحرارة القوالب بالماء المضغوط 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "ماء مضغوط (≤180°C)"}, "o200": {"name": "سلسلة MT-O200 (جهاز التحكم بحرارة القوالب بالزيت الحراري 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "زيت حراري (≤200°C)"}, "o350": {"name": "سلسلة MT-O350 (سخان الزيت الحراري عالي الحرارة 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "زيت عالي الحرارة (≤350°C)"}}}</script>
+  <script id="ktCalcConfig" type="application/json">{"bands": [{"lo": 40, "hi": 99, "default": 1.35, "choices": [1.3, 1.35]}, {"lo": 100, "hi": 180, "default": 1.45, "choices": [1.45, 1.5]}, {"lo": 200, "hi": 320, "default": 1.6, "choices": [1.6, 1.65, 1.7, 1.75]}], "examples": {"a": [1200, 25, 95, 30], "b": [800, 25, 220, 60]}, "steel": 0.46, "quoteTpl": "{model} ({series}) — قالب بوزن {weight} kg، من {t1}°C إلى {t2}°C خلال {mins} دقيقة", "waTpl": "مرحبًا، لقد حسبت سعة جهاز التحكم بدرجة حرارة القوالب على موقع BoYuan: {quote}. يُرجى إرسال المواصفات الفنية وسعر المصنع.", "series": {"w120": {"name": "سلسلة MT-W120 (جهاز التحكم بحرارة القوالب بالماء 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "ماء (≤120°C)"}, "w180": {"name": "سلسلة MT-W180 (جهاز التحكم بحرارة القوالب بالماء المضغوط 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "ماء مضغوط (≤180°C)"}, "o200": {"name": "سلسلة MT-O200 (جهاز التحكم بحرارة القوالب بالزيت الحراري 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "زيت حراري (≤200°C)"}, "o350": {"name": "سلسلة MT-O350 (سخان الزيت الحراري عالي الحرارة 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "زيت عالي الحرارة (≤350°C)"}}}</script>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
@@ -553,6 +555,6 @@
   <script src="../../assets/js/locales/ar.js" defer></script>
   <script src="../../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../../assets/js/main.js?v=20261226" defer></script>
-  <script src="../../assets/js/calculators.js?v=20261224" defer></script>
+  <script src="../../assets/js/calculators.js?v=20261228" defer></script>
 </body>
 </html>

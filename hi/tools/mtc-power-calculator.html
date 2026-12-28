@@ -104,10 +104,10 @@
         },
         {
           "@type": "Question",
-          "name": "कैलकुलेटर में 1.25× या 1.35× हीट-लॉस सुरक्षा गुणांक क्यों शामिल है?",
+          "name": "ऊष्मा हानि गुणांक K कैसे चुनें?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "मोल्ड और प्रेस प्लैटन के बीच फ़ाइबरग्लास थर्मल इंसुलेशन प्लेट लगी होने पर भी, वार्म-अप के दौरान इनपुट हीटिंग ऊर्जा का 15%–25% आसपास की हवा, मैनिफ़ोल्ड होज़ और क्लैंपिंग स्टील में चला जाता है। 200°C से ऊपर चलने वाली ओपन-प्लैटन प्रेस और डाई कास्टिंग डाई विकिरण से 35% तक ऊष्मा खोती हैं। सुरक्षा गुणांक शामिल करने से सुनिश्चित होता है कि हीटर को लगातार 100% ड्यूटी साइकिल पर चलाए बिना आपका मोल्ड समय पर ऑपरेटिंग सेटपॉइंट पर पहुँचे।"
+            "text": "K गाइड में दिए गए S के बराबर है। डिफ़ॉल्ट मान क्रमशः इन्सुलेटेड जल मोल्ड, दबावयुक्त पानी और थर्मल ऑयल के लिए हैं। तापमान सीमा के अनुसार गुणांक चुनें। 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. भार अनुमानित है। केवल कुछ मानक क्षमताएँ स्वतः चुनी जाती हैं। सीमा से बाहर या कई ज़ोन के लिए इंजीनियर से जाँच कराएँ।"
           }
         },
         {
@@ -218,6 +218,7 @@
         <div class="calc-layout">
           <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
             <h2 class="h3" style="margin-bottom:20px;">अपने मोल्ड और प्रोसेस पैरामीटर दर्ज करें</h2>
+            <div data-guide-action style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button class="market-link-chip" type="button" data-example="a">उदाहरण फिर से गणना करें A <bdi>1200 kg · 95°C</bdi></button><button class="market-link-chip" type="button" data-example="b">उदाहरण फिर से गणना करें B <bdi>800 kg · 220°C</bdi></button></div>
             <div class="calc-field-row">
               <div class="calc-field">
                 <label for="mtcWeight">मोल्ड भार (kg)</label>
@@ -250,20 +251,21 @@
               <div class="calc-field">
                 <label for="mtcLossFactor">प्रेस इंसुलेशन / हीट-लॉस गुणांक</label>
                 <select id="mtcLossFactor">
-                  <option value="1.25">1.25× मानक बंद इंजेक्शन मोल्ड</option>
-                  <option value="1.35">1.35× ओपन प्लैटन / डाई कास्टिंग मोल्ड</option>
+                  <option value="auto">गाइड के अनुसार स्वतः</option>
                 </select>
               </div>
             </div>
+            <p style="margin-top:14px;font-size:0.92rem">भार अनुमानित है। केवल कुछ मानक क्षमताएँ स्वतः चुनी जाती हैं। सीमा से बाहर या कई ज़ोन के लिए इंजीनियर से जाँच कराएँ।</p>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">ऊष्मा हानि गुणांक K कैसे चुनें?</a>
           </form>
 
           <div class="calc-result-card">
             <span class="kicker kicker--light">अनुशंसित साइज़िंग परिणाम</span>
             <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
             <div class="calc-kpi-grid">
-              <div class="calc-kpi"><span>अनुशंसित हीटर आकार</span><strong id="resMtcKw">12 kW</strong></div>
-              <div class="calc-kpi"><span>गणना किया गया थर्मल लोड</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
-              <div class="calc-kpi"><span>न्यूनतम पंप फ़्लो</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>अनुशंसित हीटर आकार</span><strong id="resMtcKw">24 kW</strong></div>
+              <div class="calc-kpi"><span>गणना किया गया थर्मल लोड</span><strong id="resMtcCalcKw">12.08 kW</strong></div>
+              <div class="calc-kpi"><span>न्यूनतम पंप फ़्लो</span><strong id="resMtcFlow">115 L/min</strong></div>
               <div class="calc-kpi"><span>सर्कुलेटिंग माध्यम</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
@@ -279,7 +281,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">इस कैलकुलेटर के पीछे का इंजीनियरिंग फ़ॉर्मूला</h2>
-        <p>मोल्ड का द्रव्यमान m (kg), विशिष्ट ऊष्मा c (kJ/kg·°C), तापमान वृद्धि ΔT (°C) और समय t मिनट में लें। ऊष्मा हानि का गुणांक K चुनें।</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
+        <p>मोल्ड का द्रव्यमान m (kg), विशिष्ट ऊष्मा c (kJ/kg·°C), तापमान वृद्धि ΔT (°C) और समय t मिनट में लें। ऊष्मा हानि का गुणांक K चुनें।</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = S · 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">चिलर साइज़िंग कैलकुलेटर →</a></p>
       </div>
     </section>
@@ -298,8 +300,8 @@
             <p>जब भी आपका लक्षित मोल्ड तापमान 180°C या उससे कम हो, प्रेशराइज्ड वॉटर (MT-W120 या MT-W180) को लगभग हमेशा प्राथमिकता दी जाती है क्योंकि पानी की विशिष्ट ऊष्मा क्षमता लगभग दोगुनी और थर्मल चालकता हीट ट्रांसफ़र ऑयल से अधिक होती है, जिससे तेज़ साइकिल और शून्य ऑयल-रिप्लेसमेंट लागत मिलती है। 180°C से ऊपर संचालन—जैसे एल्युमिनियम/ज़िंक डाई कास्टिंग, PEEK/PPS/PEI इंजीनियरिंग पॉलिमर या हाई-टेम्परेचर एक्सट्रूज़न रोलर्स—के लिए थर्मल ऑयल (MT-O200 या MT-O350) चुनें, जहाँ प्रेशराइज्ड पानी के लिए भारी हाई-प्रेशर वेसल की आवश्यकता होगी।</p>
           </details>
           <details class="faq-item">
-            <summary><span>कैलकुलेटर में 1.25× या 1.35× हीट-लॉस सुरक्षा गुणांक क्यों शामिल है?</span><span class="faq-plus">+</span></summary>
-            <p>मोल्ड और प्रेस प्लैटन के बीच फ़ाइबरग्लास थर्मल इंसुलेशन प्लेट लगी होने पर भी, वार्म-अप के दौरान इनपुट हीटिंग ऊर्जा का 15%–25% आसपास की हवा, मैनिफ़ोल्ड होज़ और क्लैंपिंग स्टील में चला जाता है। 200°C से ऊपर चलने वाली ओपन-प्लैटन प्रेस और डाई कास्टिंग डाई विकिरण से 35% तक ऊष्मा खोती हैं। सुरक्षा गुणांक शामिल करने से सुनिश्चित होता है कि हीटर को लगातार 100% ड्यूटी साइकिल पर चलाए बिना आपका मोल्ड समय पर ऑपरेटिंग सेटपॉइंट पर पहुँचे।</p>
+            <summary><span>ऊष्मा हानि गुणांक K कैसे चुनें?</span><span class="faq-plus">+</span></summary>
+            <p>K गाइड में दिए गए S के बराबर है। डिफ़ॉल्ट मान क्रमशः इन्सुलेटेड जल मोल्ड, दबावयुक्त पानी और थर्मल ऑयल के लिए हैं। तापमान सीमा के अनुसार गुणांक चुनें। 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. भार अनुमानित है। केवल कुछ मानक क्षमताएँ स्वतः चुनी जाती हैं। सीमा से बाहर या कई ज़ोन के लिए इंजीनियर से जाँच कराएँ।</p>
           </details>
           <details class="faq-item">
             <summary><span>पंप फ़्लो रेट (L/min) हीटिंग पावर (kW) जितना ही महत्वपूर्ण क्यों है?</span><span class="faq-plus">+</span></summary>
@@ -411,7 +413,7 @@
     </section>
   </main>
 
-  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — {weight}kg मोल्ड, {mins} मिनट में {t1}°C से {t2}°C", "waTpl": "नमस्ते, मैंने BoYuan पर अपनी MTC साइज़िंग की गणना की है: {quote}। कृपया तकनीकी विशिष्टताएँ और फ़ैक्टरी मूल्य भेजें।", "series": {"w120": {"name": "MT-W120 सीरीज़ (120°C वॉटर MTC)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "वॉटर (≤120°C)"}, "w180": {"name": "MT-W180 सीरीज़ (180°C प्रेशराइज्ड वॉटर MTC)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "प्रेशराइज्ड वॉटर (≤180°C)"}, "o200": {"name": "MT-O200 सीरीज़ (200°C थर्मल ऑयल MTC)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "थर्मल ऑयल (≤200°C)"}, "o350": {"name": "MT-O350 सीरीज़ (300°C–350°C ऑयल हीटर)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "हाई-टेम्प ऑयल (≤350°C)"}}}</script>
+  <script id="ktCalcConfig" type="application/json">{"bands": [{"lo": 40, "hi": 99, "default": 1.35, "choices": [1.3, 1.35]}, {"lo": 100, "hi": 180, "default": 1.45, "choices": [1.45, 1.5]}, {"lo": 200, "hi": 320, "default": 1.6, "choices": [1.6, 1.65, 1.7, 1.75]}], "examples": {"a": [1200, 25, 95, 30], "b": [800, 25, 220, 60]}, "steel": 0.46, "quoteTpl": "{model} ({series}) — {weight}kg मोल्ड, {mins} मिनट में {t1}°C से {t2}°C", "waTpl": "नमस्ते, मैंने BoYuan पर अपनी MTC साइज़िंग की गणना की है: {quote}। कृपया तकनीकी विशिष्टताएँ और फ़ैक्टरी मूल्य भेजें।", "series": {"w120": {"name": "MT-W120 सीरीज़ (120°C वॉटर MTC)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "वॉटर (≤120°C)"}, "w180": {"name": "MT-W180 सीरीज़ (180°C प्रेशराइज्ड वॉटर MTC)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "प्रेशराइज्ड वॉटर (≤180°C)"}, "o200": {"name": "MT-O200 सीरीज़ (200°C थर्मल ऑयल MTC)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "थर्मल ऑयल (≤200°C)"}, "o350": {"name": "MT-O350 सीरीज़ (300°C–350°C ऑयल हीटर)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "हाई-टेम्प ऑयल (≤350°C)"}}}</script>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
@@ -553,6 +555,6 @@
   <script src="../../assets/js/locales/hi.js" defer></script>
   <script src="../../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../../assets/js/main.js?v=20261226" defer></script>
-  <script src="../../assets/js/calculators.js?v=20261224" defer></script>
+  <script src="../../assets/js/calculators.js?v=20261228" defer></script>
 </body>
 </html>

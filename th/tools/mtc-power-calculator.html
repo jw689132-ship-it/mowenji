@@ -104,10 +104,10 @@
         },
         {
           "@type": "Question",
-          "name": "เหตุใดเครื่องมือคำนวณจึงรวมค่าเผื่อการสูญเสียความร้อน 1.25× หรือ 1.35× ไว้ด้วย?",
+          "name": "เลือกตัวคูณการสูญเสียความร้อน K อย่างไร",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "แม้จะติดตั้งแผ่นฉนวนไฟเบอร์กลาสระหว่างแม่พิมพ์กับเพลทเครื่องฉีดแล้ว พลังงานความร้อนขาเข้า 15%–25% ก็ยังคงสูญเสียไปกับอากาศรอบข้าง สายท่อร่วม และเหล็กจับยึดระหว่างการอุ่นเครื่อง ส่วนเครื่องแบบเพลทเปิดและแม่พิมพ์หล่อฉีดโลหะที่เดินเกิน 200°C สูญเสียจากการแผ่รังสีได้ถึง 35% การรวมค่าเผื่อความปลอดภัยจึงมั่นใจได้ว่าแม่พิมพ์จะถึงอุณหภูมิใช้งานตรงเวลาโดยไม่ต้องเร่งฮีตเตอร์ทำงาน 100% ตลอดเวลา"
+            "text": "K คือค่า S ในคู่มือ ค่าเริ่มต้นใช้กับแม่พิมพ์ระบบน้ำที่มีฉนวน น้ำแรงดันสูง และน้ำมันถ่ายเทความร้อนตามลำดับ เลือกค่าตามช่วงอุณหภูมิ 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. ภาระความร้อนเป็นค่าประมาณ ระบบเลือกเฉพาะขนาดมาตรฐานบางรุ่น หากเกินช่วงหรือใช้หลายโซนให้วิศวกรตรวจสอบ"
           }
         },
         {
@@ -218,6 +218,7 @@
         <div class="calc-layout">
           <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
             <h2 class="h3" style="margin-bottom:20px;">กรอกพารามิเตอร์แม่พิมพ์และกระบวนการผลิตของคุณ</h2>
+            <div data-guide-action style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button class="market-link-chip" type="button" data-example="a">คำนวณตัวอย่างอีกครั้ง A <bdi>1200 kg · 95°C</bdi></button><button class="market-link-chip" type="button" data-example="b">คำนวณตัวอย่างอีกครั้ง B <bdi>800 kg · 220°C</bdi></button></div>
             <div class="calc-field-row">
               <div class="calc-field">
                 <label for="mtcWeight">น้ำหนักแม่พิมพ์ (kg)</label>
@@ -250,20 +251,21 @@
               <div class="calc-field">
                 <label for="mtcLossFactor">ค่าแฟกเตอร์ฉนวนเครื่องฉีด / การสูญเสียความร้อน</label>
                 <select id="mtcLossFactor">
-                  <option value="1.25">1.25× แม่พิมพ์ฉีดพลาสติกแบบปิดมาตรฐาน</option>
-                  <option value="1.35">1.35× เพลทเปิด / แม่พิมพ์หล่อฉีดโลหะ</option>
+                  <option value="auto">อัตโนมัติตามคู่มือ</option>
                 </select>
               </div>
             </div>
+            <p style="margin-top:14px;font-size:0.92rem">ภาระความร้อนเป็นค่าประมาณ ระบบเลือกเฉพาะขนาดมาตรฐานบางรุ่น หากเกินช่วงหรือใช้หลายโซนให้วิศวกรตรวจสอบ</p>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">เลือกตัวคูณการสูญเสียความร้อน K อย่างไร</a>
           </form>
 
           <div class="calc-result-card">
             <span class="kicker kicker--light">ผลลัพธ์ขนาดเครื่องที่แนะนำ</span>
             <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
             <div class="calc-kpi-grid">
-              <div class="calc-kpi"><span>ขนาดฮีตเตอร์ที่แนะนำ</span><strong id="resMtcKw">12 kW</strong></div>
-              <div class="calc-kpi"><span>ภาระความร้อนที่คำนวณได้</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
-              <div class="calc-kpi"><span>อัตราการไหลปั๊มขั้นต่ำ</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>ขนาดฮีตเตอร์ที่แนะนำ</span><strong id="resMtcKw">24 kW</strong></div>
+              <div class="calc-kpi"><span>ภาระความร้อนที่คำนวณได้</span><strong id="resMtcCalcKw">12.08 kW</strong></div>
+              <div class="calc-kpi"><span>อัตราการไหลปั๊มขั้นต่ำ</span><strong id="resMtcFlow">115 L/min</strong></div>
               <div class="calc-kpi"><span>ตัวกลางถ่ายเทความร้อน</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
@@ -279,7 +281,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">สูตรวิศวกรรมเบื้องหลังเครื่องมือคำนวณนี้</h2>
-        <p>ใช้มวลแม่พิมพ์ m (kg) ความร้อนจำเพาะ c (kJ/kg·°C) อุณหภูมิที่เพิ่มขึ้น ΔT (°C) และเวลา t เป็นนาที เลือกตัวคูณการสูญเสียความร้อน K</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
+        <p>ใช้มวลแม่พิมพ์ m (kg) ความร้อนจำเพาะ c (kJ/kg·°C) อุณหภูมิที่เพิ่มขึ้น ΔT (°C) และเวลา t เป็นนาที เลือกตัวคูณการสูญเสียความร้อน K</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = S · 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">เครื่องมือคำนวณขนาดชิลเลอร์ →</a></p>
       </div>
     </section>
@@ -298,8 +300,8 @@
             <p>เมื่ออุณหภูมิแม่พิมพ์เป้าหมายไม่เกิน 180°C แบบน้ำแรงดันสูง (MT-W120 หรือ MT-W180) มักเป็นตัวเลือกที่ดีกว่าเสมอ เพราะน้ำมีความจุความร้อนจำเพาะสูงกว่าเกือบสองเท่าและนำความร้อนได้ดีกว่าน้ำมันถ่ายเทความร้อน จึงให้รอบเวลาผลิตเร็วกว่าและไม่มีค่าเปลี่ยนถ่ายน้ำมัน ส่วนแบบน้ำมันร้อน (MT-O200 หรือ MT-O350) ให้เลือกเมื่อใช้งานเกิน 180°C เช่น การหล่อฉีดโลหะอะลูมิเนียม/สังกะสี พอลิเมอร์วิศวกรรม PEEK/PPS/PEI หรือลูกกลิ้งเครื่องรีดอุณหภูมิสูง ซึ่งการใช้น้ำแรงดันสูงต้องใช้ถังรับแรงดันหนาหนัก</p>
           </details>
           <details class="faq-item">
-            <summary><span>เหตุใดเครื่องมือคำนวณจึงรวมค่าเผื่อการสูญเสียความร้อน 1.25× หรือ 1.35× ไว้ด้วย?</span><span class="faq-plus">+</span></summary>
-            <p>แม้จะติดตั้งแผ่นฉนวนไฟเบอร์กลาสระหว่างแม่พิมพ์กับเพลทเครื่องฉีดแล้ว พลังงานความร้อนขาเข้า 15%–25% ก็ยังคงสูญเสียไปกับอากาศรอบข้าง สายท่อร่วม และเหล็กจับยึดระหว่างการอุ่นเครื่อง ส่วนเครื่องแบบเพลทเปิดและแม่พิมพ์หล่อฉีดโลหะที่เดินเกิน 200°C สูญเสียจากการแผ่รังสีได้ถึง 35% การรวมค่าเผื่อความปลอดภัยจึงมั่นใจได้ว่าแม่พิมพ์จะถึงอุณหภูมิใช้งานตรงเวลาโดยไม่ต้องเร่งฮีตเตอร์ทำงาน 100% ตลอดเวลา</p>
+            <summary><span>เลือกตัวคูณการสูญเสียความร้อน K อย่างไร</span><span class="faq-plus">+</span></summary>
+            <p>K คือค่า S ในคู่มือ ค่าเริ่มต้นใช้กับแม่พิมพ์ระบบน้ำที่มีฉนวน น้ำแรงดันสูง และน้ำมันถ่ายเทความร้อนตามลำดับ เลือกค่าตามช่วงอุณหภูมิ 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. ภาระความร้อนเป็นค่าประมาณ ระบบเลือกเฉพาะขนาดมาตรฐานบางรุ่น หากเกินช่วงหรือใช้หลายโซนให้วิศวกรตรวจสอบ</p>
           </details>
           <details class="faq-item">
             <summary><span>เหตุใดอัตราการไหลของปั๊ม (L/min) จึงสำคัญพอๆ กับกำลังฮีตเตอร์ (kW)?</span><span class="faq-plus">+</span></summary>
@@ -411,7 +413,7 @@
     </section>
   </main>
 
-  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — แม่พิมพ์หนัก {weight}kg, {t1}°C ถึง {t2}°C ภายใน {mins} นาที", "waTpl": "สวัสดี ฉันคำนวณขนาดเครื่องควบคุมอุณหภูมิแม่พิมพ์บน BoYuan ได้: {quote} กรุณาส่งสเปกทางเทคนิคและราคาโรงงาน", "series": {"w120": {"name": "ซีรีส์ MT-W120 (เครื่องควบคุมอุณหภูมิแบบน้ำ 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "น้ำ (≤120°C)"}, "w180": {"name": "ซีรีส์ MT-W180 (เครื่องควบคุมอุณหภูมิแบบน้ำแรงดันสูง 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "น้ำแรงดันสูง (≤180°C)"}, "o200": {"name": "ซีรีส์ MT-O200 (เครื่องควบคุมอุณหภูมิแบบน้ำมันร้อน 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "น้ำมันถ่ายเทความร้อน (≤200°C)"}, "o350": {"name": "ซีรีส์ MT-O350 (เครื่องทำความร้อนน้ำมัน 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "น้ำมันอุณหภูมิสูง (≤350°C)"}}}</script>
+  <script id="ktCalcConfig" type="application/json">{"bands": [{"lo": 40, "hi": 99, "default": 1.35, "choices": [1.3, 1.35]}, {"lo": 100, "hi": 180, "default": 1.45, "choices": [1.45, 1.5]}, {"lo": 200, "hi": 320, "default": 1.6, "choices": [1.6, 1.65, 1.7, 1.75]}], "examples": {"a": [1200, 25, 95, 30], "b": [800, 25, 220, 60]}, "steel": 0.46, "quoteTpl": "{model} ({series}) — แม่พิมพ์หนัก {weight}kg, {t1}°C ถึง {t2}°C ภายใน {mins} นาที", "waTpl": "สวัสดี ฉันคำนวณขนาดเครื่องควบคุมอุณหภูมิแม่พิมพ์บน BoYuan ได้: {quote} กรุณาส่งสเปกทางเทคนิคและราคาโรงงาน", "series": {"w120": {"name": "ซีรีส์ MT-W120 (เครื่องควบคุมอุณหภูมิแบบน้ำ 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "น้ำ (≤120°C)"}, "w180": {"name": "ซีรีส์ MT-W180 (เครื่องควบคุมอุณหภูมิแบบน้ำแรงดันสูง 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "น้ำแรงดันสูง (≤180°C)"}, "o200": {"name": "ซีรีส์ MT-O200 (เครื่องควบคุมอุณหภูมิแบบน้ำมันร้อน 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "น้ำมันถ่ายเทความร้อน (≤200°C)"}, "o350": {"name": "ซีรีส์ MT-O350 (เครื่องทำความร้อนน้ำมัน 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "น้ำมันอุณหภูมิสูง (≤350°C)"}}}</script>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
@@ -553,7 +555,7 @@
   <script src="../../assets/js/locales/th.js" defer></script>
   <script src="../../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../../assets/js/main.js?v=20261226" defer></script>
-  <script src="../../assets/js/calculators.js?v=20261224" defer></script>
+  <script src="../../assets/js/calculators.js?v=20261228" defer></script>
   <script defer src="../../assets/js/buyer-actions.js?v=20261226"></script>
 </body>
 </html>

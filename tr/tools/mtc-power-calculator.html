@@ -103,10 +103,10 @@
         },
         {
           "@type": "Question",
-          "name": "Hesaplayıcı neden 1,25× veya 1,35× ısı kaybı emniyet faktörü içeriyor?",
+          "name": "Isı kaybı katsayısı K nasıl seçilir?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kalıp ile makine plakaları arasına cam elyaf ısı yalıtım plakaları takılsa bile ısınma sırasında verilen ısı enerjisinin %15–%25'i çevre havasına, manifold hortumlarına ve bağlama çeliğine kaçar. Açık plakalı presler ve 200°C üzerinde çalışan metal enjeksiyon kalıpları radyasyon yoluyla %35'e kadar ısı kaybeder. Emniyet faktörü eklemek, rezistansı kesintisiz %100 yükte zorlamadan kalıbınızın planlanan sürede çalışma set değerine ulaşmasını garanti eder."
+            "text": "K, kılavuzdaki S değeridir. Varsayılan değerler sırasıyla yalıtımlı sulu kalıplar, basınçlı su ve kızgın yağ içindir. Sıcaklık aralığına uygun katsayıyı seçin. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. Isı yükü tahminidir. Otomatik seçim yalnızca bazı standart güçleri kapsar. Aralık dışı ve çok bölgeli sistemleri mühendise doğrulatın."
           }
         },
         {
@@ -217,6 +217,7 @@
         <div class="calc-layout">
           <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
             <h2 class="h3" style="margin-bottom:20px;">Kalıp ve Proses Parametrelerinizi Girin</h2>
+            <div data-guide-action style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button class="market-link-chip" type="button" data-example="a">Örneği yeniden hesapla A <bdi>1200 kg · 95°C</bdi></button><button class="market-link-chip" type="button" data-example="b">Örneği yeniden hesapla B <bdi>800 kg · 220°C</bdi></button></div>
             <div class="calc-field-row">
               <div class="calc-field">
                 <label for="mtcWeight">Kalıp Ağırlığı (kg)</label>
@@ -249,20 +250,21 @@
               <div class="calc-field">
                 <label for="mtcLossFactor">Makine İzolasyon / Isı Kaybı Faktörü</label>
                 <select id="mtcLossFactor">
-                  <option value="1.25">1,25× Standart İzoleli Plastik Enjeksiyon Kalıbı</option>
-                  <option value="1.35">1,35× Açık Plaka / Yüksek Basınçlı Metal Enjeksiyon Kalıbı</option>
+                  <option value="auto">Kılavuza göre otomatik</option>
                 </select>
               </div>
             </div>
+            <p style="margin-top:14px;font-size:0.92rem">Isı yükü tahminidir. Otomatik seçim yalnızca bazı standart güçleri kapsar. Aralık dışı ve çok bölgeli sistemleri mühendise doğrulatın.</p>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">Isı kaybı katsayısı K nasıl seçilir?</a>
           </form>
 
           <div class="calc-result-card">
             <span class="kicker kicker--light">ÖNERİLEN BOYUTLANDIRMA ÇIKTISI</span>
             <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
             <div class="calc-kpi-grid">
-              <div class="calc-kpi"><span>Önerilen Isıtıcı Gücü</span><strong id="resMtcKw">12 kW</strong></div>
-              <div class="calc-kpi"><span>Hesaplanan Termal Yük</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
-              <div class="calc-kpi"><span>Minimum Pompa Debisi</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>Önerilen Isıtıcı Gücü</span><strong id="resMtcKw">24 kW</strong></div>
+              <div class="calc-kpi"><span>Hesaplanan Termal Yük</span><strong id="resMtcCalcKw">12.08 kW</strong></div>
+              <div class="calc-kpi"><span>Minimum Pompa Debisi</span><strong id="resMtcFlow">115 L/min</strong></div>
               <div class="calc-kpi"><span>Sirkülasyon Akışkanı</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
@@ -278,7 +280,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">Bu Hesaplayıcının Arkasındaki Mühendislik Formülü</h2>
-        <p>Kalıp kütlesi m (kg), özgül ısı c (kJ/kg·°C), sıcaklık artışı ΔT (°C) ve dakika cinsinden süre t kullanılır. Isı kaybı katsayısı K değerini seçin.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
+        <p>Kalıp kütlesi m (kg), özgül ısı c (kJ/kg·°C), sıcaklık artışı ΔT (°C) ve dakika cinsinden süre t kullanılır. Isı kaybı katsayısı K değerini seçin.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = S · 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">Chiller Kapasite Hesaplayıcı →</a></p>
       </div>
     </section>
@@ -297,8 +299,8 @@
             <p>Hedef kalıp sıcaklığınız 180°C veya altındaysa basınçlı su (MT-W120 veya MT-W180) neredeyse her zaman tercih edilir; çünkü su, ısı transfer yağından yaklaşık iki kat daha yüksek özgül ısı kapasitesine ve daha yüksek ısıl iletkenliğe sahiptir, daha hızlı çevrimler ve sıfır yağ değişim maliyeti sunar. Basınçlı suyun ağır yüksek basınçlı kazanlar gerektireceği 180°C üzeri proseslerde—alüminyum/çinko yüksek basınçlı metal enjeksiyon, PEEK/PPS/PEI mühendislik polimerleri veya yüksek sıcaklık ekstrüzyon merdaneleri gibi—kızgın yağ tipini (MT-O200 veya MT-O350) seçin.</p>
           </details>
           <details class="faq-item">
-            <summary><span>Hesaplayıcı neden 1,25× veya 1,35× ısı kaybı emniyet faktörü içeriyor?</span><span class="faq-plus">+</span></summary>
-            <p>Kalıp ile makine plakaları arasına cam elyaf ısı yalıtım plakaları takılsa bile ısınma sırasında verilen ısı enerjisinin %15–%25'i çevre havasına, manifold hortumlarına ve bağlama çeliğine kaçar. Açık plakalı presler ve 200°C üzerinde çalışan metal enjeksiyon kalıpları radyasyon yoluyla %35'e kadar ısı kaybeder. Emniyet faktörü eklemek, rezistansı kesintisiz %100 yükte zorlamadan kalıbınızın planlanan sürede çalışma set değerine ulaşmasını garanti eder.</p>
+            <summary><span>Isı kaybı katsayısı K nasıl seçilir?</span><span class="faq-plus">+</span></summary>
+            <p>K, kılavuzdaki S değeridir. Varsayılan değerler sırasıyla yalıtımlı sulu kalıplar, basınçlı su ve kızgın yağ içindir. Sıcaklık aralığına uygun katsayıyı seçin. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. Isı yükü tahminidir. Otomatik seçim yalnızca bazı standart güçleri kapsar. Aralık dışı ve çok bölgeli sistemleri mühendise doğrulatın.</p>
           </details>
           <details class="faq-item">
             <summary><span>Pompa debisi (L/min) neden ısıtma gücü (kW) kadar kritiktir?</span><span class="faq-plus">+</span></summary>
@@ -410,7 +412,7 @@
     </section>
   </main>
 
-  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — {weight}kg kalıp, {mins} dk'da {t1}°C'den {t2}°C'ye", "waTpl": "Merhaba, BoYuan üzerinden kalıp şartlandırıcı boyutlandırmamı hesapladım: {quote}. Lütfen teknik özellikleri ve fabrika fiyatını paylaşın.", "series": {"w120": {"name": "MT-W120 Serisi (120°C Su Tipi Kalıp Şartlandırıcı)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Su (≤120°C)"}, "w180": {"name": "MT-W180 Serisi (180°C Basınçlı Su Tipi Kalıp Şartlandırıcı)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Basınçlı Su (≤180°C)"}, "o200": {"name": "MT-O200 Serisi (200°C Kızgın Yağ Tipi Kalıp Şartlandırıcı)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Termal Yağ (≤200°C)"}, "o350": {"name": "MT-O350 Serisi (300°C–350°C Kızgın Yağ Isıtıcısı)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "Yüksek Sıcaklık Yağ (≤350°C)"}}}</script>
+  <script id="ktCalcConfig" type="application/json">{"bands": [{"lo": 40, "hi": 99, "default": 1.35, "choices": [1.3, 1.35]}, {"lo": 100, "hi": 180, "default": 1.45, "choices": [1.45, 1.5]}, {"lo": 200, "hi": 320, "default": 1.6, "choices": [1.6, 1.65, 1.7, 1.75]}], "examples": {"a": [1200, 25, 95, 30], "b": [800, 25, 220, 60]}, "steel": 0.46, "quoteTpl": "{model} ({series}) — {weight}kg kalıp, {mins} dk'da {t1}°C'den {t2}°C'ye", "waTpl": "Merhaba, BoYuan üzerinden kalıp şartlandırıcı boyutlandırmamı hesapladım: {quote}. Lütfen teknik özellikleri ve fabrika fiyatını paylaşın.", "series": {"w120": {"name": "MT-W120 Serisi (120°C Su Tipi Kalıp Şartlandırıcı)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Su (≤120°C)"}, "w180": {"name": "MT-W180 Serisi (180°C Basınçlı Su Tipi Kalıp Şartlandırıcı)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Basınçlı Su (≤180°C)"}, "o200": {"name": "MT-O200 Serisi (200°C Kızgın Yağ Tipi Kalıp Şartlandırıcı)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Termal Yağ (≤200°C)"}, "o350": {"name": "MT-O350 Serisi (300°C–350°C Kızgın Yağ Isıtıcısı)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "Yüksek Sıcaklık Yağ (≤350°C)"}}}</script>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
@@ -552,6 +554,6 @@
   <script src="../../assets/js/locales/tr.js" defer></script>
   <script src="../../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../../assets/js/main.js?v=20261226" defer></script>
-  <script src="../../assets/js/calculators.js?v=20261224" defer></script>
+  <script src="../../assets/js/calculators.js?v=20261228" defer></script>
 </body>
 </html>

@@ -104,10 +104,10 @@
         },
         {
           "@type": "Question",
-          "name": "계산기에 1.25× 또는 1.35×의 열손실 안전 계수가 포함되는 이유는 무엇인가요?",
+          "name": "열손실 계수 K는 어떻게 선택하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "금형과 사출기 형판 사이에 유리섬유 단열판을 설치하더라도 예열 과정에서 투입 열량의 15%–25%가 주변 공기, 연결 호스 및 클램핑 철판으로 손실됩니다. 특히 200°C 이상으로 가동되는 개방형 프레스와 다이캐스팅 금형은 복사 열손실이 최대 35%에 달합니다. 안전 계수를 반영하면 히터가 100% 연속 풀가동에 과부하로 걸리지 않고 목표 시간 내에 정확히 설정 온도에 도달할 수 있습니다."
+            "text": "K는 가이드의 S입니다. 기본값은 각각 단열 수식 금형, 가압수, 열매유 조건에 해당합니다. 해당 온도 범위에서 계수를 선택하세요. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. 열부하는 추정값입니다. 일부 표준 용량만 자동 추천하므로 범위 초과 또는 다중 구역은 엔지니어에게 문의하세요."
           }
         },
         {
@@ -218,6 +218,7 @@
         <div class="calc-layout">
           <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
             <h2 class="h3" style="margin-bottom:20px;">금형 및 공정 파라미터 입력</h2>
+            <div data-guide-action style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button class="market-link-chip" type="button" data-example="a">예제 다시 계산 A <bdi>1200 kg · 95°C</bdi></button><button class="market-link-chip" type="button" data-example="b">예제 다시 계산 B <bdi>800 kg · 220°C</bdi></button></div>
             <div class="calc-field-row">
               <div class="calc-field">
                 <label for="mtcWeight">금형 총 중량 (kg)</label>
@@ -250,20 +251,21 @@
               <div class="calc-field">
                 <label for="mtcLossFactor">프레스 단열 / 열손실 안전 계수</label>
                 <select id="mtcLossFactor">
-                  <option value="1.25">1.25× 표준 밀폐형 단열 사출 금형</option>
-                  <option value="1.35">1.35× 개방형 열판 / 고온 다이캐스팅 금형</option>
+                  <option value="auto">가이드 자동 설정</option>
                 </select>
               </div>
             </div>
+            <p style="margin-top:14px;font-size:0.92rem">열부하는 추정값입니다. 일부 표준 용량만 자동 추천하므로 범위 초과 또는 다중 구역은 엔지니어에게 문의하세요.</p>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">열손실 계수 K는 어떻게 선택하나요?</a>
           </form>
 
           <div class="calc-result-card">
             <span class="kicker kicker--light">추천 사양 산출 결과</span>
             <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
             <div class="calc-kpi-grid">
-              <div class="calc-kpi"><span>추천 히터 출력 용량</span><strong id="resMtcKw">12 kW</strong></div>
-              <div class="calc-kpi"><span>산출 열부하</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
-              <div class="calc-kpi"><span>최소 순환 펌프 유량</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>추천 히터 출력 용량</span><strong id="resMtcKw">24 kW</strong></div>
+              <div class="calc-kpi"><span>산출 열부하</span><strong id="resMtcCalcKw">12.08 kW</strong></div>
+              <div class="calc-kpi"><span>최소 순환 펌프 유량</span><strong id="resMtcFlow">115 L/min</strong></div>
               <div class="calc-kpi"><span>적용 열전달 매체</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
@@ -279,7 +281,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">계산기 적용 열역학 엔지니어링 공식</h2>
-        <p>금형 중량 m(kg), 비열 c(kJ/kg·°C), 온도 상승폭 ΔT(°C), 예열 시간 t(분)를 사용합니다. 작업 조건에 따라 열손실 계수 K를 선택하세요.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
+        <p>금형 중량 m(kg), 비열 c(kJ/kg·°C), 온도 상승폭 ΔT(°C), 예열 시간 t(분)를 사용합니다. 작업 조건에 따라 열손실 계수 K를 선택하세요.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = S · 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">칠러 용량 선정 계산기 →</a></p>
       </div>
     </section>
@@ -298,8 +300,8 @@
             <p>목표 금형 온도가 180°C 이하라면 거의 모든 경우 가압 수식 모델(MT-W120 또는 MT-W180)이 유리합니다. 물은 열매체유보다 비열이 약 2배 높고 열전도율이 뛰어나 사이클 타임이 빨라지며 오일 교체 비용도 발생하지 않습니다. 반면 알루미늄/아연 다이캐스팅, PEEK/PPS/PEI 엔지니어링 플라스틱, 고온 압출 롤러 등 180°C를 초과하는 공정에서는 가압 수식에 고압 용기가 필요하므로 열매체유 모델(MT-O200 또는 MT-O350)을 선택해야 합니다.</p>
           </details>
           <details class="faq-item">
-            <summary><span>계산기에 1.25× 또는 1.35×의 열손실 안전 계수가 포함되는 이유는 무엇인가요?</span><span class="faq-plus">+</span></summary>
-            <p>금형과 사출기 형판 사이에 유리섬유 단열판을 설치하더라도 예열 과정에서 투입 열량의 15%–25%가 주변 공기, 연결 호스 및 클램핑 철판으로 손실됩니다. 특히 200°C 이상으로 가동되는 개방형 프레스와 다이캐스팅 금형은 복사 열손실이 최대 35%에 달합니다. 안전 계수를 반영하면 히터가 100% 연속 풀가동에 과부하로 걸리지 않고 목표 시간 내에 정확히 설정 온도에 도달할 수 있습니다.</p>
+            <summary><span>열손실 계수 K는 어떻게 선택하나요?</span><span class="faq-plus">+</span></summary>
+            <p>K는 가이드의 S입니다. 기본값은 각각 단열 수식 금형, 가압수, 열매유 조건에 해당합니다. 해당 온도 범위에서 계수를 선택하세요. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. 열부하는 추정값입니다. 일부 표준 용량만 자동 추천하므로 범위 초과 또는 다중 구역은 엔지니어에게 문의하세요.</p>
           </details>
           <details class="faq-item">
             <summary><span>순환 펌프 유량(L/min)이 히터 출력(kW)만큼 중요한 이유는 무엇인가요?</span><span class="faq-plus">+</span></summary>
@@ -411,7 +413,7 @@
     </section>
   </main>
 
-  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — {weight}kg 금형, {mins}분 내 {t1}°C → {t2}°C 승온", "waTpl": "안녕하세요. BoYuan 계산기로 금형온도조절기 용량을 산출했습니다: {quote}. 상세 기술 사양서와 공장 직출고 견적을 요청드립니다.", "series": {"w120": {"name": "MT-W120 시리즈 (120°C 표준 수식 금형온도조절기)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "수식 순환 (≤120°C)"}, "w180": {"name": "MT-W180 시리즈 (180°C 고온 가압 수식 금형온도조절기)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "가압 고온수 (≤180°C)"}, "o200": {"name": "MT-O200 시리즈 (200°C 열매체유 금형온도조절기)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "열매체유 (≤200°C)"}, "o350": {"name": "MT-O350 시리즈 (300°C–350°C 초고온 유온기)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "초고온 열매체유 (≤350°C)"}}}</script>
+  <script id="ktCalcConfig" type="application/json">{"bands": [{"lo": 40, "hi": 99, "default": 1.35, "choices": [1.3, 1.35]}, {"lo": 100, "hi": 180, "default": 1.45, "choices": [1.45, 1.5]}, {"lo": 200, "hi": 320, "default": 1.6, "choices": [1.6, 1.65, 1.7, 1.75]}], "examples": {"a": [1200, 25, 95, 30], "b": [800, 25, 220, 60]}, "steel": 0.46, "quoteTpl": "{model} ({series}) — {weight}kg 금형, {mins}분 내 {t1}°C → {t2}°C 승온", "waTpl": "안녕하세요. BoYuan 계산기로 금형온도조절기 용량을 산출했습니다: {quote}. 상세 기술 사양서와 공장 직출고 견적을 요청드립니다.", "series": {"w120": {"name": "MT-W120 시리즈 (120°C 표준 수식 금형온도조절기)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "수식 순환 (≤120°C)"}, "w180": {"name": "MT-W180 시리즈 (180°C 고온 가압 수식 금형온도조절기)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "가압 고온수 (≤180°C)"}, "o200": {"name": "MT-O200 시리즈 (200°C 열매체유 금형온도조절기)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "열매체유 (≤200°C)"}, "o350": {"name": "MT-O350 시리즈 (300°C–350°C 초고온 유온기)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "초고온 열매체유 (≤350°C)"}}}</script>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
@@ -553,6 +555,6 @@
   <script src="../../assets/js/locales/ko.js?v=20261226" defer></script>
   <script src="../../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../../assets/js/main.js?v=20261226" defer></script>
-  <script src="../../assets/js/calculators.js?v=20261224" defer></script>
+  <script src="../../assets/js/calculators.js?v=20261228" defer></script>
 </body>
 </html>

@@ -50,23 +50,33 @@
     const lossEl = document.getElementById("mtcLossFactor");
 
 
-    const CP_MAP = { steel: 0.46, aluminum: 0.90, copper: 0.42 };
+    const CP_MAP = { steel: L.steel || 0.46, aluminum: 0.90, copper: 0.42 };
+    const autoLabel = lossEl.options[0].textContent;
+    let activeBand;
 
     function compute() {
-      const m = Math.max(20, Number(weightEl.value) || 500);
-      const cp = CP_MAP[matEl.value] || 0.46;
-      const t1 = Math.max(0, Math.min(80, Number(startEl.value) || 25));
-      const t2 = Math.max(t1 + 10, Math.min(350, Number(targetEl.value) || 90));
-      const mins = Math.max(10, Math.min(180, Number(timeEl.value) || 30));
-      const sf = Number(lossEl.value) || 1.25;
-
-      const deltaT = t2 - t1;
-      const heatKj = m * cp * deltaT;
-      const calcKw = (heatKj / (mins * 60)) * sf;
+      const m = Number(weightEl.value), cp = CP_MAP[matEl.value];
+      const t1 = Number(startEl.value), t2 = Number(targetEl.value);
+      const mins = Number(timeEl.value);
+      const band = (L.bands || []).find(b => t2 >= b.lo && t2 <= b.hi);
+      if (activeBand !== band) {
+        activeBand = band;
+        lossEl.length = 1;
+        lossEl.options[0].textContent = band ? autoLabel + " × " + band.default.toFixed(2) : "—";
+        if (band) band.choices.forEach(k => lossEl.add(new Option("× " + k.toFixed(2), String(k))));
+        lossEl.value = "auto";
+      }
+      lossEl.disabled = !band;
+      const sf = lossEl.value === "auto" ? band?.default : Number(lossEl.value);
+      const valid = [weightEl, startEl, targetEl, timeEl].every(el =>
+        el.value !== "" && el.validity.valid) && t2 > t1 && cp && band?.choices.includes(sf);
+      const calcKw = valid ? (m * cp * (t2 - t1) * sf / (mins * 60)) : null;
+      // Compare the unrounded load to the catalog. Keep two decimal places in the UI.
+      const loadText = valid ? (Math.round((calcKw + Number.EPSILON * calcKw) * 100) / 100).toFixed(2) + " kW" : "—";
       const [suffix, tiers] = t2 <= 120 ? ["W", [6,9,12,24]]
         : t2 <= 180 ? ["W180", [9,12,24,36]]
         : t2 <= 200 ? ["O", [6,12,24,36]] : ["O350", [12,24,36,48]];
-      const recKw = tiers.find(k => k >= calcKw);
+      const recKw = valid ? tiers.find(k => k >= calcKw) : null;
 
       const isOil = t2 > 180;
       const flowLpm = isOil
@@ -85,10 +95,10 @@
         o350: { name: "MT-O350 Series (300°C–350°C Thermal Oil MTC)", href: "../products/high-temp-oil-mtc-300c-350c.html", medium: "High-Temp Oil (≤350°C)" }
       };
       const picked = seriesMap[seriesKey] || seriesMap.w120;
-      const modelCode = !recKw ? calcKw.toFixed(1) + " kW" : `MT-${recKw}${suffix}`;
+      const modelCode = !recKw ? loadText : `MT-${recKw}${suffix}`;
 
       document.getElementById("resMtcKw").textContent = !recKw ? "—" : `${recKw} kW`;
-      document.getElementById("resMtcCalcKw").textContent = `${calcKw.toFixed(1)} kW`;
+      document.getElementById("resMtcCalcKw").textContent = loadText;
       document.getElementById("resMtcFlow").textContent = !recKw ? "—" : `${flowLpm} L/min`;
       document.getElementById("resMtcMedium").textContent = !recKw ? "—" : picked.medium;
       document.getElementById("resMtcSeries").textContent = !recKw ? review : `${picked.name} (${modelCode})`;
@@ -97,9 +107,12 @@
       if (linkEl) linkEl.style.display = recKw ? "" : "none";
       if (linkEl && recKw && picked.href) linkEl.setAttribute("href", picked.href);
 
-      const quoteTxt = tpl(L.quoteTpl || "{model} ({series}) — {weight}kg mold, {t1}°C→{t2}°C in {mins} min", {
+      const summary = tpl(L.quoteTpl || "{model} ({series}) — {weight}kg mold, {t1}°C→{t2}°C in {mins} min", {
         model: modelCode, series: recKw ? picked.name : review, weight: m, t1, t2, mins
       });
+      const quoteTxt = valid
+        ? summary + " · " + matEl.selectedOptions[0].textContent + " · K=" + sf.toFixed(2) + " · P=" + loadText
+        : "MTC · " + review + (t2 && targetEl.validity.valid ? " · " + t2 + "°C" : "");
       const waTxt = tpl(L.waTpl || "Hi, I calculated my MTC sizing on BoYuan: {quote}. Please send specs and factory price.", {
         quote: quoteTxt
       });
@@ -113,9 +126,33 @@
       }
     }
 
+    function loadExample(key, interaction) {
+      if (!L.examples || !Object.prototype.hasOwnProperty.call(L.examples, key)) return;
+      const [mass, start, end, minutes] = L.examples[key];
+      weightEl.value = mass;
+      matEl.value = "steel";
+      startEl.value = start;
+      targetEl.value = end;
+      timeEl.value = minutes;
+      lossEl.value = "auto";
+      if (interaction) weightEl.dispatchEvent(new Event("input", {bubbles: true}));
+      else compute();
+    }
+    function fromGuide() {
+      const match = /^#example-([ab])$/.exec(window.location.hash);
+      if (match) {
+        loadExample(match[1], false);
+        form.scrollIntoView({block: "center"});
+      }
+    }
+    form.querySelectorAll("[data-example]").forEach(button => {
+      button.addEventListener("click", () => loadExample(button.dataset.example, true));
+    });
+    window.addEventListener("hashchange", fromGuide);
     form.addEventListener("input", compute);
     form.addEventListener("change", compute);
     compute();
+    fromGuide();
   }
 
   /* ---------- 2. Upgraded Chiller HP / Tonnage / Ambient Calculator ---------- */

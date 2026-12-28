@@ -103,10 +103,10 @@
         },
         {
           "@type": "Question",
-          "name": "Why does the calculator include a 1.25× or 1.35× heat-loss safety factor?",
+          "name": "How is the heat-loss factor K selected?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Even with fiberglass thermal insulation plates fitted between the mold and press platens, 15%–25% of input heating energy escapes into the surrounding air, manifold hoses, and clamping steel during warm-up. Open-platen presses and die casting dies running above 200°C lose up to 35% through radiation. Including the safety factor ensures your mold reaches operating setpoint on schedule without running the heater at 100% duty cycle continuously."
+            "text": "K is the guide’s S. The three defaults cover insulated water molds, pressurized water and thermal oil respectively. Choose a factor within the applicable band. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. Loads are estimates. Automatic selection covers a subset of standard sizes. Ask an engineer to check larger or multi-zone systems."
           }
         },
         {
@@ -217,6 +217,7 @@
         <div class="calc-layout">
           <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
             <h2 class="h3" style="margin-bottom:20px;">Enter Your Mold &amp; Process Parameters</h2>
+            <div data-guide-action style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button class="market-link-chip" type="button" data-example="a">Recalculate example A <bdi>1200 kg · 95°C</bdi></button><button class="market-link-chip" type="button" data-example="b">Recalculate example B <bdi>800 kg · 220°C</bdi></button></div>
             <div class="calc-field-row">
               <div class="calc-field">
                 <label for="mtcWeight">Mold Weight (kg)</label>
@@ -249,20 +250,21 @@
               <div class="calc-field">
                 <label for="mtcLossFactor">Press Insulation / Heat-Loss Factor</label>
                 <select id="mtcLossFactor">
-                  <option value="1.25">1.25× Standard Enclosed Injection Mold</option>
-                  <option value="1.35">1.35× Open Platen / Die Casting Mold</option>
+                  <option value="auto">Auto · guide</option>
                 </select>
               </div>
             </div>
+            <p style="margin-top:14px;font-size:0.92rem">Loads are estimates. Automatic selection covers a subset of standard sizes. Ask an engineer to check larger or multi-zone systems.</p>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">How is the heat-loss factor K selected?</a>
           </form>
 
           <div class="calc-result-card">
             <span class="kicker kicker--light">RECOMMENDED SIZING OUTPUT</span>
             <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
             <div class="calc-kpi-grid">
-              <div class="calc-kpi"><span>Recommended Heater Size</span><strong id="resMtcKw">12 kW</strong></div>
-              <div class="calc-kpi"><span>Calculated Thermal Load</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
-              <div class="calc-kpi"><span>Minimum Pump Flow</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>Recommended Heater Size</span><strong id="resMtcKw">24 kW</strong></div>
+              <div class="calc-kpi"><span>Calculated Thermal Load</span><strong id="resMtcCalcKw">12.08 kW</strong></div>
+              <div class="calc-kpi"><span>Minimum Pump Flow</span><strong id="resMtcFlow">115 L/min</strong></div>
               <div class="calc-kpi"><span>Circulating Medium</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
@@ -278,7 +280,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">Engineering Formula Behind This Calculator</h2>
-        <p>Use mold mass m (kg), specific heat c (kJ/kg·°C), temperature rise ΔT (°C) and warm-up time t in minutes. Choose heat loss factor K for the setup.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
+        <p>Use mold mass m (kg), specific heat c (kJ/kg·°C), temperature rise ΔT (°C) and warm-up time t in minutes. Choose heat loss factor K for the setup.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = S · 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">Chiller Sizing Calculator →</a></p>
       </div>
     </section>
@@ -297,8 +299,8 @@
             <p>Whenever your target mold temperature is 180°C or below, pressurized water (MT-W120 or MT-W180) is almost always preferred because water carries roughly twice the specific heat capacity and higher thermal conductivity than heat transfer oil, yielding faster cycles and zero oil-replacement cost. Choose thermal oil (MT-O200 or MT-O350) when operating above 180°C—such as aluminum/zinc die casting, PEEK/PPS/PEI engineering polymers, or high-temperature extrusion rollers—where pressurized water would require heavy high-pressure vessels.</p>
           </details>
           <details class="faq-item">
-            <summary><span>Why does the calculator include a 1.25× or 1.35× heat-loss safety factor?</span><span class="faq-plus">+</span></summary>
-            <p>Even with fiberglass thermal insulation plates fitted between the mold and press platens, 15%–25% of input heating energy escapes into the surrounding air, manifold hoses, and clamping steel during warm-up. Open-platen presses and die casting dies running above 200°C lose up to 35% through radiation. Including the safety factor ensures your mold reaches operating setpoint on schedule without running the heater at 100% duty cycle continuously.</p>
+            <summary><span>How is the heat-loss factor K selected?</span><span class="faq-plus">+</span></summary>
+            <p>K is the guide’s S. The three defaults cover insulated water molds, pressurized water and thermal oil respectively. Choose a factor within the applicable band. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. Loads are estimates. Automatic selection covers a subset of standard sizes. Ask an engineer to check larger or multi-zone systems.</p>
           </details>
           <details class="faq-item">
             <summary><span>Why is pump flow rate (L/min) just as critical as heating power (kW)?</span><span class="faq-plus">+</span></summary>
@@ -410,7 +412,7 @@
     </section>
   </main>
 
-  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — {weight}kg mold, {t1}°C to {t2}°C in {mins} min", "waTpl": "Hi, I calculated my MTC sizing on BoYuan: {quote}. Please send technical specs and factory price.", "series": {"w120": {"name": "MT-W120 Series (120°C Water MTC)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Water (≤120°C)"}, "w180": {"name": "MT-W180 Series (180°C Pressurized Water MTC)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Pressurized Water (≤180°C)"}, "o200": {"name": "MT-O200 Series (200°C Thermal Oil MTC)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Thermal Oil (≤200°C)"}, "o350": {"name": "MT-O350 Series (300°C–350°C Oil Heater)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "High-Temp Oil (≤350°C)"}}}</script>
+  <script id="ktCalcConfig" type="application/json">{"bands": [{"lo": 40, "hi": 99, "default": 1.35, "choices": [1.3, 1.35]}, {"lo": 100, "hi": 180, "default": 1.45, "choices": [1.45, 1.5]}, {"lo": 200, "hi": 320, "default": 1.6, "choices": [1.6, 1.65, 1.7, 1.75]}], "examples": {"a": [1200, 25, 95, 30], "b": [800, 25, 220, 60]}, "steel": 0.46, "quoteTpl": "{model} ({series}) — {weight}kg mold, {t1}°C to {t2}°C in {mins} min", "waTpl": "Hi, I calculated my MTC sizing on BoYuan: {quote}. Please send technical specs and factory price.", "series": {"w120": {"name": "MT-W120 Series (120°C Water MTC)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Water (≤120°C)"}, "w180": {"name": "MT-W180 Series (180°C Pressurized Water MTC)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Pressurized Water (≤180°C)"}, "o200": {"name": "MT-O200 Series (200°C Thermal Oil MTC)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Thermal Oil (≤200°C)"}, "o350": {"name": "MT-O350 Series (300°C–350°C Oil Heater)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "High-Temp Oil (≤350°C)"}}}</script>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
@@ -551,6 +553,6 @@
   <script src="../../assets/js/site-config.js?v=20261224" defer></script>
   <script src="../../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../../assets/js/main.js?v=20261226" defer></script>
-  <script src="../../assets/js/calculators.js?v=20261224" defer></script>
+  <script src="../../assets/js/calculators.js?v=20261228" defer></script>
 </body>
 </html>

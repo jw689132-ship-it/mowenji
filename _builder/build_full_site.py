@@ -14,6 +14,7 @@ import os
 import re
 import json
 import posixpath
+import mtc_sizing as sizing
 from guide_actions import (CONTACT_ONLY, GUIDE_ACTIONS, LEAD_FORM, PILOT, UPDATED,
                            english_contact_choice, pilot_forms, render_action)
 import html as html_mod
@@ -1791,7 +1792,7 @@ def build_guide_page(g, lang_info):
                 "image": [abs_img],
                 "inLanguage": lang_info["hreflang"],
                 "datePublished": "2026-04-10",
-                "dateModified": UPDATED if action else LASTMOD,
+                "dateModified": sizing.MODIFIED if page == sizing.GUIDE else (UPDATED if action else LASTMOD),
                 "mainEntityOfPage": {"@type": "WebPage", "@id": url},
                 "author": {"@type": "Organization", "name": "BoYuan Thermal Engineering Team", "url": canonical_url(lang_code, "factory.html")},
                 "publisher": {"@type": "Organization", "@id": f"{BASE_URL}/#organization", "name": org_name, "logo": {"@type": "ImageObject", "url": f"{BASE_URL}/assets/images/logo.png", "width": 512, "height": 512}}
@@ -1802,6 +1803,10 @@ def build_guide_page(g, lang_info):
 
     sec_blocks = []
     for number, sec in enumerate(g["sections"], 1):
+        if page == sizing.GUIDE and number == 3:
+            assert sec.get("table"), "MTC guide section layout changed"
+            sec_blocks.append(sizing.load_table(lang_code))
+            continue
         parts = [f'      <h2>{esc_text(tr(sec["h2"], lang_code))}</h2>']
         for par in sec.get("paragraphs", []):
             parts.append(f'      <p>{esc_text(tr(par, lang_code))}</p>')
@@ -1816,6 +1821,9 @@ def build_guide_page(g, lang_info):
                 for row in tbl["rows"]
             )
             parts.append(f'      <div class="table-wrap"><table class="spec-table"><thead><tr>{ths}</tr></thead><tbody>\n            {trs}\n          </tbody></table></div>')
+        if page == sizing.GUIDE and number == 2:
+            parts.append(f'<p>{sizing.COPY[lang_code][4]}</p>')
+            parts.append(sizing.examples(lang_code, True))
         if action and number == action[2]:
             parts.append(render_action(action))
         sec_blocks.append("\n".join(parts))
@@ -1927,6 +1935,12 @@ def build_tool_page(t, lang_info):
     bc_name = tr(t["breadcrumb_name"], lang_code)
     f = t["fields"]
     o = t["outputs"]
+    if page == sizing.TOOL:
+        words = sizing.COPY[lang_code]
+        faqs = list(t["faqs"])
+        assert "1.25" in faqs[1]["q"]
+        faqs[1] = {"q": words[2], "a": words[3] + " " + sizing.rule() + ". " + words[4]}
+        t = dict(t, faqs=faqs)
 
     jsonld = {
         "@context": "https://schema.org",
@@ -1954,6 +1968,7 @@ def build_tool_page(t, lang_info):
 
     if t["slug"] == "mtc-power-calculator":
         calc_cfg = {
+            "bands": sizing.BANDS, "examples": sizing.EXAMPLES, "steel": sizing.STEEL,
             "quoteTpl": tr(o["quote_tpl"], lang_code),
             "waTpl": tr(o["wa_tpl"], lang_code),
             "series": {
@@ -1966,6 +1981,7 @@ def build_tool_page(t, lang_info):
         calc_body = f'''        <div class="calc-layout">
           <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
             <h2 class="h3" style="margin-bottom:20px;">{esc_text(tr(t["form_title"], lang_code))}</h2>
+            {sizing.examples(lang_code, False)}
             <div class="calc-field-row">
               <div class="calc-field">
                 <label for="mtcWeight">{esc_text(tr(f["weight_label"], lang_code))}</label>
@@ -1998,20 +2014,21 @@ def build_tool_page(t, lang_info):
               <div class="calc-field">
                 <label for="mtcLossFactor">{esc_text(tr(f["loss_label"], lang_code))}</label>
                 <select id="mtcLossFactor">
-                  <option value="1.25">{esc_text(tr(f["loss_std"], lang_code))}</option>
-                  <option value="1.35">{esc_text(tr(f["loss_open"], lang_code))}</option>
+                  <option value="auto">{words[0]}</option>
                 </select>
               </div>
             </div>
+            <p style="margin-top:14px;font-size:0.92rem">{words[4]}</p>
+            <a href="../{sizing.GUIDE}" class="text-link">{words[2]}</a>
           </form>
 
           <div class="calc-result-card">
             <span class="kicker kicker--light">{esc_text(tr(t["result_kicker"], lang_code))}</span>
             <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
             <div class="calc-kpi-grid">
-              <div class="calc-kpi"><span>{esc_text(tr(o["rec_kw"], lang_code))}</span><strong id="resMtcKw">12 kW</strong></div>
-              <div class="calc-kpi"><span>{esc_text(tr(o["calc_kw"], lang_code))}</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
-              <div class="calc-kpi"><span>{esc_text(tr(o["rec_flow"], lang_code))}</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>{esc_text(tr(o["rec_kw"], lang_code))}</span><strong id="resMtcKw">24 kW</strong></div>
+              <div class="calc-kpi"><span>{esc_text(tr(o["calc_kw"], lang_code))}</span><strong id="resMtcCalcKw">12.08 kW</strong></div>
+              <div class="calc-kpi"><span>{esc_text(tr(o["rec_flow"], lang_code))}</span><strong id="resMtcFlow">115 L/min</strong></div>
               <div class="calc-kpi"><span>{esc_text(tr(o["rec_medium"], lang_code))}</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
@@ -2118,7 +2135,7 @@ def build_tool_page(t, lang_info):
     other_label = tr("Chiller Sizing Calculator" if t["slug"] == "mtc-power-calculator" else "MTC kW Power Calculator", lang_code)
     heater = t["slug"] == "mtc-power-calculator"
     method = SEO_11["buyer_copy"][lang_code]["mtc" if heater else "chiller"]
-    equations = (["P (kW) = m × c × ΔT × K / (60 × t)", "K = 1.25 / 1.35"]
+    equations = (["P (kW) = m × c × ΔT × K / (60 × t)", "K = S · " + sizing.rule()]
                  if heater else ["Q₁ (kW) = M × Δh × 1.25 / 3600", "Q₂ (kW) = T × 2.9 / 60"])
     formula_ps = f'<p>{esc_text(method)}</p>' + "".join(f'<p dir="ltr"><strong>{eq}</strong></p>' for eq in equations)
     head_html = build_head_html(lang_info, page, title, desc, t["hero_img"], "website", jsonld)
@@ -2198,7 +2215,7 @@ def build_tool_page(t, lang_info):
   </main>
 
   <script id="ktCalcConfig" type="application/json">{json.dumps(calc_cfg, ensure_ascii=False)}</script>
-{shared_footer_and_modals_html(lang_info, page, extra_scripts=["assets/js/calculators.js?v=20261224"])}
+{shared_footer_and_modals_html(lang_info, page, extra_scripts=["assets/js/calculators.js?v=20261228"])}
 </body>
 </html>
 '''
@@ -4182,6 +4199,8 @@ def generate_all():
             if (li["code"], page) in PILOT:
                 modified = UPDATED
             modified = CONTACT_ONLY.get((li["code"], page), modified)
+            if page in (sizing.GUIDE, sizing.TOOL):
+                modified = sizing.MODIFIED
             sm_lines.append(f"    <lastmod>{modified}</lastmod>")
             sm_lines.append(f"    <priority>{prio}</priority>")
             sm_lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{canonical_url("en", page)}"/>')

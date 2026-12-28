@@ -93,7 +93,7 @@
       ],
       "inLanguage": "ko",
       "datePublished": "2026-04-10",
-      "dateModified": "2026-12-15",
+      "dateModified": "2026-12-28",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://moldtempsys.com/ko/resources/mtc-heating-power-calculation-guide.html"
@@ -249,15 +249,9 @@
       <p>예제 A — PC 자동차 렌즈 금형용 120°C 수식 금형온도조절기: 1,200 kg H13 강재 금형을 단열판 적용 상태(S = 1.35)에서 T1 = 25°C부터 T2 = 95°C(ΔT = 70°C)까지 t = 0.5시간(30분) 만에 승온해야 합니다. 계산: P = (1,200 × 0.46 × 70 × 1.35) ÷ (3,600 × 0.5) = 52,164 ÷ 1,800 = 28.98 kW. 선정: 30 kW 또는 36 kW 수식 금형온도조절기를 선택하며, 고정측과 가동측을 독립 제어할 수 있는 18 kW + 18 kW 듀얼 존 사양이 더욱 이상적입니다. 예열 시간을 45분(t = 0.75 h)으로 허용할 수 있다면 필요 출력은 19.3 kW로 낮아져 24 kW 모델로도 충분합니다.</p>
       <p>예제 B — PEEK / 다이캐스팅 금형용 300°C 유식 금형온도조절기: 800 kg H13 금형을 T1 = 25°C에서 T2 = 220°C(ΔT = 195°C)로 가열합니다. H13 공구강의 열충격 균열을 방지하기 위해 승온 시간을 t = 1.0시간(약 3.25°C/분)으로 제한하고 S = 1.60을 적용합니다. 계산: P = (800 × 0.46 × 195 × 1.60) ÷ (3,600 × 1.0) = 114,816 ÷ 3,600 = 31.89 kW. 선정: 정상 운전 상태에서 유지 전력을 자동으로 6–9 kW 수준으로 조절하는 PID 무접점 릴레이(SSR) 제어 방식의 36 kW 300°C 유식 금형온도조절기를 지정하십시오.</p>
       <ul><li>200°C 이상 운전하는 H13 강재 금형을 상온에서 설정 온도까지 45–60분 미만으로 급가열하지 마십시오. 5°C/분을 초과하는 열구배는 표면 미세 균열을 가속화합니다.</li><li>양쪽 금형 형판에 반드시 단열판(유리섬유-에폭시 또는 페놀 적층판, 두께 10–15 mm)을 장착하십시오. 사출기 형판으로 빠져나가는 정상 상태 열손실을 35%–50% 줄여줍니다.</li><li>깊은 리브나 광학 렌즈 등 코어와 캐비티 온도 차가 10°C를 넘는 듀얼 존 금형에서는 대형 히터 1대를 볼밸브로 교축 제어하는 대신, 총 kW를 두 개의 독립 존으로 분할하십시오.</li></ul>
-      <h2>3. 금형 중량별 권장 금형온도조절기 가열 출력 조견표</h2>
-      <p>아래 기준표는 주위 온도 25°C 출발 조건에서 kW 계산 공식을 BoYuan 표준 가열 등급(6, 9, 12, 18, 24, 36, 48, 72 kW)으로 직접 환산한 것입니다. 수식 항목은 45분 승온 기준이며, 240°C 유식 항목은 H13 강재 보호를 위해 60분 완만 승온(2,500 kg 금형은 90분)을 기준으로 산출되었습니다.</p>
-      <div class="table-wrap"><table class="spec-table"><thead><tr><th>금형 총 중량</th><th>80°C 수식 MTC (45분)</th><th>140°C 가압 수식 (45분)</th><th>240°C 유식 MTC (60분)</th><th>권장 구성</th></tr></thead><tbody>
-            <tr><td>300 kg</td><td>6 kW (계산값 3.8 kW)</td><td>9–12 kW (계산값 8.5 kW)</td><td>18 kW (계산값 13.6 kW)</td><td>싱글 존 콤팩트 MTC</td></tr>
-            <tr><td>600 kg</td><td>9 kW (계산값 7.6 kW)</td><td>18 kW (계산값 17.0 kW)</td><td>30–36 kW (계산값 27.2 kW)</td><td>싱글 존 또는 2×9 kW 듀얼 존</td></tr>
-            <tr><td>1,000 kg</td><td>12–18 kW (계산값 12.7 kW)</td><td>30–36 kW (계산값 28.4 kW)</td><td>48 kW (계산값 45.3 kW)</td><td>싱글 존 또는 2×18 kW 듀얼 존</td></tr>
-            <tr><td>1,500 kg</td><td>24 kW (계산값 19.0 kW)</td><td>48 kW (계산값 42.6 kW)</td><td>72 kW (계산값 68.0 kW)</td><td>듀얼 존 2×24 kW / 2×36 kW</td></tr>
-            <tr><td>2,500 kg</td><td>36 kW (계산값 31.6 kW)</td><td>72 kW (또는 2×36 kW)</td><td>2×48 kW (90분 승온)</td><td>듀얼 존 고유량 MTC</td></tr>
-          </tbody></table></div>
+<p>열부하는 추정값입니다. 일부 표준 용량만 자동 추천하므로 범위 초과 또는 다중 구역은 엔지니어에게 문의하세요.</p>
+<div data-guide-action style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><a class="market-link-chip" href="../tools/mtc-power-calculator.html#example-a" data-action="example_a">예제 다시 계산 A <bdi>1200 kg · 95°C</bdi></a><a class="market-link-chip" href="../tools/mtc-power-calculator.html#example-b" data-action="example_b">예제 다시 계산 B <bdi>800 kg · 220°C</bdi></a></div>
+<h2>3. 금형 예열 부하 추정값 (kW)</h2><p dir="ltr">H13 · c = 0.46 kJ/(kg·°C) · T₁ = 25°C</p><p>열부하는 추정값입니다. 일부 표준 용량만 자동 추천하므로 범위 초과 또는 다중 구역은 엔지니어에게 문의하세요.</p><div class="table-wrap"><table class="spec-table" dir="ltr"><thead><tr><th scope="col">kg</th><th scope="col">80°C · 45 min · K=1.35</th><th scope="col">140°C · 45 min · K=1.45</th><th scope="col">240°C · 60 min · K=1.60</th></tr></thead><tbody><tr><th scope="row">300</th><td>3.80 kW</td><td>8.52 kW</td><td>13.19 kW</td></tr><tr><th scope="row">600</th><td>7.59 kW</td><td>17.05 kW</td><td>26.37 kW</td></tr><tr><th scope="row">1000</th><td>12.65 kW</td><td>28.41 kW</td><td>43.96 kW</td></tr><tr><th scope="row">1500</th><td>18.98 kW</td><td>42.61 kW</td><td>65.93 kW</td></tr><tr><th scope="row">2500</th><td>31.63 kW</td><td>71.02 kW</td><td>73.26 kW (90 min)</td></tr></tbody></table></div>
       <h2>4. 순환 펌프 용량 선정: kW만으로는 사양의 절반에 불과한 이유</h2>
       <p>36 kW 히터에 약한 순환 펌프를 조합하면 정격 열에너지를 금형 강재로 제대로 전달할 수 없습니다. 히터 배럴 내부에 열이 축적되어 고온 상한 안전 서모스탯이 트립되는 동안, 금형 반대편 끝단은 여전히 8°C나 낮은 상태로 남게 됩니다. 펌프 유량은 금형 냉각 유로 내부에서 난류(레이놀즈 수 Re &gt; 4,000)를 유지하고 공급-회수 온도 차(ΔT)를 1°C–3°C 이내로 억제하도록 선정해야 합니다.</p>
       <p>필요 유량 공식: 유량(L/min) = (Q_kW × 60) ÷ (Cp_fluid × ρ × ΔT). 물(Cp = 4.186 kJ/kg·K, ρ = 1.0 kg/L)의 경우 14.33 × Q_kW ÷ ΔT로 단순화됩니다. 200°C 열매체유(Cp ≈ 2.2 kJ/kg·K, ρ ≈ 0.80 kg/L)는 체적 열용량이 물의 절반 미만이어서, 동일한 ΔT 조건에서 같은 kW의 열량을 전달·제거하려면 유식 MTC가 수식 MTC보다 약 2.4배 높은 펌프 유량(L/min)을 필요로 합니다.</p>

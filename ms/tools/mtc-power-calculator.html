@@ -103,10 +103,10 @@
         },
         {
           "@type": "Question",
-          "name": "Mengapakah kalkulator ini menyertakan faktor keselamatan kehilangan haba 1.25× atau 1.35×?",
+          "name": "Bagaimana memilih faktor kehilangan haba K?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Walaupun plat penebat terma gentian kaca dipasang antara acuan dan platen mesin, 15%–25% tenaga pemanasan input terlepas ke udara sekeliling, hos pancarongga, dan keluli pengapit semasa pemanasan. Mesin platen terbuka dan acuan tuangan mati yang beroperasi melebihi 200°C kehilangan sehingga 35% melalui sinaran. Menyertakan faktor keselamatan memastikan acuan anda mencapai titik tetapan operasi mengikut jadual tanpa menjalankan pemanas pada kitaran tugas 100% secara berterusan."
+            "text": "K ialah S dalam panduan. Nilai lalai masing-masing untuk acuan bertebat dengan air, air bertekanan dan minyak terma. Pilih faktor dalam julat suhu yang sesuai. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. Beban ini ialah anggaran. Hanya sesetengah saiz standard dipilih secara automatik. Rujuk jurutera untuk saiz di luar julat atau berbilang zon."
           }
         },
         {
@@ -217,6 +217,7 @@
         <div class="calc-layout">
           <form id="mtcCalcForm" class="calc-card" onsubmit="return false;">
             <h2 class="h3" style="margin-bottom:20px;">Masukkan Parameter Acuan &amp; Proses Anda</h2>
+            <div data-guide-action style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"><button class="market-link-chip" type="button" data-example="a">Kira semula contoh A <bdi>1200 kg · 95°C</bdi></button><button class="market-link-chip" type="button" data-example="b">Kira semula contoh B <bdi>800 kg · 220°C</bdi></button></div>
             <div class="calc-field-row">
               <div class="calc-field">
                 <label for="mtcWeight">Berat Acuan (kg)</label>
@@ -249,20 +250,21 @@
               <div class="calc-field">
                 <label for="mtcLossFactor">Penebatan Mesin / Faktor Kehilangan Haba</label>
                 <select id="mtcLossFactor">
-                  <option value="1.25">1.25× Acuan Suntikan Tertutup Standard</option>
-                  <option value="1.35">1.35× Platen Terbuka / Acuan Tuangan Mati</option>
+                  <option value="auto">Auto ikut panduan</option>
                 </select>
               </div>
             </div>
+            <p style="margin-top:14px;font-size:0.92rem">Beban ini ialah anggaran. Hanya sesetengah saiz standard dipilih secara automatik. Rujuk jurutera untuk saiz di luar julat atau berbilang zon.</p>
+            <a href="../resources/mtc-heating-power-calculation-guide.html" class="text-link">Bagaimana memilih faktor kehilangan haba K?</a>
           </form>
 
           <div class="calc-result-card">
             <span class="kicker kicker--light">OUTPUT PENENTUAN SAIZ DISYORKAN</span>
             <h3 id="resMtcSeries" style="color:#FFFFFF;margin-top:8px;font-size:1.2rem;">MT-W120 Series</h3>
             <div class="calc-kpi-grid">
-              <div class="calc-kpi"><span>Saiz Pemanas Disyorkan</span><strong id="resMtcKw">12 kW</strong></div>
-              <div class="calc-kpi"><span>Beban Terma Dikira</span><strong id="resMtcCalcKw">10.4 kW</strong></div>
-              <div class="calc-kpi"><span>Aliran Pam Minimum</span><strong id="resMtcFlow">57 L/min</strong></div>
+              <div class="calc-kpi"><span>Saiz Pemanas Disyorkan</span><strong id="resMtcKw">24 kW</strong></div>
+              <div class="calc-kpi"><span>Beban Terma Dikira</span><strong id="resMtcCalcKw">12.08 kW</strong></div>
+              <div class="calc-kpi"><span>Aliran Pam Minimum</span><strong id="resMtcFlow">115 L/min</strong></div>
               <div class="calc-kpi"><span>Media Peredaran</span><strong id="resMtcMedium" style="font-size:0.95rem;">Water</strong></div>
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px;">
@@ -278,7 +280,7 @@
     <section class="section">
       <div class="container article-wrap article-body">
         <h2 style="margin-top:0;">Formula Kejuruteraan di Sebalik Kalkulator Ini</h2>
-        <p>Gunakan jisim acuan m (kg), haba tentu c (kJ/kg·°C), kenaikan suhu ΔT (°C) dan masa t dalam minit. Pilih faktor kehilangan haba K.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = 1.25 / 1.35</strong></p>
+        <p>Gunakan jisim acuan m (kg), haba tentu c (kJ/kg·°C), kenaikan suhu ΔT (°C) dan masa t dalam minit. Pilih faktor kehilangan haba K.</p><p dir="ltr"><strong>P (kW) = m × c × ΔT × K / (60 × t)</strong></p><p dir="ltr"><strong>K = S · 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60</strong></p>
         <p style="margin-top:18px;"><a href="chiller-sizing-calculator.html" class="text-link">Kalkulator Penentuan Saiz Chiller →</a></p>
       </div>
     </section>
@@ -297,8 +299,8 @@
             <p>Apabila suhu acuan sasaran anda ialah 180°C atau ke bawah, air bertekanan (MT-W120 atau MT-W180) hampir selalu menjadi pilihan utama kerana air membawa kira-kira dua kali ganda muatan haba tentu dan kekonduksian terma lebih tinggi berbanding minyak pemindahan haba, menghasilkan kitaran lebih pantas serta sifar kos penggantian minyak. Pilih minyak terma (MT-O200 atau MT-O350) apabila beroperasi melebihi 180°C—seperti tuangan mati aluminium/zink, polimer kejuruteraan PEEK/PPS/PEI, atau penggelek penyemperitan suhu tinggi—di mana air bertekanan akan memerlukan bekas tekanan tinggi yang berat.</p>
           </details>
           <details class="faq-item">
-            <summary><span>Mengapakah kalkulator ini menyertakan faktor keselamatan kehilangan haba 1.25× atau 1.35×?</span><span class="faq-plus">+</span></summary>
-            <p>Walaupun plat penebat terma gentian kaca dipasang antara acuan dan platen mesin, 15%–25% tenaga pemanasan input terlepas ke udara sekeliling, hos pancarongga, dan keluli pengapit semasa pemanasan. Mesin platen terbuka dan acuan tuangan mati yang beroperasi melebihi 200°C kehilangan sehingga 35% melalui sinaran. Menyertakan faktor keselamatan memastikan acuan anda mencapai titik tetapan operasi mengikut jadual tanpa menjalankan pemanas pada kitaran tugas 100% secara berterusan.</p>
+            <summary><span>Bagaimana memilih faktor kehilangan haba K?</span><span class="faq-plus">+</span></summary>
+            <p>K ialah S dalam panduan. Nilai lalai masing-masing untuk acuan bertebat dengan air, air bertekanan dan minyak terma. Pilih faktor dalam julat suhu yang sesuai. 40–99°C × 1.35 · 100–180°C × 1.45 · 200–320°C × 1.60. Beban ini ialah anggaran. Hanya sesetengah saiz standard dipilih secara automatik. Rujuk jurutera untuk saiz di luar julat atau berbilang zon.</p>
           </details>
           <details class="faq-item">
             <summary><span>Mengapakah kadar aliran pam (L/min) sama kritikalnya dengan kuasa pemanasan (kW)?</span><span class="faq-plus">+</span></summary>
@@ -410,7 +412,7 @@
     </section>
   </main>
 
-  <script id="ktCalcConfig" type="application/json">{"quoteTpl": "{model} ({series}) — acuan {weight}kg, {t1}°C hingga {t2}°C dalam {mins} min", "waTpl": "Helo, saya telah mengira saiz MTC saya di BoYuan: {quote}. Sila hantar spesifikasi teknikal dan harga kilang.", "series": {"w120": {"name": "Siri MT-W120 (MTC Air 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Air (≤120°C)"}, "w180": {"name": "Siri MT-W180 (MTC Air Bertekanan 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Air Bertekanan (≤180°C)"}, "o200": {"name": "Siri MT-O200 (MTC Minyak Terma 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Minyak Terma (≤200°C)"}, "o350": {"name": "Siri MT-O350 (Pemanas Minyak 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "Minyak Suhu Tinggi (≤350°C)"}}}</script>
+  <script id="ktCalcConfig" type="application/json">{"bands": [{"lo": 40, "hi": 99, "default": 1.35, "choices": [1.3, 1.35]}, {"lo": 100, "hi": 180, "default": 1.45, "choices": [1.45, 1.5]}, {"lo": 200, "hi": 320, "default": 1.6, "choices": [1.6, 1.65, 1.7, 1.75]}], "examples": {"a": [1200, 25, 95, 30], "b": [800, 25, 220, 60]}, "steel": 0.46, "quoteTpl": "{model} ({series}) — acuan {weight}kg, {t1}°C hingga {t2}°C dalam {mins} min", "waTpl": "Helo, saya telah mengira saiz MTC saya di BoYuan: {quote}. Sila hantar spesifikasi teknikal dan harga kilang.", "series": {"w120": {"name": "Siri MT-W120 (MTC Air 120°C)", "href": "../products/water-mold-temperature-controller-120c.html", "medium": "Air (≤120°C)"}, "w180": {"name": "Siri MT-W180 (MTC Air Bertekanan 180°C)", "href": "../products/high-temp-water-mtc-180c.html", "medium": "Air Bertekanan (≤180°C)"}, "o200": {"name": "Siri MT-O200 (MTC Minyak Terma 200°C)", "href": "../products/oil-mold-temperature-controller-200c.html", "medium": "Minyak Terma (≤200°C)"}, "o350": {"name": "Siri MT-O350 (Pemanas Minyak 300°C–350°C)", "href": "../products/high-temp-oil-mtc-300c-350c.html", "medium": "Minyak Suhu Tinggi (≤350°C)"}}}</script>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
@@ -552,6 +554,6 @@
   <script src="../../assets/js/locales/ms.js" defer></script>
   <script src="../../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../../assets/js/main.js?v=20261226" defer></script>
-  <script src="../../assets/js/calculators.js?v=20261224" defer></script>
+  <script src="../../assets/js/calculators.js?v=20261228" defer></script>
 </body>
 </html>
