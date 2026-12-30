@@ -6,7 +6,10 @@ from urllib.parse import urlsplit
 
 root = Path(__file__).resolve().parents[1]
 urls = ET.parse(root / "sitemap.xml").findall("{*}url")
-assert len(urls) == 924
+# 68 non-guide pages and the standalone water/oil guide per locale.
+catalog = json.loads((root / "_builder/batch1/master_batch1_en.json").read_text(encoding="utf-8"))
+assert len(urls) == (69 + len(catalog["guides"])) * 11
+assert len({u.findtext("{*}loc") for u in urls}) == len(urls)
 guides = 0
 for url in urls:
     loc = url.findtext("{*}loc")
@@ -31,4 +34,4 @@ for url in urls:
         for item in faq[0]["mainEntity"]:
             assert item["name"] in body and item["acceptedAnswer"]["text"] in body, loc
 assert guides == 11
-print("924 pages and 11 guide FAQs passed")
+print(f"{len(urls)} pages and 11 guide FAQs passed")

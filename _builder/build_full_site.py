@@ -97,7 +97,7 @@ EN_SEO_OVERRIDES = {
     ),
     "resources/index.html": (
         "16 MTC, Chiller & Granulator Engineering Guides | BoYuan",
-        "16 engineering selection guides, kW & HP sizing formulas, water vs. oil MTC comparisons, and alarm troubleshooting checklists for plastics molding plants."
+        "Engineering selection guides, kW & HP sizing formulas, water vs. oil MTC comparisons, and alarm troubleshooting checklists for plastics molding plants."
     ),
     "resources/water-vs-oil-mtc-guide.html": (
         "Water vs. Oil Mold Temperature Controller: Selection Guide",
@@ -997,6 +997,12 @@ def apply_boyuan_branding(html_str, lang_code):
 # Index products & guides by slug
 PRODUCTS_BY_SLUG = {p["slug"]: p for p in B1_MASTER["products"]}
 GUIDES_BY_SLUG = {g["slug"]: g for g in B1_MASTER["guides"]}
+# Guide 01 has its own core template. Only material article changes affect lastmod.
+GUIDE_COUNT = 1 + len(GUIDES_BY_SLUG)
+GUIDE_DATES = {f"resources/{g['slug']}.html": g.get("modified") or g["published"]
+               for g in GUIDES_BY_SLUG.values() if g.get("published")}
+if GUIDE_DATES:
+    GUIDE_DATES["resources/index.html"] = max(GUIDE_DATES.values())
 
 # Guide 01 metadata for cross-linking
 GUIDE_01_META = {
@@ -1113,7 +1119,7 @@ def footer_langs_html(site_root, lang_code, page):
         links.append(f'<a href="{esc_attr(h)}" hreflang="{li["hreflang"]}" data-footer-lang="{li["code"]}"{cls}>{esc_text(li["label"])}</a>')
     return '<nav class="footer-langs" aria-label="Language versions">\n        ' + "\n        ".join(links) + '\n      </nav>'
 
-def build_head_html(lang_info, page, title, desc, og_img, og_type, jsonld_obj, lcp_preload_img=None, is_lp=False):
+def build_head_html(lang_info, page, title, desc, og_img, og_type, jsonld_obj, lcp_preload_img=None, is_lp=False, image_alt=None):
     lang_code = lang_info["code"]
     depth = page_depth(lang_code, page)
     site_root = "../" * depth
@@ -1172,17 +1178,31 @@ def build_head_html(lang_info, page, title, desc, og_img, og_type, jsonld_obj, l
         f'  <meta property="og:image" content="{abs_img}">',
         f'  <meta property="og:image:width" content="{img_w}">',
         f'  <meta property="og:image:height" content="{img_h}">',
-        f'  <meta property="og:image:alt" content="{esc_attr(title)}">',
+        f'  <meta property="og:image:alt" content="{esc_attr(image_alt or title)}">',
         '  <meta name="twitter:card" content="summary_large_image">',
         f'  <meta name="twitter:title" content="{esc_attr(title)}">',
         f'  <meta name="twitter:description" content="{esc_attr(desc)}">',
         f'  <meta name="twitter:image" content="{abs_img}">',
-        f'  <meta name="twitter:image:alt" content="{esc_attr(title)}">',
+        f'  <meta name="twitter:image:alt" content="{esc_attr(image_alt or title)}">',
     ])
     if not is_lp and jsonld_obj:
         jtxt = json.dumps(jsonld_obj, ensure_ascii=False, indent=2)
         lines.append('  <script type="application/ld+json">\n' + jtxt + '\n  </script>')
 
+    if page in GUIDE_DATES and page != "resources/index.html":
+        lines.append("""  <style>
+    .site-header .brand-tag {display:block;font-size:.76rem;line-height:1.35}
+    .article-body {overflow-wrap:anywhere}
+    @media(max-width:760px) {
+      .site-header .brand-tag {display:none}
+      .site-header .header-actions>.btn {white-space:nowrap}
+      .site-header .brand-name {letter-spacing:0}
+      .article-body .guide-takeaway {padding:14px 16px}
+    }
+    @media(max-width:360px) {
+      .site-header .brand-mark {display:none}
+    }
+  </style>""")
     return "<head>\n" + "\n".join(lines) + "\n</head>"
 
 def shared_header_html(lang_info, page, active_nav=""):
@@ -1738,7 +1758,7 @@ def build_submodel_product_page(p, lang_info):
             <span class="kicker">{esc_text(tr("Technical Guides", lang_code))}</span>
             <h2 class="h2">{esc_text(tr("Related Engineering Guides", lang_code))}</h2>
           </div>
-          <a href="../resources/index.html" class="text-link">{esc_text(tr("All 16 Guides", lang_code))} →</a>
+          <a href="../resources/index.html" class="text-link">{esc_text(tr("All guides", lang_code))} →</a>
         </div>
         <div class="related-grid">
 {render_related_guides_cards(p["related_guides"], lang_code, "../resources/")}
@@ -1773,6 +1793,18 @@ def build_guide_page(g, lang_info):
         desc = fit_meta_desc(tr(g["seo_desc"], lang_code), lang_code)
     h1 = tr(g["h1"], lang_code)
     bc_name = tr(g["breadcrumb_name"], lang_code)
+    published = g.get("published")
+    if published:
+        byline = f'{esc_text(org_name)} · <time datetime="{published}">{published}</time>'
+    else:
+        byline = esc_text(tr("By KronTherm Thermal Engineering Team · Updated 2026", lang_code)) + " · " + esc_text(tr(g["read_time"], lang_code))
+
+    def article_text(value):
+        text = esc_text(tr(value, lang_code))
+        if lang_code == "ar" and published:
+            # Isolate dimensions and equations so their operators stay in numerical order.
+            text = re.sub(r"[(0-9][0-9. +×÷≈=−()]*[0-9] (?:kJ/\(L·K\)|L/min|bar|kW|kJ|s|L|K)|[0-9] (?:L/min|bar|kW|s|K)", r'<bdi dir="ltr">\g<0></bdi>', text)
+        return text
 
     jsonld = {
         "@context": "https://schema.org",
@@ -1791,10 +1823,10 @@ def build_guide_page(g, lang_info):
                 "description": desc,
                 "image": [abs_img],
                 "inLanguage": lang_info["hreflang"],
-                "datePublished": "2026-04-10",
-                "dateModified": sizing.MODIFIED if page == sizing.GUIDE else (UPDATED if action else LASTMOD),
+                "datePublished": published or "2026-04-10",
+                "dateModified": GUIDE_DATES.get(page, sizing.MODIFIED if page == sizing.GUIDE else (UPDATED if action else LASTMOD)),
                 "mainEntityOfPage": {"@type": "WebPage", "@id": url},
-                "author": {"@type": "Organization", "name": "BoYuan Thermal Engineering Team", "url": canonical_url(lang_code, "factory.html")},
+                "author": {"@type": "Organization", "name": org_name if published else "BoYuan Thermal Engineering Team", "url": canonical_url(lang_code, "factory.html")},
                 "publisher": {"@type": "Organization", "@id": f"{BASE_URL}/#organization", "name": org_name, "logo": {"@type": "ImageObject", "url": f"{BASE_URL}/assets/images/logo.png", "width": 512, "height": 512}}
             },
             make_faq_jsonld(g["faqs"], lang_code)
@@ -1807,9 +1839,9 @@ def build_guide_page(g, lang_info):
             assert sec.get("table"), "MTC guide section layout changed"
             sec_blocks.append(sizing.load_table(lang_code))
             continue
-        parts = [f'      <h2>{esc_text(tr(sec["h2"], lang_code))}</h2>']
+        parts = [f'      <h2>{article_text(sec["h2"])}</h2>']
         for par in sec.get("paragraphs", []):
-            parts.append(f'      <p>{esc_text(tr(par, lang_code))}</p>')
+            parts.append(f'      <p>{article_text(par)}</p>')
         if sec.get("bullets"):
             lis = "".join(f'<li>{esc_text(tr(b, lang_code))}</li>' for b in sec["bullets"])
             parts.append(f'      <ul>{lis}</ul>')
@@ -1828,12 +1860,29 @@ def build_guide_page(g, lang_info):
             parts.append(render_action(action))
         sec_blocks.append("\n".join(parts))
 
+    if g.get("references"):
+        links = [f'<a class="text-link" href="{esc_attr(url)}"><bdi>{esc_text(label)}</bdi></a>'
+                 for label, url in g["references"]]
+        calc = g["calculator"]
+        label = {"mtc-power-calculator": "MTC kW Power Calculator", "chiller-sizing-calculator": "Chiller Sizing Calculator"}[calc]
+        links.append(f'<a class="text-link" href="../tools/{calc}.html">{esc_text(tr(label, lang_code))}</a>')
+        sec_blocks.append(f'<h2>{esc_text(tr(g["references_title"], lang_code))}</h2><p>{" · ".join(links)}</p>')
+
     faq_items = "\n        ".join(
         f'<details class="faq-item"><summary><span>{esc_text(tr(f["q"], lang_code))}</span><span class="faq-plus">+</span></summary><p>{esc_text(tr(f["a"], lang_code))}</p></details>'
         for f in g["faqs"]
     )
 
-    head_html = build_head_html(lang_info, page, title, desc, hero_img, "article", jsonld, lcp_preload_img=hero_img)
+    alt = tr(g.get("hero_alt", g["h1"]), lang_code)
+    hero = f"""<div class="guide-hero-media">
+          {picture_html(site_root, hero_img, alt, is_lcp=True)}
+        </div>"""
+    takeaway = f"""<div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">{esc_text(tr(g["takeaway_title"], lang_code))}</div>
+          <p>{article_text(g["takeaway"])}</p>
+        </div>"""
+    intro = "\n\n        ".join([takeaway, hero] if published else [hero, takeaway])
+    head_html = build_head_html(lang_info, page, title, desc, hero_img, "article", jsonld, lcp_preload_img=hero_img, image_alt=alt if published else None)
     dir_attr = ' dir="rtl"' if lang_info["dir"] == "rtl" else ""
 
     return f'''<!DOCTYPE html>
@@ -1855,16 +1904,9 @@ def build_guide_page(g, lang_info):
       <div class="container article-wrap article-body">
         <span class="kicker">{esc_text(tr(g["guide_num"], lang_code))} · {esc_text(tr(g["category_tag"], lang_code))}</span>
         <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">{esc_text(h1)}</h1>
-        <p class="mono text-xs muted" style="margin-top:10px;">{esc_text(tr("By KronTherm Thermal Engineering Team · Updated 2026", lang_code))} · {esc_text(tr(g["read_time"], lang_code))}</p>
+        <p class="mono text-xs muted" style="margin-top:10px;">{byline}</p>
 
-        <div class="guide-hero-media">
-          {picture_html(site_root, hero_img, h1, is_lcp=True)}
-        </div>
-
-        <div class="guide-takeaway">
-          <div class="guide-takeaway-kicker">{esc_text(tr(g["takeaway_title"], lang_code))}</div>
-          <p>{esc_text(tr(g["takeaway"], lang_code))}</p>
-        </div>
+        {intro}
 
 {chr(10).join(sec_blocks)}
 
@@ -1906,7 +1948,7 @@ def build_guide_page(g, lang_info):
             <span class="kicker">{esc_text(tr("Technical Guides", lang_code))}</span>
             <h2 class="h2">{esc_text(tr("Related Engineering Guides", lang_code))}</h2>
           </div>
-          <a href="index.html" class="text-link">{esc_text(tr("All 16 Guides", lang_code))} →</a>
+          <a href="index.html" class="text-link">{esc_text(tr("All guides", lang_code))} →</a>
         </div>
         <div class="related-grid">
 {render_related_guides_cards(g["related_guides"], lang_code, "")}
@@ -2205,7 +2247,7 @@ def build_tool_page(t, lang_info):
             <span class="kicker">{esc_text(tr("Technical Guides", lang_code))}</span>
             <h2 class="h2">{esc_text(tr("Related Engineering Guides", lang_code))}</h2>
           </div>
-          <a href="../resources/index.html" class="text-link">{esc_text(tr("All 16 Guides", lang_code))} →</a>
+          <a href="../resources/index.html" class="text-link">{esc_text(tr("All guides", lang_code))} →</a>
         </div>
         <div class="related-grid">
 {render_related_guides_cards(t["related_guides"], lang_code, "../resources/")}
@@ -2357,7 +2399,7 @@ def build_market_page(m, all_markets, lang_info):
             <span class="kicker">{esc_text(tr("Technical Guides", lang_code))}</span>
             <h2 class="h2">{esc_text(tr("Related Engineering Guides", lang_code))}</h2>
           </div>
-          <a href="../resources/index.html" class="text-link">{esc_text(tr("All 16 Guides", lang_code))} →</a>
+          <a href="../resources/index.html" class="text-link">{esc_text(tr("All guides", lang_code))} →</a>
         </div>
         <div class="related-grid">
 {render_related_guides_cards(m["related_guides"], lang_code, "../resources/")}
@@ -2673,7 +2715,7 @@ def enhance_core_page_content(root_node, lang_code, page):
             <span class="kicker">{esc_text(tr("Technical Guides", lang_code))}</span>
             <h2 class="h2">{esc_text(tr("Related Engineering Guides", lang_code))}</h2>
           </div>
-          <a href="../resources/index.html" class="text-link">{esc_text(tr("All 16 Guides", lang_code))} →</a>
+          <a href="../resources/index.html" class="text-link">{esc_text(tr("All guides", lang_code))} →</a>
         </div>
         <div class="related-grid">
 {render_related_guides_cards(fs["related_guides"], lang_code, "../resources/")}
@@ -2730,7 +2772,7 @@ def enhance_core_page_content(root_node, lang_code, page):
     '''
         main_el.children.extend(["\n", sec, "\n", render_boyuan_brochure_aux_section(site_root, lang_code, "section"), "\n"])
 
-    # 4. resources/index.html -> Replace with complete 16-Guide Knowledge Base + Filter Tabs!
+    # 4. resources/index.html -> Build the complete guide directory with category filters.
     if page == "resources/index.html" and main_el:
         cat_to_key = {
             "MOLD TEMP CONTROL": "mtc",
@@ -2764,12 +2806,12 @@ def enhance_core_page_content(root_node, lang_code, page):
         <div class="section-head">
           <div>
             <span class="kicker">{esc_text(tr("Technical Guides", lang_code))}</span>
-            <h2 class="h2">{esc_text(tr("Engineering Knowledge Base (16 Technical Guides)", lang_code))}</h2>
+            <h2 class="h2">{esc_text(tr("Engineering Knowledge Base (16 Technical Guides)", lang_code).replace("16", str(GUIDE_COUNT)))}</h2>
             <p class="muted" style="margin-top:8px;">{esc_text(tr("Practical engineering formulas, model comparisons, and alarm troubleshooting checklists written for plant managers and equipment buyers.", lang_code))}</p>
           </div>
         </div>
         <div class="filter-bar" data-filter-group="guides">
-          <button type="button" class="filter-pill active" data-filter="all">{esc_text(tr("All 16 Guides", lang_code))}</button>
+          <button type="button" class="filter-pill active" data-filter="all">{esc_text(tr("All guides", lang_code))}</button>
           <button type="button" class="filter-pill" data-filter="mtc">{esc_text(tr("Mold Temp Control", lang_code))}</button>
           <button type="button" class="filter-pill" data-filter="chiller">{esc_text(tr("Industrial Chillers", lang_code))}</button>
           <button type="button" class="filter-pill" data-filter="granulator">{esc_text(tr("Plastic Granulators", lang_code))}</button>
@@ -2807,7 +2849,7 @@ def enhance_core_page_content(root_node, lang_code, page):
             <span class="kicker">{esc_text(tr("Technical Guides", lang_code))}</span>
             <h2 class="h2">{esc_text(tr("Related Engineering Guides", lang_code))}</h2>
           </div>
-          <a href="index.html" class="text-link">{esc_text(tr("All 16 Guides", lang_code))} →</a>
+          <a href="index.html" class="text-link">{esc_text(tr("All guides", lang_code))} →</a>
         </div>
         <div class="related-grid">
 {render_related_guides_cards(["mtc-heating-power-calculation-guide", "mtc-common-alarms-troubleshooting", "thermal-oil-selection-carbon-prevention"], lang_code, "")}
@@ -4071,13 +4113,16 @@ def generate_all():
                 f.write(enriched(build_submodel_product_page(p, lang_info), lang_code, page))
             built += 1
 
-        # C. 15 Engineering Selection & Troubleshooting Guides
+        # C. Engineering selection and troubleshooting guides
         for g in B1_MASTER["guides"]:
             page = f"resources/{g['slug']}.html"
             out_fp = os.path.join(REPO_ROOT, out_pref + page)
             os.makedirs(os.path.dirname(out_fp), exist_ok=True)
             with open(out_fp, "w", encoding="utf-8") as f:
-                f.write(apply_boyuan_branding(build_guide_page(g, lang_info), lang_code))
+                rendered = apply_boyuan_branding(build_guide_page(g, lang_info), lang_code)
+                if g.get("published"):
+                    rendered = re.sub(r"(?m)[ \t]+$", "", rendered)
+                f.write(rendered)
             built += 1
 
         # D. Batch 2: 2 Interactive Calculator Pages + 5 Regional Market Pages (when ready)
@@ -4140,7 +4185,7 @@ def generate_all():
     for g in B1_MASTER["guides"]:
         pg = f"resources/{g['slug']}.html"
         sitemap_entries.append((pg, "0.7"))
-        page_images[pg] = [(g["hero_img"], g["h1"])]
+        page_images[pg] = [(g["hero_img"], g.get("hero_alt", g["h1"]))]
     if B2_MASTER:
         for t in B2_MASTER["tools"]:
             pg = f"tools/{t['slug']}.html"
@@ -4201,6 +4246,7 @@ def generate_all():
             modified = CONTACT_ONLY.get((li["code"], page), modified)
             if page in (sizing.GUIDE, sizing.TOOL):
                 modified = sizing.MODIFIED
+            modified = GUIDE_DATES.get(page, modified)
             sm_lines.append(f"    <lastmod>{modified}</lastmod>")
             sm_lines.append(f"    <priority>{prio}</priority>")
             sm_lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{canonical_url("en", page)}"/>')
@@ -4279,7 +4325,7 @@ def generate_all():
         f"- [MTC Heating Power (kW) & Flow Calculator]({BASE_URL}/en/tools/mtc-power-calculator.html): Calculate required mold heater kW, circulation flow (L/min), and water vs. oil series from mold weight and target temperature.",
         f"- [Industrial Chiller HP / Tonnage Sizing Calculator]({BASE_URL}/en/tools/chiller-sizing-calculator.html): Size air/water chillers by resin throughput (kg/h) or press tonnage with ambient temperature derating up to 48°C.",
         "",
-        "## 16 Technical Selection & Troubleshooting Guides",
+        f"## {GUIDE_COUNT} Technical Selection & Troubleshooting Guides",
         f"- [Water Type vs. Oil Type Mold Temperature Controller Guide]({BASE_URL}/en/resources/water-vs-oil-mtc-guide.html)",
     ])
     for g in B1_MASTER["guides"]:
