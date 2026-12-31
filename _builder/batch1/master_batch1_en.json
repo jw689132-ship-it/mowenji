@@ -6251,6 +6251,164 @@
         "injection-molding-chiller-sizing-formula",
         "central-auxiliary-plant-layout-guide"
       ]
+    },
+    {
+      "slug": "mold-two-inlets-dual-zone-or-manifold",
+      "published": "2026-12-31",
+      "guide_num": "GUIDE 19",
+      "category_tag": "MOLD TEMP CONTROL",
+      "seo_title": "Do two mold inlets need a dual-zone controller?",
+      "seo_desc": "Compare a manifold with independent mold temperature control. A 65 °C and 80 °C example shows which readings to request before accepting a quote.",
+      "breadcrumb_name": "One water supply or two zones?",
+      "h1": "My mold has two water inlets. Do I need a dual-zone controller?",
+      "card_summary": "Trace both returns and mark the required inlet temperatures before choosing a manifold or two controlled loops.",
+      "hero_img": "mtc-dual.jpg",
+      "hero_alt": "Dual-zone mold temperature controller",
+      "takeaway_title": "Count the temperatures you need to control",
+      "takeaway": "One mold temperature controller (MTC) and a manifold can serve both halves if they share a supply temperature and each branch gets enough flow. If the halves need different inlet temperatures at the same time, specify independent control for each. A simple splitter can only distribute the water it receives.",
+      "sections": [
+        {
+          "h2": "Where do the two hoses go?",
+          "paragraphs": [
+            "Trace each inlet to its return on the mold drawing. Two ports may feed parallel passages in the same insert. A passage that crosses from one half to the other in series cannot take two independent supplies without a circuit change. Have the mold designer confirm the routing first."
+          ]
+        },
+        {
+          "h2": "What does 65 °C mean on the drawing?",
+          "paragraphs": [
+            "Suppose the moving half needs water at 65 °C and the fixed half at 80 °C during the same cycle. Ask for two independently regulated loops, either in one cabinet or as two units. If both need 65 °C water, compare a single unit with balanced branches. These are example inlet temperatures. A steel surface target calls for a separate measurement at a defined point in the cycle."
+          ]
+        },
+        {
+          "h2": "How to check a quote under load",
+          "paragraphs": [
+            "Ask the supplier to list flow, available pressure difference, heating power and cooling capacity for each loop with both running. Agree on sensor locations, tolerances and settling time. During an approved trial, have the supplier change just one setpoint and log both actual inlet temperatures. Check whether the other side stays within its agreed band after settling. Check the actual water readings, since the display may only show targets."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do different return temperatures mean I need two zones?",
+          "a": "Different heat loads or flows can produce different returns from the same supply. Compare branch flows and the two inlet readings at the same point in the cycle before adding a controller."
+        }
+      ],
+      "references_title": "Circuit layouts and heating power",
+      "references": [
+        [
+          "Advantage Engineering · SR-G, p. 76",
+          "https://www.advantageengineering.com/pdf/manuals/advantage-manual-temperature-control-units-SRG.pdf#page=76"
+        ],
+        [
+          "HB-Therm · Flow-5",
+          "https://www.hb-therm.com/en/products/flow-meter/flow-5/"
+        ]
+      ],
+      "calculator": "mtc-power-calculator",
+      "cta_title": "Ask for a loop-by-loop comparison",
+      "cta_desc": "Send a marked circuit drawing, the target and measuring point on each side, flow requirements, cycle time and plant cooling water temperature.",
+      "cta_quote": "One water supply or two zones?",
+      "cta_wa": "Please compare one manifold and two temperature zones for my mold.",
+      "related_products": [
+        "dual-zone-mold-temperature-controller",
+        "water-mold-temperature-controller-120c",
+        "high-temp-water-mtc-180c"
+      ],
+      "related_guides": [
+        "mtc-pump-sizing-parallel-mold-circuits",
+        "mtc-heating-power-calculation-guide",
+        "prevent-warping-sink-marks-mold-temperature"
+      ]
+    },
+    {
+      "slug": "mold-condensation-or-water-leak-dew-point",
+      "published": "2026-12-31",
+      "guide_num": "GUIDE 20",
+      "category_tag": "INDUSTRIAL CHILLERS",
+      "seo_title": "Is my injection mold sweating or leaking water?",
+      "seo_desc": "Compare the dew point near the mold with the coldest exposed surface. See why a fitting can get wet on a humid shift at the same chiller setting.",
+      "breadcrumb_name": "Condensation or a leak?",
+      "h1": "Why is my mold wet even though the chiller setting hasn’t changed?",
+      "card_summary": "Use two humidity readings to decide when to check the air around the mold and when to call maintenance.",
+      "hero_img": "chiller-air.jpg",
+      "hero_alt": "Air-cooled process water chiller",
+      "takeaway_title": "Check where the first drop forms",
+      "takeaway": "A film on several cold surfaces can be condensation if they are below the local dew point. Repeated drops from one joint warrant a leak check, even on a humid day. Both can occur together. If water could reach electrics or the source is unsafe to inspect, stop under site procedures and call maintenance.",
+      "sections": [
+        {
+          "h2": "Same water setting, different shift",
+          "paragraphs": [
+            "Consider a fitting at 21 °C in air at 30 °C. At 70% relative humidity the dew point is about 23.9 °C, so the fitting can sweat. At 50% it drops to about 18.4 °C. If those drier conditions hold, a dry fitting should stay free of fresh condensation. These are calculated examples."
+          ],
+          "table": {
+            "compact": true,
+            "headers": [
+              "Relative humidity",
+              "Dew point",
+              "Surface minus dew point"
+            ],
+            "rows": [
+              [
+                "70%",
+                "23.9 °C",
+                "−2.9 °C"
+              ],
+              [
+                "50%",
+                "18.4 °C",
+                "+2.6 °C"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Which temperatures should I compare?",
+          "paragraphs": [
+            "Use a sensor near the mold, inside the enclosure if fitted. Match air temperature and humidity with a reading from a fitted surface probe at the wet spot, at the same cycle stage. The chiller display gives no surface reading. Near the dew point, allow for sensor error and repeat during the most humid period."
+          ]
+        },
+        {
+          "h2": "If the joint still drips",
+          "paragraphs": [
+            "Have maintenance check for water tracking down a hose from above. A persistent drip with the surface clearly above the local dew point calls for a leak inspection. Never reach past guards or loosen a pressurized fitting. Only trained personnel should isolate energy, relieve pressure and verify safe conditions before service."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should I raise the chilled water temperature?",
+          "a": "Only within the approved process range. Recheck cycle time and part dimensions. If colder water is essential, evaluate dry air around the mold and check enclosure seals. Drying the resin alone leaves the surrounding air humid."
+        }
+      ],
+      "references_title": "Dew point and mold cooling",
+      "references": [
+        [
+          "NOAA/NWS · °C, RH",
+          "https://www.weather.gov/epz/wxcalc_rh"
+        ],
+        [
+          "Piovan · RPA",
+          "https://www.piovan.com/product/rpa/"
+        ],
+        [
+          "OSHA · LOTO",
+          "https://www.osha.gov/control-hazardous-energy"
+        ]
+      ],
+      "calculator": "chiller-sizing-calculator",
+      "cta_title": "Review the readings with an engineer",
+      "cta_desc": "Share the first wet location, local air temperature and humidity, surface temperature, water supply and return readings and the time in the cycle.",
+      "cta_quote": "Condensation or a leak?",
+      "cta_wa": "Please review my mold condensation readings and chilled water conditions.",
+      "related_products": [
+        "air-cooled-box-chiller",
+        "water-cooled-box-chiller",
+        "water-mold-temperature-controller-120c"
+      ],
+      "related_guides": [
+        "mtc-vs-chiller-injection-molding-guide",
+        "injection-molding-chiller-sizing-formula",
+        "chiller-short-cycling-low-load-water-volume"
+      ]
     }
   ]
 }

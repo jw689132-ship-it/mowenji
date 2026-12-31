@@ -16,7 +16,7 @@
 - Zalo: https://zaloapp.com/qr/p/1nq85luob3xya?src=qr (Lý Ngọc Linh · ID: 1nq85luob3xya)
 - Facebook Official Page: https://www.facebook.com/share/1Px76ThkbB/?mibextid=wwXIfr
 
-## Multilingual Official Editions (11 Languages, 946 Indexable Pages)
+## Multilingual Official Editions (11 Languages, 968 Indexable Pages)
 - Simplified Chinese (Default Root): https://moldtempsys.com/
 - English (Global / x-default): https://moldtempsys.com/en/
 - Korean (South Korea): https://moldtempsys.com/ko/
@@ -61,7 +61,7 @@
 - [MTC Heating Power (kW) & Flow Calculator](https://moldtempsys.com/en/tools/mtc-power-calculator.html): Calculate required mold heater kW, circulation flow (L/min), and water vs. oil series from mold weight and target temperature.
 - [Industrial Chiller HP / Tonnage Sizing Calculator](https://moldtempsys.com/en/tools/chiller-sizing-calculator.html): Size air/water chillers by resin throughput (kg/h) or press tonnage with ambient temperature derating up to 48°C.
 
-## 18 Technical Selection & Troubleshooting Guides
+## 20 Technical Selection & Troubleshooting Guides
 - [Water Type vs. Oil Type Mold Temperature Controller Guide](https://moldtempsys.com/en/resources/water-vs-oil-mtc-guide.html)
 - [Injection Molding Chiller Tonnage & HP Sizing Formula (With 100T–1000T Chart)](https://moldtempsys.com/en/resources/injection-molding-chiller-sizing-formula.html)
 - [Choosing Granulator Rotor Geometry & SKD-11 Blades for Low-Dust Plastic Regrind](https://moldtempsys.com/en/resources/plastic-granulator-rotor-blade-selection.html)
@@ -80,6 +80,8 @@
 - [Designing a Central Chiller, MTC & Regrind System for 10–50 Molding Presses](https://moldtempsys.com/en/resources/central-auxiliary-plant-layout-guide.html)
 - [What pump do I need for four parallel mold cooling circuits?](https://moldtempsys.com/en/resources/mtc-pump-sizing-parallel-mold-circuits.html)
 - [Why does the chiller keep starting and stopping when only one press runs?](https://moldtempsys.com/en/resources/chiller-short-cycling-low-load-water-volume.html)
+- [My mold has two water inlets. Do I need a dual-zone controller?](https://moldtempsys.com/en/resources/mold-two-inlets-dual-zone-or-manifold.html)
+- [Why is my mold wet even though the chiller setting hasn’t changed?](https://moldtempsys.com/en/resources/mold-condensation-or-water-leak-dew-point.html)
 
 ## Regional Export Voltage & Compliance Pages
 - [Industrial Chillers, MTCs & Granulators for Mexico & Latin America](https://moldtempsys.com/en/markets/mexico-latam.html)
@@ -93,4 +95,4 @@
 - [Plastics Industry Applications & Turnkey Systems](https://moldtempsys.com/en/applications.html)
 - [Customer projects and application examples](https://moldtempsys.com/en/cases/)
 - [Contact & Factory Direct Quote](https://moldtempsys.com/en/contact.html)
-- [XML Sitemap (946 Multilingual URLs + Images)](https://moldtempsys.com/sitemap.xml)
+- [XML Sitemap (968 Multilingual URLs + Images)](https://moldtempsys.com/sitemap.xml)

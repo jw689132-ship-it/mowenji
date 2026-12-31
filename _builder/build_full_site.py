@@ -1804,6 +1804,7 @@ def build_guide_page(g, lang_info):
         if lang_code == "ar" and published:
             # Isolate dimensions and equations so their operators stay in numerical order.
             text = re.sub(r"[(0-9][0-9. +×÷≈=−()]*[0-9] (?:kJ/\(L·K\)|L/min|bar|kW|kJ|s|L|K)|[0-9] (?:L/min|bar|kW|s|K)", r'<bdi dir="ltr">\g<0></bdi>', text)
+            text = re.sub(r"\d+(?:\.\d+)?(?: °C|%)", r'<bdi dir="ltr">\g<0></bdi>', text)
         return text
 
     jsonld = {
@@ -1847,12 +1848,16 @@ def build_guide_page(g, lang_info):
             parts.append(f'      <ul>{lis}</ul>')
         tbl = sec.get("table")
         if tbl and tbl.get("headers") and tbl.get("rows"):
-            ths = "".join(f'<th>{esc_text(tr(h, lang_code))}</th>' for h in tbl["headers"])
+            compact = tbl.get("compact", False)
+            attrs = ' style="min-width:0;table-layout:fixed"' if compact else ""
+            head_attr = ' scope="col" style="padding:10px 5px;font:inherit;font-weight:600;letter-spacing:normal;text-transform:none"' if compact else ""
+            cell_attr = ' dir="ltr" style="padding:10px 4px;white-space:nowrap"' if compact else ""
+            ths = "".join(f'<th{head_attr}>{esc_text(tr(h, lang_code))}</th>' for h in tbl["headers"])
             trs = "\n            ".join(
-                "<tr>" + "".join(f'<td>{esc_text(tr(c, lang_code))}</td>' for c in row) + "</tr>"
+                "<tr>" + "".join(f'<td{cell_attr}>{esc_text(tr(c, lang_code))}</td>' for c in row) + "</tr>"
                 for row in tbl["rows"]
             )
-            parts.append(f'      <div class="table-wrap"><table class="spec-table"><thead><tr>{ths}</tr></thead><tbody>\n            {trs}\n          </tbody></table></div>')
+            parts.append(f'      <div class="table-wrap"><table class="spec-table"{attrs}><thead><tr>{ths}</tr></thead><tbody>\n            {trs}\n          </tbody></table></div>')
         if page == sizing.GUIDE and number == 2:
             parts.append(f'<p>{sizing.COPY[lang_code][4]}</p>')
             parts.append(sizing.examples(lang_code, True))
