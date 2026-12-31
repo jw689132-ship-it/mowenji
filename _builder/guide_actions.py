@@ -52,7 +52,9 @@ GUIDE_ACTIONS = {
         [('tool', 'คำนวณขนาดชิลเลอร์', '../tools/chiller-sizing-calculator.html')])
 }
 
-PILOT = set(GUIDE_ACTIONS) | {
+TH_SELECTION_DATE = '2026-12-31'
+TH_SELECTION = {('th', MTC_PAGE), ('th', 'resources/water-vs-oil-mtc-guide.html')}
+PILOT = set(GUIDE_ACTIONS) | TH_SELECTION | {
     ('th', 'tools/mtc-power-calculator.html'),
     ('th', 'tools/chiller-sizing-calculator.html'),
     ('ko', MTC_PAGE),
@@ -110,7 +112,7 @@ def pilot_forms(source, lang):
         phone_input = f'<div class="field"><input type="tel" name="whatsapp" autocomplete="tel" aria-label="{escape(phone)}" placeholder="{escape(phone)}"></div>'
         email_input = f'<input type="email" name="email" autocomplete="email" aria-label="{escape(email)}" placeholder="{escape(email)}">'
         replacement = help_text + phone_input
-        if lang == 'en' and wide:
+        if wide and (lang == 'en' or key in TH_SELECTION):
             # Keep name and phone together on the first row of the desktop grid.
             form = form.replace('<div class="field">', help_text + '<div class="field">', 1)
             replacement = phone_input
@@ -120,6 +122,12 @@ def pilot_forms(source, lang):
             # The inline MTC card in the shared template has only a phone field.
             assert page[1] == MTC_PAGE and wide
             replacement += f'<div class="field field-full">{email_input}</div>'
+        if key in TH_SELECTION and 'name="message"' not in form:
+            # The shared compact dialog has no way to describe the mold.
+            prompt = 'อุณหภูมิและจุดวัด น้ำหนักแม่พิมพ์ เวลาอุ่น หรืออัตราการไหล (ถ้าทราบ)'
+            note = f'<div class="field"><textarea name="message" rows="2" aria-label="{prompt}" placeholder="{prompt}"></textarea></div>'
+            assert '<button type="submit"' in form
+            form = form.replace('<button type="submit"', note + '<button type="submit"', 1)
         return form.replace(phone_field[0], replacement, 1)
 
     result, count = LEAD_FORM.subn(contact, source)

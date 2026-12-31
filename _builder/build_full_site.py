@@ -16,7 +16,7 @@ import json
 import posixpath
 import mtc_sizing as sizing
 from guide_actions import (CONTACT_ONLY, GUIDE_ACTIONS, LEAD_FORM, PILOT, UPDATED,
-                           english_contact_choice, pilot_forms, render_action)
+                           TH_SELECTION, TH_SELECTION_DATE, english_contact_choice, pilot_forms, render_action)
 import html as html_mod
 from html.parser import HTMLParser
 try:
@@ -1513,7 +1513,15 @@ GUIDE_QA = {
 
 def guide_questions(lang):
     q, a = GUIDE_QA[lang]
-    return [dict(q=q, a=a)]
+    questions = [dict(q=q, a=a)]
+    if lang == "th":
+        questions.extend([
+            dict(q="แบบระบุ 150°C ต้องใช้เครื่องแบบน้ำมันเลยไหม?",
+                 a="ยังสรุปไม่ได้ ถ้า 150°C เป็นอุณหภูมิผิวแม่พิมพ์ ให้ระบุจุดวัดและช่วงของรอบฉีดด้วย ถ้าเป็นอุณหภูมิน้ำขาออก ให้ตรวจสอบว่าเครื่องและอุปกรณ์ทุกชิ้นในวงจรรองรับแรงดันใช้งานที่อุณหภูมินี้ได้ก่อนพิจารณารุ่นน้ำแรงดันสูง"),
+            dict(q="เครื่องสองรุ่นมีกำลังฮีตเตอร์เท่ากัน จะใช้แทนกันได้ไหม?",
+                 a="ต้องเทียบปั๊มด้วย ขอกราฟปั๊มจากผู้ขาย แล้วดูว่าที่ความดันตกคร่อมของวงจร ปั๊มยังให้อัตราการไหลตามที่แม่พิมพ์ต้องการได้หรือไม่ ตัวเลข kW ของฮีตเตอร์บอกเรื่องนี้ไม่ได้"),
+        ])
+    return questions
 
 KR_SELECTION = {
     "mold-temperature-controller": "사출기 형체력만으로 히터 용량을 정하기 어렵습니다. 금형 중량, 초기 온도, 목표 온도, 예열 시간과 회로별 유량을 알려 주세요.",
@@ -3513,7 +3521,56 @@ def extract_faqs_from_dom(root_node):
                 faqs.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}})
     return faqs
 
+def thai_selection_path(root, page):
+    """Connect the Thai fluid choice and MT specs to sizing and the quote form."""
+    links = Node("p", [("data-guide-action", None), ("class", "text-sm"), ("style", "margin:14px 0")])
+    links.raw_html = (
+        '<a class="text-link" style="text-transform:none;text-decoration:underline" data-action="tool" href="../tools/mtc-power-calculator.html">คำนวณกำลังฮีตเตอร์ (kW)</a>'
+        '<br><a class="text-link" style="text-decoration:underline" data-action="case" href="../cases/electronics-housings.html">ตัวอย่างงานฉีดตัวเรือนอิเล็กทรอนิกส์</a>'
+    )
+    if page != GUIDE_PATH:
+        form = find_first(root, lambda n: n.tag == "form" and "form-card" in (n.get_attr("class") or "").split())
+        heading = find_first(form, lambda n: n.tag == "h3")
+        note = Node("p", [("class", "text-sm"), ("style", "margin-top:10px")])
+        note.children = ["ระบุอุณหภูมิที่ต้องการพร้อมจุดวัด เช่น ผิวแม่พิมพ์หรือน้ำขาออกจากเครื่อง หากมีหลายวงจร ให้แจ้งอัตราการไหลที่ต้องการของแต่ละวงจร (ลิตร/นาที) เพื่อให้ตรวจสอบปั๊มได้ด้วย"]
+        pos = form.children.index(heading) + 1
+        form.children.insert(pos, note)
+        specs = find_first(root, lambda n: n.get_attr("id") == "specs")
+        find_first(specs, lambda n: n.get_attr("class") == "container").children.append(links)
+        return
+
+    article = find_first(root, lambda n: n.tag == "article")
+    find_first(article, lambda n: n.tag == "h1").children = ["เครื่องควบคุมอุณหภูมิแม่พิมพ์ เลือกแบบน้ำหรือแบบน้ำมันดี?"]
+    intro = find_first(article, lambda n: n.get_attr("data-i18n-html") == "guide_intro")
+    intro.remove_attr("data-i18n-html")
+    intro.raw_html = (
+        "ถ้าวงจรแม่พิมพ์รองรับอุณหภูมิและแรงดันของน้ำที่ต้องใช้ ให้พิจารณา<strong>แบบน้ำ</strong>ก่อน "
+        "ถ้าเกินพิกัด ให้เทียบ<strong>แบบน้ำมัน</strong>โดยตรวจช่วงใช้งานของน้ำมันและความเข้ากันได้ของซีลกับน้ำมันชนิดนั้น"
+    )
+    example = Node("p")
+    example.raw_html = (
+        "สมมติว่าแบบระบุ <strong>150°C</strong> ให้ถามก่อนว่าวัดตรงไหน "
+        "ถ้าเป็นค่าที่ผิวโพรงแม่พิมพ์ ให้ระบุด้วยว่าวัดช่วงไหนของรอบฉีด อย่านำค่านี้ไปตั้งเป็นอุณหภูมิขาออกของเครื่องโดยตรง "
+        "ถ้าเป็นอุณหภูมิน้ำขาออก ให้ขอพิกัดแรงดันที่อุณหภูมินี้ของแม่พิมพ์ สาย ข้อต่อ และซีลก่อนเลือกรุ่น"
+    )
+    article.children.insert(article.children.index(intro) + 1, example)
+    # The table reports specific heat in kJ/(kg·K), not a rate of heat transfer.
+    cell = find_first(article, lambda n: n.tag == "td" and n.text() == "อัตราการถ่ายเทความร้อน")
+    cell.children = ["ความจุความร้อนจำเพาะโดยประมาณ"]
+    box = find_first(article, lambda n: n.get_attr("class") == "callout-box")
+    box.set_attr("data-guide-action", None)
+    buttons = find_first(box, lambda n: n.tag == "div" and n is not box)
+    box.children.insert(box.children.index(buttons), links)
+    find_first(buttons, lambda n: n.tag == "a" and n.get_attr("href")).set_attr("data-action", "product")
+    quote = Node("button", [("type", "button"), ("class", "btn btn-outline btn-sm"),
+                            ("data-action", "quote"), ("data-quote", "เทียบ MTC แบบน้ำกับแบบน้ำมัน")])
+    quote.children = ["ส่งข้อมูลแม่พิมพ์เพื่อขอราคา"]
+    buttons.children.append(quote)
+
+
 def localize_buyer_copy(root, lang, page):
+    if (lang, page) in TH_SELECTION:
+        thai_selection_path(root, page)
     copy = SEO_11["buyer_copy"][lang]
     if page == "resources/index.html":
         find_first(root, lambda n: n.tag == "h1").children = [copy["guide"]]
@@ -3655,7 +3712,7 @@ def build_core_jsonld(root_node, lang_info, page, title, desc):
             "image": [img_url, f"{BASE_URL}/assets/images/mtc-dual.jpg"],
             "inLanguage": hreflang,
             "datePublished": "2026-03-15",
-            "dateModified": "2026-12-18" if page == GUIDE_PATH else LASTMOD,
+            "dateModified": TH_SELECTION_DATE if (lang_code, page) in TH_SELECTION else ("2026-12-18" if page == GUIDE_PATH else LASTMOD),
             "mainEntityOfPage": {"@type": "WebPage", "@id": url},
             "author": {"@type": "Organization", "name": "BoYuan Thermal Engineering Team", "url": canonical_url(lang_code, "factory.html")},
             "publisher": {"@type": "Organization", "@id": f"{BASE_URL}/#organization", "name": org_name, "logo": logo_obj}
@@ -4247,7 +4304,7 @@ def generate_all():
             sm_lines.append(f"    <loc>{loc}</loc>")
             modified = "2026-12-18" if page.startswith("cases/") or buyer_content(li["code"], page) else LASTMOD
             if (li["code"], page) in PILOT:
-                modified = UPDATED
+                modified = TH_SELECTION_DATE if (li["code"], page) in TH_SELECTION else UPDATED
             modified = CONTACT_ONLY.get((li["code"], page), modified)
             if page in (sizing.GUIDE, sizing.TOOL):
                 modified = sizing.MODIFIED

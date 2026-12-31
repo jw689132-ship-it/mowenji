@@ -337,7 +337,7 @@
           <strong>ต้องการอุณหภูมิสูงกว่านั้น (200°C – 350°C) หรือไม่?</strong>
           <p class="text-sm muted" style="margin:6px 0 0;" data-i18n-html="mtc_oil_note"><strong>ซีรีส์น้ำมันความร้อน MT-O</strong> ของเรารองรับงานหล่อโลหะแบบไดแคสติ้งอะลูมิเนียม/สังกะสี เม็ดพลาสติกวิศวกรรม PEEK/PEI และลูกกลิ้งรีดแผ่นในไลน์การอัดรีด <a href="../resources/water-vs-oil-mtc-guide.html" class="text-link">เปรียบเทียบเครื่องควบคุมอุณหภูมิแบบน้ำ vs. แบบน้ำมัน →</a></p>
         </div>
-      </div>
+      <p data-guide-action class="text-sm" style="margin:14px 0"><a class="text-link" style="text-transform:none;text-decoration:underline" data-action="tool" href="../tools/mtc-power-calculator.html">คำนวณกำลังฮีตเตอร์ (kW)</a><br><a class="text-link" style="text-decoration:underline" data-action="case" href="../cases/electronics-housings.html">ตัวอย่างงานฉีดตัวเรือนอิเล็กทรอนิกส์</a></p></div>
     </section>
 
     
@@ -387,10 +387,10 @@
           
           <form class="form-card lead-form" style="margin-top:24px;">
             <input type="hidden" name="product" value="MT Series Mold Temperature Controller">
-            <h3 class="h3">รับราคาตามรุ่นและยืนยันแรงดันไฟฟ้า</h3>
+            <h3 class="h3">รับราคาตามรุ่นและยืนยันแรงดันไฟฟ้า</h3><p class="text-sm" style="margin-top:10px">ระบุอุณหภูมิที่ต้องการพร้อมจุดวัด เช่น ผิวแม่พิมพ์หรือน้ำขาออกจากเครื่อง หากมีหลายวงจร ให้แจ้งอัตราการไหลที่ต้องการของแต่ละวงจร (ลิตร/นาที) เพื่อให้ตรวจสอบปั๊มได้ด้วย</p>
             <div class="form-grid" style="margin-top:14px;">
-              <div class="field"><input name="name" type="text" required placeholder="ชื่อของคุณ *"></div>
-              <div class="field"><input name="whatsapp" type="text" required placeholder="หมายเลข WhatsApp *"></div>
+              <div class="text-sm field-full" data-contact-hint>กรอกเบอร์โทรศัพท์หรืออีเมลอย่างน้อยหนึ่งช่อง</div><div class="field"><input name="name" type="text" required placeholder="ชื่อของคุณ *"></div>
+              <div class="field"><input type="tel" name="whatsapp" autocomplete="tel" aria-label="WhatsApp / โทรศัพท์ (พร้อมรหัสประเทศ)" placeholder="WhatsApp / โทรศัพท์ (พร้อมรหัสประเทศ)"></div><div class="field field-full"><input type="email" name="email" autocomplete="email" aria-label="อีเมล" placeholder="อีเมล"></div>
               <div class="field field-full"><input name="message" type="text" placeholder="อุณหภูมิเป้าหมาย รุ่น kW หรือขนาดตันเครื่องฉีด (เช่น 250T, 120°C)"></div>
             </div>
             <div class="form-foot">
@@ -661,9 +661,9 @@
         <form class="lead-form" style="display:grid;gap:12px;">
           <input type="hidden" name="product" value="">
           <div class="field"><input name="name" type="text" required placeholder="ชื่อ-นามสกุล *"></div>
-          <div class="field"><input name="whatsapp" type="text" required placeholder="หมายเลข WhatsApp *"></div>
-          <div class="field"><input name="email" type="email" placeholder="อีเมลบริษัท (ไม่บังคับ)"></div>
-          <button type="submit" class="btn btn-primary btn-block">ส่งคำขอ →</button>
+          <div class="text-sm" data-contact-hint>กรอกเบอร์โทรศัพท์หรืออีเมลอย่างน้อยหนึ่งช่อง</div><div class="field"><input type="tel" name="whatsapp" autocomplete="tel" aria-label="WhatsApp / โทรศัพท์ (พร้อมรหัสประเทศ)" placeholder="WhatsApp / โทรศัพท์ (พร้อมรหัสประเทศ)"></div>
+          <div class="field"><input type="email" name="email" autocomplete="email" aria-label="อีเมล" placeholder="อีเมล"></div>
+          <div class="field"><textarea name="message" rows="2" aria-label="อุณหภูมิและจุดวัด น้ำหนักแม่พิมพ์ เวลาอุ่น หรืออัตราการไหล (ถ้าทราบ)" placeholder="อุณหภูมิและจุดวัด น้ำหนักแม่พิมพ์ เวลาอุ่น หรืออัตราการไหล (ถ้าทราบ)"></textarea></div><button type="submit" class="btn btn-primary btn-block">ส่งคำขอ →</button>
         </form>
         <div class="modal-divider">หรือแชทโดยตรง</div>
         <div class="modal-social-row">
@@ -707,5 +707,6 @@
   <script src="../../assets/js/locales/th.js" defer></script>
   <script src="../../assets/js/i18n.js?v=20261224" defer></script>
   <script src="../../assets/js/main.js?v=20261226" defer></script>
+  <script defer src="../../assets/js/buyer-actions.js?v=20261226"></script>
 </body>
 </html>
