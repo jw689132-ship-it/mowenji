@@ -6409,6 +6409,171 @@
         "injection-molding-chiller-sizing-formula",
         "chiller-short-cycling-low-load-water-volume"
       ]
+    },
+    {
+      "slug": "mtc-cooling-tower-water-fill-and-makeup",
+      "published": "2027-01-01",
+      "guide_num": "GUIDE 21",
+      "category_tag": "MOLD TEMP CONTROL",
+      "seo_title": "Can cooling tower water enter my mold through the TCU?",
+      "seo_desc": "Check the cooling valve, initial fill and automatic makeup line on a water TCU drawing before you approve a quote for a treated-water mold loop.",
+      "breadcrumb_name": "TCU cooling and makeup water",
+      "h1": "Will my water temperature controller let cooling tower water into the mold?",
+      "card_summary": "A heat exchanger separates the cooling circuits. Follow the fill line as well, especially if you drain the mold at each changeover.",
+      "hero_img": "mtc-water.jpg",
+      "hero_alt": "Water temperature control unit for injection molds",
+      "takeaway_title": "Where does the cooling valve discharge?",
+      "takeaway": "On a water temperature control unit (TCU) with direct injection, opening the valve admits plant cooling water into the water circulating through the mold. An indirect unit normally keeps the two streams apart across a heat exchanger. If tower water must stay out of the mold, check how the unit fills, too.",
+      "sections": [
+        {
+          "h2": "Ask for three lines on the piping diagram",
+          "paragraphs": [
+            "Trace the cooling inlet past the valve. Does it join the pump loop or return to the tower through the exchanger? Now work back from the mold loop. What fills the empty circuit on startup? Which supply feeds the automatic makeup valve after a mold change? Have the supplier mark all three paths on the drawing for the quoted unit."
+          ]
+        },
+        {
+          "h2": "Both quotes say 9 kW. Which one fits?",
+          "paragraphs": [
+            "Suppose you need 90 °C water leaving the TCU and only approved treated water may enter the mold. Unit A has a plate exchanger but takes makeup from the tower. It fails that requirement. Unit B uses a plate exchanger and a separate treated supply for both fill and makeup. It passes this first check. The 9 kW on each quote describes the heater."
+          ]
+        },
+        {
+          "h2": "Get a cooling curve for the hottest shift",
+          "paragraphs": [
+            "Give the supplier the highest summer cooling water inlet temperature, available flow and supply-to-return pressure difference at the machine. Ask how many kW the unit can remove at your target outlet temperature. Compare that with the mold load in continuous production. A winter rating alone leaves that question open."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does tower water quality still matter with indirect cooling?",
+          "a": "Yes. Scale on the tower side impairs heat transfer. Request water quality limits for both circuits. Trace lines on the drawing. Never loosen a hot or pressurized connection to check the flow path."
+        }
+      ],
+      "references_title": "Circuit references and heater sizing",
+      "references": [
+        [
+          "Advantage Engineering · Sentra, p. 6",
+          "https://advantageengineering.com/pdf/literature/advantage-temperature-control-units-water.pdf#page=6"
+        ],
+        [
+          "Regloplas · H₂O",
+          "https://www.regloplas.com/en/technologies/mould-temperature-control/water-as-a-heat-transfer-fluid"
+        ]
+      ],
+      "cta_title": "Need the fill arrangement checked before ordering?",
+      "cta_desc": "Include the permitted mold water quality, target outlet temperature and summer utility conditions. Specify whether a separate makeup connection is required.",
+      "cta_quote": "TCU cooling and makeup water",
+      "cta_wa": "Please check the cooling and makeup water paths for my mold temperature controller.",
+      "related_products": [
+        "water-mold-temperature-controller-120c",
+        "high-temp-water-mtc-180c",
+        "dual-zone-mold-temperature-controller"
+      ],
+      "related_guides": [
+        "closed-loop-vs-open-loop-cooling-systems",
+        "mtc-heating-power-calculation-guide",
+        "mtc-vs-chiller-injection-molding-guide"
+      ],
+      "calculator": "mtc-power-calculator"
+    },
+    {
+      "slug": "granulator-screen-long-runner-pieces",
+      "published": "2027-01-01",
+      "guide_num": "GUIDE 22",
+      "category_tag": "PLASTIC GRANULATORS",
+      "seo_title": "Why does an 8 mm granulator screen pass long pieces?",
+      "seo_desc": "Measure the runner cross-section, check for screen damage and compare long pieces per kilogram before trying an angled-hole screen on your granulator.",
+      "breadcrumb_name": "Long pieces in regrind",
+      "h1": "How can a 22 mm runner slip through an 8 mm granulator screen?",
+      "card_summary": "Separate slender runners from chunky oversize scrap, then compare two trials using the same length cutoff and sampling point.",
+      "hero_img": "granulator-main.jpg",
+      "hero_alt": "Plastic granulator with feed hopper",
+      "takeaway_title": "Measure the end of the piece",
+      "takeaway": "A narrow runner can pass end first. Picture a straight, rigid piece 22 mm long with a 3 mm × 4 mm rectangular section. Its diagonal is 5 mm. That end can fit through an 8 mm round hole when aligned. Length alone cannot tell you whether the screen is broken.",
+      "sections": [
+        {
+          "h2": "Sort the discharge into two groups",
+          "paragraphs": [
+            "Examine only material already collected safely. If the long pieces come from thin runners, note their diameter and feed orientation. If hard chunks much larger than the opening in every direction suddenly appear, stop the machine and segregate the lot. Have maintenance check for screen damage, wear and gaps at the seat."
+          ]
+        },
+        {
+          "h2": "Did the second trial actually improve the cut?",
+          "paragraphs": [
+            "Keep the resin, runner profile, feed rate and sampling point constant. For this example, count pieces whose longest dimension exceeds 15 mm and divide by sample mass. The two hypothetical samples below have different counts but the same rate. Agree on a cutoff with the downstream user before testing."
+          ],
+          "table": {
+            "compact": true,
+            "headers": [
+              "Sample mass (kg)",
+              "Long pieces",
+              "Long pieces per kilogram"
+            ],
+            "rows": [
+              [
+                "2",
+                "6",
+                "3"
+              ],
+              [
+                "3",
+                "9",
+                "3"
+              ]
+            ]
+          },
+          "sample_rate": [
+            "Sample mass (kg)",
+            "Long pieces",
+            "Compare by sample mass",
+            "Enter a positive mass and a whole count of zero or more.",
+            "pieces/kg"
+          ]
+        },
+        {
+          "h2": "When should I try an angled-hole screen?",
+          "paragraphs": [
+            "If the screen is intact and slivers persist, ask for a trial with angled holes. Measure usable kg per hour and fines as well. Before internal inspection, authorized staff must follow the manual, shut down, isolate and lock out energy sources, tag them and verify zero energy and rotor standstill. Never reach in for samples."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Would a smaller round hole solve it?",
+          "a": "A thin end might still fit. Extra cuts can increase fines and reduce output. Look for bridging in the downstream hopper during the trial, too."
+        }
+      ],
+      "references_title": "Screen selection and service safety",
+      "references": [
+        [
+          "Cumberland · Screens",
+          "https://www.cumberlandplastics.com/knowledge-center/granulator-options/screens/"
+        ],
+        [
+          "Cumberland · Service",
+          "https://www.cumberlandplastics.com/knowledge-center/service-tips/"
+        ],
+        [
+          "OSHA · LOTO",
+          "https://www.osha.gov/control-hazardous-energy"
+        ]
+      ],
+      "cta_title": "Want to compare screens using your own runners?",
+      "cta_desc": "Send the resin, runner section, hole shape and a photo of the regrind beside a ruler. Include the longest piece your feed system accepts and the output you need.",
+      "cta_quote": "Long pieces in regrind",
+      "cta_wa": "Please help me compare long pieces and usable output in a granulator screen trial.",
+      "related_products": [
+        "beside-the-press-granulator",
+        "soundproof-plastic-granulator",
+        "central-plastic-granulator"
+      ],
+      "related_guides": [
+        "plastic-granulator-rotor-blade-selection",
+        "granulator-blade-sharpening-gap-maintenance",
+        "central-auxiliary-plant-layout-guide"
+      ],
+      "sample_link": "Compare by sample mass"
     }
   ]
 }

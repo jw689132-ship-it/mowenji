@@ -1783,6 +1783,19 @@ def build_submodel_product_page(p, lang_info):
 # ============================================================================
 # PART 2: BUILD 15 ENGINEERING SELECTION & TROUBLESHOOTING GUIDES
 # ============================================================================
+def sample_rate_html(words, lang_code, site_root):
+    mass, count, heading, error, unit = [tr(w, lang_code) for w in words]
+    return f'''<section id="sample-rate" class="callout-box" aria-labelledby="sample-title">
+          <h3 id="sample-title" style="margin-top:0">{esc_text(heading)}</h3>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;margin:12px 0">
+            <label class="field">{esc_text(mass)}<input id="sample-mass" type="number" inputmode="decimal" min="0" step="any" value="2" required></label>
+            <label class="field">{esc_text(count)}<input id="sample-count" type="number" inputmode="numeric" min="0" step="1" value="6" required></label>
+          </div>
+          <output for="sample-mass sample-count" aria-live="polite" style="font-weight:700" data-error="{esc_attr(error)}" data-unit="{esc_attr(unit)}"></output>
+        </section>
+        <script defer src="{site_root}assets/js/regrind-sample.js?v=20270101"></script>'''
+
+
 def build_guide_page(g, lang_info):
     lang_code = lang_info["code"]
     page = f"resources/{g['slug']}.html"
@@ -1813,6 +1826,8 @@ def build_guide_page(g, lang_info):
             # Isolate dimensions and equations so their operators stay in numerical order.
             text = re.sub(r"[(0-9][0-9. +×÷≈=−()]*[0-9] (?:kJ/\(L·K\)|L/min|bar|kW|kJ|s|L|K)|[0-9] (?:L/min|bar|kW|s|K)", r'<bdi dir="ltr">\g<0></bdi>', text)
             text = re.sub(r"\d+(?:\.\d+)?(?: °C|%)", r'<bdi dir="ltr">\g<0></bdi>', text)
+        if g.get("sample_link"):
+            text = re.sub(r"\d+ mm(?: × \d+ mm)?", r'<bdi dir="ltr" style="white-space:nowrap">\g<0></bdi>', text)
         return text
 
     jsonld = {
@@ -1866,6 +1881,8 @@ def build_guide_page(g, lang_info):
                 for row in tbl["rows"]
             )
             parts.append(f'      <div class="table-wrap"><table class="spec-table"{attrs}><thead><tr>{ths}</tr></thead><tbody>\n            {trs}\n          </tbody></table></div>')
+        if sec.get("sample_rate"):
+            parts.append(sample_rate_html(sec["sample_rate"], lang_code, site_root))
         if page == sizing.GUIDE and number == 2:
             parts.append(f'<p>{sizing.COPY[lang_code][4]}</p>')
             parts.append(sizing.examples(lang_code, True))
@@ -1876,9 +1893,12 @@ def build_guide_page(g, lang_info):
     if g.get("references"):
         links = [f'<a class="text-link" href="{esc_attr(url)}"><bdi>{esc_text(label)}</bdi></a>'
                  for label, url in g["references"]]
-        calc = g["calculator"]
-        label = {"mtc-power-calculator": "MTC kW Power Calculator", "chiller-sizing-calculator": "Chiller Sizing Calculator"}[calc]
-        links.append(f'<a class="text-link" href="../tools/{calc}.html">{esc_text(tr(label, lang_code))}</a>')
+        if g.get("calculator"):
+            calc = g["calculator"]
+            label = {"mtc-power-calculator": "MTC kW Power Calculator", "chiller-sizing-calculator": "Chiller Sizing Calculator"}[calc]
+            links.append(f'<a class="text-link" href="../tools/{calc}.html">{esc_text(tr(label, lang_code))}</a>')
+        if g.get("sample_link"):
+            links.append(f'<a class="text-link" href="#sample-rate">{esc_text(tr(g["sample_link"], lang_code))}</a>')
         sec_blocks.append(f'<h2>{esc_text(tr(g["references_title"], lang_code))}</h2><p>{" · ".join(links)}</p>')
 
     faq_items = "\n        ".join(
