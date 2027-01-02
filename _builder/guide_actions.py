@@ -61,6 +61,11 @@ PILOT = set(GUIDE_ACTIONS) | TH_SELECTION | {
 }
 
 CONTACT = {
+    'vi': ('Nhập số điện thoại hoặc email để nhận phản hồi.', 'WhatsApp / Điện thoại (kèm mã quốc gia)', 'Email'),
+    'id': ('Isi nomor telepon atau alamat email agar kami bisa membalas.', 'WhatsApp / Telepon (dengan kode negara)', 'Email'),
+    'ms': ('Masukkan nombor telefon atau alamat e-mel untuk dihubungi.', 'WhatsApp / Telefon (dengan kod negara)', 'E-mel'),
+    'hi': ('फ़ोन नंबर या ईमेल में से कोई एक भरें।', 'WhatsApp / फ़ोन (देश कोड सहित)', 'ईमेल'),
+    'ar': ('أدخل رقم الهاتف أو البريد الإلكتروني لنتمكن من الرد.', 'واتساب أو الهاتف مع رمز الدولة', 'البريد الإلكتروني'),
     'en': ('Enter your email address or phone number with country code.', 'WhatsApp / Phone', 'Email address'),
     'th': ('กรอกเบอร์โทรศัพท์หรืออีเมลอย่างน้อยหนึ่งช่อง', 'WhatsApp / โทรศัพท์ (พร้อมรหัสประเทศ)', 'อีเมล'),
     'tr': ('Telefon veya e-posta bilgilerinden en az birini girin.', 'WhatsApp / Telefon (ülke koduyla)', 'E-posta'),

@@ -6574,6 +6574,173 @@
         "central-auxiliary-plant-layout-guide"
       ],
       "sample_link": "Compare by sample mass"
+    },
+    {
+      "slug": "mtc-rs485-injection-press-interface",
+      "published": "2027-01-02",
+      "guide_num": "GUIDE 23",
+      "category_tag": "MOLD TEMP CONTROL",
+      "seo_title": "Can I set mold temperature from the press using RS-485?",
+      "seo_desc": "Before ordering, match the press protocol to the mold temperature controller. Verify a scaled reading and specify a separate setpoint test.",
+      "breadcrumb_name": "Press and mold controller interface",
+      "h1": "Can I set mold temperature from my injection press if both units have RS-485?",
+      "card_summary": "The press may display the right temperature even when it cannot change the setpoint. Check what each end can actually do.",
+      "hero_img": "mtc-dual.jpg",
+      "hero_alt": "Dual-zone mold temperature controller with two front panels",
+      "takeaway_title": "What the port tells you",
+      "takeaway": "RS-485 describes the electrical interface. To change a setpoint from the press, the two controllers also need a common protocol, compatible roles and a setpoint the press is allowed to write.",
+      "sections": [
+        {
+          "h2": "Compare the two option sheets",
+          "paragraphs": [
+            "If the press only supports EUROMAP 82.1 over OPC UA for temperature control and the quoted unit only offers Modbus RTU over RS-485, a cable alone cannot connect them. Ask for a matching option or a gateway with a documented mapping for each required function."
+          ]
+        },
+        {
+          "h2": "Which temperature is on the screen?",
+          "paragraphs": [
+            "Suppose the Modbus map defines zone A supply temperature in steps of 0.1 °C. A raw reading of 825 means 82.5 °C. Compare it with the same zone and sensor on the local display. Even an exact match proves only that the press can read this value. Ask for separate entries for the supply reading and the writable setpoint in the register map. Water temperature does not measure the mold surface."
+          ]
+        },
+        {
+          "h2": "Put one acceptance test on the order",
+          "paragraphs": [
+            "Have the integrator demonstrate a permitted setpoint change on a test bench. Confirm the new target on zone A, an unchanged target on B and the agreed response to a lost connection. Record who has control after reconnection. Keep all safety interlocks active."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Will a run contact also load the temperature recipe?",
+          "a": "A simple run contact carries an on/off command. Specify recipe transfer separately, including the target for each zone and how the press confirms it."
+        }
+      ],
+      "references_title": "Interface specifications and heater sizing",
+      "references": [
+        [
+          "Modbus Organization · Serial Line",
+          "https://www.modbus.org/modbus-specifications"
+        ],
+        [
+          "EUROMAP 82.1",
+          "https://www.euromap.org/euromap82-1"
+        ],
+        [
+          "OPC 40082-1 · DeviceZoneType",
+          "https://reference.opcfoundation.org/specs/OPC-40082-1/10"
+        ]
+      ],
+      "cta_title": "Which interface should go on the quote?",
+      "cta_desc": "Send the press model, controller version and interface option list. Mark which values you want to see and which ones the press must change.",
+      "cta_quote": "Press and mold controller interface",
+      "cta_wa": "Please check the interface options for my injection press and mold temperature controller.",
+      "related_products": [
+        "dual-zone-mold-temperature-controller",
+        "water-mold-temperature-controller-120c",
+        "oil-mold-temperature-controller-200c"
+      ],
+      "related_guides": [
+        "mold-two-inlets-dual-zone-or-manifold",
+        "mtc-heating-power-calculation-guide",
+        "industrial-voltage-frequency-export-guide"
+      ],
+      "calculator": "mtc-power-calculator",
+      "contact_choice": true
+    },
+    {
+      "slug": "chiller-kwh-per-thousand-good-parts",
+      "published": "2027-01-02",
+      "guide_num": "GUIDE 24",
+      "category_tag": "INDUSTRIAL CHILLERS",
+      "seo_title": "Why did chiller energy per 1,000 good parts rise?",
+      "seo_desc": "Compare two molding shifts using chiller meter readings and accepted parts. Calculate kWh per 1,000 and check rejects, idle time and shared pumps.",
+      "breadcrumb_name": "Chiller energy per 1,000 good parts",
+      "h1": "Why did the chiller use less electricity but cost more per good part?",
+      "card_summary": "Use the same meter and count only accepted parts. A shorter production run can hide an increase in electricity per part.",
+      "hero_img": "chiller-air.jpg",
+      "hero_alt": "Two air-cooled process chillers with top fans",
+      "takeaway_title": "Check the part count first",
+      "takeaway": "At a flat price per kWh, the energy cost per good part rises if accepted output falls faster than electricity use. The cooling capacity in kW on a quotation cannot tell you how many kWh the chiller drew during a shift.",
+      "sections": [
+        {
+          "h2": "What does the meter cover?",
+          "paragraphs": [
+            "For a chiller serving one press, subtract the starting kWh reading from the ending reading. Count good parts for that same period. Include an external pump on both shifts or neither. If several presses share a loop, use a separate measurement before charging the whole load to one mold."
+          ]
+        },
+        {
+          "h2": "Which shift used less per part?",
+          "paragraphs": [
+            "Take two hypothetical shifts making the same part. Divide metered kWh by accepted parts and multiply by 1000. Electricity fell from 48 to 45 kWh, but consumption per thousand rose from 12 to 15 kWh, up 25%."
+          ],
+          "table": {
+            "compact": true,
+            "headers": [
+              "Shift kWh",
+              "Good parts",
+              "kWh / 1000"
+            ],
+            "rows": [
+              [
+                "48",
+                "4000",
+                "12"
+              ],
+              [
+                "45",
+                "3000",
+                "15"
+              ]
+            ]
+          },
+          "energy_rate": [
+            "Shift kWh",
+            "Good parts",
+            "kWh / 1000",
+            "Calculate kWh per 1,000 good parts",
+            "Enter nonnegative kWh and a whole number of good parts above zero."
+          ]
+        },
+        {
+          "h2": "Where did the extra cost come from? If no parts pass inspection, log the kWh separately and leave the rate undefined.",
+          "paragraphs": [
+            "Compare the number of rejects and the time the chiller ran while the press was idle. If those match, compare water supply temperature, condenser inlet air temperature and pump run time. Ask for part-load input power under those conditions before blaming the compressor."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I multiply the result by my electricity rate?",
+          "a": "Yes, for the energy charge per thousand at a flat rate. With time-of-use pricing, multiply each interval’s kWh by its rate and add the charges before dividing by output. Check demand charges separately."
+        }
+      ],
+      "references_title": "Energy references and cooling capacity calculator",
+      "references": [
+        [
+          "U.S. DOE · kW & kWh, p. 5",
+          "https://www.energy.gov/sites/default/files/2024-04/understanding-your-utility-bill.pdf#page=5"
+        ],
+        [
+          "U.S. DOE · Chiller efficiency",
+          "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-electric-chillers"
+        ]
+      ],
+      "cta_title": "Comparing two chiller quotes?",
+      "cta_desc": "Include the part weight, cycle time, good count, meter coverage and water temperatures. Ask for electrical input at your usual load as well as rated cooling capacity.",
+      "cta_quote": "Chiller energy per 1,000 good parts",
+      "cta_wa": "Please compare the electrical input of two chillers at my production load.",
+      "related_products": [
+        "air-cooled-box-chiller",
+        "water-cooled-box-chiller",
+        "air-cooled-screw-chiller"
+      ],
+      "related_guides": [
+        "chiller-short-cycling-low-load-water-volume",
+        "injection-molding-chiller-sizing-formula",
+        "air-cooled-vs-water-cooled-chiller-guide"
+      ],
+      "calculator": "chiller-sizing-calculator",
+      "contact_choice": true
     }
   ]
 }

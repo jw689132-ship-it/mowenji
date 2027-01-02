@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081E38">
+  <meta name="kt-root" content="../">
+  <meta name="kt-page" content="resources/chiller-kwh-per-thousand-good-parts.html">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <title>冷水机总用电少了，为什么每千件合格品电耗更高？</title>
+  <meta name="description" content="用同一块电表和两班合格品数量算出每千件电耗，排查废品、停机空转和共用水泵的影响。附班次换算工具。">
+  <link rel="canonical" href="https://moldtempsys.com/resources/chiller-kwh-per-thousand-good-parts.html">
+  <link rel="alternate" hreflang="x-default" href="https://moldtempsys.com/en/resources/chiller-kwh-per-thousand-good-parts.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://moldtempsys.com/resources/chiller-kwh-per-thousand-good-parts.html">
+  <link rel="alternate" hreflang="en" href="https://moldtempsys.com/en/resources/chiller-kwh-per-thousand-good-parts.html">
+  <link rel="alternate" hreflang="ko" href="https://moldtempsys.com/ko/resources/chiller-kwh-per-thousand-good-parts.html">
+  <link rel="alternate" hreflang="es" href="https://moldtempsys.com/es/resources/chiller-kwh-per-thousand-good-parts.html">
+  <link rel="alternate" hreflang="vi" href="https://moldtempsys.com/vi/resources/chiller-kwh-per-thousand-good-parts.html">
+  <link rel="alternate" hreflang="th" href="https://moldtempsys.com/th/resources/chiller-kwh-per-thousand-good-parts.html">
+  <link rel="alternate" hreflang="id" href="https://moldtempsys.com/id/resources/chiller-kwh-per-thousand-good-parts.html">
+  <link rel="alternate" hreflang="ms" href="https://moldtempsys.com/ms/resources/chiller-kwh-per-thousand-good-parts.html">
+  <link rel="alternate" hreflang="hi" href="https://moldtempsys.com/hi/resources/chiller-kwh-per-thousand-good-parts.html">
+  <link rel="alternate" hreflang="ar" href="https://moldtempsys.com/ar/resources/chiller-kwh-per-thousand-good-parts.html">
+  <link rel="alternate" hreflang="tr" href="https://moldtempsys.com/tr/resources/chiller-kwh-per-thousand-good-parts.html">
+  <link rel="icon" href="../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../assets/images/logo.png?v=2" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/images/logo.png?v=2">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../assets/images/chiller-air.webp?v=20261210" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261223">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="BoYuan">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="th_TH">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="hi_IN">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta property="og:locale:alternate" content="tr_TR">
+  <meta property="og:title" content="冷水机总用电少了，为什么每千件合格品电耗更高？">
+  <meta property="og:description" content="用同一块电表和两班合格品数量算出每千件电耗，排查废品、停机空转和共用水泵的影响。附班次换算工具。">
+  <meta property="og:url" content="https://moldtempsys.com/resources/chiller-kwh-per-thousand-good-parts.html">
+  <meta property="og:image" content="https://moldtempsys.com/assets/images/chiller-air.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="两台顶部装有风机的风冷式工业冷水机">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="冷水机总用电少了，为什么每千件合格品电耗更高？">
+  <meta name="twitter:description" content="用同一块电表和两班合格品数量算出每千件电耗，排查废品、停机空转和共用水泵的影响。附班次换算工具。">
+  <meta name="twitter:image" content="https://moldtempsys.com/assets/images/chiller-air.jpg">
+  <meta name="twitter:image:alt" content="两台顶部装有风机的风冷式工业冷水机">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://moldtempsys.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "技术指南",
+          "item": "https://moldtempsys.com/resources/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "冷水机每千件电耗",
+          "item": "https://moldtempsys.com/resources/chiller-kwh-per-thousand-good-parts.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "冷水机一班少用了电，为什么每件合格品分摊的电费反而高了？",
+      "description": "用同一块电表和两班合格品数量算出每千件电耗，排查废品、停机空转和共用水泵的影响。附班次换算工具。",
+      "image": [
+        "https://moldtempsys.com/assets/images/chiller-air.jpg"
+      ],
+      "inLanguage": "zh-CN",
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://moldtempsys.com/resources/chiller-kwh-per-thousand-good-parts.html"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "博远制冷设备有限公司",
+        "url": "https://moldtempsys.com/factory.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://moldtempsys.com/#organization",
+        "name": "博远制冷设备有限公司",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://moldtempsys.com/assets/images/logo.png",
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "乘以电价就是每千件的电费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "单一电价时，这样可以算出每千件的电量电费。峰谷电价要把各时段电量分别乘以对应电价后相加，再折算到每千件。需量电费另算。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    .site-header .brand-tag {display:block;font-size:.76rem;line-height:1.35}
+    .article-body {overflow-wrap:anywhere}
+    @media(max-width:760px) {
+      .site-header .brand-tag {display:none}
+      .site-header .header-actions>.btn {white-space:nowrap}
+      .site-header .brand-name {letter-spacing:0}
+      .article-body .guide-takeaway {padding:14px 16px}
+    }
+    @media(max-width:360px) {
+      .site-header .brand-mark {display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="header-wrap">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <a href="../resources/chiller-kwh-per-thousand-good-parts.html" class="lang-switch-btn active" aria-current="page" data-lang-link="zh" hreflang="zh-CN">中文</a>
+            <a href="../en/resources/chiller-kwh-per-thousand-good-parts.html" class="lang-switch-btn" data-lang-link="en" hreflang="en">EN</a>
+          </div>
+          <span class="topbar-slogan">ISO 9001:2015 与 CE 认证源头制造商 · 48 小时全球备件速发</span>
+        </div>
+        <div class="topbar-links">
+          <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+          <a href="../markets/mexico-latam.html">出口市场</a>
+          <a href="../factory.html">工厂与品控</a>
+          <a href="../resources/">技术指南</a>
+          <button type="button" data-quote="微信扫码联系博远工程师" class="topbar-wa" style="background:none;border:0;padding:0;cursor:pointer;font:inherit;">微信扫码联系 · 158-1831-3531</button>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="../" class="brand">
+          <img src="../assets/images/logo.png?v=2" alt="BoYuan Logo" class="brand-mark" width="38" height="38" decoding="async">
+          <span class="brand-text">
+            <span class="brand-name" data-brand-name>BOYUAN</span>
+            <span class="brand-tag" data-brand-tagline>工业温控与塑机辅机系统</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">
+            <a href="../products/">产品中心</a>
+            <a href="../applications.html">行业应用</a>
+            <a href="../factory.html">工厂与品控</a>
+            <a href="../resources/" class="active">技术指南</a>
+            <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+            <a href="../markets/mexico-latam.html">出口市场</a>
+            <a href="../contact.html">联系我们</a>
+        </nav>
+        <div class="header-actions">
+          <button type="button" data-quote="微信扫码联系博远工程师" class="btn btn-wechat btn-sm">微信扫码咨询</button>
+          <button id="menuToggle" type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav>
+          <a href="../products/">产品中心</a>
+          <a href="../applications.html">行业应用</a>
+          <a href="../factory.html">工厂与品控</a>
+          <a href="../resources/">技术指南</a>
+          <a href="../tools/mtc-power-calculator.html">选型计算器</a>
+          <a href="../markets/mexico-latam.html">出口市场</a>
+          <a href="../contact.html">联系我们</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <div class="breadcrumb">
+    <div class="container breadcrumb-inner">
+      <a href="../">首页</a> /
+      <a href="./">技术指南</a> /
+      <strong>冷水机每千件电耗</strong>
+    </div>
+  </div>
+
+  <main>
+    <article class="section">
+      <div class="container article-wrap article-body">
+        <span class="kicker">技术指南 24 · 工业冷水机</span>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">冷水机一班少用了电，为什么每件合格品分摊的电费反而高了？</h1>
+        <p class="mono text-xs muted" style="margin-top:10px;">博远制冷设备有限公司 · <time datetime="2027-01-02">2027-01-02</time></p>
+
+        <div class="guide-takeaway">
+          <div class="guide-takeaway-kicker">先看这班出了多少合格品</div>
+          <p>电价不变时，如果合格品数量降得比用电量更快，每件分摊的电费就会上升。报价单上的制冷量用 kW 表示，不能直接当成一个班的耗电量。</p>
+        </div>
+
+        <div class="guide-hero-media">
+          <picture><source srcset="../assets/images/chiller-air.webp?v=20261210" type="image/webp"><img src="../assets/images/chiller-air.jpg?v=20261210" alt="两台顶部装有风机的风冷式工业冷水机" width="1200" height="900" decoding="async" fetchpriority="high"></picture>
+        </div>
+
+      <h2>这块电表管了哪些设备？</h2>
+      <p>一台冷水机只带一台注塑机时，用交班时的电表读数减去接班时的读数，配上同一时段的合格品数。外置水泵要么两班都算，要么都不算。多台注塑机共用冷水回路时，先分项计量，别把整条线的电量摊给一副模具。</p>
+      <h2>哪一班每千件更省电？</h2>
+      <p>假设两班做同一种零件。用这班的用电量除以合格品数，再乘以 1000。下表中总用电从 48 降到 <bdi dir="ltr" style="white-space:nowrap">45 kWh</bdi>，每千件却从 12 升到 <bdi dir="ltr" style="white-space:nowrap">15 kWh</bdi>，增加了 25%。</p>
+      <div class="table-wrap"><table class="spec-table" style="min-width:0;table-layout:fixed"><thead><tr><th scope="col" style="padding:10px 5px;font:inherit;font-weight:600;letter-spacing:normal;text-transform:none">班次用电量 (kWh)</th><th scope="col" style="padding:10px 5px;font:inherit;font-weight:600;letter-spacing:normal;text-transform:none">合格品数</th><th scope="col" style="padding:10px 5px;font:inherit;font-weight:600;letter-spacing:normal;text-transform:none">每千件电耗 (kWh)</th></tr></thead><tbody>
+            <tr><td dir="ltr" style="padding:10px 4px;white-space:nowrap">48</td><td dir="ltr" style="padding:10px 4px;white-space:nowrap">4000</td><td dir="ltr" style="padding:10px 4px;white-space:nowrap">12</td></tr>
+            <tr><td dir="ltr" style="padding:10px 4px;white-space:nowrap">45</td><td dir="ltr" style="padding:10px 4px;white-space:nowrap">3000</td><td dir="ltr" style="padding:10px 4px;white-space:nowrap">15</td></tr>
+          </tbody></table></div>
+<section id="energy-rate" class="callout-box" hidden aria-labelledby="energy-title">
+          <h3 id="energy-title" style="margin-top:0">算算这班每千件用了多少电</h3>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin:12px 0">
+            <label class="field">班次用电量 (kWh)<input id="shift-kwh" type="number" inputmode="decimal" min="0" step="any" value="48" required></label>
+            <label class="field">合格品数<input id="accepted-parts" type="number" inputmode="numeric" min="1" step="1" value="4000" required></label>
+          </div>
+          <label for="energy-output">每千件电耗 (kWh)</label>
+          <output id="energy-output" for="shift-kwh accepted-parts" aria-live="polite" style="display:block;font-weight:700">用电量不能小于零，合格品数请填正整数。</output>
+        </section>
+        <script defer src="../assets/js/chiller-energy.js?v=20270102"></script>
+      <h2>多出来的电费先查哪里？这一班如果没有合格品，就单记用电量，不计算单耗。</h2>
+      <p>先对比废品数量，再看注塑机停机时冷水机还供冷多久。若两项都接近，再对照出水温度、冷凝器进风温度和水泵运行时间。请厂家按相同条件给出部分负荷下的输入功率，再判断是否需要排查压缩机效率。</p>
+<h2>用电资料与制冷量估算</h2><p><a class="text-link" href="https://www.energy.gov/sites/default/files/2024-04/understanding-your-utility-bill.pdf#page=5"><bdi>U.S. DOE · kW &amp; kWh, p. 5</bdi></a> · <a class="text-link" href="https://www.energy.gov/cmei/femp/purchasing-energy-efficient-electric-chillers"><bdi>U.S. DOE · Chiller efficiency</bdi></a> · <a class="text-link" href="../tools/chiller-sizing-calculator.html">冷水机冷量选型计算器</a></p>
+
+        <h2 style="margin-top:42px;">常见问题解答</h2>
+        <div class="faq-list" style="margin-top:16px;">
+        <details class="faq-item"><summary><span>乘以电价就是每千件的电费吗？</span><span class="faq-plus">+</span></summary><p>单一电价时，这样可以算出每千件的电量电费。峰谷电价要把各时段电量分别乘以对应电价后相加，再折算到每千件。需量电费另算。</p></details>
+        </div>
+
+        <div class="callout-box">
+          <h3 style="margin-top:0;">想比较两份冷水机报价的运行费用？</h3>
+          <p class="text-sm muted" style="margin:8px 0 16px;">请提供单件重量、成型周期、合格品数、电表计量范围和供回水温度，要求厂家同时列出额定制冷量和常用负荷下的输入功率。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" data-quote="冷水机每千件电耗" class="btn btn-wechat btn-sm">微信扫码获取报价与选型 →</button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">产品中心</span>
+            <h2 class="h2">本工艺推荐配套设备</h2>
+          </div>
+          <a href="../products/" class="text-link">全部 20 款机型 →</a>
+        </div>
+        <div class="submodel-grid">
+          <article class="submodel-card">
+            <a href="../products/air-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../assets/images/chiller-air.webp?v=20261210" type="image/webp"><img src="../assets/images/chiller-air.jpg?v=20261210" alt="BoYuan AC 系列风冷箱式工业冷水机正面实景图" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">AC 系列 · 免水塔即插即用工艺冷却</div>
+              <h3><a href="../products/air-cooled-box-chiller.html">风冷箱式冷水机 (AC 系列)</a></h3>
+              <p>即插即用型 3–60 HP 风冷箱式冷水机，采用谷轮涡旋压缩机及内置不锈钢保温水箱，无需安装外部冷却水塔。</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 3–60 HP</span><span class="submodel-chip">出水温度: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+
+                <a href="../products/air-cooled-box-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/water-cooled-box-chiller.html" class="submodel-stage">
+              <picture><source srcset="../assets/images/chiller-blue.webp?v=20261210" type="image/webp"><img src="../assets/images/chiller-blue.jpg?v=20261210" alt="BoYuan WC 系列水冷箱式工业冷水机外观实拍" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">WC 系列 · 高 COP 可拆洗壳管冷凝器</div>
+              <h3><a href="../products/water-cooled-box-chiller.html">水冷箱式冷水机 (WC 系列)</a></h3>
+              <p>高效节能 5–80 HP 水冷箱式工业冷水机，搭载可拆洗壳管式冷凝器，专为安静室内注塑大厅与无尘洁净室制冷设计。</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 5–80 HP</span><span class="submodel-chip">出水温度: 5°C–35°C</span></div>
+              <div class="submodel-foot">
+
+                <a href="../products/water-cooled-box-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+          <article class="submodel-card">
+            <a href="../products/air-cooled-screw-chiller.html" class="submodel-stage">
+              <picture><source srcset="../assets/images/chiller-screw-air.webp?v=20261210" type="image/webp"><img src="../assets/images/chiller-screw-air.jpg?v=20261210" alt="BoYuan ACS 系列户外风冷双螺杆工业冷水机实拍" width="1200" height="900" decoding="async" loading="lazy"></picture>
+            </a>
+            <div class="submodel-body">
+              <div class="product-code">ACS 系列 · 户外免水塔中央冷冻机组</div>
+              <h3><a href="../products/air-cooled-screw-chiller.html">风冷螺杆式冷水机 (ACS 系列)</a></h3>
+              <p>全天候户外防雨型 30–160 HP 风冷双螺杆冷水机，专为塑料加工及工业厂房免冷却水塔中央冷冻水系统打造。</p>
+              <div class="submodel-meta"><span class="submodel-chip">CAPACITY: 30–160 HP</span><span class="submodel-chip">COOLING LOAD: 90–475 kW</span></div>
+              <div class="submodel-foot">
+
+                <a href="../products/air-cooled-screw-chiller.html" class="text-link">查看完整参数 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">技术指南</span>
+            <h2 class="h2">相关工程技术指南</h2>
+          </div>
+          <a href="./" class="text-link">全部指南 →</a>
+        </div>
+        <div class="related-grid">
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 18</span></div>
+              <h3><a href="chiller-short-cycling-low-load-water-volume.html">只开一台注塑机时，冷水机为什么开一会儿就停？</a></h3>
+              <p>对比轻载班和正常班的停机记录与水温变化，再判断增加缓冲水箱能不能解决问题。</p>
+            </div>
+            <a href="chiller-short-cycling-low-load-water-volume.html" class="text-link">阅读完整指南 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 02</span></div>
+              <h3><a href="injection-molding-chiller-sizing-formula.html">注塑成型工业冷水机冷吨与匹数（HP）精准选型公式（附 100T–1000T 对照表）</a></h3>
+              <p>借助树脂焓变传热公式、高温环境衰减修正系数及经实战验证的 100T–1000T 注塑机配机对照表，精准核算注塑冷水机冷吨、kW 与 HP 匹数。</p>
+            </div>
+            <a href="injection-molding-chiller-sizing-formula.html" class="text-link">阅读完整指南 →</a>
+          </article>
+          <article class="related-card">
+            <div>
+              <div class="case-top"><span>工业冷水机</span><span>技术指南 06</span></div>
+              <h3><a href="air-cooled-vs-water-cooled-chiller-guide.html">风冷式与水冷式工业冷水机深度对比：5 年电费、水耗与总拥有成本 (TCO) 核算</a></h3>
+              <p>从 5 年运行电费、冷却水塔蒸发补水、药剂清洗维护成本及 40–60 HP 成本分水岭出发，全面量化对比风冷与水冷工业冷水机。</p>
+            </div>
+            <a href="air-cooled-vs-water-cooled-chiller-guide.html" class="text-link">阅读完整指南 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+        <span>© 2026 <span data-brand-name>BOYUAN</span> Refrigeration Equipment Co., Ltd.</span>
+        <span>
+          <a href="../">首页</a> ·
+          <a href="../products/">产品中心</a> ·
+          <a href="../resources/">技术指南</a> ·
+          <a href="../applications.html">行业应用</a> ·
+          <a href="../factory.html">工厂与品控</a> ·
+          <a href="../contact.html">联系我们</a> ·
+          <a href="../privacy.html">隐私政策与条款</a>
+        </span>
+      </div>
+      <div class="footer-langs" style="border-top:0;margin-top:8px;padding-top:6px;">
+        <span>免费工程选型计算工具:</span>
+        <a href="../tools/mtc-power-calculator.html">模温机加热功率 (kW) 计算器</a>
+        <a href="../tools/chiller-sizing-calculator.html">冷水机冷量选型计算器</a>
+        <span style="margin-left:8px;">全球出口服务市场:</span>
+        <a href="../markets/mexico-latam.html">墨西哥与拉美市场</a>
+        <a href="../markets/middle-east.html">中东与北非 (MENA)</a>
+        <a href="../markets/southeast-asia.html">东南亚市场</a>
+        <a href="../markets/india.html">印度市场</a>
+        <a href="../markets/turkey.html">土耳其市场</a>
+      </div>
+      <nav class="footer-langs" aria-label="Language versions">
+        <a href="../resources/chiller-kwh-per-thousand-good-parts.html" hreflang="zh-CN" data-footer-lang="zh" class="active" aria-current="page">简体中文</a>
+        <a href="../en/resources/chiller-kwh-per-thousand-good-parts.html" hreflang="en" data-footer-lang="en">English</a>
+        <a href="../ko/resources/chiller-kwh-per-thousand-good-parts.html" hreflang="ko" data-footer-lang="ko">한국어</a>
+        <a href="../es/resources/chiller-kwh-per-thousand-good-parts.html" hreflang="es" data-footer-lang="es">Español</a>
+        <a href="../vi/resources/chiller-kwh-per-thousand-good-parts.html" hreflang="vi" data-footer-lang="vi">Tiếng Việt</a>
+        <a href="../th/resources/chiller-kwh-per-thousand-good-parts.html" hreflang="th" data-footer-lang="th">ไทย</a>
+        <a href="../id/resources/chiller-kwh-per-thousand-good-parts.html" hreflang="id" data-footer-lang="id">Bahasa Indonesia</a>
+        <a href="../ms/resources/chiller-kwh-per-thousand-good-parts.html" hreflang="ms" data-footer-lang="ms">Bahasa Melayu</a>
+        <a href="../hi/resources/chiller-kwh-per-thousand-good-parts.html" hreflang="hi" data-footer-lang="hi">हिन्दी</a>
+        <a href="../ar/resources/chiller-kwh-per-thousand-good-parts.html" hreflang="ar" data-footer-lang="ar">العربية</a>
+        <a href="../tr/resources/chiller-kwh-per-thousand-good-parts.html" hreflang="tr" data-footer-lang="tr">Türkçe</a>
+      </nav>
+    </div>
+  </footer>
+
+    <aside class="pc-float-qr-card" aria-label="微信扫码联系博远源头工厂">
+    <div class="pc-float-qr-head"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.7 4C4.9 4 2 6.6 2 9.8c0 1.8 1 3.5 2.6 4.6l-.7 2.2 2.4-1.2c.8.2 1.6.4 2.4.4.3 0 .6 0 .9-.1-.2-.6-.3-1.2-.3-1.9 0-3.2 2.9-5.8 6.6-5.8.3 0 .6 0 .9.1C16.1 5.7 12.7 4 8.7 4Zm-2.2 4.7a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm4.4 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm5 1.1c-3.1 0-5.7 2.1-5.7 4.8s2.6 4.8 5.7 4.8c.7 0 1.4-.1 2-.3l2 1-.6-1.9c1.3-.9 2.2-2.2 2.2-3.6 0-2.7-2.5-4.8-5.6-4.8Zm-1.9 3.9a.85.85 0 1 1 0-1.7.85.85 0 0 1 0 1.7Zm3.8 0a.85.85 0 1 1 0-1.7.85.85 0 0 1 0 1.7Z"/></svg><span>微信扫码咨询</span></div>
+    <div class="pc-float-qr-body">
+      <button type="button" class="pc-float-qr-imgbtn" data-quote="微信扫码获取博远出厂报价" aria-label="点击放大微信二维码">
+        <picture><source srcset="../assets/images/wechat-qr.webp" type="image/webp"><img src="../assets/images/wechat-qr.jpg" alt="微信扫码 · 博远模温机源头工厂" width="640" height="816" decoding="async"></picture>
+      </button>
+      <div class="pc-float-qr-label">博远源头工厂</div>
+      <a href="tel:+8615818313531" class="pc-float-qr-phone">158-1831-3531</a>
+    </div>
+  </aside>
+
+  <div class="mobile-bar">
+    <button type="button" data-quote="微信扫码联系博远工程师" class="btn btn-wechat">微信扫码咨询</button>
+    <a href="tel:+8615818313531" class="btn btn-primary">电话 158-1831-3531</a>
+  </div>
+
+  <div id="quoteModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="modal-dialog" style="max-width:440px;text-align:center;">
+      <button type="button" class="modal-close" aria-label="关闭">×</button>
+      <div id="quoteModalBody">
+        <span class="wechat-badge">博远惠州源头工厂 · 微信直连</span>
+        <h3 id="quoteModalTitle" class="h3" style="margin-top:6px;">微信扫码获取出厂报价与选型</h3>
+        <p class="text-xs muted" style="margin:6px 0 8px;"><strong id="modalProductName" style="color:var(--navy);"></strong></p>
+        <p class="text-xs muted" style="line-height:1.6;">打开微信扫一扫（手机端长按识别二维码），直接联系惠州源头工厂工程师获取实时出厂价、技术参数与车间视频验厂。</p>
+        <div class="wechat-panel-qr" style="width:210px;margin:14px auto;">
+          <picture><source srcset="../assets/images/wechat-qr.webp" type="image/webp"><img src="../assets/images/wechat-qr.jpg" alt="微信扫码联系博远模温机源头工厂" width="640" height="816" decoding="async"></picture>
+        </div>
+        <div class="wechat-panel-tel">工厂服务热线：<a href="tel:+8615818313531">158-1831-3531</a></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/js/site-config.js?v=20261224" defer></script>
+  <script src="../assets/js/i18n.js?v=20261224" defer></script>
+  <script src="../assets/js/main.js?v=20261226" defer></script>
+</body>
+</html>

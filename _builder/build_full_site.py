@@ -1001,6 +1001,13 @@ GUIDES_BY_SLUG = {g["slug"]: g for g in B1_MASTER["guides"]}
 GUIDE_COUNT = 1 + len(GUIDES_BY_SLUG)
 GUIDE_DATES = {f"resources/{g['slug']}.html": g.get("modified") or g["published"]
                for g in GUIDES_BY_SLUG.values() if g.get("published")}
+# Apply the existing phone-or-email form only to guides that request it.
+for guide in GUIDES_BY_SLUG.values():
+    if guide.get("contact_choice"):
+        guide_path = f"resources/{guide['slug']}.html"
+        for locale in LANGUAGES:
+            if locale["code"] != "zh":
+                CONTACT_ONLY[(locale["code"], guide_path)] = GUIDE_DATES[guide_path]
 if GUIDE_DATES:
     GUIDE_DATES["resources/index.html"] = max(GUIDE_DATES.values())
 
@@ -1796,6 +1803,20 @@ def sample_rate_html(words, lang_code, site_root):
         <script defer src="{site_root}assets/js/regrind-sample.js?v=20270101"></script>'''
 
 
+def energy_rate_html(words, lang_code, site_root):
+    energy, count, unit, heading, error = [esc_text(tr(w, lang_code)) for w in words]
+    return f'''<section id="energy-rate" class="callout-box" hidden aria-labelledby="energy-title">
+          <h3 id="energy-title" style="margin-top:0">{heading}</h3>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin:12px 0">
+            <label class="field">{energy}<input id="shift-kwh" type="number" inputmode="decimal" min="0" step="any" value="48" required></label>
+            <label class="field">{count}<input id="accepted-parts" type="number" inputmode="numeric" min="1" step="1" value="4000" required></label>
+          </div>
+          <label for="energy-output">{unit}</label>
+          <output id="energy-output" for="shift-kwh accepted-parts" aria-live="polite" style="display:block;font-weight:700">{error}</output>
+        </section>
+        <script defer src="{site_root}assets/js/chiller-energy.js?v=20270102"></script>'''
+
+
 def build_guide_page(g, lang_info):
     lang_code = lang_info["code"]
     page = f"resources/{g['slug']}.html"
@@ -1824,8 +1845,10 @@ def build_guide_page(g, lang_info):
         text = esc_text(tr(value, lang_code))
         if lang_code == "ar" and published:
             # Isolate dimensions and equations so their operators stay in numerical order.
-            text = re.sub(r"[(0-9][0-9. +×÷≈=−()]*[0-9] (?:kJ/\(L·K\)|L/min|bar|kW|kJ|s|L|K)|[0-9] (?:L/min|bar|kW|s|K)", r'<bdi dir="ltr">\g<0></bdi>', text)
+            text = re.sub(r"[(0-9][0-9. +×÷≈=−()]*[0-9] (?:kJ/\(L·K\)|L/min|bar|kW(?!h)|kJ|s|L|K)|[0-9] (?:L/min|bar|kW(?!h)|s|K)", r'<bdi dir="ltr">\g<0></bdi>', text)
             text = re.sub(r"\d+(?:\.\d+)?(?: °C|%)", r'<bdi dir="ltr">\g<0></bdi>', text)
+        if published:
+            text = re.sub(r"EUROMAP 82[.]1|OPC UA|Modbus RTU|RS-485|(?:[0-9]+ )?kWh", r'<bdi dir="ltr" style="white-space:nowrap">\g<0></bdi>', text)
         if g.get("sample_link"):
             text = re.sub(r"\d+ mm(?: × \d+ mm)?", r'<bdi dir="ltr" style="white-space:nowrap">\g<0></bdi>', text)
         return text
@@ -1881,6 +1904,8 @@ def build_guide_page(g, lang_info):
                 for row in tbl["rows"]
             )
             parts.append(f'      <div class="table-wrap"><table class="spec-table"{attrs}><thead><tr>{ths}</tr></thead><tbody>\n            {trs}\n          </tbody></table></div>')
+        if sec.get("energy_rate"):
+            parts.append(energy_rate_html(sec["energy_rate"], lang_code, site_root))
         if sec.get("sample_rate"):
             parts.append(sample_rate_html(sec["sample_rate"], lang_code, site_root))
         if page == sizing.GUIDE and number == 2:
@@ -1914,6 +1939,7 @@ def build_guide_page(g, lang_info):
           <div class="guide-takeaway-kicker">{esc_text(tr(g["takeaway_title"], lang_code))}</div>
           <p>{article_text(g["takeaway"])}</p>
         </div>"""
+    display_h1 = esc_text(h1).replace("RS-485", '<bdi dir="ltr" style="white-space:nowrap">RS-485</bdi>')
     intro = "\n\n        ".join([takeaway, hero] if published else [hero, takeaway])
     head_html = build_head_html(lang_info, page, title, desc, hero_img, "article", jsonld, lcp_preload_img=hero_img, image_alt=alt if published else None)
     dir_attr = ' dir="rtl"' if lang_info["dir"] == "rtl" else ""
@@ -1936,7 +1962,7 @@ def build_guide_page(g, lang_info):
     <article class="section">
       <div class="container article-wrap article-body">
         <span class="kicker">{esc_text(tr(g["guide_num"], lang_code))} · {esc_text(tr(g["category_tag"], lang_code))}</span>
-        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">{esc_text(h1)}</h1>
+        <h1 class="h1" style="margin-top:10px;font-size:clamp(1.7rem,3vw,2.35rem);">{display_h1}</h1>
         <p class="mono text-xs muted" style="margin-top:10px;">{byline}</p>
 
         {intro}
